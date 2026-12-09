@@ -1,0 +1,599 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2672586-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. ইংলণ্ডীয় শাসন প্রণালী - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. ইংলণ্ডীয় শাসন প্রণালী
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বামাবোধিনী পত্রিকা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+নব-বর্ষ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+বামাবোধিনী পত্রিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. রাজ্ঞী সেমিরেমিস
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. জীবন্ত নাটক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. দেশ ভাষণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. সংযুক্তা হরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. গাহন্ত শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বারি-বিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বঙ্গমহিলা সমাজের নিয়মাবলী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ন্তন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. ইংলণ্ডীয় শাসন প্রণালী
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. ইংলণ্ডীয় শাসন প্রণালী
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 ইংলণ্ডীয় শাসন প্রণালী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. গ্রাম্য বালিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. নেপোলিয়ান বোনাপার্টের মাতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিনীতবেশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. রমাবাইর সম্বানার্থ সভা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. নৃতন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. সাধের কুস্থম
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. বেহুলার পতিভক্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. জর্মণ বীরাঙ্গণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. পয়সা ও মোহর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. স্ত্রী-শিল্পী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. অহুদিন করিব দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. জমীদারের হুহিতা-বিরাজ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. সৎমা কর্তৃক সৎমার প্রতিবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. নৃতন সংবাদ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. বামাগণের রচনা (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. পুস্তক-প্রান্তি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 ইংলণ্ডীয় শাসন প্রণালী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: ইংলণ্ডীয় শাসন প্রণালী<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 ইংলণ্ডীয় শাসন প্রণালী<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>ইংরেজ গবর্ণমেণ্ট রাজা, লর্ড সভা ( House of Lords ) ও সাধারণ সভা ( House of Commons ) এই তিনটা অঙ্গ ছারা গঠিত এবং এই তিনটা একনায়ক তন্ত্র, কুলীন তন্ত্র ও প্রজাতন্ত্র এই তিন প্রকার শাসন প্রণালীর প্রতিনিধি স্বরুণ। রাজা বা রাজী নামে মাত্র শাসনকর্ত্তা, কার্য্যতঃ মন্ত্রিসভা তাঁহার নাম লইয়া সমুদায় রাজকার্য্য সম্পাদন করিয়া থাকেন। লর্ডসভা ও সাধারণ সভা নামে পার্লেমন্ট মহাসভার যে ছই বিভাগ আছে, তাহার কতকগুলি সভ্য মনোনীত হইয়া মন্ত্রিসভা গঠিত হয়। এই মন্ত্রিসভা পার্লেমেন্টের নিকট সমুদায় কার্য্যের জন্য নায়ী। শাসনের কোন ক্রাট হইলে রাজা বা রাজীর প্রতি কোন দোষ অর্পিত হয় না, কিন্তু তজ্জনা মন্ত্রিদতা সাধারণের বিচারাধীন হয়। যথন একটা মন্ত্রিসতার প্রতি গার্লেমেন্টের আন্থা না থাকে, তথন পার্লেমেন্টের অভিপ্রায়মতে রাজাকে অন্য মন্ত্রিদল মনোনীত করিয়া লইতে হয়। অতএব</p>
+<p>तांशारवांधिनी পত্রিকা। (२क-२য় ভা। পার্লেমেন্টের ক্ষমতাই সর্কোপরি প্রধান বলিয়া স্বীকার করিতে হয়। পার্লেমেণ্টে চুইটা বিপরীত দল বহু দিন হইতে আছে, পর্ব্বে তাহা- দিগকে ভইগ ও টোরি বলিত, এখন ( Liberal ) উদার ও ( Conservative) রক্ষণশীল বলে। গত কয়েক বৎসর রক্ষণশীল মন্ত্রিসভা রাজ্য করিতেছিলেন, তাঁহাদিগের কার্য্যের প্রতি সাধারণের অনাস্থা হওয়ায় সম্প্রতি গ্লাডষ্টোন সাহেবের অধীনে উদার মন্ত্রিসভা সংগঠিত হইয়াছে। ্মন্ত্রিসভার সর্ব্ব প্রধান ব্যক্তিকে প্রিমিয়ার বা প্রধান মন্ত্রী বলে। পর্ব্বে তাঁহার পদস্ত থাকা না থাকা রাজার ইচ্ছাধীন ছিল, এখন পার্লেমেণ্টের সভাগবের সহায়তার উপর তাঁহাকে নির্ভর করিতে হয়। এক্ষণে সাধারণ সভায় যে দল প্রবল, তাহার নেতাকে রাজা বা রাজ্ঞী প্রধান মন্ত্রীরূপে বরণ পূর্ব্বক তাঁহার পক্ষীয় ব্যক্তিগণের মধ্য হুইতে মৃত্য নির্ব্বাচন করিয়া মন্ত্রিসতা গঠন করিবার আদেশ করেন। প্রধান মন্ত্রিগণের সভাকে “ক্যাবিনেট” বলিরাও থাকে। এই সভায় ধনমলিথিত ৯টা পদধারী ব্যক্তি আছেনঃ- &gt; প্রধান মন্ত্রী বা ধনাগারের প্রথম অধ্যক্ষ।</p>
+<p>(Premier or First Lord of the Treasury)</p>
+<p>(Lord Chancellor)<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">1</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">2</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">3</a></sup><sup id="fnref:p35-4"><a class="footnote-ref" href="#fn:p35-4">4</a></sup><sup id="fnref:p35-5"><a class="footnote-ref" href="#fn:p35-5">5</a></sup><sup id="fnref:p35-6"><a class="footnote-ref" href="#fn:p35-6">6</a></sup><sup id="fnref:p35-7"><a class="footnote-ref" href="#fn:p35-7">7</a></sup> ১৮৪ সং।] বামাবোধিনী পত্রিকা। অর্গব পোতের প্রধান অধ্যক্ষ। বাণিজা সভার সভাপতি। দরিদ্রবন্ধক নিয়ম সভার সভাপতি। প্রিবি মোহরের অধ্যক্ষ। আয়ৰ্বণ্ডের প্রধান কার্যানির্মাহক; পোষ্ট মাষ্টার জেনারল বা সাধারণ ডাক ঘরের অধ্যক্ষ। লাস্বেষ্টর ডচির চাব্দেলর শিক্ষাসভার কমিটীর সহকারী সন্তাপতি। যথন কোন মন্ত্ৰিদল সাধারণ সভার অধিকাংশ সভ্যের আন্থা ছইতে ৰঞ্চিত হন, তথন মচরাচর তাঁহারা পদ পরিত্যগৈ করিয়া থাকেন। কিন্তু সময় সময় পরাভূত মন্ত্রিসভা পদত্যাগ না করিয়া পার্লেমেণ্ট জঙ্গ করিবার জন্য রাজাকে অন্থরোধ করেন, তাহা হইলে নৃতন পার্লেমেণ্ট গঠন করিতে হয় এবং ভাহাতে তাঁহাদিগের পক্ষীয় সভ্য সংখ্যা অধিক হইবার আশা থাকে। ভূতপূর্ব্ব মন্ত্রিসভা এই উপার অবলম্বন করিয়া ছিলেন, কিন্তু নৃতন গঠিত পার্লেমেন্টে তাঁহাদিগের সপক্ষের সংখ্যা- অত্যস্ত অল্প হওয়াতে তাঁহাদিগকে অবস্ত হইতে হইয়াছে। ইংলণ্ডে এক্ষণে যে প্রকার নিয়ম আছে, তাহাতে পার্লেমেন্ট ৭ বৎসরের জন্য অবস্থিতি করিতে পারে, কিন্তু এই নিয়ম ১৭১৬ সালে স্থাপিত হইয়া অবধি এপন্যান্ত কোন পার্লেমেণ্ট ৭ বৎসর কাল স্থারী হয় নাই। মহারাণী বিক্টোরিয়ার রাজত্বকালে পার্লেমেণ্ট সকলের পরমায় পাঁচ বৎসরেরও নান হইয়া আসিয়াছে, কেবল যে পার্লেমেন্ট সম্প্রতি ভঙ্গ হইয়াছে তাহা ৬ বৎসর স্বায়ী হইয়াছিল। লৰ্ডসভা-ধন্মৰাৰসায়ী ও বিষয়ী ৪৫২ জন সম্ভান্ত লোক লইয়া এই সভা গঠিত হয় যথা,</p>
+<p>ধশ্ম ব্যবসায়ী। ইংরাজ প্রধান ধর্মাধ্যক</p>
+<p>ধৰ্মাধ্যক্ষ বা বিশপ</p>
+<p>বামাবোধিনী পত্রিকা। হিক-২য় ভা।</p>
+<p>বিষয়ী। ইংব্লাজ গৈতক উপাধিধারী श्वत्र ये</p>
+<p>A PART AND A PART AND A PART আইরিস ঐ ষ্কচ প্রতিনিধি (প্রত্যেক পার্লেমেন্টে মনোনীত) আইরিস প্রতিনিধি ( যাবজ্জীবনের জন্য )</p>
+<p>公司 (1999) (1997) (1997) (1997)</p>
+<p>508 লর্ড চান্সেলর এই সভার সভাপতি। ইহাতে নিয় আকালত সকলের আগীলের চৃড়াস্ত বিচার হয়। অর্থ সম্বন্ধীয় ভিন্ন অন্য সকল আইনের পাগুলিপি এ সভা হইতে প্রস্তুত হইতে পারে। কমন্দ বা সাধারণ সভার সভ্য সংখ্যা ৬৫৮ জন। ইহারা জেলা মগর উপনগর বা বিশ্ববিদ্যালয় দ্বারা মনোনীত :--- ইংলণ্ড ও ওয়েলস হইতে মনোনীত</p>
+<p>820 শ্বটল ও ,, আয়ন্ত ,, এই সভার সভাপতিকে (Speaker) বক্তা বলে, সভার হইয়া রাজার নিকট যাহা কিছু বলিবার ইনিই বলিয়া থাকেন। অর্থসম্বন্ধীয় আইন এই সভা হইতেই হয় স্তুতরাং ইহারা যেমন রাজকোবে অর্থ গ্রদান করেন, তাহার ব্যয়াদির শাসনেও সমর্থ। স্থতরাং রাজা ইহাদিগের মতের বিরুদ্ধে কার্য্য করিতে পারেন না। ইহাঁরা লর্ড সভাকেও শাসিত করিতে গারেন। কারণ লর্ড সভা সাধারণ সভার বিরোধী হইলে ইহার মনোনীত মন্ত্রিগণ নুতন লর্ড সকল স্টে করিবার জন্য রাজাকে পরামর্শ দেন এবং রাজা যতজন আবশ্যক ততজন নৃতন লৰ্ড মনোনীত করেন। এই নৃতন লর্ডগণ সাধারণ সভার পক্ষ হইরা লর্ডসভাকে দমন করিতে সমর্থ হন।</p>
+<p>(ক্রমশঃ) ১৮৪ নং।] বামাবোধিনী পত্রিকা।</p>
+<p>मद गा।</p>
+<p>( ১৮৪ मध्या ১৯२ गृष्ठांत भन्न ) নিস্তদ্ধ নিশ্বীথ, সকলেই নিদ্রিত। ধীরে ধীরে আলোক হস্তে একটা রমণী মণালের শয়া পার্শ্বে উপনীত হইলেন। প্রফুল্ল কুস্থমবৎ বালিকার স্তুকুমার মুথকান্তি গভীর নিদ্রায় এক অপূর্ব্ব শোভা ধারণ করিয়াছে। স্তুচিক্ষণ ঘন ক্রফবর্ণ কেশরাশি আলুলায়িত এদিক ওদিক ছড়াইয়া পড়িয়াছে। মুথের পানে অনেকক্ষণ চাহিয়া চাহিয়া রমণী শব্যা পার্শ্বে জান্থপাতিয়া উপবেশন পূর্বাক করযোড়ে প্রার্থনা করিতে লাগিলেন “জগদ্বীশ। আমার প্রতি যে গুরুতার অর্ণিত হইয়াছে, আমি যেন তাহা সমাক্রপে বহন করিতে সমর্থ হই। পিতা। তমি আমার চেষ্টার সহায় হও। আর কি বলিব, তোমার ইচ্ছা সফল হউক।" এই বলিয়া রমণী নিমীলিত নয়নে সেই দেব- দেবের চরণে প্রণত হুইলেন। কেবল যে সেই ধ্বনি স্বর্গে প্রতিধ্বনিত হইল, তাহা নহে; সেই গৃহ পাৰ্শ্বে এক জন যিনি এই সমুদায় ব্যাপার প্রত্যক্ষ করিয়া মুদ্ধের ন্যায় দণ্ডায়মান ছিলেন, পত্নীর পবিত্র হৃদয়ের প্রার্থনা স্বামীর প্রাণকে শীতল করিল। ওপবতী ভার্যার গৃঢ় অভিপ্রায় ও উন্নত জীবনের মৃল্য এতদিনে তিনি প্পষ্ট উপলব্ধি করিলেন। আর কতদিন যাইবে, যে তনয়া মাতার নাম গুনিলে বিরক্ত হইত, যে মৃণালের প্রফুর মুথ সৎমার সন্ম থে আসিলে মলিনভাব ধারণ করিত, জাজ সেই মৃণাল আর এক প্রকার তাব ধারণ করি- য়াছে। সৎমার গুণের যথন পরিচয় পাইল, তথন বুরিল সংঘারে মাতার ম্থান পুরণ করিবার নিমিত্ত ঈশ্বর তাহাকে কাহার হস্তে অর্পন করিয়াছেন। এখন কন্যা ও মাতার প্রতি দৃষ্টি কর। কত रूथी डांहात्रा, के भवित मुथछविरे डाहात्र आमान छन। जम कूमः कात्र অপনীত হইয়া কন্যার হৃদয় মাতার প্রতি ভক্তি প্রদায় বন্ধিত হইতে লাগিল, " আমার মা নাই " এ কথা দে আর মনে ভাবিতেই পারিত</p>
+<p>বামাবোধিনী পত্রিকা। হিক-২র ভা। না। অশান্তির স্থানে শান্তি, অবাধ্যতার স্থানে বাধ্যতা অপ্রপন্থের ন্থনে প্রীতি, নিরুত ভাবের পরিবর্ত্তে স্নাভাবিক সরলভাব—এক মাতার গুণে সকলি হইল। একজনের সৎ দৃষ্ঠান্তে একটা পরিবার বাঁচিল। গুণৰতী গৃহিণীর সদ্ব্যবহার ও অপরাজিত স্নেহের নিকট গুদ্দান্ত কঠোর-স্বভাব ঈর্ষ্যাপরায়ণ বালিকার হাদয় পরাজিত হইল, সৎশিক্ষার গুণে সেই বিরুত জন্ম দিন দিন অধিকতর শোভা সৌন্দর্য্যে বিকশিত হটতে লাগিল। ভালবাসার এতদপেক্ষা উচ্চ প্রতিদান আর কি হইতে গারে ? পাঠিকা ! যদি তোমাদের কাহারও সৎমা থাকেন, জানিও তিনি যাহা বলেন যাহা করেন আপাত দুশ্যে কঠোর হইলেও তাহার ভিতর ভাল উদ্দেশ্য থাকিতে পারে। অনেক সময় এমন হয় যে রাক্ষসী তল্য নির্দন্ন নির্থন সংখা আসিয়া কুত্র কুদ্র সন্তানদিগকে ব্যতিব্যস্ত করিয়া ভূলেন, স্থের সংমার চুঃখের আলয় ও অশান্তির চির নিবাস হইয়া উঠে। কিন্তু কথন আৰার দেখা যায় মৃণালের সৎমার ন্যায় অশেষ গুণশীলা রমণী-রত্নকেও সন্তানদিগের দোষে মন্দ্রপীড়িত হুইয়া নীৰবে চক্ষের জল ফেলিডে হয়। সন্তান ভাবে সৎমা কথন ভাল হইতে পারে না এবং সৎমাও মনে করেন সপত্নী-সন্তানগণ তাঁহার প্রতি উদাসীন, এই শোচনীয় অবিশ্বাদেই অনেকের গৃহ-অনেকের হৃদের শ্বশানতল্য বিষাদপূর্ণ। যাহাতে এ প্রকার ভাব না হয়, সকলেরই তদ্বিষয়ে মনোযোগী হওয়া আবশ্যক। সংঘা, আপনিও জানিবেন যদি নিঃস্বার্থ তালবাসা দিয়া সপত্রী সন্তানগণের শুভসাধনে নিযুক্ত হয়েন, আপনার চেষ্টা নিম্বল ছইবে না। সন্তানকে বুরিতে দিন, আপনি তাহার প্রতি লেহপরায়ণা। পকৃত স্নেহের এমনি ধর্মা যে যাহাকৈ স্নেষ্ট করা যায় সে অবশাই শীঘ্র হউক বিলম্বে হউক, বুঝিবে। মাতৃহীন শিশু যে মুখথানি দেখিবার জন্য ব্যাকুল, তাহা কতদুর দেখাইতে পারেন দেখান, শিশু আপনাকে ১৮৪ সং।] বামাবোধিনী পত্রিকা। জননীর স্থানীয় জানিয়া সেই মাতৃভক্তি ও প্রীতিতে পূর্ণ হইয়া আপনার ক্রোড়ে মন্তক রাধিরা প্রাণ শীতল করিবে। আপনি নৃষ্টাস্ত দেখান। ক্ষুদেশিশু কি জানে ? সে আগনা হইতে আগনার দিকে আকৃষ্ট হইবে। ভাল শিক্ষা দিন তাহারাও ধন্য হটবে আপনিও ধন্য হইবেন। এ সংসারে না হইলেও পরলোকে পরমদেব আপনার সাধু চেষ্টা ও মহদ্গুণের পুরস্কার বিধান করিবেন।</p>
+<p>গাহন্ত শিক্ষা।</p>
+<p>(পূর্ব্ব প্রকাশিতের পর) ধাৰ্ম্মিক, সন্তাবাদী, সদাচারী ও বিনয়ী হওরা স্ত্রীপুরুষ উভয়েরই আবগ্রক। ধার্ম্মিক সত্যবাদী না ছইলে লোকে তাহাকে বিখাস করে না, স্নতরাং তাহার স্বচ্ছন্দ উপাজ্জন করা হুর্ঘট হইয়া উঠে। বিনয়ী না হইলে লোকের সহিত ঘনিষ্ঠতা থাকে না, খনিষ্ঠতা ব্যতীত মুথে সংগার নির্বাহ করা স্থকটিন। গৃছিণীদিগের গক্ষেও এই রপ--- গৃহিণী সদাচারী, বিনয়ী, দয়ালু না হইলে সংসারের জী থাকে না। পুত্র, পুত্রবধু, কন্যা, বিশেষতঃ মাতা প্রভৃতির সহিত সর্বদাই কলহ জন্মে। অতএব, সদ্বাচার ও বিনয় প্রভৃতি শিক্ষা করা দ্রীলোকের পক্ষে অতীৰ কন্তবা।</p>
+<p>" यहि इय खूबन धक हाँफिएछ न खन।" * ভূজন হইলে বছজন একায়ে থাকিলেও কোন প্রকার অন্থথের কারণ ঘটে না। কিন্তু কুজন হইলে ছই জন মাত্র একত্রিত হইলেই বিভাট ঘটে। কতকগুলি পুরাতন স্ত্রীকবি বচন আছে, তাহা এন্তলে উদ্ধ ত করিতেছি, পাঠ করিয়া দেখিলে ব্রিতে গারিবেন যে, কি কি দোষে</p>
+<p>* (এক ইাড়িতে-একারে।)</p>
+<p>वांशावाधिनी পত্রিকা। হিক-২য় ভা। নারী জাতি কুলক্ষণা এবং কি কি গুণে স্থলক্ষণা বৰিয়া উক্ত হয়। কবিতার মধ্যে গ্রাম্য দোষের জন্য পাঠকগণ আমাদিগকে ক্ষমা করিবেন। কুলক্ষণ যথা-</p>
+<p>“ অথিল পুরে আনে মিন্সে মাগী লক্ষীছাড়া।</p>
+<p>এক করিতে আর করে সদা থায় তাড়া।"</p>
+<p>‘ ধান চা’ল ধন দৌলত ছড়াছড়ি যায়।</p>
+<p>ইন্দুরে বাঁদরে থার ফিরে নাহি চায়।"</p>
+<p>ঁদাঁতে ছ্যাতলা তিন পুরু ভূত পলায় গন্ধে।</p>
+<p>রাঙের রাধা গলে পড়েন শোন তিন সন্ধ্যে।”</p>
+<p>‘ থড়ম পেয়ে চিঙ্গণ দাঁতি ট্যাস ট্যাসানে কথা,</p>
+<p>হাতের লন্মী ছেড়ে যায় হেন নারী যথা।"</p>
+<p>" কাথে কুড়ে ভোজনে থেড়ে বচনে মারে পোড়ায়ে,</p>
+<p>উঠতে হইলেই সর্কনাশ বাছারে চড়ায়ে ।"</p>
+<p>" ঘরে এলে অতিথ ব্যথিত বন্ত্র তেকে পড়ে</p>
+<p>মুথ খেন তোলো হাঁড়ি গুমরে গুমরে মরে ।"</p>
+<p>( इःभीना नातीत नकन । )</p>
+<p>नाक (नहे लण्डा (नहे, रातेंग (नहें कृत्रम (नहे,</p>
+<p>কেবল আছে গলা।”</p>
+<p>লোক নেই লোকুতো নেই, সাঁজ নেই সকাল নেই</p>
+<p>আছে কেবল নোলা।”</p>
+<p>জান নেই খণ নেই গহনা হলেই হলো,</p>
+<p>মরে যাক ছেড়ে যাক পেট ভরলেই হলো।"</p>
+<p>থির থির ঝির কির কুঁছলে মেয়ের দশা।</p>
+<p>কিছু সরনা, জলে মরেন, কথার কথার গোসা।”</p>
+<p>পরের ধনে মরেন ফেটে আপন গণ্ডায় ভাল,</p>
+<p>(वर्तन) आफिन्न हान हिविरम रफनरवी छाऊरवी रकन जाना।" নারী জাতির এই সকল দোষ অতি মন্দ। যাহাতে এই সকল &gt;৮৫ मः । ] रामारवाधिनी शखिका । দোষ উপস্থিত না হয়, তদ্বিষয়ে সতর্ক থাকা উচিত। বাল্যকাল হইতে এই সকল দোষে লিপ্ত না হইবার অভ্যাস করা আবশ্রক।</p>
+<p>জল সেবন। অধুনাতন ইউরোপীয় পণ্ডিতেরা সিদ্ধান্ত করিয়াছেন যে জল অমিত্র ও অযৌগিক পদার্থ নছে, অয়জান এবং অজান নামে ছই প্রকার বাম্প সংমিলিত হইরা উহা উৎপন্ন হয়। প্রাকৃতিক নিষমান্থসারে শরীর রক্ষার্থে অন্যান্য থাদ্য সামগ্রী যেমন আবশ্যক, জলও তদ্ধপ। জল না হইলে তোজা দ্রব্য পাকস্থলিতে জীর্ণ হয় না। শরীর রক্ষার্থে জলীয় ভাগের কিষদংশ শরীরে প্রবেশ করা নিতান্ত প্রোজনীয়; এই নিমিত্ত জীব মাত্রেরই জলপানে আকাজ্জা হয়। আমরা সচরাচর যে সকল দ্রব্য আহার করি, তাহাতে প্রায় জলীয় ভাগ অধিক দৃষ্ট হয়। ভক্ষ্য দ্রব্য মাত্রেরই তিনটা গুণ আছে। কতক ভাগে পরীরের স্থলত্ব বুদ্ধি করে, কতকভাগে শরীরের অন্তরন্থ উত্তাপকে রক্ষা করে, এবং কতক তাগে ধাতু ঘটিত পদার্থ আছে, তদ্বারা শরীরের পুষ্টি সাধন হয়। কিন্তু এমন কোন আহারীয় দ্রব্য নাই, যাহাতে গুদ্ধ এই তিনটা গুণাত্মক পদার্থ আছে, অন্য কিছু নাই। পশ্চাৎ সচরাচর বাবদ্বত কতকন্দ্রলি দ্রব্যের নির্ঘন্ট করা গেল। যথা একসের তণ্ডলকে ১০০ ভাগ করিলে তাহার সপ্তাংশ স্থলন্ব উৎপাদক, ২২ অংশ উত্তাপদায়ক এবং &gt; অংশ ধাতুপদার্থ, অবশিষ্টাংশ জল। এক সের গোল আলু এরপ বিভাগ করিলে ভাহাতে ছই অংশ স্থলত্ব উৎপাদক, ২৭ অংশ উত্তাপদায়ক, এবং ১ অংশ ধাতু পদার্থ পাওয়া यहित, जनमिष्ठे १ जश्म छन्न जन। दृश्व यमिछ जलीय श्रमार्थ, किन উহাতেও এ প্রকার ত্রিবিধ পদার্থ ১৪ তাগ ও জল ৮৬ ভাগ দৃষ্টহয়। পক মাংসের ৬০ ভাগ জল এবং ৩৭ ভাগ উক্ত ত্রিবিধ পদার্থ।</p>
+<p>বামাবোধিনী পত্রিকা। হিক-২য় ভা। ময়দায় ১৭ ভাগ স্থলৰ উৎপাদক, ৬৬ ভাগ উত্তাপদায়ক এবং ১ ভাগ शृष्टिकत भागर्थ, अवश्विहे २७ जाग दक्वल जल। मछेत कलान, माल প্রভৃতি যত দ্বা আছে, উহাতেও ঐ ত্রিবিধ পদার্থ ৮৬ অংশ, জল ১৪ অংশ। পরীক্ষা দ্বারা নির্দ্ধারিত হইয়াছে যে, পূর্ণযৌবনপ্রাপ্ত যে মন্থব্যের শরীর ওজনে ২ মণ, তাছার শরীরের জলীয়ভাগ ১॥ মণ। ইহাতে এক প্রকার প্রতীয়মান হইতেছে যে, শরীর রক্ষার্থে জল নিতান্ত আবশ্যক। আহারীয় যত দ্রব্য ব্যবহার করা যায়, প্রায় সমুদায়ই জল ভিন্ন পরিপাক হয় না। 🖾 মুখের রস ও পাচক রস, ইহারাও জল ভিন্ন অন্য পদার্থ নহে। তবে জলেতে ও ঐ রসেতে ভিন্নতা এই যে, উক্ত আহামীয় দ্রব্যচয় যদি গুদ্ধ জলে মিপ্রিত করা যায়, তাহা হইলে দ্রবীভূত হইবে না, কিন্তু মুখের রস সংলগ্ন হইবা মাত্র এককালে কোমল ও দ্রব হইয়া যাইবে। ইহার কারণ এই যে, ঐ রস ছয়েতে একপ্রকার দ্রুবীকরণ গুণ আছে যাহা জলেতে নাই। ফলতঃ, আহার জীর্ণ করিবার জনাই জগন্ধীখন ঐ রসহয়ে এ প্রকার ওণ প্রদান করিয়াছেন। এক্ষণে পানীয় জলের বিষয় কিঞ্চিৎ উল্লেখ করা ঘাইতেছে। পৃথিবীর যেখানে যত জল আছে, প্রায় সকলের আকর মহা সমুদ্র। সূর্য্যের কিরণ প্রভাবে ঐজল বাপারণে উত্থিত হুইয়া মেঘ হুইয়া থাকে, সেই মেঘ দ্রব ছইয়া পৃথিবীর সর্ব্বস্থানে বারিরূপে বর্ষিত হইয়া জলাশয়ের উৎপত্তি হয়। নদী, নির্বর, কৃপ প্রভৃতি যত প্রকার জলাশয় দেখাযায়, তাবতই সাগরের জল, কেবল রূপান্তর মাত্র। সমূদ্রের অল লবণাক্ত বলিয়া প্রাণী মাত্রেরই পান কিমা গাত্রমোত করিবার উপযোগী হয় না, কিন্তু স্থায়ে আকর্ষণ দ্বারা সমুদ্র জলের লবণ পদার্থ বিভিন্ন হইয়া যায়, শুদ্ধ জলা বাম্পারুপে উত্থিত হয়। সমুদ্র হইতে উথিত বারি বাপারণে উলাত হইয়া যে মেন্ন হয়, সেই মেঘই একেবারে বুষ্টিরূপে পরিণত হয় না। এ বান্স আদৌ উত্তর ও দক্ষিণ কেন্দ্রে চালিত হয়, সেথানে অধিকতর সংশোধিত হইয়া গাঢ</p>
+<p>বামাবোধিনী পত্রিকা। &gt;&gt;~ ASI মেৰ হয়, সেই মেম পশ্চাৎ বিভানিত হইয়া স্থানে হারিবর্ষণ करता जातन माया दुष्टित जल भारनत भाष्क मार्का करे, यार्ड् ইহাতে অন্য কোন অপরুষ্ঠ পদার্থের সংস্রব নাই। সমুদ্রের জন বালরপে উত্থিত হইয়া লবণাক্ত পদার্থের অংশ বিযোগান্তর যে রূপ ধারণ করে তাহাই অতি পরিশুদ্ধ এবং বৃষ্টির জল গেই পরিশুদ্ধরূপ। किछ रुष्टित जालतछ मांय इटेटा भारत। जनाकीर्न महरत किश নানাবিধ শিল্প কাৰ্য্যালয় যে দকল স্থানে আছে, সেই স্থানের বুটির ভল সক্ষতোভাবে নির্দ্ধোষ নহে, যেছেতু সেই সকল স্থানের নভো- মণ্ডলন্থ বায় গন্ধক, অমজান ও আমোনিয়া প্রভৃতি বিষাক্ত পদার্থ ছারা পরিপূর্ণ। রন্ধনশালা ও বাম্পীর যন্ত্রালয় হইতে যত ধুম উত্থিত হয়, সেই থুনেতেও অঙ্গার নামক আর একপ্রকার বিষাক্ত বাষ্ণ আছে, দেই বাষ্প নভোমগুলছ বায়ুতে পরিব্যাপ্ত হইয়া থাকে। বুষ্টিপতনকালে জল ঐ বান্দোর সহিত সংলগ্ন হইয়া দুষিত হয়। সেই কারণে নগর কিন্ধা সহরের বুষ্টির জল দূষণীয়, অবং নগরন্থ প্রাসাদের ছাদের নন খারা যে বৃষ্টির জল বহির্গত হয় তাহা অধিকতর দ্বা। গানের নিমিত্ত বৃষ্টির জল সংগ্রহ করিতে হইলে নগরের বহিংস্থ কোন স্থান হইতে তাহা আহরণ করিলে ভাল হয়। নির্বার, কৃপ এবং পুষ্ণরিণী এই তিন প্রকার জনাশরের জল পানের জন্য ব্যবহৃত হইয়া থাকে। তথাগে নির্মন বঙ্গভূমিতে অতি বিরল, কেবল চট্টগ্রাম প্রভৃতি হুই এক স্থানে আছে। যদি কুপের অল পানের নিমিত্তে ব্যৱহার করিতে হয়, যে কৃপের থাদ অধিক, তাহারই-জল ব্যবহার করা কন্তব্য। ক্রিন্ত বঙ্গদেশে গভীর কুপ হইবার উপায় নাই। এই দেশ সমুদ্র গর্ড হইতে উপ্পিত বলিলে হয়, ইহার মন্ত্রিকা অতিশয় আর্ড, স্থতরাং অর খনন করিলে জল উঠে। বলদেশে কুপের জল গানের নিমিত্ত প্রায় ব্যবহৃত হয় না, পুছরিণীর জল ব্যবহৃত হইয়া थारक। किन्छ जह शानयुक्त कृत्मत कालत य त्नांच, जह शानयुक পুৰুত্বিদীৱ জলেরও সেই দোষ। পৃথিনীর মৃত্তিকা তারে তারে তাপিত,</p>
+<p>বাহাবোধিনী পত্রিকা। হিক-২য় ভা। প্রত্যেক স্তরের ভিন্ন ভিন্ন প্রকার মুক্তিকা, যথা,--বালুকা, কন্ধর, কর্নম, চাধড়ী, এবং প্রস্তরময় অন্যান্য স্তর। বালুকা, কছর ও কর্দম প্রভত্তি স্তর পথিবীর উপরিভাগে থাকে। এই সকল স্তর দিয়া সহজে জল নিঃসরণ হয় ৷ অল্ল খনন হইলে চতুঃপার্শ্বস্থ অপরিষ্ঠার তৰ্গন্ধবৎ যত জল, তৎসমূদায়ই নিঃদারিত হইয়া কৃপ কিন্ধা পুকরিণীতে একত্রিত হয়। নিরুষ্ট কর্দমপূর্ণ জলাশর কিম্বা হ্রদ সন্নিহিত পুষ্ণরিণীর জল কখনও বিশুদ্ধ ও নির্দ্ধোষ হয় না। যে কুপের কি পুষ্ঠরিণীর জল দশ্যে নির্ম্বল, স্বাদে মিষ্ট, এবং স্পর্শে সিগ্ন, তাহাকেই পরিশুদ্ধ জল জ্ঞান করা উচিত নহে। নিরুষ্ট গলিত মৎসা কি গুল্ম পত্রাদি মিত্রিত না হইলে জলের স্বাদ মিষ্ট হয় না। যদি জলের বর্ণ চিকণ হয়, তাহাতে আঙ্গায়িক অমজান নামক বিষাক্ত বাপ আছে এইটা নিশ্চিত। যদি স্নিগ্নতা থাকে, তাহা হইলে এই মীমাংসা হইতে পারে যে তাহাতে নিরুষ্ট গলিত প্রাণি-দেহের অণু লকল মিজিত আছে। সমাধি ক্ষেত্র সরিহিত জলাশবের জলের মিষ্টতাও ঐ কারণে হয়। কৃপ তড়াগাদি জলাশয়ের জল অপেক্ষা, নদীর জল স্বাস্থ্যকর বলিয়া থ্যাত আছে; কিন্তু যদি সেই নদীতে কেবল পর্বাত নির্গত জল ভিন্ন, অন্য কোন প্রকার জল মিপ্রিত নাথাকে তাহা হইলে এ খ্যাতি সঙ্গত বটে। বড় বড় রাজধানী ও জনাকীর্ণ নগরের যাবদীয় অপরিষ্ঠার ও ছর্গন্ধ নিরুষ্ট দ্রব্যাদি যে নদীতে নিক্ষিপ্ত হয়, তাহার জল কথনও স্বাস্থাকর হইতে পারে না।</p>
+<p>জলের মধ্যে যে সকল অনিষ্টকর অপবিত্র পদার্থ মিন্তিত থাকে. রসায়ন-বিদ্যা-বিশারদ পণ্ডিতেরা পরীক্ষা দ্বারা তাহা নির্ণয় করি- য়াছেন, এবং তাহা দুরীকরণ করিবার উপায়ও নির্দ্ধারণ করিয়া দিয়াছেন। আঙ্গারিক অয়জান নামক একরপ বিযাক্ত বাশ্য অনেক পদাথে আছে, কিন্তু জলেতে ইহা নানা রূপে দুশা হয়। ইহার অন্তিত্ব নানাপ্রকারে নির্ণীত হইতে পারে। যখন আমোনিয়া- অস্বারক যোগ থাকে, তখন তাহাতে কিঞ্চিৎ অমরস মিশ্রিত করিলে</p>
+<p><em>Scan pages 34–45 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_২_য়_ভাগ,_সংখ্যা_১৮৪/nid=2672586">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p35-1">
+<p>লউ চানসেলর&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>(कांबांधाक्र (Chancellor of the Exchequer)&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>जातनीय कार्या मुल्लांपक (Home Secretary)&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-4">
+<p>বিদেশীয় কাৰ্য্য সম্পাদক (Foreign Saeretary)&#160;<a class="footnote-backref" href="#fnref:p35-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-5">
+<p>উপনিবেশের কার্য্য সম্পাদক (Colonial Secretary)&#160;<a class="footnote-backref" href="#fnref:p35-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-6">
+<p>ভারতবর্ষের কার্য্য সম্পাদক (Indian Secretary)&#160;<a class="footnote-backref" href="#fnref:p35-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-7">
+<p>সামরিক কার্য্য সম্পাদক (Secretary-at-War) &gt; মত্রিসভার সভাপতি (President of the Privy council) মন্ত্রিসভাতে নিয়লিখিত কয়েকটা পদও মধ্যে মধ্যে ব্যবস্থাপিত হইয়া থাকে, কিন্তু সচরাচর ইহার সভ্য সংখ্যা ১৪/১৫ জনের অধিক হয় না :--&#160;<a class="footnote-backref" href="#fnref:p35-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. ন্তন সংবাদ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. ন্তন সংবাদ
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. গ্রাম্য বালিকা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. গ্রাম্য বালিকা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

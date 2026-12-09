@@ -1,0 +1,533 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2672586-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. দেশ ভাষণ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. দেশ ভাষণ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বামাবোধিনী পত্রিকা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+নব-বর্ষ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+বামাবোধিনী পত্রিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. রাজ্ঞী সেমিরেমিস
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. জীবন্ত নাটক
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. দেশ ভাষণ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. দেশ ভাষণ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 দেশ ভাষণ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. সংযুক্তা হরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. গাহন্ত শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বারি-বিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বঙ্গমহিলা সমাজের নিয়মাবলী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ন্তন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ইংলণ্ডীয় শাসন প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. গ্রাম্য বালিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. নেপোলিয়ান বোনাপার্টের মাতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিনীতবেশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. রমাবাইর সম্বানার্থ সভা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. নৃতন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. সাধের কুস্থম
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. বেহুলার পতিভক্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. জর্মণ বীরাঙ্গণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. পয়সা ও মোহর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. স্ত্রী-শিল্পী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. অহুদিন করিব দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. জমীদারের হুহিতা-বিরাজ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. সৎমা কর্তৃক সৎমার প্রতিবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. নৃতন সংবাদ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. বামাগণের রচনা (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. পুস্তক-প্রান্তি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 দেশ ভাষণ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: দেশ ভাষণ<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 দেশ ভাষণ<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>বামাবোধিনী পত্রিকা। (২ক-২য় ভা। পেতে হবে, সে কথাটা মনে রেখে, নিছেরা কষ্ট স্বীকার কোরে বে প্রকারে হোক আমার থাওয়া দাওয়ার ভালরাণ যোগাড় করা তোমার কন্তবা। একথা যে আজও বুঝলে না তাতেই ছঃখ। এখন যাই ৮০০ শ টাকায় যে একটা যোড়া কিনেভি সেটা কেমন চলে দেখতে হবে। যোড়ায় আমার তত সক নেই। কিন্তু ডাব্রুার বাবে বাবে বলেন, কোন প্রকার ব্যায়াম ভিন্ন আমার শহীর ভাল থাকবে না, তোমাদিগের কথা ভেবে, শরীর রক্ষার জনা আমাকে সব স্বীকার কোহতে হয়, কেন না তোমাদিগকে প্রতিপালন করবার জন্য আমাকে বেঁচে থাকৃতেই হবে। (নিকান্ত</p>
+<p>দেশ ভাষণ । জুক্তেমবর্গ রাজপ্রাসাদ ও বাগান ঃ--- মাঁহারা গত ৩। ৪ মাদের করাসী রাজনৈতিক বিবরণ পাঠ করিয়াছেন, তাঁহারা অবগত থাকিবেন বে এই রাজপ্রায়াদে নিনেট মহাসভা আদীন। ফরাসিস দেশের বর্ত্তমান শাসন কার্য্য চুইটী সভা কর্তৃক নির্ব্বাহিত হয়। ভাহালের একটির নাম সিনেট ও অন্যটির নাম ডেপুটাদিগের গৃহ। ডিপ্টা বা দাধারণ প্রতিনিধিগণ সমগ্র অধিবাসীন্দিগের দ্বারা মনোনীত হন। তাঁহাদের বর্ত্তমান সংখ্যা বোধ হয় পাঁচ শত ছইবে। সিনেট সভার সন্তাগণ ফান্দের ভিত্র ভিন্ন প্রদেশে যে মকল নাগনিক সভা আছে, তাহারের কর্তৃকই মহা সভায় প্রেরিত হন। চুইয়ের একমত না হইলে কোন নিয়ম প্রবর্ত্তিত হইতে পারে না। কেবল দাধারণ প্রতিনিধিগণই আয় বায় নির্কাচের জনা সম্পূর্ণ দায়ী। তুই সভা একত্রিত হইয়া সমগ্র কান্সের একজন প্রেসিডেন্ট বা সভাগতি নিযোগ করেন। অল কাল হইল যুবরাজ নেপোনিয়ানের মৃত্যু হওয়াব, বোনাপার্টি দলের সাধারণ-তন্ত্র প্রশালী উচ্ছেদন করিয়া, ্ৰধান কাহাকেও সমাট করিবার যে আশা ছিল তাহা বিনষ্ঠ হইয়াছে।</p>
+<p>বায়াবোধিনী পত্তিকা।</p>
+<p>305 ३৮८ मः।] যান্সে ইতিপূর্ব্বে আরও চুইবার সাধারণ তন্ত্র নিয়ম প্রবর্ত্তি চুইয়া ছিল, কিন্তু লোকেরা রাজনীতি শান্ত্রে দীক্ষিত না হইয়া প্রভুত ক্ষমতা इत्छ भहेग्रा जाहांद अभवावहात कतिन, এ जना भागनकार्या चुनावकाल চালাইতে পারিল না। এই ততীয় যারে প্রায় নয় বৎসর হইল সাধারণ তন্ত্র প্রণালী প্রবর্ত্তি হুইয়াছে, ইহার মধ্যে সাধারণ লোকদের শিক্ষা ও বাণিজ্য-উন্নতি দেখিরা ইউরোপীয় ও আমাদের সকলের আশা হইতেছে যে ইথা স্থায়ী হাইয়া ফান্সের ও ইউরোপের অশেষ উন্নতি বিধান করিবে। জন্মণদিগের সহিত বুদ্ধের পব করাসিরা বে প্রকার অধ্যবসায় সহকারে উন্নতির দিকে অগ্রসর হইতেছেন, তাহা দেথিলে আন্চর্যা হইতে হয়। ফরাসীদিগের অধীন করমগুল উপকলে স্থাপিত পণ্ডিচারী হইতে ডিপুটা বা প্রতিনিধি পারিসনগরে প্রেরিত হয়। ১৮৭১ হইতে ১৮৭৯ খ্রীষ্টাব্দ পর্য্যন্ত মহাসতা ভারবেলিস নগরে ছিল, কয়েক মান হইল মহাসভার দিনেটরমগুলী এই রাজপ্রাসাদে কার্য্য নির্ব্বাহ করিতেছেন। প্রাসাদটা দেখিতে অতি সুন্দর-প্রকাণ্ড বাগানের মধ্যে প্রতিষ্ঠিত। প্রথম তল গৃহে আরিষ্ঠাইডিস, লিওনিদাস, পেরিরিস, সিসিরো অভতির মুর্ত্তি আছে। ইহা ভির ' ন্যারপরায়ণতা' ও ' কৃপ হইতে জল উত্তোলন ' ছবি ছইটী আমাদের মনে জাগরক হইতেছে। দ্বিতীয়তলে বিব্যাত চিত্রকরগণ কর্ত্তক চিত্রিত নানা চিত্রপট রহিয়াছে। প্রাসাদের এক পার্বে, পারিসের প্রধান শান্তিরক্ষক কর্মচারী (Prefect) বাস করেন। প্রাসাদ হইতে বাগানটা দেখিয়া আমাদের মনে বড়ই আনক হইয়াছিল। প্রাসাদের সম্বর্থেই একটা ছোট দীঘী, তাহার মধ্যে অনেক কোয়ারা আছে। সকল ফোয়ারা অপেক্ষা পার্শ্বের্চী অত্যস্ত বড. ভাহাতে গ্রীক দেব দেবীদিগের নৃত্তি আন্ধিত রহিয়াছে। গ্রীশ্বকালে বাগানে নানা কুলের শোভা-- ছায়াবান বড় বড় বুকের নীচে ছেলেদের জীড়া, ও দিকে বড় ফোয়ারা হইতে বেগে জল নির্গমন ও মধ্যে মধ্যে ২ জিলার রাজীগণ এবং জোয়ান অব্ আর্ক, মেরী ই রাট</p>
+<p>বামাবোধিনী পত্রিকা। [ ২ক-২য় ভা। প্রছতি বীর নারীদিগের মূর্টি দৃশো লুক্হেমবরগ্ বাগান অতি মনোছর হইয়া থাকে। এ প্রকার বাগানের সৌলগা ইউরোপের কোন রাজনগরীতে দৃষ্ট হয় মা। হোটেল ডি ইনভেলিড বা যুদ্ধে আহত ব্যক্তিদিগের আশ্রয় ও প্রথম নেপোলিরনের সমাধি স্থানঃ-পারিস নগরের যে ভাগ হইতেই দৃষ্টি নিক্ষেপ করা যায় গিলটি করা এই উচ্চ গুম্বজ বেন আকাশ পালে চাহিয়া আছে প্রতীয়মান হয়। এ দৈন্য আপ্রমে অন্যন পাঁচ সহস্র লোক সমাৰেশের স্থান আছে। প্রধান তোরণ ছারের সন্মুথে একটা ষনোহর উল্যান আছে, তাহার কোন কোন স্থানে বৃহৎ ২ কামান স্থদজ্জিত রহিয়াছে। এ সকল কামান বিনিসীয়, ওললাজ, অষ্ট্রীয়, গ্রদ্দীয়, ফর্দায় ও আলিজিরীয় যুদ্ধে লুঠন স্বরণ প্রাপ্ত হওয়া গিয়াছিল। ইহার ভিতরে সৈন্যরিগের আহার ও বিশ্রাম স্থান, ধর্মালয়, পুত্তকালর ও নানা যুদ্ধে অধলর দ্রব্য যেক্সপ ফরাসিদিপের স্বজাতীয় সভাতার চিন্তু, সেইরপ তাহাদিগের উচ্চ গৌরবের কারণ বলিয়াও প্রতীয়মান হয়। প্রাঙ্গণের অপর পার্শে বিখ্যাত প্রথম নেপোলিয়নের সমাধি। উপরের গুরহাটী ৪০ টী স্তন্তের উপর সংস্থাপিত। সেন্টহেলেনা হীশ হইতে ১৮৪০ এঃ অকে মহাটের অস্থি প্রভৃতি এ দ্বানে ন্ধানীত হয়। ভিতরে প্রবেশ করিতে সন্মুথে খেত পাথরের রেলত্বারা विष्ठि गर्मावि प्रविटि शोडया मात्र। उठुक्टिक नाना बाम्ब कांड থাকার স্থ্যকিরণে বিভিন্ন প্রকার বর্ণের জ্যোতি প্রজিভাত হয়। চারি দিকের কারুকার্যা বড়ই পরিপাটী। সমাধির এক কোণে নিমলিথিত কথাটা লিথিত আছে :-- " যে ফরাসি লোকদিগকে আমি এত ভাল বাসিয়াছি, তাহাদের মধ্যেই যেন সীন নদের পারে আমার দেহ छत्र दकि इ रह, धेरे जामांत रामना।" অধুনাতন সময়ে পারিদের উত্তর প্রান্তে সাধারণ লোকদিলের বাসন্থানের মধ্য ছলে রুতিম পাহাত রুদ সমন্বিত একটা মনোরম ১৮৪ সং।] ৰামাবোধিনী পত্ৰিকা। বাগান প্রস্তত হইরাছে। যে স্থান পূর্ব্বে কন্ধাল অন্থি ও আবজ্জনা প্রভতি ভর্গন্ধময় দ্রব্যে পরিপুরিত ছিল, এখন তাহাতে উচ্চ পাহাড়, ঝরণা, হ্রদ্র প্রভৃতি দৃষ্ট হয়। যাহাতে দীন শ্রমন্ধীবিদিগের আরাম ও নির্দোষ আমোদ সন্তোগ হয়, তজ্জন্য সভ্য জাতিরা কত প্রকার উপায় বিধান করিতেছেন। এই বাগানের ভিতর একটা উচ্চ কৃত্রিন পাহাড় আছে, তাহাতে আরোহণ করিলে সমগ্র পারিস নগর দৃষ্ট হর। কতকদুর অগ্রসর হইলে হদের মধ্যভাগ হইতে উথিত প্রস্তরের স্তম্ভোপরি একটী সুন্দর দালান দেখা যায়। তথা হইতে জল কত নীচে বোধ হয়। ছইটী সাঁকো দারা এক পার হইতে অপর পারে ইহা সংযোজিত। হ্রদের চারি দিকে বড় বড় বুক্ষ, ভাহার তলে বসিবার ন্থান আছে। এক দিকে হদে জলচর পাথিদের জীড়া ও সন্তরণ দশ্য, অন্য দিকে বিশ্রাম ঘরের প্রাঙ্গণে সমযেত বাদনের ধ্বনি, আধার আর এক স্থানে ঝরণা পাতের শব্দ। এ সকল গুলি মিলিত হুইয়া বট লাম বাগানটীকে বড়ই মনোহর করিয়াছে। আমরা এখন পারিসের একটা প্রসিদ্ধ সমাধিস্থল বিষয়ে সংক্ষেপে উল্লেখ করিব। এন্থানটীর নাম পিরলা দেইদ। এন্থানে অনেক প্রসিদ্ধ ফরাসি মহাত্মার মৃত দেহ নিহিত আছে। এথানে আমরা গ্রীষ্টানদের সমাধি মধ্যে একটা মুসলমানের গোর স্থানও দেখিয়া আশ্চর্য্য হইয়া- ছিলাম। সমাধি স্থানটী পাছাডের উপর স্থাপিত। বলা বাতলা যে অনেকগুলি সমাধি মন্দির স্থন্দর প্রস্তার ও কারু কার্য্যে শোভিত। থাহারা ন্যারপরারণ লোক ছিলেন, তাঁহাদের মন্দির মধ্যে নাাত্যের করিত মুর্ত্তি স্থাপিত রহিয়াছে। এস্থানে একটি ধর্মমন্দিরও আছে। তাহার চতুদ্ধিকে শত শত বংমরের পুরাতন বুক্ষ সকল বিদ্যামান থাকায় মনে কেমন গন্তীর ভাবের উদয় হয়। নানা রঙ্গের স্নগন্ধ পুলোরও বাগান দানা স্থানে আছে। গুলোর দৌন্দর্যোর মত অমর আত্মা সকল পরকালে পরম পিতার নিকট প্রকৃটিত থাকে, এ ভাবটি অবরে আসিয়া কতা সাস্তন। প্রদান করে। ১৮৭১ সালে, কমিয়ন</p>
+<p>वांशारवाधिनी शक्तिका। २िक-२ग्न छा। সম্প্রদায়ের অধিকার সময়ে, পিরলা সেইচ, তৎপক্ষীয় দৈন্যদিগের আবাদ ন্থান ছিল। দে বৎসবের ২৭এ মে দিবদে জাতীয় দৈন্যগণ কৃষ্ঠক ছক্ষাৰ কমিছন দল পরাজিত হয়।</p>
+<p>Grand: 1 AND STORE GALL</p>
+<p>जद मा। AND THE SAME PROVIDE আষাঢ় মাদ, সন্ধ্যা আগত প্রায়। অল্পকণ হইল, এক পদলা বুষ্টি ছইয়া গিয়াছে। ঘাসের উপর জল জমিয়াছে, সক্ষয়ান অল্লাধিক পরিমাণে জলমর। এমন সমর মৃণাল আসিয়া বলিল “মা, আমি বাগানে থেলা করিতে যাইব। সরলা অনেকক্ষণ অবধি আমাকে ডাকিতেছে। এ দেখ সে কেমন একখানি কাঠের ছোট নৌকা আনিয়াছে, আর এই দেখ আমিও আমার টিনের হাঁসগুলি আনি- शाहि। त्नोका धवः हाँम मकल काल छानित्व त्कमन इहेरद !!" धहे বলিয়া বালিকা মাতার উত্তরের অপেক্ষা না করিয়াই দরজার দিকে অগ্রসর হইল। মাতা ক্রতপদে তাহার নিকট যাইয়া হস্ত ধারণ পূৰ্ম্বক ধীৰ স্ববে বলিলেন " না মৃণাল, আজ তোমার বাওয়া ছইবে না। নবে তুমি ছই দিন হইন ভাত থাইয়াছ, এখনও কাসী আছে এবং ডাক্তার বলিয়াছেন আরও দিনকতক বিশেষ সাবধানে না থাকিলে भूनताव अष्ट्रभ वाछितात मछावना।" वाणिकात मूथ नक्तवर्ग इहेन, टम মাতার হাত ছাড়াইয়া যাইবার চেষ্টা করিতে লাগিল এবং বিরক্তি সহকারে “না আমি যাব” বলিয়া চিৎকার করিয়া কাঁদিতে আরন্ত করিল। মাতা কত প্রকারে তাহাকে ব্যাইতে লাগিলেন, কিন্তু কিছুতেই সে তনিবে না। মুণালের বয়স আট বৎসর মাত্র, কিন্তু মাতৃহীন শিশু বলিয়া সকলের নিকট দে এত অধিক আদর পাই রাছে দে কিছতেই আর এখন তাহাকে বলে রাথা যায় না। সে জানে দিদিলা, পিনিমা সকলের নিকট কাঁদিলেই আমার জিত হয়; আমি বাহা চাই, তাহা তাঁহারা না দিয়া থাকিতে পারেন না, স্বতরাং কাঁদিলেই ১৮৪ দং।] বামাবোধিনী পত্রিকা। আঁশার ইচ্ছানত কাজ করিতে পাইব এই তাবিয়া দে প্রাণপণ চিৎকারে কারা ধরিয়াছিল। মুণালের পিতার বিতীয় সংসার করা অবধি মুণালের চিলিমা তরানক বিরক্ত। মায়া করিয়া মুণালকে পিত্তালয়ে আসিতে দিতেন না, বাহাতে সৎমার প্রতি অশ্রদ্ধা ও অভক্তি জন্মিতে পারে এসন সকল কথা বলিয়া কোমল শিশুর মনকে পিতা মাতা উভয়ের প্রতি অন্তরাগ- শনা করিবার চেষ্টা পাইতেন। শিশুর দোষ কি ? যেমন শিক্ষা দিবে সে তেমনি হইবে। কুশিকার লোবে শৈশব হইতেই মৃণালের বাল- স্থলত সরলতা ও প্রফুল্লতাব ক্ষরিত হইতে পায় নাই। যতপ্রকার মন্দ কুটিল ব্যবহার, অভ্যাস পাইরাছিল। মৃণালের সাতা ছই- वर्ष्त्रावंत कना। ताथिया यान, अर्थन रम आंठे वर्ष्त्रावा। अरे मीर्च সময়ের মধ্যে সে পিতাকে বিশেষ দেখিতে পাইত না। নরেশ বাব অতি বৃদ্ধিমান, ধার্মিক ও শাস্তপ্রকৃতি। স্বীয় মাতৃহীন তনয়াকে নিজের নির্কটে রাখিতে অনেক চেষ্টা পান, কিন্তু উদ্ধতপ্রকৃতি খাগুড়ীর লোবে তাঁহার মনের ইচ্ছা এতদিন মনেই ছিল। কেহ কন্যাকে আনিতে গেলে মৃণালের দিদি মা তাহাকে অনেক কটকাটব্য প্রযোগ করত ফিরাইয়া দিতেন। "সৎমার কাছে গিরে আমার বোণার মেয়ে কালী হয়ে যাবে" এই বলিয়া কাহার কথা গুনিতেন না। বরং যে মৃণালকে আনিতে বাইত, তাহাকেই অনেক কথা গুনিয়া আসিতে হইত। কতিপন্ন বৎসর এইরপে গেলে, নরেশ বাবু আর থাকিতে না পারিয়া অবশেষে সকলের অনিচ্ছাসত্ত্বেও কন্যাকে বার্টীতে আনিলেন। মুবাল অশিকিত দিদিনার আব্দাবে মেয়ে, কি ভাল কি মন্দ কেহ ভাহাকে তাহা শিধার নাই। ভাল থাওয়া, ভাল পরা, ভাল-গহনা. দে জানে ইহাই সর্বায়। পিতা তাহার বন্ধু নহেন, কিন্তু শক্রু বিশেষ, नकुवा यहां मर्या (कन) मरमा कि १-ना मकन लाख्य - मकन खकांत মন্দ-ভাবের জীবন্ত মৃত্রি। মৃণালের সর্বা প্রকার অকল্যাণের জন্যই</p>
+<p>বামাবোধিনী পত্রিকা। হিক-২য় ভা। তিনি তৎপিতার গহে প্রবেশ করিয়াছেন। এইরুণ মন্দবিষ্ঠান লইয়া মণাল পিতৃতবনে আগমন করে। "নির্বোধ বালিকা জানে না এতরিন পরে কাহার নিকট সে আসিল, ঈশ্বর তাহার জন্য কত ত্বপ শান্তি বিধান করিলেন। তাহার কল্যাণের নিমিন্ড কি মহলাশ্রয়ে দে নীত হইব !" তাই সে কথায় কথায় বিরক হয়, ভাগ বাসিয়া যন্ত্র করিয়া সছপদেশ সৎশিক্ষা দিতে গেলে রাগ করে। অন্য কেছ বলিলে তত নয়, কিন্তু সৎমা বারণ করিতেছেন বলিয়া সে তাই আজ অত অধিক কাদিতেছে। খেলিতে পাইব না তাহা তত নহে, কিন্ত সংঘা কেন যাইতে দিবেন না, তিনি আমার কে ? এই বন্দলাবে উত্তেন্তিত হইয়া বালিকা এ প্রকার করিতেছে। নরেশ বাবুর পত্নী অতি গুণবতী, উপযুক্ত পিতা মাতা এবং স্বামীর নিকট শিক্ষালাজ করিলে যে উচ্চ জনর লাভ করা যায় উহাঁর তাহাই ছিল। তাঁহার, কোমল অভাব, ও সরল প্রকৃতি, সুশিক্ষার গুণে আরও বর্দ্ধিত হই রাছিল। সন্তানকে কিরপে সৎপথে আনিতে হয়, ত্বীয় গুণরতী স্থাতার যত্নে তাহা তিনি বিলক্ষণ অবগত ছিলেন। ঈশ্বর তাঁহাকে কোন সন্তান দেন নাই নতা, কিন্তু ধান্দ্রিকা পত্নীর সপত্নী-তনয়ার ছারা সে স্থান পূর্ণ হইয়াছিল। খীয় অপত্য নির্ব্বিশেষে মুগালকে গালন করিতে লাগিলেন। দুরস্ত বালিকা কিছুতেই মাতার কথা তনে না। একদিন বলিল, আয়ার মা থাকিলে নিশ্চম আমাকে খেলিতে যাইতে দিতেন। বিস্ক জানে না এই একটা কথায় সৎমার কোমল হাদয়ে কত আঘাত দিল ৮ অবোধ ঢৰ্দান্ত সম্ভানকে বশীভুত করা কত কঠিন সকলেই আমেন. বিশেষতঃ সৎমার উপর এই ভার পড়িলে আরও কত কৃঠিন ব্যাগার হইয়া পড়ে, সহতেই অন্থমিত হইতে পারে। নরেশ বাবু জন্যাকে অতিরিক্ত স্নেহ করেন, একদিন কাঁদিতে গুনিয়া বির্ত্তি সহকারে লীকে সম্বোধন করিয়া বলিবেন "বাও মুণালকে নিজের ইচ্ছামত কাজ করিতে দাও। অত কাঁদিতেছে, আন্দর্যা, তোমার একটু মারা দরা नाहे।" य ভाবে नात्रण वांतू अहे कथा छानि वनित्त्रन खाहाराज जीव</p>
+<p><em>Scan pages 13–19 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_২_য়_ভাগ,_সংখ্যা_১৮৪/nid=2672586">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. জীবন্ত নাটক">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. জীবন্ত নাটক
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. সংযুক্তা হরণ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. সংযুক্তা হরণ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

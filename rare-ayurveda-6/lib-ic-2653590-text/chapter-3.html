@@ -1,0 +1,887 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2653590-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. যুগান্তর অতীত হইয়া গিয়াছে। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়র্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+প্রথম বর্ষের স্থচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+মাঙ্গলিক।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ত্রণ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অতীঙ্গ আয়ুর্বেদ ও অতীঙ্গ আয়ুর্বেদ বিন্তালয়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. উন্মত্ত কৃষ্ণু রাদির বিষ লক্ষণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্রচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্বেদের” নিয়মাবলী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অন্টাঙ্গ আয়ুৰ্বেদ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. আয়ুৰ্বেদে পরিপাক ক্রিয়া।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. মন্থর জ্বর বা মোতীজ্বর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ন্থতিকাগারও প্রস্থতিচর্য্যা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. নিখিল ভারতবর্ষী র বৈদ্য-সন্মেলনে
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ছাত্রজীবনে ব্রহ্মচর্য্য।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. দোহদের উপযোগিতা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. শ্রীহুরেন্দ্র কুমার কাব্যতীর্থ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ' হরীতকী ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উন্মন্ত কুরুরাদির বিষলকণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ত্রণ-চিকিৎসা। (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. অগ্নি।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: যুগান্তর অতীত হইয়া গিয়াছে।<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 যুগান্তর অতীত হইয়া গিয়াছে।<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>- আরাহন ।</p>
+<p>কত রাষ্ট্র-বিপ্লব, সমাজ-বিপ্লব, ধর্ম-বিপ্লব</p>
+<p>আবাহন।</p>
+<p>বিভিন্ন জাতির জীবনে বুগান্তর ঘটাইরাছে। বহু যুগযুগান্তর পুর্ব্বে যথন ভূত-জননী</p>
+<p>কত উন্নত জান্তি অবনত হইয়াছে, কত অব- বন্ধমতী অজ্ঞানাম্বকারাচ্ছন পণ্ডপ্রতিম মানবু</p>
+<p>নত জাতি উন্নত হইয়াছে, কত প্রাচীন বিষ্ণা সমূহে পূর্ণ ছিল, যখন জ্ঞানের বিমল জ্যোতিতে</p>
+<p>লোপ পাইয়াছে. কত নৃতন বিষ্ণা উদ্ভাবিত জগজ্জনগঁণ চিত্ত উদ্ধ' দিত হয় নাই, যথন</p>
+<p>হইয়াছে। জান, বিজ্ঞান, বিহ্বা, ধর্ম্ম. মন্ত্র্য্যের উপাশ্ত</p>
+<p>জগৎ পরিবর্তনশীল, জীব মরণশীল। বলিয়া বিবেচিত হইত না. তথন এই পুণ্যভূমি</p>
+<p>ভাগাচক্রনেমীর পরিষ্ঠন</p>
+<p>উত্থান, পতন ভারতে. এই স্বধিগণ-সেবিত. ভারতীর চরণ-</p>
+<p>সন্তুত। আৰ্য্যকাতি তাহা জানেন ভাই তাঁহাৰা ম্পর্শ পুত ভবনে, এই জ্ঞান-ধর্ম্ম বিহ্না-পুণ্য</p>
+<p>এই জাগতিক পরিবর্ত্তনে বিশ্বিত নহেন। কিছ পীয়ৰ প্ৰবাহ স্থলীতল</p>
+<p>দেশে</p>
+<p>করুণাবতার</p>
+<p>হে অমর্ত্তা ! আরু তোমার এক্নপ পরিবর্ত্তন মহযিগণ মানবদিগের রোগ-যন্ত্রণা</p>
+<p>দর্শনে</p>
+<p>দেখিতেছি কেন ? হে অপৌরুষের, হে অবায়, ব্যথিত হইয়া হে সনাতন আয়ুর্ব্বেদ ! একাস্ত</p>
+<p>তুমিত এ জগতের নও তুমি যে স্বর্গের, তুমিত</p>
+<p>অাবাহন করিয়াছিলেন। হৃদয়ে তোৰার</p>
+<p>বিনশ্বর নও, তুমি যে অবিনশ্বর, তুমিত ক্ষয়- সেই প্রাতঃম্বরণীয় পুণ্যপ্রবণ-চিত্ত মহাত্মা-</p>
+<p>শীল নও, তুমি যে অক্ষয়। তবে তোমার এ গণের আবাহনে তুমি পুণ্যক্ষেত্র ভারতে</p>
+<p>পরিবর্ত্তন কেন ? কোথায় তোমার সে চতু- অবতীর্ণ হইয়াছিলে। হে চিরানন্দপ্রদ, তোমার</p>
+<p>র্ব্বর্গ-ফলপ্রদ পলব-ফল-সমুদ্ধ অষ্ট মহাশাখা ? পাদম্পর্শে ঋশান স্বর্গে পরিণত হইল, মরুভূমি</p>
+<p>তাহাত আর লোকলোচনেব বিষয়ীভূত নহে 🤉 রম্য উন্থানে পরিবর্ত্তিত হইল, রোগীর উৎকট</p>
+<p>কেবল একমাত্র নাতি-শুক্ষ নাতি-ফল-পল্লব- রোগ যন্ত্রণা দুর হইল, রুয়ের রোগরিষ্ট মুথে</p>
+<p>যুক্ত শাথা দৃষ্টিগোচর হইতেছে। হে নিত্য, স্বাস্থ্যের হাসি ফুটিয়া উঠিল, অকাল-মরণোন্থুখ</p>
+<p>তোমার এ পরিবর্ত্তনের হেতু কি ? হে জ্ঞান- পুনজীবন লাভ করিল, বন্ধ্যা পুদ্র লাভ করিল,</p>
+<p>ময়, জ্ঞানের ত বিনাশ নাই, জ্ঞানের ত কয় ক্লীব পুরুষত্ব লাভ করিল, মেধাহীন মেধা লাভ</p>
+<p>নাই, তবে আজ তোমার এৰূপ ক্ষয় দেখি- করিল, অরায়ু দীর্ঘ জীবন লাভ করিল। হে</p>
+<p>তেছি কেন গ করতক, তোমার প্রসাদে ভারত আনন্দময়</p>
+<p>‘না—না—অবিনখর তুমি, অক্ষমতুমি, হইয়া উঠিল।</p>
+<p>তোমার কি বিনাশ হইতে পারে, তোমার সে আঁজ কত দিনের কথা। তাহার পর</p>
+<p>কি ক্ষয় হইতে পারে। তোমাকে আয়ত্ত কতদিন, কত মাস, কত বৎসর, কত যুগ-</p>
+<p>করিবার জন্ত যেরপ কঠোর সাধনার আব- যুগান্তর অতীত হইয়া গিয়াছে। ভূত ধাত্রীর</p>
+<p>শুক, পূর্ব্বতম মহযিগণ যেরূপ মহতী সাধনার বিশাল বক্ষো নাট্যশালায় কত স্থ হ: পূর্ণ</p>
+<p>বলে তোমাকে আয়ন্ত করিয়াছিলেন, সেরূপ মহা-নাটকের অভিনয় হইয়া গিয়াছে, কত</p>
+<p>সাধনা আমাদের নাই। হে অব্যয়, তাই ঝঞ্চাবাত, কত ভূমিকম্প, কত অগ্ন্যৎপাত,</p>
+<p>তুদি আমাদের নিক্ট অপ্রকাশিত, আমাদের বস্থা-বক্ষ বিধ্বস্ত করিয়া চলিয়া গিয়াছে,</p>
+<p>কুদ্র জ্ঞানের অতীত, জামাদের তুচ্ছ সাধনার</p>
+<p>আনুহক্ষে ।</p>
+<p>করুক, ভাবতনানীর স্মোগমরণ-শল্কিত বিধণ্ণ</p>
+<p>খুল-দৃষ্টি ক্ষানরা স্থন্ম-দৃষ্টি-হীন ৰনামন্ত।</p>
+<p>বদনে, নির্ভীকতা ও হাসি ফুটিয়া উঠুক। হইৰাছি বনিগা ভোমাকে দেখিতে পাইতেছি</p>
+<p>তোমায় ছাড়িয়া, স্থপথ ভুলিয়া ভারতবাসী না। কিন্তু হে শাৰত, তুমি ছিলে, তুমি</p>
+<p>ক্রঁমশঃ ভুবিতে বসিয়াছে। ভুমি স্থপর্থ দেথাইয়া আছ এবং তুমি থাকিবে। দেবতার আবা- হন করিয়া, উপযুক্ত উপচার ঘারা কায়-মনো-</p>
+<p>নিমগ্ন প্রায় ভারতবাসীকে উদ্ধার কর। হে বাক্যে তাঁহার পূজা ক্রিতে হয়, তবে দেবতা</p>
+<p>সর্ব-শাস্ত্রময়, তুমি আম।দিগকে যাস্থ্যনীতি,</p>
+<p>ধৰ্মনীতি শিক্ষা দ্বাও। তোমার শিক্ষা দীক্ষাৰ প্রকট হইয়া থাকেন। কিন্তু হে দেবতা,</p>
+<p>প্রভাবে ভারত আবার মধুময় হউক। আমরা উপযুক্ত</p>
+<p>দ্রব্যসন্থারে সম্যক্রপে তোদার পুনা করিতে পারি নাই, তাই তুমি</p>
+<p>হে আরাধ্য, অল্প সাঁধনায় দেবতা প্রসন্ন আৰাদের নিকট অপ্রকট হইয়া আছ।</p>
+<p>হয়েন না। তোমাকে প্রসন্ন করিবার জ্বন্ত হে আরোগ্যপ্রদ, তোমার এই প্রচ্বর</p>
+<p>অনেক মনস্বী মহর্ষির বক্ষশোণিতের প্রোজন অবস্থা বিশাল ভারড ভূষিকে স্মশানে পরিণত</p>
+<p>হইয়াছিল। আজ তোযার পুনরাবাহনেশ</p>
+<p>সে দীর্ঘ আয়, সে মেধা, সে</p>
+<p>দিনে, আমরা অসংখ্য ভাতা তোমার মূলদেশ ৰনিয়াছে। প্রন্তিভা, সে শৌর্য্য, সে বীর্য্য ভারতে আর</p>
+<p>শোণিত সিক্ত করিবার জন্স বক্ষ উন্মুক্ত করি- মাই। রোগনীর্ণ ভারতবাসী আজ চর্মা-</p>
+<p>য়াছি। এস এস হে বহু সাধন সাধ্য, তোমার চ্চাদিত কর্কাল মাত্র, আর সেই ফর্কালের</p>
+<p>যত অভিকৃচি দোহদরপে আমাদের মধ্যে একটা শত-রোগ-শোক-পীড়িত প্রাণ,</p>
+<p>শোণিত লইয়া তুমি আবাব পূৰ্ণাঙ্গে আবিৰ্ভৃ ত বহির্গত হইবার জন্ত ব্যাকুল ভাবে থুরিয়া</p>
+<p>হও। আর এই পুণ্য-ভূমি ভারতবর্ষে, এই বেড়াইতেছে। থরে থরে হাহাকার, পীড়ি-</p>
+<p>দধীচি-শিবিকর্ণ-পদরজ-পৃতদেশে, এই পর- তের আর্ত্তবর, বিনষ্ট প্রিয়জনের হা হতাশ,</p>
+<p>হিতৈক-ব্রত পুণ্য-পুত ভবনে, কে কোণায় লপ্ত-স্বাস্থ্যের করুণ বিলাপধ্বনি, আজ ভারত-</p>
+<p>আছ আন্মত্যাগী মহাপুরুষ, নরসমাজের ভূমিকে মুথরিত করিয়া রাথিয়াছে। প্রতি</p>
+<p>কল্যাণের জন্ত, আয়ুর্ব্বেদের পুনরুদ্ধারের জন্ত গৃহক্ষে গৃহকোণে রোগ ও অকাল মৃত্যু</p>
+<p>বক্ষ:-শোণিত প্রদানে অগ্রসর হও। লুৰান্নিত রহিয়াছে। তাই হে আয়ুর্ব্বেদ,</p>
+<p>এস এস হে নিতা, তুমি নিতা হইলেও হে শর্মান, তোমার পুনরাবাহন করিতেছি -</p>
+<p>নিত্যা মহামায়ার ত্তায় তোমার আরাধনা ভূষি এন। আবার তোমাব অষ্ট শাধা, অসংখ্য</p>
+<p>করিতেছি, লোকের মঙ্গলের জন্ত জ্গন্মাতার গ্রশাথা—পত্র-পুষ্প-ফল সমৃদ্ধ হইরা বিরাজ</p>
+<p>ন্তায়, হে জগতের পিতৃমাতৃ স্থানীয় আয়ুর্ব্বেদ,</p>
+<p>তোমার হুশীতল ছায়া, হুগন্ধি</p>
+<p>তুমি পূর্ণ-মূর্ত্তিতে আবিভূঁত হও। হে সর্ব্ব- 4777 পুন্প, অমৃতময় ফল, ভারতবাসীর স্থথমাচ্চল্য</p>
+<p>সিদ্ধিদ, তোমার পূর্ণ-মূর্ত্তি না দেখিতে পাইয়া সম্পাদন করুক। এস হে মহান্, হে শাখত,</p>
+<p>আজ আমরা দ্বণিত, পদদলিত, মন্দ্রাহত। হে সনাতন, এস। এ শ্বশান-সদৃশ ভারতকে</p>
+<p>ৰগতে আজিও এমন কোন ভাষার হাই হয় লাবার রম্য উপবনে পরিণত কর, তোষার</p>
+<p>নাই, যে ভাষা আমাদের হৃদয়-নিহিত এই মন্দ্র- প্রেজাবে রোগ ও অকাল মৃত্যু দূরে পলায়ন</p>
+<p>চ্ছেদী হ:খ-কাহিনী প্রকাশ করিয়া বলিতে</p>
+<p>পঞ্চবর্ণ। পারে। হে বরেণ্য, হে নিখিল-চিকিৎসা-</p>
+<p>পঞ্চকর্ণ। শাস্ত্রব্যাকর সন্তঃ-অপগতবাল্য</p>
+<p>নবযৌবন-</p>
+<p>স্বেদ। মদোৰত বিবিধবৈদেশিক চিকিৎসাশাস্ত্ৰ আজ</p>
+<p>कांग्रटनां वन्यः खबिः कृषां त्मग्रः यटमोयथः। আঁমাদিগকে নির্বাক নির্নিষেষ ও নিযৌ ক্তিত</p>
+<p>অতঃপূৰ্বাং চিকিৎসায়াং শোধনং পরিকীর্দ্তিতম ॥ করিয়া তুলিয়াছে।</p>
+<p>তাহারা যথন প্রত্যক্ষ-</p>
+<p>প্রায় রোগ মাত্রেই শরীর প্রথমে পরি- প্রমাণাভাদ প্রযোগ দ্বারা আমাদিগকে ও জন-</p>
+<p>শোধন করিয়া ঔষধ প্রয়োগ করিলে, যথো- সাধারণকে মুগ্ধ করে, তখন হে বৃষ্ক, বিজ্ঞান-</p>
+<p>পযুক্ত ফল লাভ হয়, নচেৎ তাদৃশ ফল হয় গর্ড, ধীরোদাত্ত, আযুর্ব্বেদ ! আমরা নি:সাহসে,</p>
+<p>না। ক্ষেত্র কর্যণ করিয়া বীজ বপন করিলে নির্বাক্ বদনে, নির্নিমেষ দৃষ্টিতে তাহাদের প্রতি</p>
+<p>যেরপ স্থন্দর শশু হয়, অনারুষ্ট ভূমিতে তদন্থ- চাহিয়া থাকি। আব একটা নিদারুণ হুংথ,</p>
+<p>রপ হয় না। অতএব জটিল পুরাতন রোগে নিদারুণ্ন শোক, নিদারুণ আত্মগানি, আমাদের</p>
+<p>বিধিবিহিত শোধন বিধেয়। এই অস্থিপঞ্জর বেষ্টিত হাদয়কে শতধা ছিন্ন করিয়া</p>
+<p>শোধন কাহাকে বলে ? হাহাকার রবে দিগিদিকে ছুটিয়া বেড়াইতে</p>
+<p>যন্ধারা শরীরস্থ দোষাদি বহুপরিমানে চাহে। মনে হয় আমরী খ্রীষ্টান জাতির কথিত</p>
+<p>বিদ্রিত হইয়া, শরীর প্রকৃতিস্থ অথবা ঘোর নরকে পতিত হইয়াছি। আমাদের</p>
+<p>চিকিৎসোপযোগী হয়, তাহাকে শোধন বলে। সশ্বুথে শীতল জল, কিন্তু পান করিবার উপায়</p>
+<p>শোধন পাঁচ প্রকার যথা -- বমন, বিরেচন, নাই। সমুথে স্থকোমল শয্যা, কিন্তু শয়ন</p>
+<p>গ্রই একার বস্তি ও নন্ত। বমনাদি পাঁচটিকে করিবার উর্পায় নাই। আমাদের আছে</p>
+<p>পঞ্চকর্ম্ম বলে। এই পঞ্চ কর্ম্মের পূর্ব্বকর্ম্ম বলিয়া সকলি, কিন্তু কিছুই নাই। তাই হে চতুর্ব্বর্গ-</p>
+<p>প্রথমে স্বেদ সম্বন্ধে কি ঞ্চৎ বিবৃত হইতেছে। ফঙ্গপ্রদ, হে পূর্ণ, তোমায় আবাহন করিতেছি।</p>
+<p>ভাবমিশ্র বলেন— তুমি এস, এস হে সর্বাঙ্গ-স্থলর, তোমার পূর্ণ</p>
+<p>“যেষাং নশুং প্রদাতয্যং বস্তিশ্চাপি হি দেহিনাম্। মূর্ন্তিতে প্রকট হও। বল, একবার দৃপ্ত গন্ধীর</p>
+<p>শোধনীয়াশ্চ যে কেচিৎ পূৰ্ব্বং স্বেছাশ্চ তে মতাঃ 🕷 ন্ধরে বল----</p>
+<p>পঞ্চকর্দ্মের মধ্যে যেটীই কর অগ্রে স্বেদ “যদি ইহান্তি তদন্সত্র ফ্রেহান্তি ন তৎ কচিৎ।”</p>
+<p>দিতে হইবে। এ্স, এস হে আমাদের প্রাণ দাও, আমরা</p>
+<p>স্বেদ কাহাকে বলে ?--"স্বিদ্যতে অনে- প্রাণহীন,আমাদের প্রাণ দাও। আমরা বাক্য-</p>
+<p>যন্দারা ধর্ম্ম হয় তাহাঁ স্বেদ।</p>
+<p>নেতি স্বেদঃ।” হীন আমাদের বাক্য দাও, আমরা সাহসহীন</p>
+<p>বেদ কাহার কার্য্য ? গুণ কি ? বেদ জারির আমাদের সাহস দাও। আমরা জ্ঞানহীন</p>
+<p>কার্য্য। অগ্নি ( তাপ ) কারণ, স্বেদ -- কার্য্য। আমাদের জ্ঞান দাও।</p>
+<p>স্বেদের গুণ---</p>
+<p>অৱিৰ্বাতককন্তন্ত-শীত-বেপথু-নাশন:।</p>
+<p>ষ্মান্ডিযান্স-শয়নো ব্লক্তপিত্ত-প্রকোপন:॥</p>
+<p>অগ্নি, বাতকফলনিত গুৰুতা দুর করে,</p>
+<p>শীত, কম্প নিবারণ করে।</p>
+<p>২--জাযুর্কেন</p>
+<p>আয়ুর্বেদ।</p>
+<p>অতএব বে সময় আমাদের শরীরের</p>
+<p>ষেরপ রেলপথ কি জলপথ পরিষ্ঠার না সর্বাঙ্গে বা যে কোন প্রদেশে তাপের অল্পতা</p>
+<p>থাকিলে, যান অবরন্ধ হইয়া আরোহী বিপন্ন হেতু শিরাহ রস, রক্ত ত্যান অর্থাৎ গাঢ়,</p>
+<p>হয়, সেইরূপ আমানের শরীরের স্রোত:পথের হইরা, স্তম্ভ, গৌরব, বেদনা জন্মাইয়া, অকর্ণ্মত ও</p>
+<p>অবরোধ হটলেও বিপদের সম্ভাবনা। অনতএব অবসরহইয়াঁ পড়ে, তৎকালে খেদ প্রয়োজ্য,</p>
+<p>কেনই বা অবরোধ হইয়া থাকে কিন্নপেই বা ক্লতরাং যেথানে অবরোধ, প্রায়ই সেই স্থানে</p>
+<p>পরিকার হয়, তাহা জানাঁ আবগুক। স্বেদ ব্যবহৃত হইয়া থাকে।</p>
+<p>শিরা সমূহের যথোপযুক্ত অবকাশ না</p>
+<p>অবরোধ কাহাকে বলে ? গতিজ্ঞান না</p>
+<p>থাকিলেই অবরোধ হয় না। অবকাশ আকা- হুইবে অবরোধ জ্ঞান হয় না।</p>
+<p>এই জগৎ</p>
+<p>শের গুণ, যেরপ মেঘ সঞ্চিত হইয়া আকাশ নিয়ত গতিশীল, “গদ্বতীতি জগৎ।” আমাদের</p>
+<p>আরত করে, শরীবে ও তদমুরূপ রক্তাদি অধিষ্ঠাত্রী পৃথিবী,</p>
+<p>স্থ্য সকলই</p>
+<p>স্তম্ভিত হইয়া অবরোধ করে। তাপের দঙ্কোচে শ্রমিতেছে। ইহাতেই দিবা, রাত্রি, ঝতু,</p>
+<p>যেরপ মেঘ সায়ত হয়, শরীরেও তাপের পরিবর্ত্তন হইতেছে। গতি না থাকিলে জগং</p>
+<p>অভাবে রসরক্তাদি সংযত হয়। মেঘ যেমন ক্ষণমাত্র থাকিতে পারে না, গতিই জীবন।</p>
+<p>তাপ সংযোগে দ্রবীভূত হইয়া বর্ষণ করে জগতে যে গুণ আছে জাগতিক পদার্থ পুঞ্জেও</p>
+<p>শরীরেও তদমুরূপ তাপ সংযোগে ঘর্মাদিরপে সেই গুণ আছে। আমরা জগতের একাংশ।</p>
+<p>তাহা বিনির্গত হয়। অতএব অবরোধের বহিস্থ স্থতরাং ‘‘ব্রন্ধাণ্ডে যে গুণা: সন্তি তে বসন্তি</p>
+<p>কারণ-- শীতবায়ুর স্পর্শ, শীতলজল, আন্ড্রাস্থব কলেবরে » বহির্জগতে চন্দ্র হর্যোর গতি দ্বারা</p>
+<p>কারণ—শ্লেশ্বজনক ও অজীর্ণকর আহার যেরপ পদার্থ নিচয়ের স্থিতি পরিণিতি, সাধিত</p>
+<p>ইত্যাদি। এই জন্স শাস্ত্রকারেরা প্রধানত: হইতেছে, সেইরপ আমাদের দেহেও প্রাণ</p>
+<p>আমরসকেই স্রোতঃ অবরোধের প্রধান কারণ সঞ্চরণশীল, নিশ্বাস প্রশ্বাস দারা যাবতীয়</p>
+<p>নির্দ্দেশ করিয়াছেন। শারীরিক ক্রিয়া হইতেছে-স্ব ব বিষয়ে</p>
+<p>আহারন্স রসঃ শেষো যো ন পক্ষোৎগ্নিলাঘবাৎ। ইন্দ্রিয়ের প্রবৃত্তি, আহার-পরিপাক, মলমুত্রাদি</p>
+<p>স মূলং সর্বরোগানামাম ইত্যভিধীয়তে 🛚 নিঃসরণ সকলই শারীরিক গতি-নিবন্ধন।</p>
+<p>পাচকাগ্নির বেশ বল না থাকিলে ভুক্তবন্তু গতিই জীবন গতিহীনতাই মৃত্যু, শরীরের</p>
+<p>হইতে যে অপরিপরু রস জন্মিয়া থাকে তাহা- গতিই প্রাণ।</p>
+<p>কেই আমরস বলে। এই আমরস বন্ধরোগের জতএব যিনি যে পরিমাণে শারীরিক</p>
+<p>কারণ। দোষ (বায়ু পিন্ত, কফ) সাম ও</p>
+<p>নিরাম ভেদে দ্বিবিধ। পদার্থ সকলের সংখ্যান, স্বভাৰ ও ক্রিয়া</p>
+<p>কি ব্রণ, কি অর্থ অতিসারাদি, আম. অবগত আছেন, তিনি সে পরিমাণে অবরোধ</p>
+<p>নিরাম বোধ ভিন্ন চিকিৎসা স্নচারপে হইতে বুৰিতে পাৰেন। এই জন্ত যদি চিকিৎসক সেই গতি ও অবরোধের প্রতি লক্ষ্য রাধেন তবে</p>
+<p>পারে না। তাঁহাকে কৰ্ন্তব্য নিরপণে অধীর হইতে</p>
+<p>কিন্তু যেরপ অবরোধে স্বেদ, তদমুরপ</p>
+<p>বাতাধিক্যে আক্ষেপাদি রোগেও স্নিগ্ধ মালিস হয় না।</p>
+<p>পঞ্চকর্দ্ম। . স্বেদ ভিন্ন উত্তম উপায় নাই। কিন্ত্র সকল</p>
+<p>লিগ্ন, বাতকফে স্নিগ্নরুক্ষ স্বেদ প্রদান বিধেয়। অবরোধেই তাপ প্রয়োগ হয় না, কোন কোন</p>
+<p>কফে রুক স্বেদ, বথা-বালুকা, প্রস্তর, চর্ণাদি। অবরোধে উপনাহ (পুল্টিম্) প্রলেপ’এবং</p>
+<p>বাতে লিগ্ধ-স্বেদ-–হণ্ধ-দিদ্ধ মায, তিল, ধৰ</p>
+<p>প্রভৃতি। বাতলে র কক্ষিণ্ণ বেদ – ভূবি, দিঃসরণ বরাইতে হয়। এবং কোন কোন</p>
+<p>গোময় ইত্যাদি। ন্থানে প্রকৃতির উপর নির্ভর করিতে হয়। যেমন কুঁষাটিকারত দিনে জাহাজ পুরুষকারে</p>
+<p>স্বেদ দিবার পূর্বো পুরাতন মৃত ধারা চালাইতে পারে না, স্থ্য প্রকাশের অপেক্ষা</p>
+<p>মিগ্ধ করিয়া লইবে। কেবল কছে স্পিগ্ধ করে, তেমন এই সকল বিষয়ের কর্ত্তব্যতা</p>
+<p>মালিষ আবস্তুক করে মা। চিকিৎসকের অভিজ্ঞতা, জ্ঞান ও বিচার শক্তির</p>
+<p>সাধারণত: চিকিৎসকগণ সরিপাত জরে. উপর নির্ভর করে। তাঁহার জ্ঞানের পরিচাল-</p>
+<p>বাত-শ্লেম্ব-জরে বালুকা প্রভৃতির রুক্ত স্বেষ নার জন্ত মাত্র কিঞ্চিৎ উদাহরণ গুদত্ত হইল।</p>
+<p>ব্যবহার করেন।</p>
+<p>যথন শরীরে কিন্ধা শরীরের একদেশে</p>
+<p>বালুকাস্বেদ – প্রথমতঃ কটাহে বালুকা তাপের অল্পতা হয়, তথন তাহাতে তাপের</p>
+<p>উত্তপ্ত করিয়া একখণ্ড বন্ত্রের উপর এরও সঞ্চার করাই স্বেন্নের উন্দেশ্র। অগ্নিতাপ ভিন্নও</p>
+<p>পত্র স্থাপন করিয়া তাহার উপর বালু দিয়া এই উদ্দেশু-সিদ্ধি হইতে পারে। চরক সাগি</p>
+<p>পুট্লী বান্ধিয়া, কাঁজি কি তণ্ডুলপিষ্ট জলে ও অনমি এই হুই ভাগে স্বেদের বিভাগ</p>
+<p>নিমগ্ন করিয়া, তন্ধারা বেদ দিবে। সিক্ত না করিয়াছেন। তন্মধ্যে শঙ্করাদি সাগ্নিবেদ।</p>
+<p>করিলে বস্তাদি দগ্ধ হইয়া যায় এবং রোগী অনগ্নিন্দের উল্লেখে বলিয়াছেন---</p>
+<p>ম্বেদ সহু করিতে পারে না। "ব্যায়াম উষ্ণসদনং গুরুপ্রাবরণং ক্ষধা। প্রত্রপানং ভয়ক্রোধাবুপনাহাহবাতপা:।</p>
+<p>কিন্দু মন্তিক্ষের উত্তেজনায় রক্তাধিকা স্বেদয়স্তি দলৈতানি নরমগ্নিগুণাদতে।</p>
+<p>হইয়া জ্ঞানাবরোধ কি বেদনা হইলে বিশেষ</p>
+<p>পরীক্ষা না করিয়া স্বেদ দিবে না। সাক্ষাৎ অগ্নি সম্বন্ধ না থাকিলেও, ব্যায়াম,</p>
+<p>রক্তা-</p>
+<p>ধিক্যে স্বেদ দিলে রোগীর মৃত্যু পর্যান্ত হুইতে উষ্ণগৃহ, গুরুবস্তারণ, কুধা, বহুমদ্যপান, ভয়,</p>
+<p>পারে, ইহাতে জল বা বরফ দিবে। ক্রোধ, উপানাহ (পুষ্টিশ) যুদ্ধ এবং রৌদ্র দ্বারা স্বেদের কার্য্য হইয়া থ্রাকে।</p>
+<p>রস্তাধিক্যের লক্ষণ রস্তাধিক্যে নাড়ী চরক তয়োদশ প্রকার স্বেদ-ভেদ বর্ণনা</p>
+<p>চঞ্চলা, বেগবতী, স্থূনা, চক্ষু আরক্তিম, জিহ্বা করিয়াছেন। তদ্বিয়ে পরে কিঞ্চিৎ বলিব।</p>
+<p>পরিষ্কার রক্তবর্ণ, লৈমিক লক্ষণহীন যাতনা। চরক বলেন---</p>
+<p>কফাধিকোর লক্ষণ-কফাধিকো নাড়ী বাতলেশ্বণি বাতে বা কফে বা বেদ ইযাতে।</p>
+<p>শীতল, ক্ষীণ, চকু আবিল ( যোলাটে ) জিহবা নিধকক তথা নিথে নকল্চাপ্যপকন্নিতः ।</p>
+<p>খেতলেপযুক্ত, মুথ শ্লেমার্ত, লৈমিক লক্ষণ- সাধারণতঃ স্বেদের দ্রব্যামুসারে স্বেদ ত্রিবিধ---</p>
+<p>যুক্ত যাতনাহীন। অনেক স্থানে দেখিয়াছি</p>
+<p>ড্যক্তারগণ এই পার্থক্য না দেথিয়া সকল ৰুক্ষ, সিগ্ধ এবং নিগ্ধৰুক্ষ। কফে ৰুক্ষ, বাতে</p>
+<p>बार्युर्वन ।</p>
+<p>অতি স্বিন্নস্য কর্ত্তব্যো মধুর: স্বিগ্ধলীতল: । স্থানে রক্তাধিক্য নির্দ্ধেশ করেন। স্থলবিশেবে</p>
+<p>কি কি রোগে স্বেদ দিবে না - এইরণ ডেদ নিশ্চর না করিয়াও জল প্রয়োগে মন্তকের শিরাসমূহের পরিধি সঙ্চিত হইয়া</p>
+<p>ূ চৰক বলেন-- অবরোধ বারণ হয়। উপযুক্তরণ প্রয়োগ</p>
+<p>কষায়মন্থনিত্যানাং গভিন্তা বক্তপিত্তিনাঃ। করিতে না পারিলে অনিষ্টও হইয়া থাকে।</p>
+<p>পি তিনাং সাতিসারাণাং ক্রিণাং মধুমেহিনাং ॥ ৰিন্তু রক্তাধিক্যৈ তাপ পড়িলে রোগ ও</p>
+<p>বিদগ্মত্রণত্রগ্নানাং বিষমগ্রবিকারিণাং। যাতনা উভরেরই বুদ্ধি হইয়া থাকে।</p>
+<p>ক্লান্তানাং নষ্টসংজ্ঞানাং ছুলানাং পিত্তমেহিনাং ॥ যদি মন্তকের অভ্যন্তরে গাঁঢ়রূপে অবরোধ</p>
+<p>তৃষ্যতাং ক্ষুধিতানাঞ্চ কুদ্ধানাং শোচতামপি। হয়, অথরা রক্তহীনতা হইয়া সন্মাসের উপ-</p>
+<p>কামন্যুদরিণাঞ্চৈব ক্ষতানামাচ্যরোগিণাং ৷ আৰ হয়, তবে কোন ক্ৰিয়াতেই ফল হয় না।</p>
+<p>হর্বনাতিবিশুঙ্কানামুপক্ষীণৌজসাং তথা।</p>
+<p>ৰস্তক-সম্বন্ধীয়</p>
+<p>বিশেষ</p>
+<p>ভিষক তিমিরিকাণাঞ্চ ন স্বেদমবতররেৎ ॥</p>
+<p>রোগে চিতাল বিবেচনানা করিয়া কোন কাজ করিবে না।</p>
+<p>অর্থ-কমায় ঔষধপায়ী, নিত্য মণ্ডপায়ী, ইহাতে চিকিৎসকগণের বাদামুবাদে শেষে</p>
+<p>গর্ভিণী, বক্তপিত্ত রোগী, অতিসার রোগী. নিজেরাই অখ্যাতির ভাগী হন।</p>
+<p>ৰুক্ষস্বভাবী, মধুমেহ রোগী, ব্রণরোগী, বিষ কতকাল স্বেদ দিবে ? চরক বলিয়াছেন---</p>
+<p>ও মন্ত বিকারগ্রস্ত, ক্লাস্ত, অচেতন, স্থুল, পিত্ত- শীতশূলব্যুপরমে স্তস্তগৌরবনিগ্রহে।</p>
+<p>মেহ রোগগ্রন্ত, ভৃষ্ণার্ত, কুধিত, কুদ্ধ, শোকী, সঞ্চাতে মাৰ্দ্দবে শ্বেদনাদ্বিতিম তা॥</p>
+<p>কামলা ও উদর রোগী, ক্ষতরোগী, উরুত্তপ্র যে পৰ্য্যন্ত শৈত্য, গুৰুতা ও স্তন্ধতা দূৰ হইয়া</p>
+<p>রোগী, হুর্বল, অতিশয় শুষ্ক এবং যাহার ধর্মা না হয়, বেদনা না যায় ও শরীর মৃহ না হয়,</p>
+<p>ওজোধাতু ক্ষয় হয় এরপ রোগিগণকে স্নেদ সেই পর্যান্ত স্বেদ দিবে।</p>
+<p>हित्व ना ।</p>
+<p>কোন কোন স্থানে স্বেদ দিবে না।---</p>
+<p>কি কি রোগে স্বেদ বিধেয় ?--- वृष्टनो काम्याः मृष्टी त्वमस्यना छ वां न वां।</p>
+<p>চরক বলেন- মধ্যমং বক্ষণৌ শেষমঙ্গাবয়বমিষ্টত: ॥</p>
+<p>প্রতিশ্বারে চ কালে চ হির্নাখাসেখলাখবে।</p>
+<p>হানয়, অগুকোষ ও নেত্রে স্বেদ দিবে না,</p>
+<p>কর্ণমন্তালির:শূলে স্বরভেদে গলগ্রহে। অথবা আবন্তক হইলে মৃত্র স্বেদ দিবে।</p>
+<p>অন্দিতৈকান্দেগৰ্মাঙ্গপক্ষাণাতে বিনামকে।</p>
+<p>ম্বেদ অতিরিক্ত প্রযুক্ত হইলে দাহ স্বেদ</p>
+<p>কোষ্ঠানাহবিবন্ধেযু শুক্রামাতে বিজ্ঞুকে ৷ হৰ্বনতা অঙ্গাবসাদ এবং পিত্তপ্ৰকোপ হইয়া</p>
+<p>পাৰ্শপৃষ্ঠকটিকুক্ষিসংগ্ৰহে গৃএসীযু চ। থাকে। চরক বলিয়াছেন---</p>
+<p>মৃত্রকচ্ছে মহস্বেচ মুন্ধর্মোরক্সদ্দকে ॥ शिख अर्काशा मुर्छाठ मजीजमानखथा।</p>
+<p>পাদোরুজারুজজ্যার্ত্তিসংগ্রহে স্বয়থাৰপি। गोरत्यमांक्रमोर्स्रनामजित्रिमम नक्ष् ॥</p>
+<p>থৰীম্বামে চ শীতে চ বেপথৌ বাতকণ্টকে ॥</p>
+<p>ইহার প্রতিবিধান শেষ শীতল চিকিৎসা</p>
+<p>সঙ্গোচায়ামশূলেষু স্তন্তগৌরবহুরিষু। , হরিবে। চরক বলিয়াছেন---</p>
+<p>সর্বেষেষু বিকারেষু স্বেলসং হিত মৃচ্যতে ৷</p>
+<p>পঞ্চকন্ম । রোগের ভেদ অহুসাবে স্বেদের ভিন্ন</p>
+<p>কৃত যেদ দিয়া পৰে কল্চ খেদ দিতে হুইবে। ভিন্নরূপ ব্যবহার হইয়া থাকে বটে ( যেমন</p>
+<p>কিন্তু কেবল বেদনা, ক্ষীতি দেখিয়াই স্বেদ</p>
+<p>ব্যবন্থা করিবেন না। বেদনাক্ষীতি আদ্রিক বাতে, স্নিগ্ধ দ্রব্যক্তত স্বেদ; কফে, রুক্ষ দ্রব্যক্ত স্বেদ) কিন্তু শরীরের স্থানভেদে ইহার ব্যভি-</p>
+<p>বিদ্রধি যরুৎ-প্লীহাগত রক্তাধিক্য নিবন্ধনও চার দৃষ্ট হয়ে – শান্ত্রকার বলেন – স্থানং জয়েদ্ধি</p>
+<p>হইতে পারে। অতএব প্রথমে রোগজ্ঞান আব- পুর্ব্ব: হি হানস্থর্টাবিরুদ্ধত:।” এইকন্স কফ,</p>
+<p>শ্ৰুক। এই সকল উপদেশ এইখানে আবশ্ৰুক বাত-স্থানস্থিত হইলে স্নিগ্নপূর্ব্বক রুক্ষস্বেদ দিবে।</p>
+<p>করে না তথাপি নবীন শিক্ষার্থিগণ অনবধানতা বায়ু, কফ-স্থানস্থিত হইলে রুক্ষপূর্বক প্রিগ্ধ স্বেদ</p>
+<p>বশত: কর্ত্তব্য পরিহার, অকর্ত্তব্য ব্যবহার না দিবে। আমাশর কফ স্থান, এইস্থানে বাত</p>
+<p>করেন, তজ্জন্ত সাবধান করা হইল। বিকার হইলেও অগ্রে রক্ষস্বেদ পরে সিগ্ধস্বেদ</p>
+<p>আধ্বানে স্নিগ্ধোক্ষ তৈল মালিস করিয়া দিবে গ চরক বলেন----</p>
+<p>বাঙ্গস্বেদ কি ঘটস্বেদও প্রদন্ত হইয়া থাকে।</p>
+<p>হৃদয়ে অর্থাৎ হৃন্মর্শ্বে বেদ নিবেধ; কিন্তু আমাশয়ে গতে বাঁতে কফে পর্কাশয়াশ্রয়ে। রুক্ষপূর্ব্বো হিতঃ স্বেদু: স্নেহপূর্বস্তথৈব চ ॥</p>
+<p>হৃদয়োপলক্ষিত বক্ষোদেশে নিষেধ নহে, কাস,</p>
+<p>শ্বাস, বক্ষোবেদনায় পুরাতন ত্মত মালিশ করিয়া,</p>
+<p>চিকিৎসকেরা</p>
+<p>আমাশয়ে সচরাচর</p>
+<p>পান, অর্কপত্র দ্বারা বক্ষ: পার্শ্ব ও পৃষ্ঠে স্বেদ রুক্ষ স্থেদ দেন না। যাহারা শাস্তত্ত তাঁহা-</p>
+<p>দেওয়া হইয়া থাকে। দের মধ্যেও যাঁহারা ইহার ফল না দেখিয়াছেন</p>
+<p>সঙ্কর: প্রস্তরো নাড়ী পরিষেকোহবগাহনম্। তাঁহারা ইহার সম্যক্ উপকারিতা অন্থতব</p>
+<p>জেন্তাকোৎশাখন: কর্ষ্য কুটী ভূংকুন্তিরেবচ ৷৷ করিতে পারেন না। আমি অনেক স্থানে দেখিয়াছি বায়ু, আসাশয় গত হইয়া বেদনা</p>
+<p>কুপোহোলাক ইত্যেতে স্বেদয়ন্তি ত্রয়োদশ:॥ ক্ষীততা জন্মাইয়াছে, নানা স্বেদ উষধে বারণ</p>
+<p>চরকোক্ত উক্ত ত্রয়োদশপ্রকার খেদের হইতেছে না, এন্থানে বালুকা স্বেদ প্রদানে</p>
+<p>বিশেষ বিবরণ 🛛 হুত্র স্থানের ১১শ অধ্যায়ে উপকার পাইয়াছি। অতএব আমাশয়িক শূল</p>
+<p>লিখিত</p>
+<p>সাধারণত: সম্বরস্বেদ</p>
+<p>আছে ৷ কি প্রত্যাধ্বানে রুক্ষ স্বেদ ব্যবহার করিতে</p>
+<p>অধিক ব্যবহৃত হয়।</p>
+<p>স্থলবিশেষে পরিষেক পারা যায়। এই প্রকার বস্তি বাতস্থান,এথানে</p>
+<p>অবগাহস্বেদ ও দেওরা হয়।</p>
+<p>বাতবাধিত্তে কফপ্রকোপে বেদনা হইলেও পূর্ব্বে স্নিগ্ধ দ্রব্য-</p>
+<p>বেশবার-স্বেদ এবং শাৰনস্বেদ প্রসিদ।</p>
+<p>আয়ুর্বেদ ।</p>
+<p>নিপুণা কল্যাণশ্ৰীর অভাবে, এখন একান্ত প্রাচীনকালের মৃত্রবিজ্ঞান।</p>
+<p>বিশুঝল। জীবন সমস্যার মীমাংসা হত্ত</p>
+<p>দে অনেক দিনের কথা। মানবের খাছি</p>
+<p>যাহাদের হাতে ছিল, উহিাদের অযোগ্য</p>
+<p>সন্তান এখন হুত্র ও হুত্রার্থ হীন !. জীন বুদ্ধি কামনার আর্য্য খযি তথন ‘কুশক্ষেত্রের’</p>
+<p>তত্তে এখন মহা নির্বাণের স্বণ্নছারা। মত্র -- মুক্তপ্রালণে যজ্ঞ মণ্ডপ বাঁধিয়াছিলেন।</p>
+<p>অসম্পূর্ণ, ছন্দ যতিহীন, এহোমাগ্লি-তুহিন সরম্বতী দুয়মতীর কুলে কুলে তথন ‘‘আপো-</p>
+<p>শীতল ঝত্বিকের বংশধর অক উচ্চারণ ভূলিয়া হিষ্টেতি” মন্ত্র বঙ্কত হইয়। উঠিত। মুনি-সহ- স্নের মধ্যবন্ত্রী আচার্য্য ভরম্বাজ তথন জীব</p>
+<p>গিয়াছে ৷ জগতের অভাব-অন্তায়ের সহিত হন্দযুদ্ধ করি-</p>
+<p>এখন, রোগীর মৃত্র-পরীক্ষার প্রয়োজন তেন। দেশে পুর্ণবিজ্ঞান প্রতিষ্ঠার জন্ত –</p>
+<p>হইলে, কবিৰাজগণ কেবল মৃত্ৰে তৈল বিন্দু প্রয়োগ-কুশল ‘অত্রি’ ‘হারীত’ অপরিচিত</p>
+<p>প্রকেপ করেন। কিন্তু আচার্য্যযুগে জ্বামা- বিষ ভক্ষণে "নীলকছের" গৌরব লাভ করি-</p>
+<p>দের দেশে, মৃত্র পরীক্ষার হৈজ্ঞানিক প্রণালী</p>
+<p>এখনকার এই প্রাণহীন মলিন তেন।</p>
+<p>প্রচলিত ছিল। বৌদ্ধ ও তান্ত্রিক যুগের ভারত তথন কত আনন্দময়—কত উদ্ভম</p>
+<p>কতকগুলি জীর্ণ ও কীটনিষ্ট পুঁপি আমাদের ময় ! শ্রামল বনশ্রীর মধ্যে, জীবনের বিচিত্র</p>
+<p>হন্তগত হইয়াছে। এই সকল অপূর্ব্ব, অপ্রকা- ম্পন্দনে—এদেশে তথন অনাবিল</p>
+<p>শান্তি</p>
+<p>শিত বৈশ্বকগ্রন্থে চিকিৎসা তন্বের অনেক বিরাজ করিত।</p>
+<p>অমৃন্য উপদেশ নিহিত আছে। আমরা একে সেই নামহীন, স্বৃতিহীন অতীতে,--জান-</p>
+<p>একে তাহা পাঠকগণকে উপহার দিব। গরিষ্ঠ জাচার্যা গোষ্ঠী ব্রহ্মণ্য প্রতিভায় যে</p>
+<p>আজ কেবল প্রাচীনকালের মৃত্র-বিজ্ঞানের সমুদ্র মন্থন করিয়াছিলেন—তাহাতে অনেক</p>
+<p>কথা বলিব। অমৃল্য রত্ন উঠিয়াছিল। জতুকর্ণের “মৃত্র-</p>
+<p>বৌদ্ধ ও</p>
+<p>তান্ত্রিক</p>
+<p>যুগে,</p>
+<p>ভারতের বিজ্ঞান" সেই অনস্ত রত্নের অন্ততম। বর্ত্তমান</p>
+<p>“আয়ুর্ব্বেদ”, গ্রীস, মিশর, আরব ও পারন্তে প্রবন্ধে আমরা সেই মৃত্র-বিজ্ঞানের সংক্ষিপ্ত</p>
+<p>প্রতিষ্ঠা লাভ করিয়াছিল + । বৌদ্ধধর্ম – জন্ম. পরিচয় দিব।</p>
+<p>কর্ম, ঝালা, যন্ত্রণা নিভাইবার ধর্ম, স্থতরাং</p>
+<p>দৈছিক ব্যাধি নিবারণ বৌদ্ধধর্শ্বের প্রণব এখন লোকে কথায় কথায় মৃত্র পীরকা</p>
+<p>বা ওঁঙ্কার ।</p>
+<p>এই যুগে শবচ্ছেদ বা করে এবং তাহার অন্য যুরোপের জীবস্ত</p>
+<p>পতৃবধ রাজাজ্ঞায় নিষিদ্ধ হইয়া যায়। তাহা- বিজ্ঞানের সাহায্য লইয়া থাকে। কিন্তু তাহাতে</p>
+<p>রই ফলে, বৌদ্বযুগে বিশুদ্ধ লাক্ষণিক চিকিৎসার লোকের অপরাধ নাই।</p>
+<p>হিন্দুর উদার</p>
+<p>আবিৰ্জাব হইয়াছিল। বৌদ্ধধৰ্ম মান্তবকে বিজ্ঞান এই বিংশ শতাক্ষীর স্থবর্ণ যুগে</p>
+<p>দেবতা করিয়া তুলিয়াছিল। মানবের সেই মিতাস্ত শীর্ণ ও সন্থুচিত হইরা পঞ্জিয়াছে।</p>
+<p>দেবৰ ও ভ্ৰাতৃতন্ধের শুভসংবাদ লইয়া ধখন আয়ুর্বেদের যজ্ঞ এখন হবি:চুল্ল ভ হইয়া উত্তিবাছে।</p>
+<p>বহুদিনের অনাদরে, অপ্রাস্ত-<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup></p>
+<p>প্রাচীনকালের মূত্রবিজ্ঞান। শ্রমণগণ-লেশে দেশে ছুটিরাছিলেন, সেই সলে</p>
+<p>লোহিতবর্ণ ধারণ করিয়াছে, তাহা</p>
+<p>र देवन ভারতের আয়ুর্ব্বেদ কামবোধির কুলু হইতে</p>
+<p>বুঝিতে রোগীর দেহের মেদোধাতু</p>
+<p>বিক্তত গ্রীক শীপ-পুল পর্যন্ত বিস্তৃত হইয়াছিল। এই</p>
+<p>হইয়াছে। সময় মুত্র বিজ্ঞানের যথেষ্ট উন্নতি হয়। রাঁজা</p>
+<p>মৃত্রে নবমৃৎপাত্রস্থে নাগভম্মং বিনিক্ষিপেৎ। অশোক "প্রিয়দর্শী" নাম গ্রহণ করিয়া, পশু ও</p>
+<p>তদৃষ্ণস্পর্ণ কেছিতাৎ শুক্রদোষং স্থনিশ্চিতং ॥ মানবের সক্ষা কর্মে দেশ দেশে ক্লযাবাস স্থাপন</p>
+<p>নুতন মৃৎপাত্রে মৃত্র রাখিয়া, তাহাতে করিয়াছিলেন। খৃঃ পৃঃ ২৪৯ হইতে, খৃষ্টাব্</p>
+<p>সীসকভম্ম নিক্ষেপ করিলে, যদি মৃত্র উষ্ণ স্পর্শ ৭৫০ পর্য্যস্ত, আয়ুর্ব্বেদের বৌদ্ধযুগ।</p>
+<p>বোধ হয় তাহা হইলে ঐ রোগীর শুক্রের দোষ</p>
+<p>বৌদ্ধযুগের চিকিৎসকগণ আচার্য্য জতু-</p>
+<p>জন্মিয়াছে বুঝিবে। কর্ণের মৃত্র-বিজ্ঞানকে পল্লবিত করিয়া তুলিয়া-</p>
+<p>মুত্রসিক্তং হি বসনং মূলস্ত পুষরস্ত চ। ছিলেন। আমাদের হর্তাগ্য - আমরা সমগ্র</p>
+<p>আর্দ্রশ্বিত্বা রসেনৈব শুঙ্গং তৎ বর্ত্তিকাসমং॥ পুত্তকথানি পাই নাই, কেবল ২১ থানি মাত্র</p>
+<p>কৃতং তহুজ্জ্বলং নৃনং তৈলাক্তসম মেবহি। পুঁথির পাতা পাইয়াছি। পণ্ডিত শশিভূষণ</p>
+<p>জলতীতি বিজানীয়ান্মজ্জদোষং ধ্রুবং হুধী:॥ কাব্যতীর্থ কবিরাজ বিহার অঞ্চল হইতে</p>
+<p>একখণ্ড বস্ত্র প্রথমে রোগীর মৃত্রে সিক্ত পুঁথিথানি সংগ্রহ করিয়াছিলেন। এক সময়</p>
+<p>করিবে, পরে ঐ বস্ত্রথণ্ড আবার পুষ্কর মূলের বিহার বৌদ্ধগণের লীলাক্ষেত্র ছিল।</p>
+<p>রসে ভিজাইবে। শুদ্ধ হইলে এ বস্ত্রথণ্ড পাশ্চাত্য বিজ্ঞান মতে মৃত্রকে জ্বাল দিয়া</p>
+<p>সলিতার মত পাকাইয়া উহা জালিবে। যদি পরীক্ষা করা হয় বৌদ্ধযুগের বৈন্তগণ এ</p>
+<p>তৈলাক্ত বর্ত্তিকার মত বেশ উজ্জলভাবে প্রণালী জানিতেন। কেবল মাত্র মৃত্র পরীক্ষা</p>
+<p>জলিতে থাকে, তাহা হইলে জ্বানিবে রোগীর বরিয়া তাঁহার বুঝিতে পারিতেন, রোগীর</p>
+<p>মজা কয় হইতেছে। দেহের কোন ধাতু দূষিত হইয়াছে।</p>
+<p>দিনত্ররং ব্রিয়া মৃত্রেসিজ্ঞং গোধুমমাদরাও।</p>
+<p>শুক্ষীকৃতং ছায়ায়াঞ্চেরবা স্ফুটতি ভর্জ্জিতং।</p>
+<p>মুকৈ: পয়স্তল্যমিতং বিমিশ্রং</p>
+<p>ততো হুটং বিজ্ঞানীয়া দাৰ্স্তবং ধনু যোষিতাং ॥</p>
+<p>মূলস্ত চুর্ণং থলু পুষ্করস্ত।</p>
+<p>কতকগুলি গোধুম লইয়া জ্ঞী-মুত্রে বেশ প্রক্ষিপ্য পক্তং মৃছনাগ্নিনা তৎু</p>
+<p>করিয়া ৩ দিন ভিন্সাইবে। পরে তাহা হারায়</p>
+<p>মেদ: প্রচুষ্টং যদি লোহিতং স্থাৎ ॥</p>
+<p>ওছ করিবে। এই গম ভাব্বিলে যদি ফুটিয়া রোগীর মুত্র লইয়া তাহাতে তুল্যপরিমিত</p>
+<p>না উঠে, তাহা হইলে নিশ্চয় জানিৰে ঐ হগ্ধ মিশ্রিত করিবে। পরে তাহাতে পৃষ্কর</p>
+<p>রমণীর আর্ত্তব দূষিত হইয়াছে। ম্লের চুর্ণ [ পুকর মূল — পশ্চিম প্রদেশে জাত</p>
+<p>মুত্রে কৃত্রফে নারীনাং নিক্ষিপ্যোজ্জলহীরকং। বুক্ষ বিশেষের মূল, ইহা জলে জন্মে, ইহার</p>
+<p>দিনত্রয়াবসানে তৎ দুশ্রুতে চেদনির্শ্মলং। পাতা কলোরের পাতার মত, ফুল ঠিক্ পণ্মের</p>
+<p>সন্থানোৎপাদিকা শক্তির্ন টা জেয়া ততঃ ব্রিয়া:। স্তায়। বঙ্গদেশের বৈষ্ঠগণ পুষ্কর মূলের অতাবে কুড় নামক গন্ধ দ্রব্য ব্যবহার করেন ] কিঞ্চিৎ</p>
+<p>স্ত্রীলোকের মৃত্র ঈবদুরু করিয়া তাহাতে</p>
+<p>১খণ্ড উজ্জল হীরক ভূবাইয়া রাথিবে। ৩ দিন পরিমাণে নিক্ষেপ করিয়া, যদি দেখ ঐ মৃত্র</p>
+<p>जांहदर्भण ।</p>
+<p>একটা বিবাহ কৰিয়া বদেন। বিতীয়া পল্লীর পরে যদি ঐ হীরকথণ্ড অনির্দান অবস্থায় সহিয়াছে বেৰিতে পাও, তাহা হইলে জানিবে</p>
+<p>গৰ্দ্ধ না হইলে পুৰুষকে তৃতীয় পক্ষও অবলন্ধন के ब्रह्में कार गई इटेवांत आमा नारे।</p>
+<p>করিতে দেখা যায়। শেষ স্থাবনে এই ভুতীয়</p>
+<p>পক্ষেব শাসন বিশ্বামিত্রের জি-বিদ্যা' শাসনের প্রীলোচ্বের গর্ড চইয়াছে কি না, ,তাহার মূত্র পন্নীক্ষা করিয়া সেকালের ভিয়কগণ</p>
+<p>চেয়েও ভারকর হইয়া দাঁতার। পুত্রলাভে</p>
+<p>বঞ্চিত হইয়া থাহারা দ্বিতীয় দার গ্রহণে 🛙 জ্বিত বলিতে পারিতেন।</p>
+<p>হ’ন. তাঁহাদের বুঝিয়া দেখা উচিত – কাহার মুত্তে মাৰ্য্যা: কিপেৎ খেতশাত্মলীপুষ্প-চূৰ্ণকং।</p>
+<p>দোষে সন্তান হইতেছে না ? বৌদ্ধমুগের বৈশ্ব ভত্রৈৰ স্নেহ্বদ ব্যং দুশ্রতে চেং পরেহ্হনি।</p>
+<p>বলেন, – পুরুষ বন্ধা, কি জ্রী বন্ধ্যা, নিম্নলিখিত তত্যে গৰ্ডং বিজানীয়াৎ স্ত্ৰিয়া ইথং বিশেষত: ॥</p>
+<p>উপায়ে তাহা পরীক্ষা করিবে।</p>
+<p>স্থানম্বয়ে লাবুবীজ্ঞ কুত্ম চ প্রোপিতং পৃথক। নারীমুত্রে খেতশিমূলের ফুলের চুর্ণ নিক্ষেপ</p>
+<p>একত্র পুরুষোহতুম্বিন নারী মুত্র: পরিত্যব্বেৎ করিবে। পরদিন যদি দেখ এ মৃত্রের উপরি-</p>
+<p>যন্ত নো জায়তে ছুরো মুত্রদিক্ষে তু বীজকে। ভাগে তৈলের মত দ্রব্য ভাসিতেকে, তাহা</p>
+<p>তন্ত দোষ: বিজানীয়াৎ ভক্রজ: সত্যমেব হি ॥ হইলে জ্বানিবে সে নারী গর্ভবতী হইয়াছে।</p>
+<p>পৃথক পৃথক চুইটি স্থানে লাউ বীজ রোপণ মুত্রেহবলারা: সিংহাস্থি-চুর্ণং নিক্ষিপ্য পশ্রতি।</p>
+<p>করিবে, উহার একটি হাঁনে পুরুষ, এবং অপর</p>
+<p>স্থানটিতে রমণী প্রস্রাব করিবে। যাহার সূত্র ধনি বুদুবুদ-বন্তুমিন বিন্থাৎ গৰ্ভবতীং হি তাং॥</p>
+<p>সিক্ত বীজ হইতে অঙ্কুরোলাম হইবে না, ল্লীলোকের মৃত্রে সিংহান্থি চুর্ণ নিক্ষেপ</p>
+<p>তাহারই শুক্রজ দোষে সন্তান হইতেছে ন করিয়া যদি দেখ—বুষদের মত ভুড়ভুড়ি</p>
+<p>এখানে, কথা</p>
+<p>উঠিতে পাবে</p>
+<p>জ্ঞানিবে। ৰাটিভেছে তাহা হইলে বুঝিবে সে নারীর</p>
+<p>স্ত্রীলোকেব তো শুক্র নাই, তাহার আবার</p>
+<p>গুক্রজ দোষ কি গ কিন্তু স্নশ্রুত প্রমুখ আচার্য্য- গর্জ-সঞ্চার হটয়াছে।</p>
+<p>গণ স্ত্রী জাতির শুক্রের অস্তিত্ব স্বীকাব করিয়া বৌদ্ধযুগের বৈগুগণ মৃত্র পরীক্ষা করিয়া</p>
+<p>গিয়াছেন। ৰলিতে পারিতেন-এ মৃত্র স্ত্রীলোকের কি</p>
+<p>মৃত্র বালকের কি যুবার, পণ্ডর কি মাহুষের, পুরুষের।</p>
+<p>পূর্ব্বাচার্য্যগণ তাছাও পরীক্ষা করিয়া বলিতে ষ্ট্রেম্বল্যমিতে তৈলে মিশ্রমেৎ মূলবাং রসং।</p>
+<p>পাবিতেন। জন্ন, অতিদার, গ্রহণী, প্রমেহ,</p>
+<p>অর্শ, অমুপিত্ত প্রভৃতি যাবতীয় রোগ – কেবল- করকন্ত ততো বিদ্যাৎ পীতাভং যদি তত্তবেৎ।</p>
+<p>মাত্র মৃত্র পরীক্ষা করিয়া তাহারা অনায়াসেই পুরুরন্তেতি তন্ম এং নীলাভং চেদ্ ধ্রবং ব্রিয়া: ।</p>
+<p>বলিয়া দিতেন। কিন্তু প্রবন্ধ দীর্ষ হইয়া মুৰেৰ সহিত তুগ্য পরিমাণে তৈল মিশ্রিত</p>
+<p>পশ্বিরাছে, পাঠকের ধৈর্যাচ্যতির আশঙ্কায় অদ্য করিঙ্গা ভাহাতে ক্রেক মুলের রস দিবে। যদি</p>
+<p>এইথানেই “ইতি” করিলাম।* মৃত্রের বর্ণ পীতাভ হয়, তাহা হইলে দে মুত্র</p>
+<p>শ্রীব্রজ্বল্লভ রায়। পুরুষের, আর নীলবর্ণ ছইলে সে মৃত্র রমণীর</p>
+<p>ভূতপূর্ব্ব "বহুদর্শী" সম্পাদক বলিয়া জানিবে।</p>
+<p>* পুড়ক মূলের পরিগর্ভে কুড় ব্যবহায় করিলে ল্পী-জাতির মধ্যে যেমন বন্ধ্যা নারী আছে,</p>
+<p>পরীক্ষা সিদ্ধ হইবে কিনা? সিংহাহি কি? করকের পুর্ববের মধ্যেও তেমনি বন্ধ্য-পুরুষ আছে।</p>
+<p>পরিচরের উপায় কি? যদি লেখক উল্লেখ করিতেন किन गांधांत्रन लारर क कथा कार्तन नां।</p>
+<p>তাহা হইতে অনেকেই পদীকা করিয়া বেখিতে পাঁরি- ভাই পুত্র না হইলে এ দেশের পুরুষ জাবার</p>
+<p>(BR ( WIS 71 )</p>
+<p><em>Scan pages 12–21 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়র্ব্বেদ:_মাসিক_পত্র_ও_সমালোচক,_বর্ষ_১,_সংখ্যা.../nid=2653590">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>মলিখিত ‘’ৰায়ুৰ্বেদের ইতিহাসে’ এ সৰুল অভুল আরোগ্য-জাগুর-কলা- সাধনার ক ধা সৰিস্তাৱে ধৰ্ণিত হ স্থাহে ]&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: মাঙ্গলিক।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+মাঙ্গলিক।
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

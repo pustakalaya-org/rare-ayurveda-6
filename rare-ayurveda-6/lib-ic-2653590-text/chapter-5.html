@@ -1,0 +1,658 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2653590-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. ত্রণ-চিকিৎসা। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. ত্রণ-চিকিৎসা।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়র্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+প্রথম বর্ষের স্থচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+মাঙ্গলিক।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. ত্রণ-চিকিৎসা।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. ত্রণ-চিকিৎসা।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ত্রণ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অতীঙ্গ আয়ুর্বেদ ও অতীঙ্গ আয়ুর্বেদ বিন্তালয়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. উন্মত্ত কৃষ্ণু রাদির বিষ লক্ষণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্রচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্বেদের” নিয়মাবলী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অন্টাঙ্গ আয়ুৰ্বেদ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. আয়ুৰ্বেদে পরিপাক ক্রিয়া।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. মন্থর জ্বর বা মোতীজ্বর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ন্থতিকাগারও প্রস্থতিচর্য্যা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. নিখিল ভারতবর্ষী র বৈদ্য-সন্মেলনে
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ছাত্রজীবনে ব্রহ্মচর্য্য।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. দোহদের উপযোগিতা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. শ্রীহুরেন্দ্র কুমার কাব্যতীর্থ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ' হরীতকী ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উন্মন্ত কুরুরাদির বিষলকণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ত্রণ-চিকিৎসা। (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. অগ্নি।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ত্রণ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-">Chapter 3: ত্রণ-চিকিৎসা।<a class="headerlink" href="#chapter-3-" title="Permanent link">&para;</a></h1>
+<h2 id="31-">3.1 ত্রণ-চিকিৎসা।<a class="headerlink" href="#31-" title="Permanent link">&para;</a></h2>
+<p>ত্রণ-চিকিৎসা। কিন্ত আয়র্বেদোপদিষ্ট নাড়ীজান এরপ</p>
+<p>ন্থনিপুণ, তাঁহারা ব্রণ চিকিৎসায</p>
+<p>কললভা</p>
+<p>দেখাইবার অবসর পান না। জান্চৰ্যজনক ব্যাপার হইলেও উহা সহন্ন-</p>
+<p>মহৰ্ষি কণাদ “নাড়ীবিজ্ঞান” শভ্য নহে।</p>
+<p>মধ্যবিত্ত এবং দারিদ্রাগ্রস্ত লোকদিগের গ্রন্থের উপসংহারে বলিয়াছেন :---</p>
+<p>হিডার্থে বৈশ্বকমতের ত্রণ-চিকিৎসা প্রচলিত “নাড়ীপরিচয়ন্বারং প্রায়শো নৈব দুশুতে।</p>
+<p>হওয়া একাস্ত আবশুক হইরাছে। যদি জড়তা তেন ধাষ্ট্য নি ময়োক্তং বঁৎ তৎ সমাধেয় মুত্তমৈ: ॥</p>
+<p>পরিহার করিয়া. বৈশ্বকমতাবলমি-চিকিৎসকগণ জলে স্থলে চান্তরীক্ষে প্রসিদ্ধা যন্ত যা গতি:।</p>
+<p>সচেষ্ট হয়েন, তাহা চইলে অত্যৱকালেই নেশে সৈবোপমানমত্র স্থাৎ প্রসিদ্ধ-গুণযোগত: ॥</p>
+<p>দেশীয় ব্রণ-চিকিৎসা স্থপ্রচলিত হইতে পারে। न भाळश्रेनांशांशि मधनवर्गाशनां शि ।</p>
+<p>অধুনা নর-নারী শরীরে যে সমন্ত রোপের ম্পর্শনাদিভিন্নভ্যাসাদেব নাড়ীবিবেকভাক॥</p>
+<p>আবির্ভাব হুইতে দেখা যায়, তাহাদের মধ্যে নাড়ীগতিরিবং সম্যগজ্যাসেনের গম্যতে।</p>
+<p>অনেক রোগ, সম্ভবত: অর্দ্ধেক্ষেরও বেশী, ত্রণ, নাড়ীপরিচয়ো লোকে প্রায়: পুণ্যেন জায়তে ॥</p>
+<p>ত্রণপরিণামী এবং ত্রণ-সংস্পষ্ট ব্যাধি। আয়- নাড়ীগতিরিয়ং সম্পা যোগাভ্যাসবদেকত:।</p>
+<p>র্বেদোক্ত ত্রণ-চিকিৎসার ক্রম পরম্পরা অব- নাত্তথা শক্ষ্যতে জ্ঞাতুং বুহস্পতিসমৈরপি ॥°</p>
+<p>লম্বন করিয়া চিকিৎসা করিলে, সেই সকল</p>
+<p>মহর্ষি কণাদের ন্তায় মহাপুরুষের এই</p>
+<p>রোগের মধ্যে অনেক ব্যাধি, অত্যন্ন ব্যারে এবং সত্যোক্তির উপর আর কিছু বলা গ্রষ্টতা মাত্র।</p>
+<p>অল সময়ের মধ্যে আরোগ্য করা যায়। আছ-</p>
+<p>( ক্রমশ: )</p>
+<p>ৰ্ব্বদোক্ত ব্ৰণ-চিকিৎসার পদ্ধতি অতি স্থন্দর.</p>
+<p>ত্রণ প্রতীকারের ওবধ সমস্ত আগু স্রফলপ্রান</p>
+<p>এবং ঔষধের বায়ও অকিঞ্চিৎকর।</p>
+<p>ত্রণ-চিকিৎসা।</p>
+<p>আজিও দেশ হইতে আয়ুৰ্কেদোক্ত ব্ৰণ-</p>
+<p>ক্ষবিরাজ মহাশয়েরা ব্রণ-চিকিৎসা জানেন</p>
+<p>চিকিৎসা সমাক লোপ পায় নাই। অভ না। অধুনা, ছেদ-ভেদ-বন্ধন-সাধ্য বিদ্রধি</p>
+<p>চিকিৎসায় হতাশ হইয়া, কেহ বা জন্ত চিকিৎসা ব্রণ-শোথ প্রভৃতির চিকিৎসায় এবং শোধন-</p>
+<p>করাইতে অসমর্থ হইয়া, দেশীয় ত্রণ-চিকিৎসার রোপণাদি কর্ম সাপেক ব্রণ প্রীতিকারে উদা-</p>
+<p>আদ্র লইয়া থাকেন, তাই আমরা কচিৎ সীন রহিয়া, বৈশ্বক-শাস্তমতাবলম্বি চিকিৎসক-</p>
+<p>দেশীয় ঔষধের স্নফলোপধায়কতা প্রত্যক করিয়া গণ এরপ কলব ভাজন হইয়াছেন।</p>
+<p>চমৎকৃত হইবার স্থযোগ পাইয়া থাকি। দেশীৰ</p>
+<p>পরস্ক প্রচুর ক্ষতিগ্রস্তও হইতেহেন।</p>
+<p>ত্রণ-চিকিৎসার ফল প্রত্যক্ষ করিবার আরও</p>
+<p>অনেকের বিশ্বাস, কবিরাজ মহাশাদিগের উপজীবা</p>
+<p>একটা স্থযোগ আছে। দেশে টোটকা বা চিকিৎসাগ্রছে অন্ত্রোপচারের এবং কতরোগের</p>
+<p>বা মৃষ্টিযোগ নামে পরিচিত ত্রণ-শোথের ঔষধ চিকিৎসা-পদ্ধতির উপদেশ নাই।</p>
+<p>আজিও কাহার কাহার জানা আছে। সম্ভৰতঃ</p>
+<p>এইরপ অবথা বিশ্বাসের বশবর্ত্তী হইরা ত্রণ-চিকিৎসার্থি-</p>
+<p>অনেকের জানা আছে যে, অতি কঠিন কত-</p>
+<p>রোগও টোটুকা ঊ্বধে ভাল হইরা থাকে ৷ রোগিগণ কবিরাজের শরণ লরেন না। তজ্জ্য কবিমালগণেম মধ্যে বাহারা ব্রণ-চিকিসায়</p>
+<p>অন্থসন্ধানে জানা গিয়াছে যে, সে</p>
+<p>747</p>
+<p>আৰুকোন । টোটুকা আয়ুর্বেদোপদিষ্ট ওষধ। কুত্রাপি</p>
+<p>39-3929191 পুর্ণাঙ্গে, কচিৎ কিঞ্চিৎ বিকৃত বা পরিবর্ত্তিত</p>
+<p>বাঙ্গালা ভাষার যে ব্যাধিকে মা বলে. হুইয়া, লোক পরম্পরায় চলিয়া আসিতেছে।</p>
+<p>সংস্কৃত ভাষায় তাহার নাম ত্রণ রোগ। অকস শূনঃ পুন: বলা বাহুল্য যে দেশে দেনীয়</p>
+<p>প্রস্তুতি আরও কয়েকটা ব্রণ-বাচী শব্দ আছে. চিকিৎসাৰ প্ৰসাৰ বৃদ্ধি করিতে হইলে কবিৰাজ</p>
+<p>কিন্তু সে শব্দগুলি স্থ প্রচলিত নহে। মহাশরদিগকেট পুরোবরী হইবে। কবিরাজ</p>
+<p>চুবাদিগণীয় ত্রণ ধাতুর অর্থ গাত্রবিচর্ণন। মহাশননিগের মধ্যে যাহারা বিজ্ঞতম বলিয়া</p>
+<p>প্রকুপিত দোষ শরীরের একদেশে বা স্থানে অধুনা প্রসিদ্ধ তাঁহারা অধিকরণ, যোগ,</p>
+<p>স্থানে সংশ্ৰিত হইয়া ত' বা তত্তদ দেশের ত্বক. হেন্দর্থ, পদার্থ,</p>
+<p>প্রদেশ, উদ্দেশ, নির্দেশ</p>
+<p>মাংস, সিরা এবং সায়ু প্রভৃতি বিচূর্ণন অর্থাৎ অনুসারে, প্রতিজ্ঞানি পঞ্চ-ভায়ের সাহায্যে</p>
+<p>বিধ্বংস করিয়া এই রোগ উৎপাদন করে, এবং শব্দ ও দর্শন শাস্ত্রের কৃটতক ধারা</p>
+<p>তচ্চন্ত এই রোগের নাম ব্রণরোগ। শাল্লহুর্বের ম্বারোদ্ঘাটনার্থ ব্যতিব্যস্ত রহিয়া-</p>
+<p>স্থ্রশতেব মতে ব্রণশব্দ বু ধাত্মসুলক। (জন। কাজটা মন্দের কথা হইতেছে না।</p>
+<p>*বৃণোতি যম্মাদ্রচ়ে-পি ব্রণবন্ত ন নগ্রতি। কিন্দু সেই সক্ষে শান্ত্রোপচারে এবং ব্রণ-</p>
+<p>আদেহধারণাৎ তন্মাদ ব্রণ ইত্যুচ্যতে বুধৈ:।" চিকিৎসায় মনোনিবেশ করিলে দেশেব মঙ্গল</p>
+<p>এই শোকের তাৎপর্যার্থ এইরূপ, – ঘা পুরিয়া হুইতে পারে।</p>
+<p>শুকাইয়া গেলেও ব্রণবস্তু অর্থাৎ ঘায়ের দাগ ্ৰাহারা চিকিৎসক নহেন, অথচ দেশের</p>
+<p>দেহ ধাৰণকাল যাবৎ থাকিয়া যায় এইজন্ত মঙ্গলাৰ্থী.</p>
+<p>তাঁহাদের সহায়তারও বিশেষ</p>
+<p>ইহার নাম ত্রণরোগ। প্রবোজন। আর যাঁহার এণরোগগ্রস্ত, অন্ততঃ</p>
+<p>ব্রণৰোগ হইপ্রকার।</p>
+<p>এক প্রকারকে পরীক্ষার অন্ত, দেশীয় চিকিৎসার অ'শ্রে লইলে</p>
+<p>শারীর ব্রণ বলে; অপব প্রকারের নাম উাঁহারা উপস্কৃত হইবেন এবং সাধারণে</p>
+<p>সভোত্রণ। আহার বিহারের দোষে, অথবা চিকিৎসার সাফল্য দর্শনে, আয়ুর্বেদোক্ত ব্রণ-</p>
+<p>শরীরে ত্রণারম্ভক দোষ-বীক্তের সংক্রমণ জন্ত চিকিৎলার ক্রমশঃ শ্রদ্ধাবান হইয়া উঠিবেন।</p>
+<p>প্রকুপিত বায়ু পিত্ত কফ, শরীরের স্থান বিশেষে আমরা আয়ুর্কেদে</p>
+<p>প্রবন্ধ</p>
+<p>লিখিতে</p>
+<p>সংশ্রিত হইলে, অল্লাধিক শোথ পুরঃসর যে প্রতিহ্নত হইয়া, সন্ধাদে। ত্রগ-বিষয়ক নানা</p>
+<p>ত্রণরোগ উৎপন্ন হয় তাহার নাম শারীর ত্রণ। ৰুৱা সংক্ষেপে লিখিতে</p>
+<p>প্রবাস পাইব।</p>
+<p>অন্ত্র-শন্ত্রাদি দ্বাবা স্থান বিশেষ ছিন্ন-তিন্ন-মথিত- জকিঞ্চনের অকিঞ্চিৎকর প্রবন্ধ যারা উদ্দেশ্র</p>
+<p>পিচ্ছিত হইলে যে ব্রণরোগ জন্মে তাহাকে সাধনের সম্যক আশা করা যায় না। আশা</p>
+<p>সন্থোত্রণ বলে। ক্রি ক্নতবিষ্ণ কর্ম্মকুশল চিকিৎসকগণ উদ্দেশ্র</p>
+<p>শারীর ত্রণ, শোথপুর্বব ব্যাথি। দেহের সধেনে বহুপর হইবেন। অন্তান্ত তাল কাজের</p>
+<p>কোন বা কোন কোন স্থানে, প্রকুপিত দোষের মত এ কালেও বিয়ের আশব্দা আছে। কিন্তু</p>
+<p>সংঘাত জন্ত শোথ উৎপন্ন হয়। সেই শোথ সকলে বন্ধপন হুইলে উদ্দেশ্ত সিদ্ধির বাধা</p>
+<p>পাকিয়া স্বয়ং ভিন্ন হইলে অথৰা ভেদ ক্ৰিয়া</p>
+<p>দিলে ত্রণরোগের আবির্ভাব হয়। হেৰে না।</p>
+<p>ত্তণ-চিকিৎসা। শৰীৰ-ত্ৰণ জন্মিবাৰ পূৰ্ব্বে যে</p>
+<p>আহত স্থান ফুলিয়া উঠিলে ভাছাকে</p>
+<p>লোথ</p>
+<p>আগন্ত শোধবলে। বোলতা, ভীষকন এবং উপস্থিত হয়, তাহারই নাম ব্রণশোথ। ব্রণ- শোথ---রাগোন্নতোদক্ষীতি-লকণ।</p>
+<p>অৰ্থাৎ</p>
+<p>মৌমাছি প্রভৃতি সবিষ প্রাণীর-সালে এবং</p>
+<p>নির্বিষ প্রাণীর নধ্যস্তপাতেও আগস্ত-শোধ শোধযুক্ত স্থানের জগুদেশের বর্ণ বিপর্য্যায় ঘটে; হয় লাল হয়, বা কাল হয় কিমা পীত</p>
+<p>জন্ম। শরীরের কোন স্থানে সৰিষ প্রাণী অ্থবা খেওঁবর্ণ ধারণ করে; স্থানটা অল্লাধিক</p>
+<p>চলিয়া গেলে কি মৃত্রত্যাগ করিলে এবং পরিমাণে গরম হইয়া উঠে, নানাপ্রকার তোদ</p>
+<p>অন্তান্ত বাহু করণে, আগন্ধ শোধের আবির্ভাব অর্থাৎ বেদনা উপস্থিত হয় এবং ফুলিয়া উঠে।</p>
+<p>হইয়া থাকে। চিকিৎসা প্রকরণে আগন্ধ</p>
+<p>শোথের বিশেষ বিৰৱণ বলা যাইবে। বাতজ পিত্তজ, ক্ষমজ, শোণিতজ, সন্নি- পাতক এবং আগস্তক ভেদে ব্রণ-শোথ ছয়</p>
+<p>শোখ-সমুখান অনেক প্রকার রোগ প্রকার। ছিদোষজ শোথও প্রকাশ পাইতে</p>
+<p>মন্থয্য-শরীরে আবিভূ ত হইয়া থাকে। গ্রন্থি,</p>
+<p>অলসী এবং বিদ্রধি ৫.ভৃতি শোথসমুখান দেখা যায়। যে লোথের বর্ণ লাল বা কালো, লোথযুক্ত</p>
+<p>ব্যাধি। ত্রণশোথও শোথসমুথান রোগ।কিন্তু স্থানে হাত বলাইলে পদ্য অর্থাৎ থসথসে</p>
+<p>ত্রণশোথ অপরাপর শোণ-কারণ ব্যাধি হইতে বোধ হয়, শোথ টিপিলে বসিয়া যায় অর্থাৎ</p>
+<p>তিন-লক্ষণ। ত্রণ-শোথ প্রান্নশঃ স্বরাংসাত্রস্বী টোল খায় এবং টাটানি, শূলানি, দপদপানি</p>
+<p>দোষসংঘাত। বিদ্রধি প্রভৃতি, ত্বলাংস এবং প্রভৃতি যাতনা কখন বোধ হয় কখন বা হয়</p>
+<p>অন্তান্ত আভ্যস্তরীণ ধাতুকে আশ্রর করিয়া</p>
+<p>উৎপন্ন হয়। ছয় প্রকার ত্রণ-শোধের লক্ষণ না, সেই শোথের নাম বাত-শোথ। যে শোথ শীঘ্ৰ শীঘ্ৰ বাড়িয়া উঠে. শোথ-</p>
+<p>সংক্ষেপে বলা হইয়াছে; বিদ্রধি প্রভৃতির যুক্ত স্থানটা পীত বা লোহিতচ্ছনি ধারণ করে,</p>
+<p>লক্ষণ যথাবসরে বলিব। ব্যাধিত স্থানে জ্ঞালা অন্থভূত হটতে থাকে,</p>
+<p>বন্মীক নামক চুর্জ্জয় রোগ বিশেষও এবং শোথ টিপিলে কোমল বোধ হয় কিন্ধ</p>
+<p>এক প্রকার শোথ-সম্থান ব্যাধি। গ্রীবার টোল খায় না, তাহাকে পিন্তলোথ বলে।</p>
+<p>পশ্চাদভাগে, अस्तामा, পৃষ্ঠে, উদরে এবং</p>
+<p>মন্তকে প্রায়শ: এই রোগ জন্ম।</p>
+<p>কনাচিৎ কৃপিত কফ স্থানসংশ্রয় করিলে কফজ- শোথ উৎপন্ন হয়। কফজ শোধ ধীয়ে ধীরে</p>
+<p>হাতে ও পায়ে উৎপন্ন হইতে দেখা যায়। এই বাড়িয়াঁ দীর্ঘকালে পরিণত অবস্থা প্রাপ্ত হয়।</p>
+<p>রোগের চলিত নাম Curbunele (কার্কনল)।</p>
+<p>বন্মীক ত্রিদোহজ ব্যাধি। এই শোথের বর্ণ পাঞ্জু বা শুরু এবং চাকচিক্য- যুক্ত। কফরুশোথ কঠিন হয়, শোথে কণ্ড</p>
+<p>জগদেশে এবং জ্ব্বাংস-ব্যবচ্ছেলক কলা প্রভৃতি যাতনা বিষ্ঠমান থাকে।</p>
+<p>(Subcutaneous tissue) ভাগে দোৰশংশিত</p>
+<p>রক্তশোথ পিত্তশোধের লক্ষণযুক্ত পরস্ত</p>
+<p>হইয়া, ব্ৰাকাৰ বৃহত্তর ত্রণশোধের প্রায় শোখ অত্যন্ত কৃষ্ণবর্ণ।</p>
+<p>উৎপাদন করে। উৎপন্ন শোধ মাংসকোথ</p>
+<p>যে শোথে বাতৰ, পিত্তৰ এবং কফৰ</p>
+<p>বিশিষ্ট (Gangrinous) এবড়ত শোষ- শোথের লক্ষণ দেখা দেয়; সেই লোখকে সন্নি- পাত ৰা জিলোমক শোথ ৰলে।</p>
+<p>সমুখান ব্যাধির 'লাম ক্যীক বা কার্বাঙ্গা।</p>
+<p>আয়াকেন ।</p>
+<p>হুচুণিত অনন্তমূল বন্ধীৰেন্দ উপনিতন দেশে একাধিক সমুচ্চায়</p>
+<p>খঁড়া করিতে হইবে।</p>
+<p>পরিষ্কার কাপড়ে ছাঁকিয়া স্বন্ধ চুর্ণ গ্রহণকরত: উদ্গত হাতেও দেবা যায়।</p>
+<p>ডাক্তারেরা</p>
+<p>শতর রাখিয়া দিবে। धारे बार्षिक खीवाब-अज्ब ( Bacterial origin ) বলেন।</p>
+<p>বন্মীকের উপরিতন ত্বক্</p>
+<p>ষ্টিমধুও স্থপরিচিত্ত দ্রব্য। পশারির অপসত হইলে একাধিক ছিন্ত্র ( Opening )</p>
+<p>দোকানে কিনিতে পাওরা যার। বে বটিমধুর প্রকাশ পার। সেই সকল ছিদ্র দিয়া আস্রাব</p>
+<p>বৰ্ণ ও আস্বাদ ঠিক থাকে, পুন্নাতন হয় নাই,</p>
+<p>পোকার ধরে নাই, সেইরপ যষ্টিমধু গুঁড়া নিঃল্বত হুইতে থাকে। এই রোগে তোদ, শুন,</p>
+<p>করিয়া পৃথক রাখিয়া দিবে। জালা এবং অন্তান্ত বন্ত্রণা বিগ্রমান থাকে,</p>
+<p>নালুকাও পশারির দোকানে কিনিতে কখন কখন রোগের সঙ্গে জরও প্রকাশ পায়।</p>
+<p>পাওয়া যায়। পশারিরা ইহাকে নাল্কো পতত পতত প্রকরণে, আমরা ত্রণ-শোগ এবং ত্রণরোগের সিদ্ধফল চিকিৎসা ক্রমে</p>
+<p>বলে; সংস্কৃত নাম নলিকা। কবিরাজ মহা- ৰলিব। দেশীয় ঔষধের প্রতি লোকের শ্রদা</p>
+<p>শরেরা এই দ্রব্য তৈলের মুচ্ছ পোবে ব্যবহার উৎপাদন এবং বিশ্বাস লগ্নাইবার জন্ত, মধ্য-</p>
+<p>করেন। নালুকা দেখিতে দারুচিনির ন্তায়, ৰিন্ত এবং দারিদ্র্যগ্রন্ত লোকের উপকারের</p>
+<p>তবে দারুচিনির চেয়ে নালুকা স্থল বন্ধল। নিমিন্ত, ধনিজনেরও বছদিনের ক্লেশভোগ</p>
+<p>আস্বাদও কতকটা দারুচিনির স্থায়। নিবারণার্থ, অপ্রাসন্দিক হইলেও, আমরা</p>
+<p>নানুকা গুঁড়া করিয়া কাপড়ে ছাঁকিয়া এইস্থানে কার্ব্বাঙ্কল রোগের একটা মহৌষধের</p>
+<p>পৃথক রাখিবে। তারপর অনন্তমূলের গুঁড়া প্রস্তুতি প্রণালী এবং প্রয়োগবিধি লিপিবদ্ধ</p>
+<p>/ এক ছটাক, যষ্টিমধু চুর্ণ / এক ছটাক করিব্যাম। উপেক্ষা না করিয়া, অবৈজ্ঞানিক না</p>
+<p>এবং নালুকাচুর্ণ / ৬ আধপোয়া এক সঙ্গে ভাবিরা, যাঁহারা এই ঔষধ ব্যবহার করিবেন,</p>
+<p>উত্তমরূপে মিশাইয়া উপযুক্ত আরুত পাত্রে তাঁহারা বহুব্যরের, ক্লোরোফরমে অভিভূত</p>
+<p>রাধিয়া দিবে। আবগুক হইলে উক্ত পরি- হইবান এবং বহুদিন শয্যাশারী থাকিয়া ভূগিবার</p>
+<p>মাণের বেশী গুঁড়াও করিয়া লইতে হয়। হাত হইতে নিঙ্গতি লাভ করিবেন।</p>
+<p>প্রবোধনামুরপ, ২ আস্থন পুরু, ত্রণক্ষেত্র</p>
+<p>যুড়িয়া প্রবেপ লাগান যাইতে পারে. এরপ বন্মীকের (কার্ব্বাঙ্গলের) মহৌষধ।</p>
+<p>পরিমাণের ঐ মিশ্রিত চুর্ণ গ্রহণ করিয়া শীতল</p>
+<p>অনন্তমূল, ৰষ্টিমধু এবং নালুকা যোগে এই</p>
+<p>ন্ধলে গুলিয়া প্রলেপ দিবার উপযোগী করিয়া ঔষধটী তৈয়ার করিতে হয়।</p>
+<p>কার্কাঙগটা আচ্চাদন করিয়া প্রলেপ বসাইবে।</p>
+<p>অলভদুন সকলেরই পরিচিত দ্রব্য। দ্রব্যটা</p>
+<p>তহপরি এক খণ্ড কচি কলার পাত দিয়া. ছন ভণ্ড নহে। আনেক স্থলে জলগ হইতে</p>
+<p>যেখানে 'যেরপ ত্রণ-বন্ধন করিতে হয়, অর্থাৎ লংগৃহীত হইতে পারে, সহরে, বন্দরেও</p>
+<p>প্রলেপটী স্থান ভ্রষ্ট না হয়, সেইরপ্রভাবে কিনিতে পাওরা যার।' যে অনস্ত মূল বেশ</p>
+<p>বাঁধিয়া রাখিবে। এইরপে দিবসে ৩৪টা টাটুহা আছে—গন্ধ-বৰ্ণ-রস বিস্নৃত হয় নাই.</p>
+<p>প্রলেপ লাগাইতে হইবে। প্রলেপটা তুকা- লেইক্লণ অসন্তমূল কুটি কুটি করিরা শুকাইরা</p>
+<p>ইতে আরম্ভ করিলেই বদলাইয়া দিবে। চারি</p>
+<p><em>Scan pages 30–33 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়র্ব্বেদ:_মাসিক_পত্র_ও_সমালোচক,_বর্ষ_১,_সংখ্যা.../nid=2653590">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. অতীঙ্গ আয়ুর্বেদ ও অতীঙ্গ আয়ুর্বেদ বিন্তালয়।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. অতীঙ্গ আয়ুর্বেদ ও অতীঙ্গ আয়ুর্বেদ বিন্তালয়।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2653590-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. শিশু-যকৃৎ-চিকিৎসা। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়র্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+প্রথম বর্ষের স্থচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+মাঙ্গলিক।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. যুগান্তর অতীত হইয়া গিয়াছে।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. নিখিল ভারতবর্ষী য় বৈগু-সম্মেলন।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ত্রণ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অতীঙ্গ আয়ুর্বেদ ও অতীঙ্গ আয়ুর্বেদ বিন্তালয়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. উন্মত্ত কৃষ্ণু রাদির বিষ লক্ষণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্রচী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্বেদের” নিয়মাবলী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অন্টাঙ্গ আয়ুৰ্বেদ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. আয়ুৰ্বেদে পরিপাক ক্রিয়া।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. মন্থর জ্বর বা মোতীজ্বর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ন্থতিকাগারও প্রস্থতিচর্য্যা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. নিখিল ভারতবর্ষী র বৈদ্য-সন্মেলনে
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. শিশু-যকৃৎ-চিকিৎসা।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ছাত্রজীবনে ব্রহ্মচর্য্য।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. দোহদের উপযোগিতা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. শ্রীহুরেন্দ্র কুমার কাব্যতীর্থ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ' হরীতকী ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উন্মন্ত কুরুরাদির বিষলকণ ও চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ত্রণ-চিকিৎসা। (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. অগ্নি।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 শিশু-যকৃৎ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-">Chapter 11: শিশু-যকৃৎ-চিকিৎসা।<a class="headerlink" href="#chapter-11-" title="Permanent link">&para;</a></h1>
+<h2 id="111-">11.1 শিশু-যকৃৎ-চিকিৎসা।<a class="headerlink" href="#111-" title="Permanent link">&para;</a></h2>
+<p>শিশু-যকৃৎ-চিকিৎসা।</p>
+<p>মহিলাগরে বিশেষ পাঠ্য।</p>
+<p>ঠাকুর্মা। এই যে—লীলা কথন এলি,</p>
+<p>হয়েচে ডাক্ ডাব্র্টার। পোড়া ডাব্ত্বার বন্ধিও ভাল আছিস্ ত ?</p>
+<p>তেমনি। এসেই বগলে এক নল আর বুকে</p>
+<p>লীলা। আমিত ভাল আছি ঠাকুরমা,</p>
+<p>এক চোঙ বদিয়ে, নয়ত নাড়ী টিপে এক কিন্তু থোকার জন্তে মনে একটুও স্বস্তি</p>
+<p>গাদা ওযুধ লিথলেন, আর বললেন তিন পাইনে। 🗄</p>
+<p>ঘণ্টা অন্তর, নয়ত প্রান্তে, মধ্যাহেন, বিকালে,</p>
+<p>ঠা। কেন, থোকার আবার কি হল 🤊</p>
+<p>রাব্রে।</p>
+<p>লী। তুমিত জান ঠাকুরমা, হ হটো</p>
+<p>লী। তা ছেলে পিলের স্বস্থথ চলে ছেলেকে চেষ্টা করেও রাখতে পারলেম্</p>
+<p>ডাক্তার বন্তি ডাকব না 🔊 না, যমের মুথে তুলে দিয়েছি। এথন এটার</p>
+<p>ঠা। ঐত তোদেব দোষ। ওত ডাক্তার জন্তে প্রাণে আর একটুও স্বস্তি নেই। মধ্যে</p>
+<p>বন্তি ডাকা নয়, রোগ ডেকে আনা। তুদিন মধ্যে গাঁ ছাঁকি ছাঁকি করে। ডাক্তার দেখে</p>
+<p>ধরা কাটা করে দেও রোগ আপনি সারে বলেছে, একটু নাকি লিভার বেরিয়েছে।</p>
+<p>কিনা, তাবপর হুদিন টোটুকা টুটুকা দিয়ে</p>
+<p>ঠা। তোদের ঐ কেমন তক ধারা।</p>
+<p>দিয়ে দেখ। তারপর দরকার হলেই ডাক্তার ছেলে পেট থেকে পড়তে না পড়তেই নীৰ্বার---</p>
+<p>বন্ধি ডাকনি। তা নয় হট বলতেই ডাক্তাৰ নীবাব। নীবারত ছেলের পেটে জন্মায় না,</p>
+<p>ৰহি । ডাক্তার বন্তির মাথায় জন্মায়।</p>
+<p>( প্রফুল্লের প্রবেশ ) •লী। সে কি ঠাক্মা, হটো ছেলেরই ত</p>
+<p>প্র। এখন আর সে দিন নেই ঠাক্মা. লিভার হয়েছিল। শেষে আমরাও হাত</p>
+<p>এখন সঙ্গে সঙ্গে ডান্ডাব না ডাকলেই রোগী দিয়ে বুঝুতে পারতাম্।</p>
+<p>২৪ ঘণ্টার মধ্যে অকা। ঠা। তা হবেনা, ছেলে পেট থেকে</p>
+<p>ঠা। তোদের মত বোকারাম তাই পড়লেই আগুণের মত আরোক আর বড়ি</p>
+<p>ভানে। যে বোগে রোগী ২৪ ঘণ্টার মধ্যে গুলো দিন চার পাচ বার ঢক্ঢক্ কবে গেলাবি,</p>
+<p>অক্তা পাবে, সেত রোগ নয়—সে যে কাল। আর নীবার হবে না। আমরাও হেলে</p>
+<p>দেখানে ডাক্তার বন্ধি ডাকা কেন-ডাক্তার পিলে মান্থুষ করেছি, কথায় কণায় অমন</p>
+<p>বন্ঠিকে গুলে খাওয়ালেও কিছু হবে না। ডাক্তার বন্তি ডাকতাম্না। তোদের কাওই</p>
+<p>লোকনাথ বন্দি বল্ত, যে জরে সকল উপসর্গ এক আলাদা। আজ ছেলের একটু গা গরম</p>
+<p>প্রথম থেকেই দেখা দেয়, সে জার নয় বড় হয়েচে ডাক ডাক্তার, আজ একটু কাসি</p>
+<p>গিনি ! জরকে আগে করে কাল এসেছে হয়েচে ডাক বন্থি. আৰু একটু পেটের অহুখ</p>
+<p>বুঝতে হবে।</p>
+<p>কাৰ্ত্তিক—৪</p>
+<p>चाहर्स्तन-कार्तिक, ১०२०।</p>
+<p>িম পণ্ড।</p>
+<p>নিরে এলেন, সেও ছোকরা। সেও ঘণ্টায়</p>
+<p>কিছ কালের সঙ্গে যুদ্ধ করেও</p>
+<p>ঘণ্টায় ওবৃধ আর পথ্যির ব্যবস্থা করে গেল। ডাক্তারকে জয়ী হতে দেখিছি ঠাকমা। আমার একটি বন্ধর মেরের অর হরেছিল। মেরেটার</p>
+<p>আমার শান্তড়ী তার হাতেও রোগী রাধতে হাত পা ঠাণ্ডা হল, ডাক্তার ওযুধ দিলে, অমনি</p>
+<p>রাজি হলেন না। ঠাকুরকে বলেন, ও সৰ হাত পা গরম হল। নাড়ী দমে গেল, ডাক্তার</p>
+<p>ছেলে ছোকরার কাজ নয়, তুমি বিজ্ঞ ডাক্তার ওষ্ধ দিলে, অমনি নাড়ী তাজা হল। থুব ঘাম</p>
+<p>নিয়ে এস। ঠাকুর আবার হুগলী থেকে হতে লাগল, ডাক্তার ওষুধ দিলে, অমনি ঘাম</p>
+<p>একজন আধবুড় ডাক্তার নিয়ে এলেন। বন্ধ হল।</p>
+<p>তিনি এসে আগেকার ডাক্তারদের চেয়ে</p>
+<p>ঠা। এ আর একটা নৃতন কথা কি !</p>
+<p>কিছ কম করে ওষুধ পথ্যির ব্যবস্থা করে লোকনাথ বন্থি বলত, বিকারের রোগীর</p>
+<p>গেলেন। কিন্ধ আমার শান্তজী তার মতেও চিকিৎসা করা সোজা নয় বড় গিরি, যমের</p>
+<p>চিকিৎসা করাতে রাজী হলেন না, বল্লেন-ওর সঙ্গে যুদ্ধ করা। উপসর্গ দেখে দণ্ডে দণ্ডে</p>
+<p>চল পাকলে কি হয়-বুদ্ধিটে নেহাৎ কাঁচা। ওষুধ দিতে হয়। কিছ তাবলে কি ছেলে</p>
+<p>লী। বাবা, তোমার শান্তড়ীত কম পিলের একটু অন্থখ হলেই গাদা গাদা ওষুধ</p>
+<p>পাত্র ছিলেন না ঠাকমা। গেলাতে হবে। কচি বেলা থেকে যদি গাদা</p>
+<p>আগে শোন সব।</p>
+<p>ঠাকরুণের গাদা ওষ্ধ দিয়ে বাঁচিরে রাখতে হয়, তবে সে</p>
+<p>কথায় ঠাকুর রেগে গেলেন, বল্লেন--তুমি এ চেলেকে কদিন বাঁচান যাবে।</p>
+<p>ডাক্তার নয় – ও ডাক্তার নয় করে চিকিংসা</p>
+<p>না করিয়ে কি ছেলে মেরে ফেলবে। এই</p>
+<p>প্র। কিন্তু তা বলে ডাব্রুার বদ্যি াদেখাতে দোষ কি গ</p>
+<p>নিয়ে তুজনে ঝগড়া। শেষে স্থির হল হুগলী</p>
+<p>ঠা। দেখ, সে রকম বিজ্ঞ ডাক্তার</p>
+<p>থেকে রামনারায়ণ বগ্তিকে আর কলকাতা র্থান্ত কম, আর বেশীর ভাগ ডাক্তার বন্থি</p>
+<p>থেকে একজন বিজ্ঞ ডাক্তারকে আনা হবে। বাবসাদার। একবার একটা ঘটনার কথা বলি</p>
+<p>আর অন্ত ডাক্তারেরা যে সব ওষুধ পথ্যির শোন। তোর ঠাকুরদাদার একবার ভারি</p>
+<p>বন্দোবস্ত কর গেছে, সব তাদের দেখান হবে।</p>
+<p>তারা যদি বলে যে আমার শান্তড়ির অন্তায় অস্তথ হয়। আমার শান্তড়ি ছিলেন পাকা গিরি। তিনি প্রথনে ডাক্তার বন্থি ডাকতে</p>
+<p>হয়েছে, তা হলে ঠাকুর যে শান্তি দেবেন তাঁকে দেন নি। একটু অন্থথ বেশী হতেই ঠাকুর,</p>
+<p>তাই নিতে হবে। গাঁয়ের এক ছোকরা ডাক্তার ডেকে নিয়ে</p>
+<p>লী। বাবা, মেয়ে মান্নবের এত সাহস ! এলেন। সে সবে কলেজ থেকে বেরিয়েছে।</p>
+<p>ঠা। কেন মেয়ে মান্থৰ কি মান্থৰ নয়। সে এসে হল্টার ঘল্টার ওষুধ আর পথ্যির</p>
+<p>শাশুড়ির যে বুদ্ধি বিবেচনা, আর যে সব গুণ</p>
+<p>কিন্তু আমার শাশুড়ী</p>
+<p>দেখেছি, আজ কাল স্পনেক লেখাপড়া জানা ব্যবস্থা করলে। বললেন, ও ডাক্তারের হাতে থাকলে আমার</p>
+<p>বাবুভারাদের তা দেখুতে পাইনে। ছেলে বাঁচবে না। তথন ঠাকুর আবার</p>
+<p>লী। যাক সে কথা। তার পর কি হল হগলী থেকে একজন বিলেড কেরত ডাক্তার</p>
+<p>লিশু-যুকুৎ-চিকিৎসা। 21 7:411 1</p>
+<p>বলকর পথ্য না দিলে ক্ষীণ হয়ে মারা পড়বে। ঠা। তার পর ডাক্তার বন্তি এল, আর</p>
+<p>কবিরাজ বল্লেন, সে আশঙ্কা একেবারেই সব কথা আগা গোড়া গুনে শতমথে আমার</p>
+<p>নেই। রোগী অনাহারে আছে বটে, কিন্তু শান্তুডির স্কথ্যাত করতে লাগ্ল। ডাক্তারুটী ঠাকুরকে বলেন, যে আপনি বড় ভাগ্যবান্</p>
+<p>অনাহারে থাক্লে মুখ যেমন ভকিয়ে যায়</p>
+<p>এর তা হয়নি, বরং মুখ রসা রসা রয়েছে, তাই এমন স্ত্রী পেয়েছেন। আপনার স্ত্রীর বৃদ্ধিবলেই আপনার পুত্র এবার প্রাণ পেলে।</p>
+<p>নাড়ীর প্রষ্টি রয়েছে. নাড়ী ক্ষীণ হয়নি।</p>
+<p>আর এর পরিপাক যন্ত্রের যেরপ অবস্থা, তাতে আগে যে ডাক্তার বাবুরা এসেছিলেন, তাঁদের মতে চিকিৎসা হলে বোধ হয় ছেলেটী রক্ষা</p>
+<p>খান্ত দিলে খান্ত পরিপাক হবে বলে মনে পেত না। রোগ, প্রকৃতি ভাল করে, ওয়ুধে</p>
+<p>হয় না। তার সাহায্য করে মাত্র। কিন্তু আগে যাঁরা</p>
+<p>লী। তার পর কি হল ঠাকমা. তর্কের দেখেছিলেন, তাঁরা প্রকৃতির উপর কিছু বেশী</p>
+<p>কি শেষ হল গ জোর করতে চেয়েছিলেন। তার ফল বোধ হয় ভাল হত না +</p>
+<p>ঠা। তর্কের শেষ হল না। কবিরাজ্ব</p>
+<p>মহাশয় বল্লেন, যে অনাহারে রাথলে চৌদ্দ লী। তার পর কবিরীজ কি বর্লেন গ</p>
+<p>দিনে এর বর ছেড়ে গাবে। ডাক্তার বলেন, ঠা। কবিরাজ বল্লেন, অতি সত্য কথা।</p>
+<p>যে চৌদ্দ দিনে কখনই অর ছাড়বে না, রোগীর প্রবল জর, অধচ অল্প অল্প মল বার-</p>
+<p>রোগী ৪১ দিন ভূগুবে। বার নির্গত হচ্চে। আগেকার ডাক্তার বাবুরা দাস্ত বন্ধ করবার ওষুধ দিয়ে ছিলেন.</p>
+<p>লী। তার পর १ কিন্তু তাতে ফল থারাপ হতো। জর প্রবল</p>
+<p>ঠা। তার পর হজনে তর্ক করে যথন হয়ে ৰোগী মারা যেতে পারত। রোগীর</p>
+<p>বনাবনি হলনা, তথন ডজনেই বলেন, যে যিনি হিত করতে গিয়ে, কত চিকিৎসক যে এইরূপ</p>
+<p>এতদিন রোগী দেখেছেন-- রোগীকে বাঁচিয়ে লম করে, রোগীর অহিত করে তার সংখ্যা</p>
+<p>রেখেছেন, তাঁর যা মত-তাই করা হোক। নেই। আপনার</p>
+<p>বুদ্ধিমতী স্ত্রীর গুণেই</p>
+<p>নলে—আমার শাশুড়ীর মতের ওপর নির্ভর এক্ষেত্রে সেটা ঘটতে পারে নি।</p>
+<p>কর্লেন । নী। তার পর কি হল १</p>
+<p>লী। তিনি কি বলেন ? ঠা। তার পর তাঁরা হজনে বেশ বনি-</p>
+<p>ঠা। তিনি বল্লেন কবিরাজ মশায় যা বনাও হয়ে ওষুধ দিলেন। শেষে পথ্যি নিয়ে</p>
+<p>বলেছেন আমার তাই মন্ত।</p>
+<p>কাজেট ছৰুনে মহা তৰ্ক বাধলো।</p>
+<p>রোগীকে আর কিছু পথ্য দেওয়া হলোনা। শী। সে কি রকম ?</p>
+<p>আগে যে ছানার জল আর বেদনার ঠা। ডাক্তার বল্লেন রোগী আৰু এগার</p>
+<p>রস দেওয়া হচ্ছিল, তাই দেওয়া হতে দিন প্রায় অনাহারে আছে, এখন থেকে</p>
+<p>লাগ্ল।</p>
+<p>আয়র্ক্ষেল-কার্ত্তিক, ১৩২৩।</p>
+<p>ি ১৯ থণ্ড।</p>
+<p>তাঁদের যাবার আগের দিন লীলা। তার পরে ?</p>
+<p>থেকে যান।</p>
+<p>বাড়ীতে ৪।৫ জন অতিথ এল।</p>
+<p>ঠাকুৰুণ</p>
+<p>তার পরে চৌদ্দদিনে জর ছেড়ে হা ৷</p>
+<p>বোঁজ নিজে রেঁধে সকলকে থাওয়াতেন। গেল। ডাক্তার বাবুটী এমন ভাল লোক,</p>
+<p>কিন্দ্র সে দিন তাঁর আমোদ দেথে কে। একা ষে তাঁর কথা থাটুল না বলে তাঁর একটুও</p>
+<p>একশ হয়ে রেঁধে বেড়ে সকলকে থাওয়ালেন। ছঃখ হল না। তিনি খুব আহলাদ করে কবি-</p>
+<p>সে দিন খাওয়া দাওয়ার পরে ডাক্তার বাবু রাজ মশায়কে বল্লেন, এখন থেকে আমি আপ-</p>
+<p>ঠাকুরকে জিন্তাসা করলেন—দেখুন, আপনার নাকে গুরু বলে মনে কর্ব।</p>
+<p>(কননা, পথ্য</p>
+<p>স্ত্রী কি স্কুলকলেজে পড়ান্তনো করেছিলেন ? প্রব্যোগ সম্বন্ধে এই সৎ শিক্ষা আপনার কাছে</p>
+<p>ঠাকুর বল্লেন--না, কেন বলুন দেখি ় ডাক্তার ‘</p>
+<p>আমি যেরূপ পথ্য দিতে চেয়ে- পেয়েছি।</p>
+<p>বাবু বল্লেন, দেখুন, আজ আমার একটা মন্ত হিলাম, তা দিলে হয়ত রোগী মারা পড়ত।</p>
+<p>ভূল ভেঙ্গে গেল।</p>
+<p>এত দিন আমার ধারণা</p>
+<p>বাঃ, ডাক্তার বাবুটী বড় চমৎকার</p>
+<p>ছিল, যে মেয়েদের শিক্ষা দিতে গেলে কুল</p>
+<p>কবিরাজ মশায় তার কি উত্তর লোক ত।</p>
+<p>কলেজে পড়ান আবশ্রক, কিন্তু এখন দেখছি কর্লেন।</p>
+<p>সেটা মস্ত ভুল। 'আজ এক সপ্তাহ আমি</p>
+<p>আপনার স্ত্রীকে লক্ষ্য করে আসছি। সকাল ঠা। কবিরাজ মশার বল্লেন, না আপনার ন্তায় বিজ্ঞ চিকিৎসকের হাতে থাকলে রোগী</p>
+<p>থেকে রাত দশটা পর্যান্ত তাঁর কাজের বিরাম</p>
+<p>নেই। কিন্তু সৰ্ব্বদা আনন্দময়ী, কথন মুখে মারা যেত না. তবে অনেক দিন ভগত বটে। আর এই রকম রোগী যে বেশী দিন ভোগে.</p>
+<p>বিরক্তির চিহ্ন দেখিনি। এত গুলি লোফকে সে কেবল পথ্যের দোষে। সে যা হক, কিন্তু</p>
+<p>একলা রেঁধে খাওয়ান্--আবার রান্না যেমন আৰু আপনার গুণগ্রাহিতা, বিনয়, সৌজন্ত</p>
+<p>চমৎকার, তেমনি মার মত যত্ন করে খাওয়ান- দেখে যে আনন্দ পেলাম, তেমন আনন্দ জীবনে</p>
+<p>তা ঝি চাকর অবধি। আমি জন্মে এমন চমৎ-‘ কখন পাইনি। অনেক চিকিৎসকের অজ্ঞান-</p>
+<p>কার রান্না থাইনি – এত তুপ্তির সহিত কোথাও তার সঙ্গে সঙ্গে দান্তিকতা এত প্রৰণ যে</p>
+<p>আহার হয় নি। যেখানে যাই---ৰামুন ঠাকুর</p>
+<p>ঠক করে একথাল আধ সিদ্ধ চাল আর কতক- অমাদের উপদেশ সত্য হলেও তাঁরা গ্রহণ করতে চান না, সত্য কিনা তা পরীক্ষা করতেও</p>
+<p>গুলো গাছ পালা সিদ্ধ দিয়ে যায়।</p>
+<p>এ দিকে চান না।</p>
+<p>আবার রোগীর স্বশ্রুষা কি স্বন্দর করেন।</p>
+<p>তার ওপর আপনার মাঠাকরুণকে রামায়ণ লাঁ। যাক্-এখন তুমি থোকার অন্তথের</p>
+<p>পড়ে শোনান আছে। আপনার স্ত্রীকে দেখে কি করবে বল গ</p>
+<p>মনে হয়, সংসারে থেকেই মেয়েদের শিক্ষা ঠা। এই কথাটা শেষ করে তবে বলব।</p>
+<p>হওয়া উচিত, স্কুল কলেজের শিক্ষা কোন এ সব কথা তনলে তোদের উপকার হবে।</p>
+<p>কাজের নয়। ডাক্তার কবিরান্স হলনেই সাত দিন বাডীতে</p>
+<p>কবিরাজ মশায় বলেন, আপনি স্থন্দর ছিলেন, রোগীকে পথ্য দিয়ে তবে তাঁরা বাজী</p>
+<p>কথা বলেছেন। যে সংসারে পুরুষদের থেটে</p>
+<p>শিশু-যক্তৎ-চিকিৎসা। ২য় সংখ্যা।] থেতে হয়—আর তাই পনের আনা তিন</p>
+<p>ঠাকুর বলেন, আপনি সহরের</p>
+<p>শ্বল পাই---তা হাকিঁমই হউন আর মুৎস্থদিই</p>
+<p>কলেজে পড়া বিলাসিনীদের দেথে দেখে হউন, তাদের বাড়ীর মেয়েদেরও পরিশ্রম করা</p>
+<p>বিরক্ত হয়ে গেছেন, তাই মুর্ত্তিমতী কর্ত্তব্য- উচিত। সংসার কর্মকেত্র। কাজনাকরে</p>
+<p>রপিণী আমার স্ত্রীকে দেখে তাদের উপর</p>
+<p>আর ক্ষুলের উপর চটে গেছেন। কিন্তু অলস হয়ে বসে থাকলে শরীরে নানা রোগ আশ্রয় করে। আজকালকার বিলাসিতার</p>
+<p>দেখুন -- প্রকৃত পক্ষে সুলে পড়াবার সঙ্গে সঙ্গে</p>
+<p>গৃহস্থলীর কর্ত্তব্য শিক্ষা দিলে হুদিকই বজার যুগে অনেকেই মেয়েদের বিলাসিনী করে তুলে- ছেন। তার বিষময় ফলও তাঁরা ভোগ</p>
+<p>থাকে। আর মেয়েদের আমরাই বিলাসিনী</p>
+<p>করে তুল্ছি। করছেন।</p>
+<p>আরও অনেক কথা হল-সে সব আর ঠাকুর হেঁসে বল্লেন, কবিরাজ মশায় যে</p>
+<p>বলে কাজ নেই। শেষে ডাক্তার বাবু বল্লেন, এক পাই বাদ রাখলেন তাদের উপায় কি ?</p>
+<p>দেখুন কলকাতায় আমার পদার বেশ, আর কবিরাজ মশায় বলেন. যে এক পাই বা</p>
+<p>বড় ডাক্তার বলে থ্যাতিও আছে। কিন্তু তারও কম লোক বাদ রেখেছি, তারা কম-</p>
+<p>পথ্যজ্ঞান সম্বন্ধে আপনার স্ত্রীর কাছে লার বরপুত্র। তাদের শত শত দাস দাসী</p>
+<p>পরাস্ত হয়েছি। নবীনারা যদি প্রাচীনাদের আছে, তাদের মেয়ে পুরুষ কারও পরিশ্রম</p>
+<p>কাছে এসব শিথে রাথেন, তা হলে দেশে করবার আবশ্রুক হয় না। কর্লেযে পাপ</p>
+<p>রোগ ও অকাল মৃত্যুর সংখ্যা অনেক হয় এমন কথা বলছি না, তবে প্রায়ই কেউ</p>
+<p>হ্রাস পায়। করে না। এই সব ধনবানদেব মেয়েরা নানা</p>
+<p>প্র। তোমার গরের ভেতর অনেক বিন্তা শিক্ষা করে। এদের জীবন যাত্রার</p>
+<p>ভাল কথা আছে বটে ঠাক্মা, কিন্তু তা বলে উপায় হই প্রকার। এক দেশের ও দশের</p>
+<p>বেশীর ভাগ ডাক্তাৰ বন্তিই যে হুচিকিৎসক হিত করা, অপর নানা প্রকার বিলাসিতার</p>
+<p>নয়, একথা আমি স্বীকার করিনে। স্রোতে ভেসে যাওয়া।</p>
+<p>লীলা। দেখ, তুমি বাজে তর্ক করো না। ডাক্তার বাবু বলেন, সে এক পাইয়ের</p>
+<p>এবার আমি তোমার কথা শুনছি নে। কথা এই জন্মে বাদ দেওয়া ভাল। কিন্তু</p>
+<p>ঠাক্মার মতেই থোকাকে রাথবো। আজ কাল পনর আনা তিন পাইয়ের মধ্যে</p>
+<p>প্র। যে আজ্ঞ, তাই হোক। এত বড় অনেক ঘরের মেয়েরা সংসাবের কর্ত্তব্য কর্ম্ম</p>
+<p>বিলেত ফেরত ডাক্তার বাড়ীতে থাকতে আর ছেড়ে দিয়ে, বন্ধিম রবীলের নভেল কবিতা-</p>
+<p>বাইরে যাওয়া কেন। কেউবা সেক্ষপিরর মিলটন পড়ে – হারমোনিয়ম বাজিয়ে আর থিয়েটার দেখে দিন কাটায়।</p>
+<p>ঠা। অই বুদ্ধিতেই তোমরা গেলে গব- সেই জন্যে বল্ছিলেম যে আমাদের দেশের</p>
+<p>চন্দ্র ! তোরা কি ভাবিস – যে ছয়মাস বিলেত</p>
+<p>থেকে এলেই লোকে মানুষ হয়। এদেশে মেয়েদের শিক্ষা গৃহস্থলীর মধ্যে হওয়াই</p>
+<p>ুকি মাহুৰ হবার উপায় নেই। এদেশে কি ভাগ।</p>
+<p>चांश्र क्ला-कार्कित, २०२०।</p>
+<p>[ 24 40 I ভগবান কারও মাহুষ হবার উপায় রাখেন</p>
+<p>লী ৷ ‘তুমি আর বাজে কথা কন্ধে সময়</p>
+<p>নষ্ট করো না। নিজের কান্স থাকেত নি। নিজের দেশকে তোরা এত ছোট চোখে দেশিস্ ৷</p>
+<p>করগে, নইলে আমি যতকণ না যাই ততকণ</p>
+<p>কড়ি গোন গে।</p>
+<p>প্রা। তাসত্য কথা বলতে কি ঠাক্মা, এখন অনেক বিছে শিশ তে আমাদের বিলেত</p>
+<p>প্র। তার চেয়ে আমি এখানে মুখটা যাওরা দরকার।</p>
+<p>বুল্বে বস্তি, তবু চাঁদ মুথ থানা দেখুতে পাব।</p>
+<p>শুধু একটা কথা বলে নিই। দেখ ঠাক্মা, ঠা। যেতে হয় যাবি, বিষ্ণের কি পার আছে। কিন্তু সব বিন্তে শিথতেই যে বিলেত</p>
+<p>থোকাকে যদি ভাল করতে</p>
+<p>পার, যা</p>
+<p>চাইবে বকৃশিস দেৰ। যেতে হবে তা মনে করিসনে।</p>
+<p>দেশে অনেক রত্বাছে, সেত তোরা খাঁজে দেখ-</p>
+<p>ঠা। বেটা ছেলে হলে তোমার মাগটী বিনে। হাতের কাছে রড় ফেলে রত্নের</p>
+<p>চাইতাম, দেখতাম কি কর্তে। এখন আর জন্সে বিলেতে ছুটবি।</p>
+<p>কিছু চাইনে, চাই তোমার কান হটা লাল প্র। তা একথাটা যা বলেছ তা সত্যি</p>
+<p>করে দিতে। ঠাকুমা ।</p>
+<p>প্র। তা যদি থোম্ফাকে ভাল করতে ঠা। কেমন হার মান্লিত।</p>
+<p>পার, একবার ছেড়ে পাঁচশোবার লাল করে</p>
+<p>তোমার নাত- প্র।</p>
+<p>পাঁচশোবার।</p>
+<p>দিও। অস্থবিধে ২য়, কাণ ছটো কেটে নীর কাছেই হেরে আছি. তা তোমার</p>
+<p>রেথে যাব। কাছে।</p>
+<p>ীঠা। সে আর কাটতে হবে না, হুচাণ ঠা। হুঁ, তোর ঠাকুরদাদা বলতেন যে</p>
+<p>কাটাই তোমরা। ছনিয়ার মধ্যে মাগটা সে কালের ঋষিরে সমস্ত জগতকে জ্ঞান দিয়ে</p>
+<p>ভাতারটী আর ছেলে পিলে এই নিয়েই মন্ত। গেছেন। আর তোরা তাঁদের বংশধর হয়ে</p>
+<p>বাপ মা, আত্মীয় স্বজন, পাড়া প্রতিবাসী ঘরের নিন্দে করে পরের দোরে দাঁড়াচ্ছিন্।</p>
+<p>কারুর দিকে বড় ফিরে তাকান্ না বাবুরা।</p>
+<p>প্র। সেটা তোমার মত ঋষিপত্নীকে</p>
+<p>অতিথ ফকির এলে এক মুঠো ভিক্ষে পায় দেখলেই বোঝা যায়।</p>
+<p>না। ক্রিয়াকর্ম্মের মধ্যে পরিবারের গহনা</p>
+<p>গড়ান আর পশ্চিম বেড়ান। ঠা। তারা ঋষিই ছিল রে। তোদের মত টেডিকাটা ফতো বাবু ছিল না। তাদের</p>
+<p>প্র। কিন্তু আজ্ঞকাল যে রকম অতিথ প্রাণ দেশের জ্ঞার দশের জন্তে কাঁদত।</p>
+<p>ফকির—</p>
+<p>প্র। আমাদের প্রাণ কি কাঁদে না</p>
+<p>লী। আবার ? ঠাক্ষা ?</p>
+<p>প্রা বস্চুপ। ঠা। একেবারে যে কারও কাঁদে না সে</p>
+<p>লী। তার পর কি করবো বগ ঠাকুমা।</p>
+<p>ঠা। শোন বলি। বাড়ীতে কথা বল্ছিনে, তবে অনেকেরই কাঁদে</p>
+<p>আছেত ? পেটের দারে।</p>
+<p>শিশু-বরুৎ-চিকিৎসা। 28 7:451</p>
+<p>ঠা। সাধে বলি তোরা হাতের কাছে</p>
+<p>না, গঙ্গ নেই।</p>
+<p>রত্ন থাকৃতে রত্নের জন্তে বিদেশে ছুটিস্। ঠা। ওমা সেকি। বড় মানধী কেবল গাভীবোডা দাসদাসী নিয়ে।</p>
+<p>ৰাডীতে</p>
+<p>ঋষিরা যে গরুকে দেবতা বলে গেছেন. যে গরু না থাকলে বাজারে ছধ থেয়ে কি ছেলে</p>
+<p>সে দেবতা নয়-সাক্ষাৎ ভগবতী।</p>
+<p>গান্তী পিলে বাঁচে।</p>
+<p>ত্রিলোকের মা, তাঁর শরীরে সকল দেবতা লী। তা আমি গৰু কেনাব।</p>
+<p>বাস করেন, হিন্দুরা তাই গাভীর পূজা করে-- ঠা। হাঁ তাই করিস্। আর গরুটী</p>
+<p>গোশালা দেবমন্দিরের মত পবিত্র দেখে। দেব- যেন মড় ঞ্চে না হয়। গরুটীকে বেশ ভাল</p>
+<p>মন্দিরের মত গোশালা পরিষ্কার রাখতে হয়. করে পালবি, যেন তার মনে হুঃথ কষ্ট না হয়।</p>
+<p>কোন রকম অনাচার হতে দিতে নেই। যদি</p>
+<p>একবার ঝযিরে গোপালন সম্বন্ধে 'কি বলে লীলা। সে কি ঠাকমা গ</p>
+<p>গেছেন দেখিস্, তা হলে বুঝতে পারবি যে ঠা। স্তাকি আর কি! মারুযের মনে ত্নঃথ কষ্ট হলে শরীর থারাপ হয় তা জানিস্ত,</p>
+<p>তোমার ডাব্তার বাবুদের ততদূর পৌচুতে গরুর মনে ত্রুংথ কষ্ট হলে তাদের শরীরও</p>
+<p>এ:নও অনেক দেরী।</p>
+<p>লী। কেমন, মুথের মত জবাব পেয়েছ থারাপ হয়। আর তা হলে তাদের হুধও</p>
+<p>ত। তুমি তারপর কি করবো বল ঠাকুরমা। থারাপ হয়।</p>
+<p>ঠা। তারপর সেই এক গাইয়ের চধ লী। বাবা, এতও জান ঠাক্মা! ঠা। গিলিপনা করা সোজা নয় দিদি-</p>
+<p>দিবি।</p>
+<p>এবেলার হুধ ওবেলা দিদনে, কি মণি - একটা সংসারের রাণীগিরি করা। সব</p>
+<p>জানি যদি থারপ হয়ে যায়। আর হধ থাও- জানতে হয়, নইলে ছেলে পিলে কি আপনি</p>
+<p>য়ার ঝিতুক, বাটী, হুধ গরম করবার কড়া</p>
+<p>খুব পরিষ্কার রাখ বি। মানুষ হয়। প্র। এবার আর চুপ করে থাকা চল্লো</p>
+<p>লী। তাতরাথি। ন। ঠাক্মা গরু পালবার কথা যা বল্লেন,</p>
+<p>ঠা। তার পর শুধু হধ নাদিয়ে হধ সিদ্ধ অনেক ডাক্তার বাবু তার চেয়ে অনেক বেশী</p>
+<p>করে দিবি। এক পোয়া হুধ, এক পোয়া কণা লিখে গেছেন। যথা, গরুকে খারাপ</p>
+<p>জল আর এক থানা থোঁতো করা "পিপুল" জিনিষ থেতে দিলে হধ থারাপ হয়, গরুর</p>
+<p>এক সঙ্গে জালে চড়িয়ে এক পোয়া থাকতে থাকবার স্থান পরিষ্কার রাখা উচিত, নীরোগ</p>
+<p>নামাবি। তার পর ছেঁকে একটু একটু গরম ব্যক্তির ভাল করে হাত ধুয়ে চধ দোওয়া</p>
+<p>থাকৃতে থাওয়াবি। পিপুলের সঙ্গে এই উচিত, হথ দোওয়ার পাত্র পরিষ্কার রাথা</p>
+<p>রকম হধ সিদ্ধ করে দিলে হধ সহজে হজম উচিত, গোয়াল ঘরে যাতে মশা মাছি পোকা</p>
+<p>হয়, হধের দোষ কেটে যায়, আর সামান্ত মাকড় যেতে না পারে তা করা উচিত। তাঁরা</p>
+<p>সন্দি কাসি থাক্লে *তাও ভাল হয়ে যায়।</p>
+<p>যদি ঝাল বা বিস্থাদ বলে ছেলে খেতে না চায়, আরও অনেক কথা বলে গেছেন। হিন্দু শান্ত্রকারেরা বোধ হয় এতটা সমজদার</p>
+<p>তা হলে একটু মিছরী দিয়ে দিস, তাহলে ছিলেন না।</p>
+<p>ধাবে।</p>
+<p>আয়ুর্ব্বেদ-কার্ত্তিক, ১৩২৩।</p>
+<p>নী। ডাক্তারে কিন্তু একেবারে হথ বন্ধ</p>
+<p>গেলে কেনবে।</p>
+<p>যদি দেখ হধ অলের সঙ্গে করে দিতে বলে।</p>
+<p>বেশ মিশে গেল আর রং বেশ শাদা, তা হলে</p>
+<p>ঠা। বলুক ডাক্তারে। লোকনাথ বন্দি</p>
+<p>বুঝবে চধের দোষ নেই। আর বদি অন্ত ৰল্ত, কচি ছেলেরা চগ্ধজাবী, তাদের কথন</p>
+<p>রকম হয়--- হং জলের সঙ্গে বেশ না মেশে, হুধ বন্ধ করতে নেই – যেমন সয় অৱ বিস্তর</p>
+<p>ডুবে থাকে, কি ভেসে থাকে, কি প্রথমে দিতে হয়।</p>
+<p>ডুবে পরে ভেসে ওঠে, আর ফি সাদা ছাড়া</p>
+<p>লী। আছে। তাই করবো।</p>
+<p>অত্ত রঙ দেখা যায়, তা হলে বুঝবে যে মাইয়ের</p>
+<p>ষ্যা ভাল কথা তোদের ওথানে λi ι</p>
+<p>হুধ থারাপ হয়েছে। থারাপ হলে ছেলেকে</p>
+<p>মাই না দেওয়াই ভাল। গাধা আছে ? 🕐 প্রা_ গাধা কেন ঠাক্মা, চড়ে রোগী</p>
+<p>লী। কিন্তু ছেলে যদি মাই ছেড়ে না দেখতে যাবে নাকি ?</p>
+<p>থাকে ?</p>
+<p>চড়বার গাধা সামনেই আছে,</p>
+<p>ঠা। নাথাকে তাহলে অগত্যা মাই দিতে খুঁজতে যেতে হবে না। হ্ৰওলা গাধা চাই ?</p>
+<p>হবে। প্রথনে যত পার হব গেলে ফেলে দিয়ে লী। হাঁ। হাঁ, ঠাক্মা, বাড়ীর কাছে</p>
+<p>তার পর মাই থেতে দেবে, তা হলে বেশী হধ ক’ঘর ধোপা আছে, আর তারা গাধার হধ</p>
+<p>এঁকটা কথা মনে রেখ।</p>
+<p>পেটে যাবে না। বেচে দেখচি।</p>
+<p>অনেক সময় পোয়াতীরা মাইয়ে কুইলেন ঠা। তাহলে ভালই হয়েছে। যতটুকু</p>
+<p>ফুইলেন নানা রকম তেতো লাগিয়ে ছেলেকে</p>
+<p>মাই ছাড়াতে বাধ্য করে। তাতে ছেলে শাই পার গাধার হুধ থোকাকে দেবে, বাকী গাই-</p>
+<p>ছাড়ে বটে, কিন্তু তাদের মনে বড় কণ্ঠ হয়। য়ের হুধ দেবে।</p>
+<p>ছেলের মনে এমন কণ্ট দিয়ে মাই ছাড়ানর লী। গাধার হধ কতটুকু দেব ? ঠা। গাধার হুধত বেশী পাওয়া যায় না,</p>
+<p>চেয়ে হব গেলে ফেলে মাই দেওয়া অনেক যতটুক যোগাড় করতে পার। এই ধর এক</p>
+<p>ভাল।</p>
+<p>ছেলের মনে কষ্ট হয় কিনা কি পোয়া পাঁচ ছটাক। আর হধ খাওযাবে ঠিক</p>
+<p>করে বুঝব ?</p>
+<p>ঠা। ছেলে যেন মনমরা হয়ে থাকে, ভাল ছটাক করে দেবে। যথন তথন থাইও না। আর একবাবে বেশী হধ দিয়ো না।</p>
+<p>করে হাঁসেনা, থেলা করেনা, কাঁদে, ভাল করে লী। অনেকে মাইয়ের হধ দিতে বারণ</p>
+<p>থায় না, আদর কর্লে তেমন প্রফুল্ল হয় না---</p>
+<p>এই সব দেখ্লেই বুঝবে যে ছেলের মনে খুব করে তার কি করবো বলত ঠাক্মা।</p>
+<p>কষ্ট হয়েচে। হাঁা, ভাল কথা, ছেলেকে মাই ঠা। আগে দেখতে হবে যে মাইয়ের</p>
+<p>বেশীই দেওয়া হকৃ আর অলই দেওয়া হকৃ, হুধ ধারাপ হয়েছে কি না, তা বুঝে ব্যবস্থা</p>
+<p>তোমায় কিন্তু থুব ধরা কাটায় থাকতে হবে। করতে হবে। একটা বাটীতে জল নিয়ে জলট্টা বেশ স্থির হলে তাতে একটু মাইয়ের হধ</p>
+<p>( ক্রমশ: )</p>
+<p><em>Scan pages 74–81 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়র্ব্বেদ:_মাসিক_পত্র_ও_সমালোচক,_বর্ষ_১,_সংখ্যা.../nid=2653590">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. নিখিল ভারতবর্ষী র বৈদ্য-সন্মেলনে">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. নিখিল ভারতবর্ষী র বৈদ্য-সন্মেলনে
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. ছাত্রজীবনে ব্রহ্মচর্য্য।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. ছাত্রজীবনে ব্রহ্মচর্য্য।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

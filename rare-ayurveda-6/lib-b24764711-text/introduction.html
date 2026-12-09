@@ -1,0 +1,505 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b24764711-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of sanitary science (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elements-of-sanitary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ELEMENTS OF SANITARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>HEALTH AND DISEASE. Goop health is the greatest of blessings, and is universally recognised as the one indispensable quality of happiness for animated beings. In all countries and in all conditions, inquiries after health form the habitual salutation of friends, and “ health and long life”’ their kindest wish.</p>
+<p>By general consent, fame, rank, wealth, and all else which men most do covet and cling to are as naught compared with health. This, then, being admittedly the most valuable of all possessions, we would naturally conclude must be the most jealously guarded and preserved by-men; yet such is far from being the case. Men habituall squander health and life as though they valued these least of all things. Life is proverbially sweet, yet the great majority of mankind perish prematurely from more or less preventable disease; few die from accident or the natural decay of age. In India alone more than two millions of human lives are annually sacrificed to preventable disease and more than ten millions are rendered temporarily or permanently miserable by it.</p>
+<p>Ignorance and apathy are the keys of this apparent contradiction—ignorance of the origin and nature of disease and of the means of preventing it; apathy, a result of poverty and debility, which holds to acquired habits, or fears the magnitude and inconvenience of reform. Few persons, even among the otherwise highly educated, truly realize the enormous amount of misery, inefficiency, and death which result from preventable disease, or credit the large degree to which individuals and communities can control their own health and happiness.</p>
+<p>The most famous civilized nations of antiquity gave much care to sanitation in various ways, and owed not a little of their pre-eminence tothis. The successes of Grecian arms and the glories of Grecian art were prepared and fostered by the great attention which the Greeks paid to physical culture. The Romans not only rivalled them in this, but in the magnificent aqueducts, sewers, and recently discovered subsoil drains in Rome itself and in many places throughout old Roman provinces, they have left still visible monuments of the importance which they attached to a pure and abundant supply of water, to the removal of filth, and to dryness of soil. Several ancient religions and laws give other instances of practical sanitary knowledge and regulations. The fall of the Roman empire, however, followed by an era of political instability, led to a forgetfulness of the primitive laws o7 health and a lapse into habits of uncleanness, which fully account for the terrible habitual mortality which prevailed and the awful epidemics which periodically swept over Kurope during the middle ages. Mankind had once again to be taught by dire experience, and from its teachings gradually arose the fabric of modern hygiene.</p>
+<p>A few facts may now be cited from the recent history of England to show what can be accomplished in a comparatively short period by sanitary reform. Fifty years ago, England was little more advanced in public sanitation than India is at the present day. Impurity of air, water, and soil was the rule everywhere; vaccination was not general; sanitary law was all but unknown; no facilities existed for towns or districts to borrow capital for public improvements; there was no general registration of vital statistics. The Registration Act of 1837 was the magna charta of sanitary reform in England, and the able and logical reports of the Registrar-General (Dr. Farr’s first annual report appeared in 1839) did more than anything else to place England in the foremost rank of healthy nations. Activity in the prosecution of sanitary works became prevalent all over the country, and the good effect of measures, such as improvements in drainage, sewerage, water-supply, food, dwellings, is abundantly shown by the great and progressive decline of mortality which immediately followed them. Numerous instances are cited in the reports of the Registrar-General and of the Medical officers of the Local Government Board, which show that such a local decline invariably followed local sanitary improvements. The money borrowed for sanitary works in Great Britain between 1848 and 1886 amounted to no less than £130,000,000, in addition to large sums provided out of local revenues and enormous private expenditure. But this money was well invested. ‘The average duration of human life in Great Britain has been largely increased,* and this, coupled with the prevention of sickness, has added enormously to the productive power of the population and the wealth of the nation. The yearly death-rate of London, which closely approaches the average English death-rate, and was 50 per 1,000 in the past century, steadily diminished until it reached but 22°4 in the ten years 1871-80 and 19:3 in the five years 1881-85, and several English districts have now a death-rate below 15 per 1 ,000a rate which was not long since regarded as utopian. Considering the amount of preventable disease which still exists and the amount of sanitary work which is practicable in the way of improving local conditions and habits and preventing the spread of disease, it must be regarded as possible for the mortality to be reduced in some places to about 12 per 1,000.</p>
+<p>Similar results can undoubtedly be sttained in India, and India has this general advantage over England, that she possesses proportionately few large towns. The introduction of purer water-supplies has caused a large reduction of cholera mortality in Madras, Calcutta, and some other towns ; the great improvement of health among soldiers and prisoners in cases where a faulty dietary has been corrected is well known; and other instances might be mentioned where sanitary measures have been followed by a reduction of mortality in India.</p>
+<p>It has been reckoned that nearly four-fifths of the entire registered mortality of India is due to mitigable or preventable diseases.t The statistics of the general population are unreliable owing to imperfect registration, but those of municipal towns are more to be depended on. In the municipal towns of the Madras Presidency for the five years 1881-85 the average registered annual mortality exceeded 30 ¢ per 1,000, and nearly half of this mortality was attri-<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">2</a></sup> buted to the four causes—cholera, small-pox, fevers, and bowel-complaints ; the first two of which ought to be entirely preventable and the two latter preventable to a great extent. Besides these, other preventable diseases account for a portion of the remaining mortality. Altogether there is no doubt that Indian mortality can be very largely reduced and that the happiness and prosperity of the people will increase with their longevity. Itis necessary, however, that the excessive birth-rate should be reduced at the same time; this subject will be treated of in severa. places further on.</p>
+<p>Poverty is undoubtedly a great bar to sanitary improvement, and bad sanitary conditions beget poverty, so that poverty and sickness re-act upon each other and tend to diminish the vital power of a people and their capacity for improvement. Hence the task of initiating sanitary improvements must devolve upon the governing, educated, and wealthy classes of a community ; and, apart from the higher motive of philanthropic duty in relieving the sufferings and ameliorating the lot of their poorer, more ignorant and dependent brethren, it is manifestly their personal interest to ward off disease from their own doors. Not rarely do epidemic diseases, such as cholera or small-pox, whose breeding places are in the midst of dirt and poverty, leave their endemic haunts among the poor and seek out’ their victims in the neighbouring houses of rank and opulence. ‘Then, indeed, spasmodic efforts are inspired by terror, and money is often frittered away in fruitless efforts to stay an epidemic, which wiser forethought would have prevented.</p>
+<p>Such hurried whitewashing and cleaning up can do little to purify places, where earth, water, and air have been habitually defiled, to establish effective control over unwholesome food supplies, or to reform the insanitary habits of generations. Deliberate training and preparation are as necessary to protect a country against the invasions of disease as to fortify it against the inroads of an enemy, and all experience proves that sanitary preparations protect from endemic as well as from epidemic diseases. Sanitary preparations should, therefore, be steadily prosecuted at all times, and we may rest assured that as we lessen our mortality from ordinary endemic diseases, so do we diminish our liability to the ravages of epidemics ; but, while urging that sanitary improvement should be prosecuted steadily at all times and not only fitfully under the influence of panic produced by unusual outbreaks of disease, it should not be forgotten that it is a wise axiom not to destroy existing arrangements, faulty though they may be, without having provided efficient substitutes.</p>
+<p>The duties of the sanitarian require a combination of reason and firmness, tact and skill. Itis only by earnest and sustained exertion that any permanent improvement can be effected, and constant vigilance is required to prevent deterioration and relapse. Unwearying attention to details is a necessary condition of success in sanitary administration, and the most indomitable perseverance is needful for the pioneers of sanitary work. Zeal must, ~ however, be tempered with discretion, and in dealing with ignorant or interested opposition, tact and compromise may largely succeed when haste and impracticable thoroughness must totally fail. Small and partial measures can often be carried where larger and more comprehensive ones are impossible, and smal! and partial measures of improvement are not by any means useless. They are steps on the road. Every single case of disease prevented or mitigated is so much gained and may be the cause of preventing thousands of other cases. As every little loophole which is barred against the entrance of an enemy strengthens the citadel, so does the stoppage of every single channel by which disease may enter or be propagated strengthen the structure of public health.</p>
+<p>Public health is one of the most serious concerns of the State. Bad sanitary conditions lessen the working power of an individual by constantly lowering his strength and energy, by causing periods of sickness when he cannot work at all, and by shortening his life. It is a fact which hardly needs demonstration that, other things being equal, a healthy long-lived community has enormous advantages over an unhealthy short-lived one, inasmuch as it possesses a larger proportion of working adults. ‘his alone would ensure its supremacy in any commercial or military struggle. But furthermore its incapacity from sickness must also be much less, and its people must be more vigorous at all times.’ It is, therefore, apparent that good sanitation is an important element of national prosperity, and that, on economical grounds alone, it is to the advantage of communities and governments as well as of individuals to do all in their power to promote it.* Indeed, the economical value and national importance of State medicine can hardly be overestimated. In the words of the President t of the International Congress of Hygiene at Vienna in 1887—* Man is the most precious capital of the State and of society in general ; every individual life represents a certain value.”</p>
+<p>The duty of the State and of the influential and wealthy classes to initiate and promote sanitary improvements being acknowledged, an important consideration yet remains one of the most essential factors in the sanitary progress of a community is the co-operation of the people themselves. The efforts of Government and of enlightened local authorities are often rendered more or less abortive by the passive resistance of the mass of the population. This resistance cannot usually be regarded as culpable; it is but the natural outcome of ignorance—more often a misfortune than a fault—and it is the first duty of every medical and sanitary officer, from highest to lowest, of every member of a municipality or local board, and of every other person who possesses the requisite knowledge, to assist in dispellin the darkness of ignorance which degrades the people an renders them a constant prey to misery and disease. Local ilustrations are most apt to impress uncultivated minds; for instance local outbreaks or single cases of a disease, in which it can be shown that the incidence of the disease is dependent upon some form of sanitary negligence, are certain to impress them more than facts which are not obvious before their very eyes.</p>
+<p>Combined action and public legislation are not only requisite for the execution of large sanitary undertakings, but they are equally necessary to protect individuals and communities from disease in the daily affairs of life. It is the interest of every individual not only himself to obey sanitary precepts, but to see that his neighbours do likewise. A single individual may, by his own wise conduct, ward off much disease and misery from himself; but he cannot live apart from his fellows, und he is very apt to suffer disease,<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">4</a></sup> and perhaps death, entirely owing to their sanitary sins. They may poison his air, his water, and his food, or sow broadcast the germs of communicable diseases : he is forced to share the results of their folly. Similarly the insanitary acts of one individual may affect a whole community ; therefore, every individual who commits a sanitary offence is a public criminal] of the worst kind, for his hand is against every man. ITlence the necessity of punitive sanitary law.</p>
+<p>Besides those objections to sanitary improvement which are the result of ignorance, indolence, or fatalism, one other deserves special notice, because it is the only objection of a scientific nature which has ever been advanced. A partial application of Darwinian principles has led to the conclusion *that sanitation interferes with natural law, and that degradation of the human race must be the result of a suspension or abrogation of disease as a cause of natural selection and the survival of the fittest. It may be pointed out that this objection would apply to curative more aptly than to preventive medicine. Its confutation, however, must rest upon evolutionary principles. The fact is certain that insanitary conditions affect not ony the weakly, whom they kill, but the strong, whom they debilitate, and, in this way, they tend to produce a depraved race ; whereas improvement in sanitary conditions, according to the doctrines of the influence of environment and improvement under improving conditions, must tend to improve the race. It might be conducive to improvement—unless the race were totally wiped out by the process—if individuals attacked by diseases which permanently enfeebled them were all to die, and thus be prevented from propagating a feeble offspring; but it is a fact that, for each one who dies, a considerable number recover with more or less damaged constitutions; such diseases being unchecked must, therefore, necessarily tend to cause degeneration of the race. On the other hand, the aim and effect of sanitation is to prevent the enfecblement of individuals by disease, and not only to act thus, in a negative way, by preventing deterioration of the race, but also to act positively towards the improvement of the race by improving their surroundings and their mode of life. Practical illustrations of the truth of these doctrines may be observed everywhere, Persons and communities who live under the best sanitary conditions are notoriously the most<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">5</a></sup> vigorous ; those who live in the country are more vigorous than others of the same race who live in towns under inferior sanitary conditions ; those who live on high lands, where the soil is comparatively dry and the air and water pure, are more vigorous than those who live on ill-drained low lands; the unhealthy lite conditions of the inhabitants of malarious tracts in South Canara and the Wynaad have produced a puny, stunted, short-lived and degenerate race, who compare unfavorably in every way with the inhabitants of healthier localities in the neighbourhood. Drainage and improved ventilation have enormously reduced the prevalence of scrofula in many parts of England to the obvious benefit of the race. From these and innumerable other examples of the kind the conclusion is inevitable that the aim of the sanitary evolutionist should be not to deprave the race by adapting it to unhealthy sorroundings, but to elevate it by improving its surroundings.</p>
+<p>The intimate nature and mode of propagation of diseases have been matters of more or less fanciful conjecture to the ancients and were very imperfectly understood until quite recently. It will be necessary to give in this place only a very brief and general account of them. The following simple classification of diseases is convenient from a sanitary point of view, with regard to their origin, propagation, and prevention :—(1) physiological diseases; (2) muicrobic diseases ; (3) parasitic diseases.*</p>
+<p>1. Physiological Diseases are those which are due to alterations of function or of structure, the result of causes other than microphytes or parasites. Diarrhce due to congestion resulting from external cold or from the irritation produced by indigestible food is an example. The most important causes of these diseases are hereditary weaknesses or tendencies, faults in diet, exercise, or clothing, climatic influences, and chemical poisons.</p>
+<p>2. Microbie (or microphytic) Diseases are due to extremely minute vegetable parasites, often called “ disease germs ”’ or “ microbes.’’</p>
+<p>These microscopic plants belong to the lowest grade of the vegetable kingdom, but they have many qualities in<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">6</a></sup> common with the higher plants. They may multiply in two ways—(1) by dividing into two, each half becoming a separate structure, or (2) by seeds. ‘hese organisms are so very small that they can only be seen by the aid of a very powerful microscope. The bacillus of anthrax is one of the largest and best known; it has the shape of a minute rod ; 1,250 of these rods, placed end to end, would measure only one inch, and it would require no less than 18,000 of them, placed side by side, to measure an inch. The seeds of such organisms are almost inconceivably small and are contained in the air and water everywhere, ready, like the seeds of larger plants, to grow when placed in favorable. conditions. These seeds are much more permanent and difficult to destroy than the organisms themselves. Most microphytes are not causes of disease and will not grow in the living body. Those which do grow in the body and so cause disease may often also grow out of the body, or be cultivated artificially in the laboratory. Microphytes multiply very rapidly under favorable circumstances, and vegetables of this nature are the causes of fermentation and of decomposition by growing in the fermenting or decomposing substance. [or example, if we take some fresh toddy, and after boiling it to destroy any germs it may accidentally contain, seal it up in a perfectly clean glass bottle, it will remain clear and unchanged for any length of time. Now if we open the bottle and so admit outside air (which is full of floating germs) into it, the toddy soon ferments, froths up, and becomes turbid ; 1t also loses its sweetness and becomes intoxicating. What occurs is this. The germs of certain microbes, which readily multiply in liquids containing sugar, having entered with the air, grow rapidly in the toddy ; during their growth they decompose the sugar of the toddy into carbonic acid gas (which causes the frothing) and alcohol or spirit, which remains in the liquid. The turbidity which occurs is due to the presence of innumerable little cells or bladders, which may be easily seen under the microscope and are the microbes which cause this kind of fermentation. Similarly fruit, or vegetables, or meat are often preserved for food in tin pots from which air (containing germs) ig excluded. But if the pots be opened and the contents be exposed to the air, they become infected by floating germs, and decomposition soon sets in. If a particle of any decomposing substance be examined under a powerful microscope, myriads of microbes may be seen growing in it. It is thus that the specific microbes, which Cause various diseases, grow in the blood or tissues of the body and produce disease either by forming poisons (as the alcohol was formed in the toddy) or by destroying the tissues which they grow upon.</p>
+<p>Infectious, contagious, and specific diseases generally belong to this class. Hach of these diseases has its own specific germ or microbe; and, to prevent the spread of the disease, the efforts of the sanitarian must be directed to destroy its seeds, or, at all events, to prevent their dissemination. Such disease germs may enter into the body in the air which is breathed, the water or food which is swallowed, and rarely through the skin.</p>
+<p>3. Parasitic Diseases are due to animal parasites. These may be of large size, such as common intestinal round worms, very small, such as intestinal thread worms, or so minute that they cannot be seen without the assistance of a microscope, such as the itch insect and the blood worm. Some parasites live on orin the skin. Internal parasites may enter the body by their eggs or immature forms being swallowed with water or food and at least one (guinea-worm) is believed to enter through the skin.</p>
+<p>Having now acquired some ideas of the nature of disease, we shall, in the following chapters, consider in detail the circumstances which affect the preservation of health.</p>
+<p><em>Scan pages 16–25 of the <a href="https://wellcomecollection.org/works/k4zuwdef">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>[Skt.] The mean duration of life (expectation of life at birth) was, in round numbers, by Price’s Northampton Life Table corrected (1762) about 30 years, by Milne’s Carlisle Table (1789) 38 years, by Farr’s English Lifo Table, No. 1, (1841) 41 years, and by Dr. Ogle’s New English Table (1871-80) 43 years. It is now considerably longer.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Army Sanitary Commission, 1886. [Skt.] The true rate was probably about 40.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>A systematic examination or “sanitary survey’ of all towns and large villages and of unhealthy districts by well-qualified officers, such as was recommended recently by Surgeon-General G. Bidie and such as has been proposed and partly carried out in some cases by the Local Government Board in England, would be of the greatest value as a guide to permanent improvement and the most useful employment of local funds.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>The Crown Prince of Austria.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>A conclusion which has partly been supported by the great authority of Herbert Spencer.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Although these headings are not unobjectionable in a scientific and etymological sense, they have been adopted as on the whole expressive and convenient. Billings’ classification most nearly resembles this, but he adds a class of Hereditary diseases.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

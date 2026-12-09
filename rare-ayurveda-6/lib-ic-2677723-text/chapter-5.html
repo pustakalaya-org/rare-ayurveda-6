@@ -1,0 +1,864 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2677723-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. ম্যালেরিয়া - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. পোঁট্কা মাছ বা মৎস্থ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. রিট্রেকশন অফ্ গমে স্পিরিট এমোনিয়া এরোমাটিক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. রেমিটেণ্ট ফিন্ডার
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ম্যালেরিয়া
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. গর্ভাবস্থায় পোণিতন্ত্রাব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ম্যালেরিয়া
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: ম্যালেরিয়া<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 ম্যালেরিয়া<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>ম্যালেরিয়া।</p>
+<p>लचक - मीयुरु डार्डाव रम, এन, मिड, धम, वि, अम, खांत्र, मि, लि, (लखन)।</p>
+<p>( পূর্ব্ব প্রকাশিতের পর)</p>
+<p>ফুদ্ফুদ, মুত্রযন্ত্র ও অন্থেরও পিগমেন্টে আমবা ইত্তিপূর্ব্বে ম্যানেব্রিয়া কেক্ কেক-</p>
+<p>বাক্তাধিক্য হইয়া থাকে। সিয়া (Malarial Cachexic) রোগেব নিদান বিশেষরূপে বর্ণন ক্রিন্টি, তাহাতেই ম্যালে-</p>
+<p>অণুবীক্ষণ দ্বাবা দেখিলে ম্যালেবিয়া রিয়ার নিদান এক প্রকাব বর্ণিত হইয়াছে।</p>
+<p>রোগীব শোণিতে ক্লম্চবর্ণ পিগমেন্টের দানা</p>
+<p>দেখা যায়। যে সকল যন্ত্রে পিগমেন্ট পাওয়া এক্ষৎে ম্যালেবিয়ার জরে মৃত্যুব অন্নমৃত</p>
+<p>যায়, উপরে বলা হইয়াছে উহাদের শোণিতে পরীক্ষাব ফল ও সাধাবণ শোণিতেব অবস্থা</p>
+<p>প্রচুর পবিমাণে পাওয়া যায়। শোণিত সংক্ষেপে বর্ণন কবিয়া ম্যালেবিয়া চিকিৎসা</p>
+<p>প্রণালীব এণ্ডোথিলিয়মে ও কৈশিকাতে কুদ্র বিষয়ে কিছু বলিয়া বৰ্ত্তমান প্ৰস্তাব শেষ</p>
+<p>ক্ষুদ্র পিগমেণ্ট দানা এবং কথন কথন চাপ করিব।</p>
+<p>চাপ পিগমেণ্টও দেখা যায়। অধিকাংশ</p>
+<p>ম্যালেবিয়া জ্বেব তরুণ আক্রমণ কালীন</p>
+<p>ন্থলে লুকসাইট ভায় পদার্থেব মধ্যে আবৃত রোগীর মৃত্যু হইলে প্রথমতঃ আমবা প্রীহা</p>
+<p>থাকে। ইহাবা কখন মুক্তভাবে শোণিত সময়ে সময়ে অত্যস্ত বৰ্দ্ধিত হইতে দেখিতে</p>
+<p>প্রণালীর মধ্যে থাকে, কখন বা শোণিত পাই। ইহার উপবিভাগ মলিন বিবর্ণ অথবা</p>
+<p>প্রণালীর প্রাচীবে সংলগ থাকে, কখন বা রুষ্ণবর্ণ হইয়া থাকে। কাটিলে উহাব অভ্য- স্তবস্থ তস্তও ক্লম্ষ বর্ণ হয়, পিগমেন্টের দানাও</p>
+<p>ইহাবা থ্র্বাইয়ের আকার ধাবণ করে ও দেখা যায়। প্যারানকাইমা (parenchyma)</p>
+<p>শোণিত প্রণালী আবদ্ধ কবিয়া থাকে। কোমল ও বিগলিত দেখা যায়, মৃহ জলস্রোতে</p>
+<p>ইহারা অধিকাংশ স্থলে পিগমেণ্ট সমৰিত ধরিলে ক্লম্ণবর্ণ পল্প অলে অলে ধোঁত হইয়া যায়</p>
+<p>লুকসাইট নহে, সন্তবতঃ মৃত ধ্বংসপ্রাপ্ত ষক্তৎও বুহৎ, কোমল, রক্তাধিক্য ও</p>
+<p>পরাঙ্গপুষ্ট জীব। মৃত্যুব ছই তিন ঘণ্টার</p>
+<p>মধ্যে আণুবীক্ষণিক পরীক্ষা কবিলে প্লীহা পিগমেন্টের দানা যুক্ত হইয়া থাকে। পায়া- মেটর ও মন্তিক্ষের উপরিস্থিত শোণিতপ্রণালী</p>
+<p>ও অস্থি, মেদ, মস্তিঙ্ক, যক্তৎ ও অন্তের লৈল্পিক সকল পরিপূর্ণ হইয়া থাকে। গ্রেম্যাটার</p>
+<p>ঝিল্লিতে কীটাণু পাওয়া যায়। সকল যতে মলিন সীসধাতুর বর্ণবিশিষ্ট হইয়া থাকে।</p>
+<p>পিগমেণ্ট শোণিত প্রণালীর মধ্যেই পাওয়া ় সাস্তর অস্থি (spongy bones) সকলের</p>
+<p>যায়। কিন্তু প্লীহা ও অস্থিমেদে শোণিত<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup></p>
+<p>ভিষক্-দর্পণ।</p>
+<p>জুলাই, ১৮৯৯</p>
+<p>ম্যালেরিয়া পিগমেন্টের উৎপত্তি</p>
+<p>বিশেষ সন্তর্কতার সহিত দেখিলে পিগমেণ্ট e explo (Nature and source of</p>
+<p>যে কোথা হইতে উৎপন্ন হয়, তাহা দেখিতে malarial pigment.), সমগ্র শোণিত প্রবাহে</p>
+<p>যায়। লুকসাইটস্'দিগকে গ্রহণ</p>
+<p>পাওয়া যে ক্লফবর্ণ পিগমেণ্ট সঞ্চারিত দেখা যায়</p>
+<p>করিতেও দেখা যায়। লাইকরন্তাস্কুইনিদে এবং যাহা প্লীহা ও অস্থিমেদে প্রচুর পরিমাণে</p>
+<p>কীটাণু বিচ্ছিন্ন হইয়া পিগমেণ্ট বিকীৰ্ণ পাওয়া যায়, তাহাব কোথা হুইতে উৎপন্ন</p>
+<p>করিতে দেখা যায় এবং ফ্যাগোসাইটরা</p>
+<p>উহা ধীরে ধীরে গ্রহণ করিয়া থাকে। হয়। বর্ণ, গঠন ও রাসায়নিক প্রতিক্রিয়া উহা</p>
+<p>বিনষ্ট অইচন্দ্রবৎ পর্ধর্য ও প্লীহার রহৎ সর্বপ্রকারে ম্যালেবিয়ার কীটাণুর পিগ-</p>
+<p>কোষ এবং লোহিত 🕷 ধত কীটাণ্ই এই মেন্টের সমতুল। ইহারই ন্তায় উগ্র অস্নে</p>
+<p>প্রকার পিগমেণ্টের মূল। অদ্রবনীয়, ইহা পটাস দ্বারা পরিবর্ত্তিত হয় এবং শীঘ্র এমোনিয়া সলফাইডে দ্রব হয়।</p>
+<p>প্লাহা ও যকুতের শিরাশোণিতের ইহা কুদ্র কুদ্র দানা বা ধুলাব স্তায় আকারে</p>
+<p>অবস্থা। পাওয়া যায়। এইরপ পিগমেন্ট অন্স কোন রোগে শোণিত প্রবাহে পাওয়া যায় না।</p>
+<p>শরীরেব সকল শিরা অপেক্ষা দ্রীহার শোণিত প্রবাহের বাহিরে মেলানোটিক</p>
+<p>শিরায় ম্যালেবিয়া পিগমেন্টের আধিকা</p>
+<p>দেথা যায়। অন্তান্ত শিরার লুকসাইটস্ টিউমাবের কেবল কোষে পাওয়া যায়।</p>
+<p>মধ্যেই পিগমেণ্ট দেখা যায়. কিন্তু প্লীহা পুরাতন শোপিত চাপে নানাপ্রকার পিগমেণ্ট পাওয়া যায়, কিন্তু উহাবা ম্যালেরিয়ার পিগ-</p>
+<p>শিরায় লুক্সাইটস্ ভিন্ন অন্ত এক প্রকার মেন্ট হইতে সম্পূর্ণ স্বতন্ত্র, উহাদের রাসায়-</p>
+<p>শ্বেত কোষেও পাওয়া যায়। এই কোষ</p>
+<p>প্লীহা হইতে উৎপন্ন হয়। প্লীহাই পিগমেন্টের নিক প্রতিক্রিয়াও স্বতন্ত্র। শোণিত প্রণা-</p>
+<p>পূর্ণ লুকসাইট ও কীটাণু আক্রাস্ত শোণিত লীর মধ্যে রুষ্ণবর্ণ পিগমেণ্ট ম্যালেরিয়ার</p>
+<p>কণিকাব নিবাদ স্থান। কীটাণুদিগের বৃদ্ধি বিশেষ নৈদানিক লক্ষণ। ইহাদের ভৌতিক</p>
+<p>ও বিকাশের উপযুক্ত স্থান বলিয়াই প্লীহাতে প্রকৃতি ও উহারা যে অবস্থায় পাওয়া যায়,</p>
+<p>প্রচুর পরিমাণে পিগমেন্ট পাওরা যার। তাহা ম্যালেরিয়া বা কীটাণু উৎপন্ন পদার্থ বলিয়াই বোধ হয়।</p>
+<p>যক্ততেও যথেষ্ট পিগমেন্ট পাওয়া যায়। ম্যালেরিয়ার কীটাণু যে পিগমেণ্ট বিচ্ছিন্ন</p>
+<p>যে সকল যন্ত্রে শোণিতের আধিক্য দেখা ক্রিয়া দেয়, তাহা শোণিত প্রবাহে সঞ্চারিত</p>
+<p>যায়, সে সকল স্থলেই পিগমেন্টের আধিক্য হয়। ম্যালেরিয়া জ্বরের তরুণ আক্রমণের</p>
+<p>হইয়া থাকে। ম্যালেরিয়ার কীটাণু সকল অবস্থায় এবং কম্পন (Rigor) কালীন</p>
+<p>অপেক্ষাক্বত অৱ দ্রুত শোণিত সঞ্চারিত</p>
+<p>স্থানে সহজেই বুদ্ধি ও বিকাশ পায়। সেই শোণিত পরীক্ষা করিলে দেখা যায় যে, লুকসাইটস সকল পিগমেণ্ট দানা বা চাপ</p>
+<p>करू भीश, रकु९, भाषा माठेत्र, रात्रिवान कर्हेस চাপ পিগমেণ্ট বহন করিয়া লইয়া যাইতেছে।</p>
+<p>অন্থি-মেদ, বায়ু কোষে, অন্ত্রের ভিলাইয়ে ইহা- জুলাই, ১৮৯৯ ]</p>
+<p>ম্যালেরিয়া।</p>
+<p>বিস্তীর্ণ শরীরেব দাহ (Buins). পাইরো- দের আধিক্য দেখা যার। এই সকল</p>
+<p>গ্যালিক এসিড, ক্লোরেট অব পটাশ, আর্সি- হানেই ধমনীর অপেক্ষা কৈলিকার আয়তন জধিক। লুকসাইটসবাও ঐরূপ শোণিত</p>
+<p>নিয়েট অব হাডুজন প্রভৃতি অন্তান্ত বহু</p>
+<p>বিষাক্ত দ্রব্য দ্বারা ইহা উৎপন্ন হয়। ইহা প্রবাহ স্থানে তাহাদের ভার অর্ধাৎ পিগমেণ্ট</p>
+<p>বিশেষ রাসায়নিক গুণ সম্পন্ন, অন্নকার ও অবতরণ করে।</p>
+<p>এলকোহলে অন্রবনীয়। প্রথমাবস্থায় ইহাতে ম্যালেরিয়া রোগের প্রথম অবস্থায় প্লীহা</p>
+<p>লোহের কোন চিহ্ন পাওষা যায় না। কিছু- ও অস্থিমেন ভিন্ন অন্ত স্থানে পিগমেণ্ট</p>
+<p>দিন তম্ভতে থাকিলে এমোনিয়ম সল্ফাইড্ শোণিত প্রণালীব মধ্যে ও এণ্ডোথিলিয়মে</p>
+<p>এবং ডবল সিয়ানাইড্ অব পটাসিয়ম ও শংলগ্ন থাকে, রোগের শেষাবস্থায় উহাদের</p>
+<p>আয়রণ দ্বারা লোহেব চিহ্ন পাওয়া যায়। প্রাচীরে ও প্রাচীরের আবরণে লিম্ফ স্থানে দেখিতে পাওয়া যায়। পরে উহা লোসীকা-</p>
+<p>পলিকোলিয়া ও হিমগ্নোবিনিমিয়া গ্রন্থিতে নীত হয়। এই স্থানে উহা ক্ষুদ্র</p>
+<p>( Polycholia and Hæmglobinæmia ) ক্ষুদ্র অংশে বিভক্ত হয়। সর্ব্বত্রে বিকীর্ণ হয়।</p>
+<p>স্বাভাবিক স্নস্থ অবস্থা শোণিত কণার ধ্বংসা- পুৰাতন ম্যালেরিয়া বোগে যক্নতে হাইলম-</p>
+<p>বশেষ পিত্তেব পিগমেণ্টে পরিণত হইয়া শরীর স্থিত লোসীকা গ্রন্থি পিগেমেন্টে পূর্ণ থাকে।</p>
+<p>হইতে অপসাবিত হয়। বোগেব অবস্থায়</p>
+<p>ও যক্নৎ কিয়ৎ পরিমাণে উন্মুক্ত হিমশোবিন এই সকল বিবরণে আমরা ম্যালেবিয়া রোগে আরুষঙ্গিক ফল ওুলিগোসাইথিমিয়া (Oligo-</p>
+<p>অপসারিত কবিতে পারে। সেই জন্ত অধিক rythemia) কারণ আমরা দেখিতে পাই।</p>
+<p>পরিমাণে উন্মুক্ত হিমগোবিন শোণিতে হরিদ্রাবর্ণ পিগমেণ্ট (Yellow</p>
+<p>থাকিলে অধিক পরিমাণে পিত্তের উৎপত্তি pigment), क्रुक्षवर्तन शिगरमण्डे यमिअ भारत</p>
+<p>ও নিঃসরণ হইয়া থাকে। এইরপে পিন্তা- রিয়া একটা বিশেষ লক্ষণ কিন্তু ইহা কোন</p>
+<p>ধিক্য হইলে পিত্তবমন, পিত্তভেদ, বিলিয়স বিষক্রিয়া বা উগ্রতা উৎপন্ন করে না, কোন</p>
+<p>রিমিটেন্ট ফিবার (Bilious remittent ভস্তরও অপকর্ষ আনয়ন করে না। পক্ষা- fever) প্রকাশ পার। অধিকাংশ ম্যালেরিয়া স্তরে এক প্রকার হরিস্রাবর্ণ পিগমেন্ট কেলস</p>
+<p>জরে পলিকোলিয়া একটা প্রধান লক্ষণ। age forats (Kelsch and Kiener)</p>
+<p>ইহার দ্বারা আমরা বুঝিতে পাবি যে, ম্যালে- বর্ণন করিয়াছে, তাহা অনিষ্টকারী। এই</p>
+<p>রিয়া জরে শোণিতে যুক্ত হিমগোবিন হরিদ্রাবর্ণের পিগমেণ্ট ম্যালেরিয়ার বিশেষ</p>
+<p>রহিয়াছে। যক্তত অধিক পরিমাণে উন্মুক্ত লক্ষণ নহে। অত্যান্ত রোগে--বিশেষতঃ</p>
+<p>হিমগ্লোবিন গ্রহণ করিতে না পারিলে উহা</p>
+<p>শরীরের ভিন্ন ভিন্ন স্থানের কোষের প্রট- যথায় শোণিতকণা হইতে শীঘ্ৰ শীঘ্ৰ অধিক</p>
+<p>প্লাজন গ্রহণ করিয়া থাকে এবং উহা ইহাদের পরিমাণে হিময়োবিন মুক্ত হইয়া পড়ে, ইহা দেখা যায়। ইহা হিমগোবিনিউরিয়া</p>
+<p>মধ্যে কিঞ্চিৎ পৰিবৰ্ত্তিত রূপে অধংস্থ হইয়া মধ্যে মধ্যে আক্রমণ, মারাত্মক এনিমিয়া.</p>
+<p>থাকে এবং ইহা এক প্রকার সঞ্চিত হইয়া</p>
+<p>তাঁহারা আবার এই জ্বরের চিকিৎসার কুই- থাকে, পরে যক্ততই উহা পিত্তের পিগমেন্টের</p>
+<p>নাইনই ব্যবহার ক্রিয়া থাকেন। যাহা জন্ম ব্যবহার কবিয়া থাকে।</p>
+<p>হউক, গুরুতব ম্যালেরিয়া রোগে কুইনাই-</p>
+<p>ইহা অপেক্ষাও যদি অধিক পরিমাণে</p>
+<p>त्नित्र श्रीत्वर्ट्ड अग्र छेषध वावहांत कता, आव হিমগোবিন উন্তু হয় এবং যক্ত ও তন্তু-</p>
+<p>বোগ ও রোগীকে তুচ্ছ করা একই কথা, কোষ গ্রহণ করিতে অসমর্থ হয় তাহা হইলে</p>
+<p>ম্যালেরিয়া বোগ সিদ্ধান্ত হইলে যদি কুইন মুত্র যন্ত্রেব দ্বাবা বহির্গত হয় এবং হিমগ্লোবিন নিউরিয়াষ পবিণত হয়।</p>
+<p>নাইন প্রয়োগেব কোন বাধা না থাকে,</p>
+<p>তাহা হইলে কুইনাইন ব্যবহার কবা সর্বতো</p>
+<p>শোণিতের অবস্থা (Blood</p>
+<p>ভাবে কর্ত্তব্য। কুইনাইন নানাপ্রকারে ব্যবmalaria) ৷-- ম্যালেযিয়া বোগে শোণিতেব</p>
+<p>হার কবা যায়। যেরপেই দেওয়া হউক না শোণিত কণাৰ হাস হয়, উহাদেব হিমগ্লো-</p>
+<p>কেন যাহাতে ইহা শোণিতে শোষিত হয় বিনও অল্ল হয় এবং শোণিতের পরিমাণ ও</p>
+<p>সে বিষয়ে লক্ষ্য বাধিবে। যদি রোগী হ্রাদ হইয়া থাকে। অন্নমৃত</p>
+<p>পবীক্ষায়</p>
+<p>কোন কাবণ বশতঃ ঔষধ গলাধঃকখণ কবিতে অধিকাংশ সময় দেখা যায় যে, গ্রীহা ভিন্ন</p>
+<p>না পাবে, অথবা অনববতঃ বমন হইতে যকৃৎ ও পোর্টাল শোণিত প্রণালী প্রায় বক্ত</p>
+<p>থাকে অথচ বোগীর অবস্থা গুরুতব হুম, শুক্ত হইয়া থাকে। শোণিত বর্ণ মলিন-উহা</p>
+<p>তাহা হইলে বাহুদ্বাবে পিচকাৰীৰূপে ব্যবহার রুষ্ণবর্ণ ও তবল ও জলীমন্ৎ হইয়। থাকে</p>
+<p>কবিবে। অথবা হাইপোডান্মিকরূপে ব্যব- জঙ্গুলীতে ছুঁচ ফুটাইলে বক্ত সহজে নিৰ্গত</p>
+<p>হাব কবিবে। হৰ না।</p>
+<p>চিকিৎসা। সনিবাম জন () (Inter-</p>
+<p>সাধাবণ স্থলে কি মাত্রায় ও mittent lever), ম্যালেবিশা নোগে অনেক</p>
+<p>কথন কুইনাইন ব্যবহার করিবে ঔষধ ব্যবহাৰ হইবাছে এবং অনেকেই নিবা-</p>
+<p>(When and in what dose to give রণে ন্যান্যাধিক পবিমাণে শক্তি প্রকাশ</p>
+<p>Quinine in ordinary cases), সাধাৰণত: কবিষা থাকে কিন্তু কুইনাইনের তুলনায</p>
+<p>সবিবাম ম্যালেবিয়া জবে কম্পন ও জবের সকলই তুচ্ছ বলিবা বোধ হয়। ইহা হয়ত</p>
+<p>উত্তাপকালীন কুইনাইন না দেওয়াই তাল। অনেকে স্বীকাব করিবেন না। এলোপ্যাথিক</p>
+<p>ঘর্ম আরন্তের পর দেওয়া যাইতে পারে।</p>
+<p>জবেৰ আক্ৰমণ ও অবস্থিতিকালীন কুইনাইন চিকিৎসক্ষেবা ইহা ব্যবহাব করেন সে বিষয়ে সন্দেহ নাই কিন্তু কতক কবিবাজেবা ও</p>
+<p>দিয়াজব দমন করা যায় না। জরেব প্রথম হোমিওপ্যাথিক চিকিৎসকেবা যে প্রচ্ছন্ন</p>
+<p>অবস্থা কুইনাইন প্রয়োগে শির:বেদনা ও ভাবে অনেক সময়ে ব্যবহার কবেন, তাহা</p>
+<p>শারীরিক অসচ্ছলতা বুদ্ধি পায়। শারীরিক</p>
+<p>নাই। “কুইনাইনের কাহারও অবিদিত</p>
+<p>উত্তাপ হ্ৰাস ও ধৰ্ম হইলেই কুইনাইন দেওয়া জ্ব।” বনিয়া কোন কোন চিকিৎসক রোগীর</p>
+<p>আবশ্রক। প্রথম মাত্রা ১০ প্রেক ছব মনে এক নুতন বিধান জনাইয়া দেন, কিন্তু</p>
+<p>বা আট ঘণ্টা অন্তর ৫ গ্রেণ করিয়া ২াও বার জলাই, ১৮৯৯]</p>
+<p>ম্যালেরিয়!। দিবে, পরে ২াও দিন ৫ গ্রেণ করিয়া ২ ৩ বার</p>
+<p>ঘটিত ঔষধ বা তৎসঙ্গে আসে নিক দেওয়া দিবে। কুইনাইন পরদিন জ্বরের আক্রমণ</p>
+<p>আবশ্যক। এতদ্বতীত ৫ হইতে ১৫ গ্রেণ</p>
+<p>কুইনাইন ৫.৭ দিন অন্তর ৬। সপ্তাহ দিবে। নিবারণ করিতে না পারিতে পাবে, কিন্তু ইহার প্রকোপ প্রায়ই হাস করিয়া থাকে।</p>
+<p>এইরপ করিলে পুনবাক্রমণ প্রায় হয় না।</p>
+<p>মধো মধো কোষ্ঠ পরিকার করিবে। সলফেট প্রথম মাত্রা এককালীন ১০ গ্রেণনা দিয়া জ্ঞ বিচ্ছেদকালীন ৫ গ্রেণ মাত্রায় হই ঘণ্টা</p>
+<p>অবু সোডা বা কারলসবাড় ওযাটার প্রতি অন্তর এ৪ বার দিয়াও বিশেষ উপকাব পাই,</p>
+<p>সপ্তাহে একবার করিয়া দেওয়া যায়। লোহ এই পদ্ধতি আমরা সর্ব্বদাঅবলম্বন করিয়া</p>
+<p>ও আর্সে নিক এক পক্ষ সেবন করিয়া এক থাকি। প্রথম ছই দিন এই মাত্রায় দিয়া</p>
+<p>সপ্তাহ বাদ দিয়া পুনবায় আব এক পক্ষ পরে ৫--&gt; গ্রেণ প্রত্যহ ৩া৪ দিন দেওয়া</p>
+<p>দেবন করিবে। প্রতি সপ্তাহে একবার যায়। পিল অপেক্ষা মিশ্চার আকারে</p>
+<p>মুহ বিচবেক ও কুইনাইন হুই মাধ সেবন বিশেষ ফললাভ কবা যায়।</p>
+<p>করা বিধেয়। নিমলিখিত মিশ্চার আমরা প্রায়ই দিয়া</p>
+<p>লোহ আর্দেনিক মিশ্চার। থাকি।</p>
+<p>ফেরি এট কুইনিসাইট্রাস---</p>
+<p>0 (219</p>
+<p>লাইকাব আসে নিক হাইডুক্লোর-- ৫ মি কুইনাইন হাইডুক্লোর---</p>
+<p>এসিড হাইড্কোরডিল--- e (19 এদিড হাইড্রাক্লোরডিল-</p>
+<p>১০ মিঃ</p>
+<p>টিঃ নক্স ভগিকা--- e 17: এমন ক্লোর---</p>
+<p>1 (519</p>
+<p>এমন ক্লোব—</p>
+<p>9110 (5 স্পিঃ বোরফর্ম-</p>
+<p>২০ মিঃ</p>
+<p>ইন কোয়াসিয়া--- জল সর্বসমেত—</p>
+<p>দিবসে ছইবার সেব্য। মিশ্রিত করিয়া দিবসে ২াত ঘণ্টা অন্তর</p>
+<p>কুইন:ইনের গাত্রা, প্রয়োগরূপ ও ইহার ১।৪ বার সেবা।</p>
+<p>(Dose of Quinine-</p>
+<p>বিষ্যালয়া । প্রয়োজন হইলে পরে কুইনাইনেব মাত্রা toxic effects and form in which to অৱ করিয়া টিঃ নক্সভমিকা ও লাইকার administer Quinine), কুইনাইন প্রয়ো- আর্দেনিক হাইডুক্লোর উহার সহিত দেওয়া</p>
+<p>গের মাত্রা সম্বন্ধে নানা প্রকার মত দেখা ষায় ।</p>
+<p>যায়। কেহ বা ৩০ গ্রেণ মাত্রায় কেহ বা ৩ গ্রেণ কুইনাইন ব্যবহারকালীন মৃত্রবিরেচক</p>
+<p>মাত্রায় ব্যবহার করেন। কেহ বা জরের প্রথব অবিকাংশ স্থলেই আবস্তক। ম্যালেরিয়া</p>
+<p>উত্তাপ সন্তুও তিন চার গ্রেণ করিয়া তিন জর্জরিত শরীরের পক্ষে পয়ায়-সম্পূর্ণ বিশ্রামে</p>
+<p>ঘন্টা অস্তর প্রত্যহ ৫1% বার দিয়া থাকেন।</p>
+<p>এইরপ কোন একটা রিমিটেণ্ট ফিবারে ব্বোগীকে রাধিবে। জর সম্পূর্ণরূপে বিদুরিত হইলে লোহ</p>
+<p>আমরা ৩াঃ সপ্তাহ কুইনাইন দিতে দেখিয়াছি</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিলাই, ১৮৯৯ অথচ কোন ফল দেখি নাই। এন্থলে প্রত্যহ</p>
+<p>মাত্রায় কুইনাইন যে কেরন অনাবগুক তাহা ৪ আউক্সের ন্যান নহে মধ্যে মধ্যে ৬ আং ও</p>
+<p>নহে, উহা অনিষ্ঠকারী। প্রত্যেক দিন ব্রাণ্ডি দেওয়া হয়। এইরপ</p>
+<p>তিনি কুইনাইন ব্যবহারকালীন উচ্ছ- ব্ৰান্তি প্ৰয়োগ ও দ্বিতীয় সপ্তাহ হইতে ৪।৫</p>
+<p>লিত.পানীয় (Effervescent drink) বিশেষ</p>
+<p>নেবুৰ রস সমন্বিত পানীয় রস ব্যবহাৰ করিতে সপ্তাহ চলিয়াছিল। যোগী ও রোগীর পিতা- মাতাদের সৌভাগ্যে প্রায় ২॥০ মাসের পর</p>
+<p>বলেন। তিনি কুইনাইন বটি বা ট্যাবলাইড আরোগ্য লাভ করে। যদিও একটা স্থবি-</p>
+<p>রূপে ব্যবহার করিতে নিষেধ করেন, কেননা থ্যাত চিকিৎসকের দ্বারা এই চিকিৎসা হইয়া-</p>
+<p>অনেক স্থলে তাহারা শোষিত হয় না। কোন ছিল, আমরা এই চিকিৎসার পক্ষপাতী</p>
+<p>প্রকার অন্ন দ্রব্যের সহিত ব্যবহার করিতে</p>
+<p>বলেন। তিক্তাস্বাদ নিবারণের জন্ম কুই- নহি। যদিও সাধারণতঃ স্থলে অনেক সময় অল</p>
+<p>নাইন, সাইট্রিক এসিডও তিনি একত্রে পুরিয়া</p>
+<p>করিয়া মুথে ফেলিয়া জ্বলের পরিবর্ত্তে ২ আঃ মাত্রায় কোন ফল দেখা যায় না তথাচ ৩০</p>
+<p>লেমনেড,বাবহার করিয়া পান করিতে বলেন। গ্রেণ প্রভৃতি অধিক মাত্রায় দেওয়া বিধেয় নহে, অনেক স্থলে ইহার দ্বারা বিপদক্ষনক ফল</p>
+<p>তিনি নিম লিখিত ফরমুলাও ব্যবহার ফলিতে পারে। কেবল যে কর্ণে ভোঁ</p>
+<p>কবিয়া থাকেন। ও সামান্ত দৃষ্টির ব্যতিক্রম হয় তাহা নহে</p>
+<p>কুইনাইন সল্ফ—</p>
+<p>৩—৬ গ্রেণ স্থায়ী বধিবতা ও এমুব্লাওপিয়া হইতে পাবে।</p>
+<p>এসিড সাইট্রিক— ২০—৩০ গ্রেণ হুৎপিণ্ডের অবসাদ ও দিন্কোপ দ্বাবা মৃত্যু</p>
+<p>স্যাকাৰ্বমল্যাকটিস----</p>
+<p>20 (219</p>
+<p>মিশাইয়া একটা পুরিয়া করিয়া অল্প জলে ঘটিতে পারে। সময়ে সময়ে আর্টিকেরিয়া অল মাত্রা</p>
+<p>দ্রব কবিয়া নিম লিখিত মিশ্চার সহিত গ্রহণ কুইনাইন ব্যবহারেও হইয়া থাকে, আমার</p>
+<p>করিবে। একটা রোগীতে ছই বৎপরে ছইবার উদব</p>
+<p>পটাস বাইকার্ব্ব—</p>
+<p>20-00 (5) রোগের চিকিৎদায় অল মাত্রায় কুইনাইন</p>
+<p>এমন কাৰ্ব্য-</p>
+<p>9-10 (2) ব্যবহারে বিলক্ষণ আর্টিকেরিয়া ছই বারই</p>
+<p>দিরপ আরান্সাই— দেখা দিয়াছিল।</p>
+<p>জল সক্ষ সনেত—</p>
+<p>&gt; 5 912</p>
+<p>আমাদের বিশ্বাস অধিক মাত্রায় কুইনা-</p>
+<p>মিশাইয়া উক্ত পাউডার সহিত ২ হইতে ইন ব্যবহারের বিশেষ কোন ফল লাভ হয়</p>
+<p>ছয় ঘণ্টা অন্তর আবশ্রকমত ব্যবহার করিবে। না। সাধারণ স্থলে ৩০ গ্রেণ কুইনাইন ছই</p>
+<p>পাট্রিক তাহাব ট্রপিকাল ডিজিজ্ দিন মধ্যে দিলে স্বিরাম জর নিবারণ হইয়া</p>
+<p>নামক পুস্তকে লিথিয়াছেন, এক টুকরা পাকে বোর্ণেইউ (Burny yeo) বলেন, কঠিন</p>
+<p>কটি ও সাথন খাইয়া একটেবল স্পুন চুণ্ণের সবিরাম জ্বরে ৪০ গ্রেণের অধিক কুইনাইন</p>
+<p>সহিত কুইনাইন পাউডার ব্যবহার করিলে জাৰশ্যক হয় দা। তিনিও বলেন, অধিক</p>
+<p>তিক্রাস্থাদ পাওয়া যায় না। €লাই, ১৮৯৯]</p>
+<p>ম্যালেরিয়া।</p>
+<p>অব কুইনাইন উহার অর্দ্ধ পরিমাণ টার্টারিক অত্যস্ত বমন বশতঃ অথবা অস্ত কোন</p>
+<p>এসিড ছারা দ্রব করিয়া ব্যবহার করিবে। কারণে যথন কুইনাইন মুথ দিয়া থাওয়ান</p>
+<p>১. হইতে ১ গ্রেণ পরিব্রুত জ্বলে দ্রব না যায়, তথন বাহ্যে ছার দিয়া ব্যবহার করা যায়। প্রথমে রেকটমকে ধৌত করিয়া</p>
+<p>কবিয়া এক মাত্রা ব্যবহার করিবে। জ্বরু-</p>
+<p>তর রোগে এইরপ মাত্রায় তিনবার ব্যবহার লইবে, তৎপরে ১০---২০ গ্রেণ হাইড ক্লোবেট ষ্ব কুইনাইন ষত্যন্ন হাইডুক্লোবিক এসিড</p>
+<p>করা যাইতে পারা যায়। এই দ্রবনুতন ডিলে দ্রব করিয়া ছই তিন আউন্স পাতলা</p>
+<p>প্রস্তুত করিয়া ফুটাইয়া লইবে। ছুঁচ এণ্টি- মিউসিলেজ অব ষ্টার্চ্চ বা সিদ্ধ এরারুটের</p>
+<p>সেপ্টিক দ্রবে কিয়ৎক্ষণ রাধিয়া ব্যবহার</p>
+<p>कतिरतः। भूषिग्रान, क्याश्र्मात्र अथवा ८७न्छ- সহিত মিশ্রিত করিয়া উহাতে কয়েক ফোঁটা</p>
+<p>য়েড পেশী বাছস্থানে প্রয়োগ করিবে। ( e-&gt; • মি: ) টি: ওপিয়াই মিশাইয়া একটি লম্বা টিউব দিয়া যতদুব উচ্চে পারা যায়</p>
+<p>রোমনগরে মারাত্মক জ্বে ১৫---২০ গ্রেণ প্রয়োগ করিবে। বিশেষ সাবধান না লইলে</p>
+<p>কবিয়া ২৪ ঘন্টায় ৩।৪ বার দিয়া থাকে। উহা বাহির হইয়া যাইতে পারে।</p>
+<p>কথন কথন হাইপোডার্শ্মিক ইন্জেনকৃসন</p>
+<p>প্রয়োগের পর টেটেনস উপস্থিত হয়। হাইপোডার্শ্মিক রূপে ব্যবহার (Hypodermic injection), যে দকল প্রকার</p>
+<p>কুইনাইন ইহার কারণ নহে। এই সকল</p>
+<p>স্থলে টেটেনস ব্যাকসিলাই অপরিদ্ধার 🛒 চ ম্যালেরিয়া জ্বরে অত্যস্ত বমন থাকে, অথবা</p>
+<p>অথবা অপরিষ্কার ঔষধ দ্রব শরীরে নীত রোগী অচৈতন্ত অবস্থায় থাকিলে ও গলাধঃ-</p>
+<p>হইয়া টেটেনস উপস্থিত হয়, সেই জন্ম ওষধ করণে অসমর্থ হইলে এবং রেক্টমেব উগ্রতা</p>
+<p>দ্রব ও ছুঁচ পরিষ্ঠার ও এসেপ্টিক করা থাকিলে হাইপোডান্মিক ইন্জেক্সন কুই-</p>
+<p>উচিত। কোন কোন উষ্ণপ্রধান দেশে নাইন ব্যবহারই প্রশন্ত। যে সকল স্থানে</p>
+<p>টেটেনদের প্রাহ্নর্ভাব অত্যস্ত</p>
+<p>অধিক। জীবন সঙ্কটাপন্ন অথচ কুইনাইন ক্রিয়া শীঘ</p>
+<p>পশ্চিম আফ্রিকায় সামান্ত ক্ষত ও মুন্ত্রিকা প্রয়োজন তথায় হাইপোডান্মিক রূপে কুই-</p>
+<p>সংলগ্ন হইয়া অপরিষ্ঠার হইলে টেটেনস নাইন একাস্ত আবশ্রুক। যদিও ইহা রোগীর</p>
+<p>উৎপন্ন হয়। সেনিগ্যান্বিয়ায় করাসিরা ইহা পক্ষে কিঞ্চিৎ কণ্ঠকর ও স্ফোটক হইবার</p>
+<p>বিলক্ষণ জ্ঞাত হইয়াছেন। কোন একটা সম্ভাবনা আছে, তথাচ রোগের গুরুত্ব বোধে ইহা ব্যবহার করা উচিত। হাইপোডার্শ্মিক</p>
+<p>ভদ্তলোক ফল্পোল্যান্ডে ভ্রমণ করিয়া বলিয়া-</p>
+<p>ছেন যে, তথাকার কোন জানিত তাহাদের জন্ত ব্যবহারের পক্ষে এসিড হাইড্রোরেট</p>
+<p>তীর কেবল এক প্রকার কর্দমে নিমগ্ন ষ্মব কুইনাইন (নৃতন ফার্শ্মাকোপিয়া অন্থ-</p>
+<p>করিয়া বিষাক্ত করে। এই তীর দ্বারা ক্ষত ষারী) বিশেষ উপযোগী। ইহার ১ গ্রেণ</p>
+<p>হইলে টেটেনস নিশ্চয়ই হয়। আনেক উষ্ণ- এক মিনিম জলের কমেও দ্রব হয়। হাইড- রোমেট অব কুইনাইনও জলে এক্নগ দ্রব</p>
+<p>প্রধান দেশে টেটেনস ব্যাসসিলাই বিস্তার হয়। এইরপ কুইনাইন না পাইলে সল্ফেট</p>
+<p>অত্যস্ত অধিক। এই সকল দেশে শিশুদের</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জুলাই, ১৮৯৯</p>
+<p>কুইনাইন এই রূপ ব্যবহার করিয়া অনেক মৃত্যু অনেক স্থলেই টেটেনস দ্বারা হিইয়া</p>
+<p>মারাত্মক ম্যালেরিয়া রোগে বিশেষ উপকার থাকে। স্থতরাং যে যন্তের দাবা জীবন রক্ষা</p>
+<p>প্রাপ্তাহইয়াছেন। ৩০টা রোগীকে এই রূপ হয়, অসাবধানতা বশত: তাহাব যেন মৃত্যুর</p>
+<p>চিকিৎসা করিতে একটীব মৃত্যু হয় নাই। কাৰণ না হয়।</p>
+<p>পক্ষাস্তবে ১৬টা বোগীকে হাইপোডার্মিক শিরার মধ্যে কুইনাইন ইঞ্জেকুসন</p>
+<p>রূপে কুইনাইন ব্যবহাবে ৫টির মৃত্যু হইয়াছে। (Intervenous injection of Quinine)</p>
+<p>কুইনাইনে ক্রিয়া প্রকরণ (Mode মারাত্মক অবিরাম জরে যেথানে রোগী অজ্ঞান অচৈতত্তহইয়া থাকে ব্যকসেলী (Dr Baccel of action of Quinine), কি রপে যে কুই-</p>
+<p>নাইন কাৰ্য্য কবে, তাহা এখন ভাল করিয়া ly) নিম্নলিখিত কুইনাইন দ্রব শিবা মধ্যে</p>
+<p>বুঝা যায় নাই। কুইনাইন সকল প্রকার প্রবেশ করিতে বলেন।</p>
+<p>উন্মুক্ত এমিবার উপব বিষ ক্রিয়া প্রকাশ</p>
+<p>কুইনাইন হাইডুক্লোর—</p>
+<p>2000</p>
+<p>করে দেইজন্য অনেকে মনে কবেন নে, ইহা</p>
+<p>সোডিক্লোরাইড—</p>
+<p>&gt;২গ্রেণ</p>
+<p>ম্যালেরিয়া প্লাসমোডিয়ম উপর সেই রূপ</p>
+<p>পরিস্রুত জল----</p>
+<p>২ 🛉 ডাম</p>
+<p>এই দ্রব ফুটাইয়া ফিলটাব কবিয়া লইবে।</p>
+<p>কার্য্য করে। কেছ কেছ মনে করে যে,</p>
+<p>ইহা ফ্যাগসাইটদিগকে উত্তেজনা কবিয়া</p>
+<p>হিনিকরোসিড]' সব্রিমেট</p>
+<p>মাবায়ক</p>
+<p>কাৰ্য্য করে, ইহা ম্যালেবিয়া কীটাণুর স্বাভা- ম্যলেরিয়ার (Pernicious form) এইরপ</p>
+<p>বিক শত্রু। অন্তান্ত পবীক্ষকেরা বলেন যে, ব্যবহার করিয়া থাকেন। তিনি এক ভাগ</p>
+<p>কুইনাইন শ্বেত কণার অবসাদ আনম্বন করোসিভ সব্লিমেট্ তিন ভাগ সোডিয়ম</p>
+<p>করে। কুইনাইনে সকল শোণিত কীটাণু ক্লোরাইড এবং সহস্র ভাগ পরিষ্কৃত জল দ্ব</p>
+<p>বিনষ্ট হয় না; কেননা পক্ষী, সরীস্থপের ব্যবহার করিতে বলেন। প্রথমে 📩 গ্রেণ</p>
+<p>শোণিতে প্লাসমোডিয়ম স্থায় কীটাণু ইহার আরম্ভ করিরা এগ্রেণ পর্য্যস্ত দিয়া থাকেন।</p>
+<p>দ্বারা বিনষ্ট:হয় না। এক্বোরুয়েন্টের উপরে একটী ব্যাণ্ডেঙ্গ</p>
+<p>মন্নযা শরীরে অর্দ্ধ চন্দ্রবৎ ল্ল্যাসমোডিয়ম বাঁধিলে নিম বাহুব শিরা সকল শোণিতে</p>
+<p>ভিন্ন অন্ত সকল প্রকার কীনাণু কুই- পূর্ণ হয়। নিয় বাহুর অত্যন্তব দিকে একটা</p>
+<p>নাইন ছারা অদুশ্র হয়। কেহ কেহ বলেন ক্ষুদ্র শিরাতে ছুঁচ নিম্ন হইতে উপর দিকে</p>
+<p>ম্যালেরিয়া কীটাণুর উন্মক্ত স্পোর (বীজ্ঞ) প্রবেশ কর্গাইবে, পরে ব্যাণ্ডেজ খুলিয়া দিয়া</p>
+<p>সকল ও করপক্ষালর মধ্যস্থিত অপরিপক্ ধীরে ধীরে ঔষধ প্রবেশ করাইবে। যদি</p>
+<p>কীটাণু সকলের উপর কুইনাইন বিশেষ কার্য্য বিদ্ধ হ'লে ক্ষুদ্র অর্ধ্বদের ন্তায় হইয়া উঠে</p>
+<p>পরিপরু প্ল্যাসমোডিয়মের উপর</p>
+<p>করে। তাহা হইলে জানিবে যে শিবার মধ্যে ছুঁচ</p>
+<p>কোন কাৰ্য্য করে না। স্নতরাং প্লাস- প্রবৃষ্ট হয় নাই। বিদ্ধ স্থান কলডিয়ন দ্বারা</p>
+<p>মোডিন্নমের বিকাশেরপূর্ব্বে কুইনাইন দেওয়া আরুত রাথিবে। কুইনাইনের ক্রিয়া শীভ্র</p>
+<p>আবশ্রক। অনেকে বলেন, কুইনাইন বৃহৎ প্রকাশ পার। ব্যাকিসিলি বলেন ১৫গ্রেণ জুলাই, ১৮৯৯]</p>
+<p>ম্যালেরিয়া। ইফ্রাকরপস্থিউলাব (Infracorpuscular</p>
+<p>হইলে যেমন নিদ্রিত কীটাগুকে জাগ্রত</p>
+<p>করে দেইরপ পিউরপুরাল অবস্থায়ও হইয়া stage) অবস্থা প্রাপ্ত প্লাসমোষ্টিয়মেব</p>
+<p>থাকে। ছই এক মাত্রা কুইনাইন এ অবস্থায় উপর কার্য্য কবে, সেইজন্ত ইহাবা জ্বের</p>
+<p>কোন ক্ষতি কবে না অথচ জ্বের উৎপত্তি বুদ্ধি কালীন কুইনাইন ব্যবহাব কবেন।</p>
+<p>নিবাশিত হইক্তেপারে। আমবা স্বিরাম অর্দ্ধ চন্দ্রবৎ কীটাণুব উপর কোন কার্য্য করে</p>
+<p>ম্যালেবিয়া জ্বেব কুইনাইন ব্যবহাবের না এবং উহাদিগকে লাঙ্গুল বিশিষ্ঠ হইতে</p>
+<p>বিষয় আলোচনায় কিছু অধিক সময় লইয়াছি। নিবাৰণ করিতে পারে না।</p>
+<p>কুইনাইন যে ম্যালেবিয়া জ্বের অব্যর্থ ঔষধ. ইহা আন্চর্য্যের বিষয় এই 🛛 বুইনাইন</p>
+<p>তাহা আমরা পুর্ব্বে বলিয়াছি। বাস্তবিক বিশেষতঃ অৱমাত্রায় কথন কথন গুপ্ত</p>
+<p>যদি কোন বোগের কোন বিশেষ রোগ ম্যালেরিয়া প্রকাশ কবিয়া দেয়, জব উৎপন্ন হয়। মিনারাল ওয়াটার, সমুদ্র স্নান, হাইড্রো-</p>
+<p>নাশক ঔষধ থাকে, তাহা ম্যালেরিয়া জ্ঞারে</p>
+<p>কুইনাইন ও উপদংশ বোগে পাবদ আও- প্যাথিক চিকিৎসায় এইরূপ জব হইয়া থাকে।</p>
+<p>ডাইড্ অব পটাস্।</p>
+<p>কুইনাইন ব্যবহার শিশু সন্থানদিগকে প্রত্যহ ২-৬ গ্রেণ কুইনাইন আবশ্রুক মত ৩,৪ দিন দেওয়া</p>
+<p>সম্বন্ধে অনেক স্থলে অনেক কুদংস্কাব আছে।</p>
+<p>“কুইনাইনে জন আটকাইয়া যায়” কুই- यांत्र ।</p>
+<p>নাইনেৰ জ্বৰ এই ৰূপ কথা অথবা আপামর গর্ভাবন্ধায় কুইনাইন (Quinne m pregnency) গৰ্ভৰতি স্ত্ৰীলোকদিগকে সাব-</p>
+<p>সাধাবণ লোকেব মুখে শুনিতে পাই। আমরা ধান পূর্ব্বক কুইনাইন দেওয়া অবশ্চক।</p>
+<p>অধিক মাত্রায় কুইনাইন ব্যবহাবেব অপ- দময়ে সময়ে ইহার দ্বারা গর্ভস্রাব হয়। গর্ভ-</p>
+<p>কাবিতার বিষয় উল্লেখ করিয়াছি। সেই</p>
+<p>জন্ত কুইনাইন সেবনের বিধি আমরা বিশেষ দ্রাবের আশঙ্কায় একেবাবে কুইনাইন না</p>
+<p>করিয়া বর্ণনা করিলাম। এক্ষণে আমরা রোগের দেওয়া যুক্তি সঙ্গত নহে। প্রয়োজন মত</p>
+<p>প্রথম ও দ্বিতীয় অবস্থার বিষয় কিছু বশ্লি শল মাত্রায় (তিন মাত্রায়) ৩৪ দেওয়া গাঁইতে পারে। পুন: পুন: জবাক্রম হইলে</p>
+<p>অন্যকার প্রস্তাব শেষ করিব। পর প্রস্তাবে</p>
+<p>অবিরাম জন্ধ ও উহার আন্থ্যঙ্গিক উপদর্গ গর্ভবাব হইবার অধিক সন্তাবনা। অর</p>
+<p>প্রভৃতি বর্ণন করিব। কুইনাইন প্রয়োগে সেরপ সম্ভাবনা নুহে। প্রসবের পর কুইনাইন (Quinne</p>
+<p>भिठा जरम्हा (cold stage), ध वरशा in pueperal state) !--- Arice (त्रेश) (--- Arice (त्रेश)</p>
+<p>অনেক স্থলে রোগীকে লেপ বা কম্বল প্রসর কালীন অধবা প্রসবের অব্যবহিত</p>
+<p>প্রভৃতির দ্বারা আবৃত করা ভিন্ন অস্থ কোন পরে ৫গ্রেশ মার্কীয় করেক বার কুইনাইন</p>
+<p>রূপ চিকিৎসার প্রয়োজন হয় না। দেওলা ভাগ। কোন আকল্মিক দৈব</p>
+<p>অধিক কম্পন হাইল গরম জলের प्राज्य रगेठः नवीरवव (ठीन वाका (Shock)</p>
+<p>বোতল হস্ত পদে দিবে, উষ্ণ পানীয় অথবা গাঁদিগ ৰাখুৱা অতিনিক্ত শারীরিক কাব্য</p>
+<p>উষ্ণ উত্তেশক উপধার্মি নাইটাইট অব-</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিলাই, ১৮৯৯</p>
+<p>কীঙাণু গঝলের উপর কার্য্য করিতে অবসর এলিম এবং অন্ত প্রকাব নটেট্রাইটস্ শীঘ্র কম্পন নিবারণ করে, কিন্তু পরবর্ত্তী উষ্ণ</p>
+<p>পায়। কিন্তু শারীরিক উত্তাগ বুদ্ধি হইতে</p>
+<p>দিলে কুইনাইনের কার্য্য গ্রহ্বার পূর্ব্বেই অবস্থার কোন পরিবর্ত্তন করে না। কেহ বলেন. বোগের প্রথম অবস্থায় অর্থাৎ লক্ষণ</p>
+<p>রোগীর মৃত্যু হেয়। সেই জন্ত শীতল জলে</p>
+<p>ন্নান, মস্তকে বরফ প্রভৃতি জ্বত্যস্ত আবশ্রক। প্রকাশ হইবার প্রাবন্ধে 🔒 হইতে ২ গ্রেণ</p>
+<p>শাবীরিক উত্তাপ ১০৬ হইলে স্নান দিবে. মাত্রায় পাইলোকারপিন হাইপোডার্ম্মিক রূপে ব্যবহার করাতে বোগ প্রকাশ পাইতে পারে</p>
+<p>১০১ বা ১০২F. হইলে</p>
+<p>স্নান</p>
+<p>বন্ধ at 1</p>
+<p>করিবে ।</p>
+<p>এটোপিনও ব্যবহাব কবা হইয়াছে,</p>
+<p>এই সকল অবস্থায় উত্তাপ নাশক ঔষধ উহাব উপর নির্ভর কবা যায় না। ক্লোরফর্ম</p>
+<p>যথা ফেনএসেটন, এণ্টিফেবরিণ, এণ্টিপাইরিণ পূর্ধ মাত্রায় (২০-৪০ মিনিম) অথবা এক</p>
+<p>প্রভৃতি ঔষধ অনেকে ব্যবহার করিয়া পূর্ণ মাত্রায় অপিয়ম প্রয়োগে রোগের</p>
+<p>थारकन। डाउनांत (Posta कमानमन (Partic অবস্থিতি কাল ও প্রকোপ হ্রাস হইতে পারে। manson) তাঁহার "উল্ল প্রধান দেশের রোগ"</p>
+<p>পুস্তকে লিথিয়াছেন যে, উহারা কোন শোণিতস্থাৰ উগ্ৰবিবেচক, বমন</p>
+<p>কারক ঔষধ, কপিং ও ব্লিষ্টার প্রভৃতি ব্যবহাবে</p>
+<p>কার্য্যেরইনহে ববং অপকার হুইয়া থাকে। সময়ে সময়ে উপকার পাওয়া গিয়াছে কিস্তু</p>
+<p>এ সম্বন্ধে আমাদের মতও প্রায় এইরপা</p>
+<p>সময়ে সময়ে দাবধান পূর্ব্বক ব্যবহারে ইহার এই সকল ঔষণ এখন কদাচ ব্যবহার হয়।</p>
+<p>ধারা উপকার হইতে প্লারে। আমাদের ষ্ণৃত্ব বিবেচক ঔষধ বোগেব প্রথম অবস্থায় ব্যবহারে প্রবর্ত্তী চিকিৎসায় বিশেষ সহাযতা</p>
+<p>দেশে জবে স্নানের বিরুদ্ধে যেরপ সংস্কাব,</p>
+<p>তাহাতে ন্নান দিতে হইলে অনেক চিন্তার কবে ।</p>
+<p>মধ্যে আমাদিগকে পড়িতে হয়। এই সকল ু উন্ধ অবস্থ। (Hut stage), উ্তাপ স্বঁত্যন্ত বৃদ্ধি হইলে--&gt;০৬।&gt;০৭.ডিগ্রি হইলে</p>
+<p>স্থলে চুই এক মাত্রা ফেনএসেটিন উত্তেজক</p>
+<p>ঔষধের সহিত দেওয়া যাইতে পারে। আমরা শীতল জলে সান, রেষ্টমে বরফ জলের</p>
+<p>বালকদিগের উত্তাপাধিক্যে প্রায় ইহা ব্যবহার পিচকিরি, মস্তকে বরফ, কোলভ কমপ্রেস্</p>
+<p>করি, „বালকদিগের উত্তাপাধিক্যে আক্ষেপ প্রভৃতি বিশেষ প্রয়োজন। উত্তাপ হ্রাস হইলে</p>
+<p>(convulsion) উপস্থিত হইয়া বিপদ বুদ্ধি কুইনাইন</p>
+<p>হাইপোডাস্মিঁক রূপে অথবা</p>
+<p>করিতে পারে। স্থতরাং ইহাদের পক্ষে শিরা মধ্যে প্রয়োগ করিতে কেছ কেহ</p>
+<p>অধিকক্ষণ উত্তাপাধিক্য থাকিতে দেওয়া আদেশ করেন, এই রূপে তিন ঘণ্টা অন্তর দিতে বলেন, ৩০ গ্রেণ দেওয়া হইলে বন্ধ</p>
+<p>কোন প্রকারেই বিধেয় নহে।</p>
+<p>জ্ঞরের করিতে বলেন। শারীরিক উত্তাপ এ৪ঘন্টা</p>
+<p>দমর ফিবারমিশ্চার অর্থাৎ দশ্বকারক ঔষধ</p>
+<p>ও জন্মের বিচ্ছেদে কুইনাইন ইহা আমানের হ্রাস অবস্থায় রাথিতে পারিলে কুইনাইন মন্তিক্ষের শোশিছু প্রণানীর মধ্যে সঞ্চিত</p>
+<p>দেশের আবাল রন্ধ বনিতা সকলেই ব্যবস্থা জুলাই, ১৮৯৯]</p>
+<p>ম্যালেরিয়া। করিয়া থাকেন। ছই একটা ফিবারমিক্ষারের</p>
+<p>ম্পি: কোরফরম---</p>
+<p>২•মিনিম ব্য বহা নিমে দেওয়া গেল।</p>
+<p>একোয়া আরনসাই—</p>
+<p>মিশ্রিত করিয়া একমাত্রা করিবে। লাইকৰ এমন এদিটেটিস্--</p>
+<p>২ ডুমি</p>
+<p>এসিড সাইট্রিক—</p>
+<p>3.029 স্পিঃ ইথাবনাইটি ক---</p>
+<p>২০মিনিম</p>
+<p>এসিড হাইডুসিয়ানিক ডিল-১--২মিনিষ টিং হারদিয়ামাই—</p>
+<p>২০মিনিম</p>
+<p>3 W1: পটাস বাইকার্ক—</p>
+<p>&gt; গ্রেণ</p>
+<p>মিশ্রিত কবিরা একমাত্রা করিবে। সিশাপজাবনসাই---</p>
+<p>১তাম</p>
+<p>উভয় মিশ্র একত্রে উচ্চলিত অবস্থায় জল নৰ্কসমেত-</p>
+<p>&gt; সাং</p>
+<p>পান করিতে দিবে, জ্ঞবের সহিত বিমমিষা মিশ্রিত করিয়া একমাত্রা কবিবে। তিন</p>
+<p>বমন থাকিলে দেওয়া যায়। ঘণ্টা অন্তর দিবা বাত্রে ৫।৬ বার দিবে।</p>
+<p>পটাস বাই কার্ক ভিন্ন অন্ত ক্ষাব ঘটিত</p>
+<p>থ্ৰষধ উচ্চলিত মিশ্চাব প্ৰস্তুত করিবাব অস্তু</p>
+<p>ৰ্যবহার কবা যায়। যে পরিমাণে সাইট্রিক সোডিসালি সিলস---</p>
+<p>&gt;•(গ্ৰণ</p>
+<p>এসিড যে পণিমালে ক্ষারকে সমক্ষারায় করে ম্পি: এমন এবোম্যাট-</p>
+<p>২•মিনিম</p>
+<p>তাহার তালিকা নিম্নে দেওয়া গেল। লাইক এমন এসিটাস—</p>
+<p>২ডাম টি হায়সিয়ামাই---</p>
+<p>২•মিনিম জল সর্বাসমেত---</p>
+<p>পটাশ বাইকার্কা----</p>
+<p>283 (519</p>
+<p>পটাশকাৰ্ব্ব--</p>
+<p>202014 মিশ্রিত করিয়া একমাত্রা কবিবে।</p>
+<p>সোডাবাইকাৰ্ম—</p>
+<p>2. (39 তিনঘণ্টা অন্তব দিবা রাত্রে ৪-- ৬বার দিবে।</p>
+<p>087 (39</p>
+<p>সোডাকার্বন উপরোক্ত প্রাত্তাকটীতে টীং দিক্লোনা ২০</p>
+<p>এমন কাৰ্বল-</p>
+<p>&gt;৪৭ হোন মিনিম হইতে ৩০ মিনিম মিশ্রিত করা যায়।</p>
+<p>ম্যাগকাৰ্ব্ব—</p>
+<p>&gt;&gt;ই হোন</p>
+<p>ইহার যে কোনটি ১৭গ্রেণ সাইটিক এসিড এফার ভেসেন্স ফিবাঁরমিশ্চার।</p>
+<p>দারা প্রায় সমক্ষারাম হয়।</p>
+<p>ঘর্মের অবস্থা (Sweating stage) দিহাপ আরনসাই---</p>
+<p>এ অবস্থায় বিশেষ কিছু করিবার আবশ্রক</p>
+<p>&gt; দাম পটাশ বাইকাৰ্ক-</p>
+<p>হর না। গাত্র পুছাঁইয়া দিয়া গীত্র বস্তু</p>
+<p>26(3)4 লাইকর এমন এনেটেটিস----</p>
+<p>বদলাইয়া দিবে। যদি ধর্ম অত্যস্ত অধিক</p>
+<p>২ড্ৰাম টিং হায়সিয়ামাই -</p>
+<p>হয় ও ধমনীর গতি সন্দ হইয়া আইদে</p>
+<p>২০মিনিম</p>
+<p>ভিষক-দর্পণ।</p>
+<p>[জুলাই, ১৮৯৯ রোগীকে অৱ অৱ তরল থাদ্য হগ্ধ বা তথ</p>
+<p>मिलाः द्वानकतम---</p>
+<p>২০মিনিম দিবে। প্রযোজন হইলে উহাব সহিত অৱ</p>
+<p>টিং নৱাভমিকা—</p>
+<p>মিনিম মাত্রায় ব্রাণ্ডি দিবে। ঘর্ম্ম বন্ধ কর্বা আবশ্রক</p>
+<p>জল সর্বাসমেত—</p>
+<p>১আং হইলে পিক্রটকাসন 😓 গ্রেণ মাত্রায় ২ঘণ্টা</p>
+<p>মিশ্রিত কৰিয়া একমারা কবিবে অন্তর ব্যবহার কবা যায়। উতাব সহিত</p>
+<p>২। ৩ঘণ্টা অন্তব দিবে। উত্তেজক ঔষধ বিশেষতঃ ভাইনম্গ্যালিগাই</p>
+<p>পরে ইহাবই সহিত ৫গ্রেণ কুইনাইন দেওয়া যায অথবা নিরলিথিত ব্যবস্থা মত ঔষৰ দেওয়া যায়।</p>
+<p>মিশাইযা ৩।৪মাত্রা দিবে।</p>
+<p>প্রযোক্সন হইলে ইহাব সহিত ভাইনম এসিড্সল্ফএবোম্যাট—</p>
+<p>&gt;৫মিনিম</p>
+<p>৫---&gt;০মিনিষ</p>
+<p>গ্যালিসাই ও দেওয়া যায়। টিং বেলেডোনা---</p>
+<p>শৈশবাময়।</p>
+<p>লেখক—এঁযুক্ত ডাক্তাব শশিকমাব বায়।</p>
+<p>( পূর্ব্ব প্রকাশিতের পর )</p>
+<p>হয়। তজ্জন্ত অনেকে ভ্রম ক্রমে ইহাকে তত ফুন্ফুনাবরক ঝিল্লি প্রনাহ।</p>
+<p>সাজ্যাতিক পীডা মধ্যে পরিগণিত কবেন না।</p>
+<p>(PLEURISY.)</p>
+<p>অগচ অনেক বিলম্বে ইহাব শোচনীয় পৰি</p>
+<p>ণাম ফল প্রত্যক কবা যুয়। অপব এক বক্ষঃগহনবেব অন্তান্ত পীডাব তুলনায় এক সন্দি কাশী ব্যতীত প্রুবিদীব সংখ্যা</p>
+<p>কাবণেও প্রবিদ্যাব ভবিষ্যৎ মন্দ কলের প্রতি অবিক। শিওদিগেব সহজেই গুবিদী হইযা</p>
+<p>তত মনোগোগ আকর্ষিত হয় না---বন্নস্ক ণাকে সত্য, কিন্তু অনেক হলে প্রকৃত পক্ষে</p>
+<p>অপেক্ষা তুলনায় শিশুর ্রুবক্ষা গহ্বরের আব বোগ নির্ণীত হয় না। শিশুৰ সামান্ত একটু</p>
+<p>অল সমযেব মধ্যে পুরো পরিণত হয়। , পৃয়ে দ্রব এবং তৎসহ সামান্ত কাশী হটলে তাহা</p>
+<p>পবিণত হইলে শিশুর পোষণ কার্য্যের বিষ্ণ অনেক স্থলে সামান্ত সন্দিকাশী বলিয়া উপেক্ষি ত</p>
+<p>উপস্থিত হওয়ায় স্থানিক এবং ব্যাপক নানা হইযা থাঁকে। পবস্তু অন্থান্ত পীডায় অনেকস্থলে</p>
+<p>প্রকৃতিব পীড়া উপক্ষি হয়—তথন সেই পরিণাম আশু মন্দ হইয়া থাকে। কিস্তু</p>
+<p>উপস্থিত পীড়াই মূল পীড়া ক্ললে পরিগ্রন্থিত পুবিসীৰ মন্দ ফল জনেক বিলম্বে উপস্থিত</p>
+<p>হওয়ায় ইহা যে গ্রুবিসীব পরিণামের পরস্প-</p>
+<p><em>Scan pages 11–22 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_৯,_সংখ্যা_১-_২/nid=2677723">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>ষধা ষ্টাৰ্ণম ও ভাৰ্টিব্ৰা বড়ির মেদ ক্লফবর্ণ ও</p>
+<p>প্রণালী ভিন্ন তম্ভ মধ্যে ক্ষুদ্র রূহৎ কোষে শোণিতে পূর্ণ হয়।</p>
+<p>পাওয়া হায়।&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. রেমিটেণ্ট ফিন্ডার">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. রেমিটেণ্ট ফিন্ডার
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

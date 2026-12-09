@@ -1,0 +1,577 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2677723-text/2.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ভিষক-দর্পণ (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-2_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. পোঁট্কা মাছ বা মৎস্থ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. রিট্রেকশন অফ্ গমে স্পিরিট এমোনিয়া এরোমাটিক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. রেমিটেণ্ট ফিন্ডার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. গর্ভাবস্থায় পোণিতন্ত্রাব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-2">ভিষক-দর্পণ (2)<a class="headerlink" href="#-2" title="Permanent link">&para;</a></h1>
+<h2 id="-2_1">ভিষক-দর্পণ (2)<a class="headerlink" href="#-2_1" title="Permanent link">&para;</a></h2>
+<p>A MONTHLY MAGA/INF OF MEDICINE IN BENGALL.</p>
+<p>EDITED BY DR. ZUHIRUDDIN AHMAD.</p>
+<p>28, HARRISON ROAD, Calcutta</p>
+<p>Office সম্পাদক---ডাক্তাব মৌলভি জহিরুদ্দিন আহ্ মদ,এল,এম,এস; এফ, সি,ই উ</p>
+<p>এম, আর, সি, পি, (লওন)</p>
+<p>সহকারী সম্পাদক — এীযুক্ত চার্ক্তার, গিরীশচন্দ্র বাগছী।</p>
+<p>আলফ্র, ১৮৯৯।</p>
+<p>২য় সংখ্যা। ৯ম খণ্ড।</p>
+<p>সচীপত্র</p>
+<p>বিষয়।</p>
+<p>লেখকের নাম।</p>
+<p>9611</p>
+<p>শ্রীযুক্ত ডাক্তার গিবীশচন্দ্র বাগছী ১। গৰ্ভাবস্থায় শোণিতস্ৰাৰ</p>
+<p>,, জে, এন, সিত, এম, বি, এম, আর, ২। মালেরিয়া</p>
+<p>দি, পি, (লণ্ডন)</p>
+<p>শশিকৃমার রায় ০। শৈশবাসয়<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">1</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">2</a></sup></p>
+<p>ভিষকৃ-দপণর নিয়মাবলী।</p>
+<p>১। ভিষক-দর্পণের অগ্রিম বার্ষিক মূল্য ৬, টাকা। ছর মাসের জন্ত ১ টাকা। তিন মাদের জন্ম ২, টাকা। প্রতি সংখ্যা ৮০ আনা। মূল্য অগ্রিম দেয়।</p>
+<p>২। ভিষক-দৰ্পণে বিজ্ঞাপন দিতে চইলে প্ৰতি বাব প্ৰতি লাইন 🗸 আনা হিসাৰে; অধিক দিনের হইলে স্বতন্ত্র বন্দোবস্ত কবা যাইবে। এক টাকা কম মুল্যে কোন বিজ্ঞাপন লওয়া ষাইবে না। অগ্রিম মুলা ব্যতীত বিজ্ঞাপন প্রকাশিত হয় না। ৩। যে কোন ব্যক্তি তিন জন গ্রাহকের অগ্রিম মূল্য প্রেরণ করিবেন, তিনি এক খণ্ড পত্র বিনা মূল্যে পাইবেন। ৪। মেডিকাল ষ্টুডেন্টদিপেব জন্ত অৰ্দ্ধ মূল্য। ে। অগ্রিম মূল্য না পাইলে কাহাকেও গ্রাহক শ্রেণীভুক্ত করা হয় না। ৬। ভিঃ পিঃ তে পত্র প্রেরিত হয় না। ৭। যে কেহ ইচ্ছা করিলে ভিষক্-দর্পণে প্রকাশ জন্স প্রবন্ধ পাঠাইতে পারেন। প্রবন্ধ মনোনীত হইলে পত্রে প্রকাশিত হয়। প্রবন্ধে বিশেষত্ব থাকা আবশ্রক, কাগন্ডের একদ্ব পৃষ্ঠায় পবিদ্ধাৰ অক্ষবে লেখা চাই। ৮। ভিষক্-দর্পণ সম্বন্ধীয় চিঠি পত্র ২৮ নং ছাবিসন রোড, কলিকাতা ঠিকানা 纪 অন্তত্র পঠিহিলে তাহাব উত্তব প্রদানে বা তদমুধায়া কার্য্য করিতে আমবা দায়ী নহি ৯। পত্র লিখিতে হইলে গ্রাহক মহাশর অনুগ্রহ পূর্ব্বক স্বীয় কাগজের মোডকে উপরের নম্ববটী উল্লেখ করিয়া পত্র লিখিবেন, নচেৎ উত্তব দেওয়া বা তদমুযায়ী কার্য্য কর হয় না। নম্বব, নাম, ঠিকানা ইত্যাদি স্পষ্টরপে লেখা না থাকিলে যদি কোন গোলযো 🚛 তজ্জন্স আমরা দায়ী নহি।</p>
+<p>১০। টাকা কেবল মাত্র সম্পাদক মহাশয়ের নামে পাঠাইলে হইবে। তিনি প্রাপ্তি স্বীকার করিবেন। অপর কাহারও নিকট প্রের্শ করিলে সম্পাদক মহাশয় তঙ্জন্য দায়ী নহেন। ১১। লেখকগণের মন্তামতের জন্ত সম্পাদক দায়ী নহেন।</p>
+<p>১২। প্রবন্ধ সংশ্লিষ্ট ব্যতীত অপর কোন বিষয়ের জন্ম আমাক্তে কেহ পত্র লিখিবেন না।</p>
+<p>ভিষক-দর্পণ কার্যালয়</p>
+<p>সম্পাদক, ভিষক্ দর্পণ।</p>
+<p>২৮নং হাবিসন বোড</p>
+<p>কলিকাতা</p>
+<p>ভিষক-দর্পণ।</p>
+<p>চিকিৎসা-তত্ত্ব-বিষয়ক মাসিক পত্র।</p>
+<p>Licent</p>
+<p>"वानि इत्छोन्नभः अशाः नीकजरण वि रमोधदेवः" ।</p>
+<p>আগন্ট, ১৮৯৯।</p>
+<p>৯ন খণ্ড।</p>
+<p>গৰ্ভাবস্থায়</p>
+<p>ৰোগিতক</p>
+<p>্ৰথৰ—জযুক্ত ডাতাৰ গিৰাৰচল ৰা চী</p>
+<p>(পুক্ম প্রকাশিতেন পন)</p>
+<p>ডই ষংশে বিভক্ত--- এবর্শন গর্ভের প্রথমাবস্থায় শোণিতসাব।</p>
+<p>A1 ortion)</p>
+<p>ar harantas (mscanner) + 33- Hamorrhage of the carly months</p>
+<p>যের অথই জনারু গহ্বরের শতন শ্লিষ্ঠ পদার্থ of Pregnan y)</p>
+<p>গত সংখ্যায় গৰ্ভসংশিষ্ট শোণিত আৰ</p>
+<p>পর্বে-সপ্রম মাসেব পর্ব্বে নির্গত হওয়া। কিন্তু পম্বন্ধে গর্ভেব প্রথমাবন্ধায় শোণিত স্রাবেব</p>
+<p>সময় গত পার্থক্য নির্ণন জন্ত উক্ত বিভিন্ন শব্দ মধ যে কাৰণ নিৰ্দ্দেশ করা হইয়াছে, তৎ</p>
+<p>ব্যবহৃত হয়। এবর্শন বলিলে এই বুঝিতে সমন্তের মধ্যে সাধারণ গর্ভের প্রথমাবস্থায় স্রাব</p>
+<p>পাবি যে, গর্ভের প্রথমাবস্থায় অর্থাৎ গত- হওরার জন্সই অধিক স্থলে শোণিত আব</p>
+<p>সঞ্চাব হওয়াব পর---ফুলেব গঠন সম্পর্ণ হওয়ার হইতে দেখা যায়। আমবা এইরপ শোণিত</p>
+<p>পূর্ব্বে বহিগত হওযা এবং মিদ্ ক্যাবিজ বলিলে স্রাবগ্রস্তা বোগিণীই অধিক সংখ্যায় প্রাপ্ত</p>
+<p>এই বুঝিতে পাবি যে, ফুলের গঠন সম্পূর্ণ হই। ইহাই গর্ভেব প্রথমাবস্থাব শোণিত</p>
+<p>হওযাব পব ও বহির্বায়তে জ্রণের জীবন-</p>
+<p>ধাবণ-শক্তি প্রাপ্ত হওয়ায় পূর্ব্বে—গর্ভসঞ্চাব স্রাবের প্রধান কাবণ। জরাযুর সাধাবণ গর্ভস্রাব শব্দটী বঙ্গভাষায়</p>
+<p>হওয়াব পব সপ্তন মাসের মধ্যে গর্ভস্রাব ষে ভাবে প্রয়োজিত হয়,ইংবাজি ভাষায এ অবস্থা</p>
+<p>হওয়া। কিন্তু বঙ্গভাষায় এরপ পার্থকাস্চর্ক</p>
+<p>ভিমক-দর্পণ।</p>
+<p>বিগেন্ট, ১৮৯৯ ল্লাব সম্বন্ধে পৃথক ভাবে আলোচিত হওগাই</p>
+<p>পূর্ব্বে ডেলিডিউয়া ভেবা, সেরোটিনা এবং</p>
+<p>বিফেক্সা পবি&lt;েষ্টিত জ্রণ ও বিলি সহ সমস্ত বিধেয় ৷</p>
+<p>ণদার্থ একবাবেই বহির্গত হওয়া আইঞ্চক। নতন গঠন ও পরিবর্ত্তন গর্ভের প্রথমা-</p>
+<p>এই বিষয়টি বিশেষকপে অবগত হওয়া ৰস্থায় জৰায়-গহ্ববে যে সমস্ত অভিনৰ পৰিবৰ্ত্তন</p>
+<p>উচিত। কাবণ ঐ সমস্ত পদার্থ বহির্গত না উপস্থিত হয়। গুর্তস্রাব সংশ্লিষ্ট শোণিতস্রাব</p>
+<p>হল সমযে সমযে চিকিৎসককে অপদস্থিত বুঝিতে হইলে ঐ সমন্ত পনিবর্ত্তন স্মবণ বাখা</p>
+<p>এবং বোগিণীকে বিপদস্থিতা হটতে হয়। ষ্মাবশ্রুক। স্নতবাং পাঠক মহাশারদিগেব উক্ত বিষয় বিশেষকপে জ্ঞান থাকিলেও</p>
+<p>তক্ষ্ম বহিগত পদাথ বিশেষ প্ৰীক্ষা করা</p>
+<p>উচিত। পনীক্ষা কৰিয়া সমন্ত পদাৰ্থ ৰহি- সংক্ষেপে তাহা পুনস্বান স্মন্থ কৰাইয়া দিতে</p>
+<p>গঁত হইল কি না এবং যদি না হইয়া থাকে. ৱাধ্য হইলাম। গভেন প্রথমানস্থান গর্ভসঞ্চাব হুইলেই</p>
+<p>তবে জবাব-গহরবে কোন পদার্থ আবদ্ধ</p>
+<p>আছে, ত'হা স্থিৰ কৰা উচিত। লেখক জবায়-গন্ধবস্থিত গৈগিক বিলি স্থল হইয়।</p>
+<p>ঐদ্রপ পরীক্ষানা কবিয়া কেবলমাত্র ধাত্রীর ড়েসিডিউয়া ভেরাব হুষ্টি হয়। উক্ত শ্রৈত্মিক</p>
+<p>কথায় বিশ্বাস কবিগা অপদস্থিত ২ইয়া নিলিব যে স্থানে জল সংলিপ্ত হয-সেই</p>
+<p>ছিনে--সংক্ষেপে তাহা উল্লিখিত হইতেছে। স্থান আবও অধিক স্থল এবং তথাগ ডেসিডি-</p>
+<p>কলিকাতাৰ পটলডাঙ্গাৰ কোন সম্বন্ধ উয়া সেশেটিনাব উৎপত্তি হয়। এই স্থানেই</p>
+<p>পৰিবাবেৰ একটি বধুৰ শৰ্ভেৰ আবোন্মুথা- ফুলেব উৎপত্তি হট্যা থাকে। ডেসিডিউয়া</p>
+<p>বস্থায় আয়ত হন। এই সময়ে তাঁহাদিগেৰ সেবোটিনাৰ যে অংশ পৰিবন্ধিত হইয়া ভ্ৰূণকে আবৃত কবে তাহাই ডেসিডিউনা নিফ্রেয়া।</p>
+<p>পথিচিত ধাত্রাও আহতা হইয়াছিল। বেথক</p>
+<p>উপস্থিত হও্যা মাত্র উক্ত ধাত্রী বলিল---- ন্দণ যেমন পৰিবন্ধিত হইতে থাকে, ডেসি-</p>
+<p>গর্ভস্রাব অনিবার্য্য-জরাযু-মুথ প্রসাশিত, ডিউয়া বিফ্লেক্সাও সেইরপ ক্রমে পবিবন্ধিত</p>
+<p>প্রবল শোণিত স্রাব এবং ঘন ঘন বেদনা হইয়া ডেসিডিউয়া ভেবাব অভিমুখে অগ্রসব</p>
+<p>হইতেছে। স্তৃতবাং অল্প সময় পবেই গৰ্জা হুইতে থাকে। অধিক পণিবৰ্দ্ধিত হুইলে</p>
+<p>স্রাব হইবে, কার্য্যেও তাহাই ২ইল। ধাত্রী , ডেসিডিউয়া ভেবা ও বিফ্লেক্সা একত্রে</p>
+<p>সংযত শ্বোণিত চাপ সহ ঝিল্লি ইত্যাদি দেখা সন্দিলিত এবং পাতৃলা ২ইযা যায়। পূর্ণ</p>
+<p>ইয়া বলিল—সমস্ত বহিৰ্গত হইয়া গিয়াছে, গর্ভের শেষাংশে ইহা এত পাতলা হয যে, কোবিয়ন ঝিলির উপবে পাতলা স্তবেব</p>
+<p>জ্ঞবাযু-গহ্ববে আব কোন পদার্থ নাই। ন্মারুতিতে অবস্থিতি কবে। জুবায়ু-গহ্বব</p>
+<p>স্নতবাং লেখক সুবল অস্তঃকরণে তাহাই সম্পূর্ণরূপে পবিষ্কার কবিতে হইলে কোষবৎ</p>
+<p>নিংসস্কৃচিত ভাবে অভিভাবকদিগকে অব- ডেসিডিউয়া ছেরা ও ডেসিডিউযা সেবো-</p>
+<p>গত ক্রাইলেন। এক দিন গেল, বক্তস্রাব ট্টিনবে মধ্যস্থিত সমস্ত পৰাৰ্থ নিঃশেষ ক্ৰিয়া</p>
+<p>এবং বেদনা ইত্যাদির নিরুত্তি হয় না। র্হিগত কবিতে হয়। ফুৰ গঠিত হওবাব</p>
+<p>আর্গট, হাইড্রেষ্টিস, হেমিমেলিস ইত্যাদি</p>
+<p>ভিষক-দর্পণ।</p>
+<p>চিকিৎসা-তত্ত্ব-বিষয়ক মাসিক পত্র ।</p>
+<p>"रातिज्ञायसः भवाः नीकजन्त्र किमोर्यसः"।</p>
+<p>আগষ্ট, ১৮৯৯।</p>
+<p>২য সংখা।।</p>
+<p>৯ম খণ্ড।</p>
+<p>গৰ্ভাবস্থায় শোণিতস্ৰাব।</p>
+<p>লেপক – জীয়ত ডাস্তাৰ গিৰীশচন্দ্ৰ বাগচী।</p>
+<p>(পুরু প্রকাশিতের পন)</p>
+<p>5ই অংশে বিভক্ত-এবশা ( I on tion) গর্ভের প্রথমাবস্থায় শোণিতদাব।</p>
+<p>এবং মিন্ক্যাবিজ (miscarnage) । উত্ত- Hæmorrhage of the early months</p>
+<p>য়েব অর্থই জনাযু-সহবরের গর্তসংশ্লিষ্ট পদার্থ of Pregnan y)</p>
+<p>জণ-বহিঃবাযুতে জীবন ধাবণে সন্ম হওয়ার</p>
+<p>গত সংখ্যায় গৰ্ভসংশিষ্ট শোণিত স্থাব</p>
+<p>পূর্দ্ধে-সপ্তম মাসেব পূর্ব্বে নির্গত হ ওরা। কিন্তু সম্বন্ধে গর্ভেব প্রথমাবস্থায় শোণিত আবের</p>
+<p>সময় গত পাৰ্থক্য নিৰ্ণয় জন্ম উক্ত বিভিন্ন শৰ্ম্ব ধ্য যে কারণ নির্দেশ করা হইয়াছে, তৎ</p>
+<p>বাবহৃত হয়। এবশন বলিলে এই বুঝিতে সমন্তের মধ্যে সাধাবণ গর্ভেব প্রথমাবস্থায় স্রাব</p>
+<p>পাবি যে, গর্ভেব প্রথমাবস্থায় অর্থাৎ গর্ভ- হওয়ার জন্মই অধিক হলে শোপিত স্রাব</p>
+<p>সঞ্চাব হওরাব পব---ফুলেব গঠন সম্পূর্ণ হওয়ার হুইতে দেখা যায়। আমবা এইকণ শোণিত</p>
+<p>পূর্ব্বে বহির্গত হওয়া এবং মিদ ক্যারিজ বলিলে ল্রাবগ্রস্তা বোগিণীই অধিক সংখ্যায় প্রাপ্ত</p>
+<p>এই বুঝিতে পারি যে, ফুলের গঠন সম্পূর্ণ হই। ইহাই গর্ভেব প্রথমাবস্থাব শোণিত</p>
+<p>হওয়ার পর ও বহির্বায়তে জ্রণের জীবন-</p>
+<p>ধারণ-শক্তি প্রাপ্ত হওয়ায় পূর্ব্বে—গর্তনঞ্চার স্রাবের প্রধান কারণ। জরাযুব সাধাবণ গর্ভস্রাব শব্দটী বঙ্গভাষায</p>
+<p>হওয়ার পর সপ্তম মাসের মধ্যে গর্ভআবাব বে ভাবে প্রযোজিত হয়,ইংরান্ধি ভাষায এ অবস্থা</p>
+<p>হ 9যা। কিছ বঙ্গভাষায় ঐক্নপ পার্পক্যস্থচক</p>
+<p>ভিমক-দর্পন।</p>
+<p>আগন্ট, ১৮৯২</p>
+<p>ভাবে আলোচিত হওমাই</p>
+<p>পূর্ব্বে চেসিডিউয়া ভেনা, সেবোটিনা এবং</p>
+<p>বিষেক্সা পরিথেষ্টিত জ্ঞাও ঝিল্লি সহ সমস্ত রি ধ্র নতন গঠন ও পরিবর্ত্তন গর্ভের প্রথমা</p>
+<p>পদার্থ একবাবেই বহির্গত হওয়া আবগুক।</p>
+<p>এই বিষয়টি বিশেষরপে অবগত হওয়া বস্তাম জরায়-গহ্ববে যে সমস্ত অভিনৰ পৰিবর্ত্তন উপস্থিত হয়। গর্ভস্রাব সংশ্লিষ্ট শোণিতস্রাব</p>
+<p>উচিত। কাৰণ ঐসমন্ত পদাৰ্থ বহিৰ্গত না বুঝিতে হইলে ঐ সমস্ত প্রিবর্ত্তন স্মনণ সাথা</p>
+<p>হল সমযে সময়ে চিবিৎসব কে অপদন্থিত আবশ্রুক। স্নতরাং পাঠক মহাশগদিগের</p>
+<p>এবং বোগিনীকে বিপদস্থিতা হইতে হয়।</p>
+<p>তচ্চত বহিগত পদার্থ বিশেষ পবীক্ষা কবা উক্ত বিষয় বিশেষকপে জ্ঞান থাকিলেও সংক্ষেপে তাহা পুনর্মান মানন কবাইয়া দিতে</p>
+<p>উচিত। গরীক্ষা কবিয়া সমস্ত পদার্থ বহি- বাধ্য হইলাম ।</p>
+<p>গত হইল কি না এবং যদি না হইয়া থাকে, থ্রত্ব প্রথমাবস্থায় গর্তসঞ্চার হটলেট</p>
+<p>তবে জনাযু-গহৰবে কোন পদাৰ্থ</p>
+<p>অবিদ জনায়-গল্ধবস্থিত শ্লৈপিক ঝিলি স্থল হটযা</p>
+<p>আছে, তাহা স্থিব কৰা উচিত।</p>
+<p>লেখক ডেসিডিউষা ভেবাব স্থি হয়। উক্ত শ্লৈছিক</p>
+<p>ঐক্তপ পৰীক্ষানা কৰিয়া কেবলমাত্ৰ ধাত্ৰীশ</p>
+<p>কণাণ বিশ্বাস কবিণা অপদস্থিত হ ঝিল্লিব যে স্থানে জ্ঞান সংলিপ্ত হয--সেই</p>
+<p>ছিলেন-সংক্ষেপে তাহা উল্লিখিত হইতেছে স্থান আবও অধিক স্থল এবং তথায় ডেসিডি-</p>
+<p>কলিকাতাৰ পটলডাঙ্গাৰ কোন সঞ্জ উষা সেরোটিনাৰ উৎপত্তি হয়। এই স্থানেই</p>
+<p>পবিধাবন একটি বধুৰ পতেৰ আবোমুখ ফুলেৰ উৎপত্তি হটবা থাকে। ডেনিডিউনা</p>
+<p>বস্থায় আরত হন। এই সমযে তাঁহাদিগ্যে সেরোটিনাব যে অংশ পণিবদ্ধিত হইয়া জণকে</p>
+<p>পনিচিত ধার্রাও আহতা হহখাছিল। আগবত কৰে তাহাই ডেদিডিউ । বিয়ে দা।</p>
+<p>উপস্থিত হওয়া মাত্র উক্ত ধাত্রী ধলিল- জন যেমন পরিবন্ধিত ২ইতে থাকে, ডেসি-</p>
+<p>গতবাৰ অনিবাধ্য—জরাযুমুখ ডিউয়া বিফ্লেক্সাও সেইত্বপ জন্ম পৰিব্যদ্ধিত</p>
+<p>21711-</p>
+<p>প্রবল শোণিত স্রাব এবং ঘন ঘন বের হইয়া ডেসিন্ডিউয়া ভেবান অভিমুখে অগ্রসব হইত্তে থাকে। অধিক পবিধন্ধিত হইলে</p>
+<p>হইতেছে। স্নতবাং অৱ সময় পবেই ডেসিডিটথা ভেবা ও নিফ্নেক্সা একত্রে</p>
+<p>স্থাব হইবে, কার্য্যেও তাহাই হইল।</p>
+<p>ধাত্ সন্মিলিত এবং পাতলা হইয়া যায়। পূণ</p>
+<p>সংযত শোণিত চাপ সহ ঝিল্লি ইত্যাদি দেখ</p>
+<p>ইয়া বলিল—সমস্ত বহিৰ্গত হইয়া গিয়ায়ে গ্রভের শেষাংশে ইহা এত পাতলা হয় যে, কোবিয়ন ঝিলিব</p>
+<p>উণৰে পাতলা স্তৰেৰ</p>
+<p>জরাযু-গঙ্গুবে আর কোন পদার্থ না আরুতির্তে অবস্থিতি করে। জ্বায়ু-গহ্বর</p>
+<p>স্থতরাং লেখক সূৱলু অস্তঃকৃষ্ণ</p>
+<p>তাহা সম্প পর্বদে পৰিষ্কার কবিটে, হইলে কোষ্বৎ</p>
+<p>নিঃসঙ্গুচিত ভাবে অভিহ্যাবকদিগকে ডেসিডিউয়া ভেষা ও ডেসিডিউয়া সেয়ো- 🖓 সত কবাইলেন। এক দিন গেল, রক্তশ্র টি নব মর্বাব্রি সমস্ত পরার্থ নি:শেষ কবিয়া</p>
+<p>এবং বেদনা ইত্যাদির নিরুন্তি হয় ন ৰহিগৰ কণিতে হয়। ফুল গঠিত হওযাব</p>
+<p>আর্গট, হাইড্রেষ্টিস, হেমিমেনিস ইত্যা</p>
+<p><em>Scan pages 49–54 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_৯,_সংখ্যা_১-_২/nid=2677723">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p49-1">
+<p>চিকিৎসা-বিবরণ- অন্থদলিৎস্থ চিকিৎসকই যশের পাত্র</p>
+<p>ললিতমোহন চটোপাধ্যায় । বিবিধ তম্ব •। ৺ৰ্ষানাইলাল দে রায় বাহান্তর&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>সংবাদ</p>
+<p>কলিকাতা.</p>
+<p>১১৫ নং আমহাই ট্রীট ক্রাইটিরিয়ণ প্রেদে জীনারায়ণচন্দ্র বোষ বারা মুদ্রিত।</p>
+<p>প্রতি খণ্ডের নগদ মৃল্য ৮০ বার জানা।&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. সংবাদ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. সংবাদ
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. গর্ভাবস্থায় পোণিতন্ত্রাব">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. গর্ভাবস্থায় পোণিতন্ত্রাব
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

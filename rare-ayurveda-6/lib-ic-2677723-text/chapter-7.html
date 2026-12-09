@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2677723-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. গর্ভাবস্থায় শোণিতন্সাব - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. পোঁট্কা মাছ বা মৎস্থ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. রিট্রেকশন অফ্ গমে স্পিরিট এমোনিয়া এরোমাটিক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. রেমিটেণ্ট ফিন্ডার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. গর্ভাবস্থায় শোণিতন্সাব
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. গর্ভাবস্থায় পোণিতন্ত্রাব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 গর্ভাবস্থায় শোণিতন্সাব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: গর্ভাবস্থায় শোণিতন্সাব<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 গর্ভাবস্থায় শোণিতন্সাব<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>(Hæmorrhage of the early months</p>
+<p>যে, প্রথমে জবাযু ছই অংশে বিভক্ত থাকে, of Pregancy).</p>
+<p>পবিশেষে গঠনেব পূর্ণত্ব প্রাপ্ত হইলে এফ</p>
+<p>জবাযুতে পবিণত হয়। কিন্তু অত্যস্ত বিরল গৰ্ভসঞ্চার হইলেই মাসিক নিঃমিত</p>
+<p>হইলেও সকল স্থলে এক্ষপ এক জবাযুতে<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup></p>
+<p>ভিষক-দর্পণ।</p>
+<p>[ জুলাই, ১৮৯৯ এক জরাষু প্রাচীর দ্বারা হুই জংশে বিভক্ত</p>
+<p>দ্বিতীয় গর্ডসঞ্চাব। কিন্তু তাদুশ ঘটনা</p>
+<p>সন্তবপর কি না, তাহা বিশেষ সন্দেহের বিষয়। অথবা নিমাংশ এক এবং উর্দাংশ চুই ভাগে</p>
+<p>ইহাৰ সত্যভা সম্বন্ধে কোনও প্ৰমাণনাই, বিস্তন্ত থাকে। প্রত্যেক অংশেব অংহাশয</p>
+<p>কিন্তু ছুই জবাযু বৰ্ত্তনান থাকা সত্ত্ব যে এবং অন্তবহ নল স্বতন্ত্র। এইকণ ঘটনা ন্থকেই সময়ে উভয় জরায়তে গর্ভসঞ্চার</p>
+<p>এই কপ ঘটনা উপস্থিত হয, লেখক তাহা হুইতে পারে। কিম্বা এক একটিতে অগ্র-</p>
+<p>অবগত আছেন। সাধাৰণতঃ যে সুকল</p>
+<p>ন্থলে স্থপারফিটেশন বলা হয়, তাহার অধি- পশ্চাৎ ভিন্ন ভিন্ন সময়ে কিম্বা একটিতে</p>
+<p>কাংশ হলে চুই জনাযু বৰ্ত্তমান থাকিতে গর্ভসঞ্চাব এবং অপরটী শুরু থাকিতে পারে। এইরপ ঘটনা কদাচিৎ উপস্থিত হয়। যে</p>
+<p>দেখা গিয়াছে। ১৮৯৬ এবং ১৮৯৭ এই</p>
+<p>ছই বৎসবেব মধ্যে একটি হিন্দুস্থানী স্ত্রীলোক পার্শ্বে জবাযুতে গর্ভনঞ্চার না হয়, সেই পার্খের জবায় হইতে নিয়মিত আর্ত্তগাব</p>
+<p>প্রসব হওয়াব জন্ম ইডেন হস্পিটালে তিন এবং অপর পার্শ্বের জরাযুগহ্ববে জল পরি</p>
+<p>বাব ভৰ্ত্তি হওয়ায় সকলে আশ্চৰ্য্য বোধ পোষিত হইতে থাকে। এই রপে পূর্ণগর্বের</p>
+<p>কবিয়াছিল। কিন্তু তৎকালে তাহার হুই</p>
+<p>জবায়ুৰ বিষয় কোন থিশেৰ পত্নীক্ষা কথা কাল পৰ্য্যন্ত নিৰ্কিন্নে স্বাভাবিকৰূপে আৰ্ত্তব</p>
+<p>হৰ নাই। ১-৯৮ খৃষ্টান্দে যথন সে প্ৰসক স্বাব হয়। জনাযুৰ ঊদ্ধাংশ চই ভাগে বিভক্ত</p>
+<p>হ ওগাৰ জন্ত চতুৰ্থবাৰ এডেন হস্পিটালে ভক্তি থাকিলে ভাহা বাইকণু যেট জবাযু বলা হয়,</p>
+<p>হয, তখন তাহাব এই জবাযুৰ বিষয় অবগত ইহাৰ এক কণুঁমাৰ ম’ধা শৰ্ভসঞ্চার হটলে</p>
+<p>ংওগা গিয়াছিল। এই বাবেই স্ত্রালোকটির অপৰ কণ্ঁষা হইতে নিঃমিত শোণিভস্ৰাৰ</p>
+<p>মৃত্যু হওগায় শবদ্হেদ কবিয়া জবাবুৰ উদ্ধাংশ হটতে দেখা যায়। এক পাখে বি জবানতে গৰ্ডসঞ্চাৰ হওয়াৰ</p>
+<p>হুই এবং নিয়াংশ প্রাচীব দ্বানা হুই অংশে</p>
+<p>বিভক্ত দেখা গিয়াছে। উক্ত এডেন হস্পি- ক্ষ্যেক মাস পবে অপব পার্ধে গর্ভসঞ্চাব হুলৈ প্রথম ক্ষেক্ষাস নিষ্মিত আর্ত্রবস্রাব</p>
+<p>টালে এইকণ আবও চাবিটি ঘটনা উপস্থিত হয় কিন্তু দিন্তীয় পার্শ্বে গর্ভসঞ্চার হতলে</p>
+<p>হওয়াব বিগয় লেখক অবগত আছেন। আর্ত্রবস্থান সম্পূর্ণ বন্ধ হয়। এই ঝপ হলে একটা</p>
+<p>স্নতবাং স্থপাব্যিটেশন সম্বন্ধে উপযুক্ত এমাণ পূর্ণ এবং অপবটি অপূর্ণ জন প্রস্ত হওয়াব</p>
+<p>প্রদর্শিত না হওগা পর্যান্ত তৎসম্বন্ধে মন্দেহ সন্থাবনা। অথবা একটি পূর্ণ ভ্রন প্রস্বত</p>
+<p>দুৰীভূত হইতে পাৰে না। হওয়াৰ ছুই তিন মাস পরে অপব একটি</p>
+<p>গৰ্ভাবস্থায় আৰ্ত্তৰ শোণিতস্ৰাবের চিকিৎ- পূর্ণ ভ্রূণ প্রস্থত হওয়ায লোকে আশ্চর্য্য বোধ</p>
+<p>দায চিকিৎদক আহত হন না স্থতরাং কবে। এইরপ অবস্থায়ই স্থপারফিটেশন</p>
+<p>তাহাব আলোচনা করাও নিম্প্রযোজন। (Superfeatation) নামে উক্তর। স্থার-</p>
+<p>তবে ইহা বলা যাইতে পারে যে, ঐরপ ফিটেশন অর্থ একই জরাযু-গহ্ববে এক গর্ত-</p>
+<p>শোণিতস্রাবেব নির্দ্দিষ্ট সময়ে গর্ভিনীকে শাস্ত সঞ্চাব হওয়ায় কয়েক মাদ পবে পুনর্কাব</p>
+<p>স্থন্ধির অবস্থায় শধ্যায় শায়িতা রাথা উচিত।</p>
+<p>গৰ্ভাবস্থায় শোণিতস্থাৰ। जुलारे, ১৮৯৯] নতুবা গর্ভস্রাব কিন্না অপূর্ণ সমযে প্রসব হওয়া</p>
+<p>গৰ্ভাবস্থায় যোনি দ্বাবে কিম্বা যোনি মধ্যে</p>
+<p>সামান্ত আঘাতজ ক্ষত হইলেও প্রবল শোণিত আশ্চর্য্য নহে।</p>
+<p>স্রাব উপস্থিত হয়। আঘাত জন্ত যদি ক্ষত জরাযু গ্রাবার পীড়ার জন্য</p>
+<p>গর্ভের প্রথমাবস্থায় শোণিত প্রাব হইয়া থাকে,</p>
+<p>না হয়, তবে অভ্যস্তবে শোণিত সঞ্চিত হইয়া</p>
+<p>অর্কারুচি ধাবণ কবে। তবে সৌভাগোর জ্বাযু গ্রীবাব ক্যানগাব থাকিলেই সচরাচর</p>
+<p>বিষয় এই বে, আমাদেব দেশে উক্ত সময়ে এই সময়ে অধিক শোণিত স্থাব হয়, পবন্ধ</p>
+<p>কদাচিৎ তাদৃশ আঘাত সজ্বটিত হইয়া থাকে। ক্যানদাৰ জন্ত গৰ্ভের সকল সময়েই শোণিত</p>
+<p>কদাচিং আকস্মিক ঘটনা-পতন আদিতে প্রাব হয়। ক্যানসাবসত্বে সঙ্গম বা অঙ্গুলি দ্বাবা</p>
+<p>ঐন্ধপ ঘটনা উপস্থিত হয়। পবীক্ষা করিলে ও শোণিত জাব হয়। সানা-</p>
+<p>চিকিৎদা।--অতি ক্ষুদ্র কত হইলেও বণতঃ ছৰ্গৰূগুক্ত ভ্ৰাৰ হণ।</p>
+<p>প্রবল শোণিত স্নাব হয়, তজ্জায় সহসা নির্ণয়।--গ্রীবা স্পর্শ কবিলে শোণিত</p>
+<p>আছত ভান শ্বির কবা যায় না। তদ্রপ আৰ হন। যৌন পৰীক্ষান কত দেখা যায়।</p>
+<p>স্থলে প্রথমে যোনি দ্বাবে সঞ্চাপ প্রয়োগ হু তবাং সহজে পীডা দির হয়।</p>
+<p>কণিযা ব্যাণ্ডেজ বন্ধন কবিবে। কিন্তু এই চিকিৎসা।—গর্ভের প্রথমানস্থায় সম্পূর্ন</p>
+<p>উপায় উৎকৃষ্ট নহে। সাবধানে অন্সস্কান জরাযু উচ্ছেদ উৎকৃষ্ট চিকিৎশা। কিন্তু সহজ</p>
+<p>কবিয়া ক্ষত স্থানে লিগেচাব প্রদান কণিবে। সাধ্য নতে, গর্ভ কয়েক মাদ অগ্রদব হইগা</p>
+<p>মৃন নগীৰ সন্নিকটবৰ্ত্তী বোধ স্থান আহত থাকিলে যদি জীবিত সন্থান প্রাসব কবান</p>
+<p>হইবাথাকিলে মৃত্র নলীব মুথ স্থিব কবিয়া সম্ভব হয, তাহাই কবিবে। স্বাভাবিক পথই</p>
+<p>তন্মধ্যে ক্যাথিটাব প্রৱেশ কবাইয়া তৎপব উৎকৃষ্ট, কিন্তু অনেক স্থলে তদ্ধপ কাৰ্য্য কৰা</p>
+<p>লিগেচাৰ বন্ধন কৰা উচিত। নতুনা মৃত্ৰ জনসম্ভব হটনাপডে। এই কপি হলে সন্থা-</p>
+<p>ননী বাধা পড়া অসন্তব নহে। নেৰ মঙ্গল কামনাৰ সিসিবিধান সেকশন</p>
+<p>বিধানেব অভ্যস্তবে শোণিত সঞ্চিত কবা উচিত। এই অবস্থায় গর্ভিগী অস্নোপ-</p>
+<p>২ইযা অর্পুদাক্বতি ধাবণ কবিলে শীতল চার উত্তম কপে সহ্ কবিলে সম্পূর্ণ জবায়</p>
+<p>দঞ্চাপ প্রয়োগ কবিয়া সঞ্চিত শোণিত- উদ্দে ক্বিচে অনেকেই প্ৰাম্শ দেন। কিন্তু কাৰ্য্য ক্ষেত্ৰে ঐকপ অস্ত্রোণচারেব ফল</p>
+<p>শোষণেৰ জন্ম যত্ন কৰিবে। গৰ্ভেৰ প্ৰথমা-</p>
+<p>বক্ষাৰ এই রূপ ঘটনা সজ্বটিত হইলে গুৰ্ভের সস্ঠোষ জনক হয় না।</p>
+<p>পুর্ণতা প্রাপ্ত হওয়ার পুর্ব্বেই সঞ্চিত শোণিত বাহ্ জননেন্দ্রিয়ের আঘাত জন্য</p>
+<p>শোষিত হইয়া যায়। পূয়োৎপত্তিৰ সন্দেহ গর্ভের প্রথমাবস্থায় শোণিত জাব হয়। এই</p>
+<p>মাত্র কর্ত্তন করিয়া সংযত শোণিত চাপ সময়ে বাহু জননেন্দ্রিয়ে শোণিতাবেগ প্রবল থাকায় বর্ণ পরিবর্ত্তন উপস্থিত হয়। বোনি</p>
+<p>ইত্যাদি পরিষ্কাব করতঃ স্ফোটক গহ্বর</p>
+<p>আইওডোফর্ম গঙ্গ ছারা পবিপূর্ণ করিয়া ছারের শিবা সমূহ অত্যধিক শোণিত পুর্ণ</p>
+<p>দিবে। পণিশেষ পচন নিবারক প্রণালীতে হওয়ায় প্রসারিত ও বক্র ভাব ধারণ কবে।</p>
+<p>ভিষক্-দর্পণ।</p>
+<p>জলাই, ১৮৯৯ চিকিৎসা কৰিলে ক্ষত শীঘ শুদ্ধ হইবা</p>
+<p>বিরুদ্ধি ইত্যাদি লক্ষণও উপস্থিত হয়, কিস্তু</p>
+<p>नर्त्व उठे य यांच्र । প্রবল সঙ্গম, আঘাত, এব বাহ্ বস্তর জন্য</p>
+<p>লক্ষণ উপস্তি, এমত মনে করা ভ্রম: যোনিতে আঘাতজ ক্ষত হইতে পাবে।</p>
+<p>লেখক এমত ঘটনাও অবগত আছেন থে.</p>
+<p>গর্ভিনী গর্ভগঞাবেব কোন ধন্দেহই কুরে এইরপ আঘাত জন্য গর্ভস্রাব হওগাও অস-</p>
+<p>নাই, গভেব কোনও লক্ষণ উপস্থিত হয ন্তব নহে। কথন বা গৰ্ভপ্ৰাব কৰাৰ উদ্দে- শ্বেও বাহ্য বস্তু ইত্যাদি প্রযুক্ত হয়।</p>
+<p>নাই। নিংমিত আর্ত্রবস্থার হইয়াছে, শ্লৈপ্মিক</p>
+<p>ক্ষত সেপাই দ্বাবা বন্ধ কিন্ধা গজ ইত্যাদি</p>
+<p>ঝিলিব স্তব স্থালিত হইয়াছে। নল বিদীৰ্ণ ছাবা সঞ্চাপিত কবিয়া শোণিতস্ৰাৰ বন্ধ কবা</p>
+<p>তওগাব ফলে শোণিতব্বাৰ হওয়ায় তৎপৰ</p>
+<p>নলীৰ গৰ্ভসঞ্চাৰ ত্বি হইয়াছে। উচিত।</p>
+<p>শোণিত আবসহ যে ঝিলি নির্গত হয়. নলীয় গর্ভ গর্ভেব প্রথমাবস্থায শোণি ১</p>
+<p>তাধাৰ আগুৰীক্ষণিক পৰীক্ষায় নলীয় ণ্ৰ্ভ, স্রাবেব একটা প্রধান কারণ। নলীয় গর্ছে</p>
+<p>কি না, তাহা দ্বি হইতে পাবে। যদি সফল আমণ্ড অগুবহানল মধ্যে অবস্থিত হয়।</p>
+<p>কেবলমাত্র ডেসিডুয়াল সেলস্ দেখা যায় জবাযুব বহির্ভাগে গর্ভসঞ্চাবেব যত বিভিন্ন</p>
+<p>এবং যদি কোবিযনিক ভিলাই না থাকে, শ্রেণীই হউক না কেন, সকলেবই প্রথম</p>
+<p>তবে নলীৰ গৰ্ভ স্থিৰ করা যায়। কোৰিয়৮ অবস্থায় সফল অও ( Oosperm ) অওবছ</p>
+<p>নিকভিলাই বৰ্ত্তমান থাকিলে জ্বাযুব সাধা- মলের মধ্যে কোন স্থানে অবস্থিত হয়, কেহ</p>
+<p>বণ গর্ভসঞ্চাব স্থিন কবা যায়। অনেক স্থলে কেহ অগুলায় মধ্যে গর্ভসঞ্চাব হয় বলেন----</p>
+<p>আৰ্ত্তৰ আবেৰ নিশিষ্ট সময় অতীত হওযাৰ কিস্তু হ্যাওসটন প্রভৃতি অনেক অভিজ্ঞ</p>
+<p>পনেও কতক দিবস আর্ত্তব না হইলে এমত চিকিৎসক তাহা স্বীকাৰ করেন না।</p>
+<p>মনে কবা হয় যে, হয়তো গৰ্ভদঞ্চাৰ হইয়াছে। নলীয় গৰ্ভসঞ্চাৰ বিষয়টী অতি গুৰুতৰ।</p>
+<p>তংগব স্তবেব অন্তরূপ পদার্থ সহ শোণিত- এতৎ সম্বন্ধীয় বিষয় সমূহ বিশদভাবে বর্ণীত</p>
+<p>আৰ আৰম্ভ হইলে গৰ্ভআৰ হইল মনে করা হুইলে সাতকাণ্ড রামায়ণেৰ তায় এক খণ্ড</p>
+<p>অগন্তব নহে। উক্ত নিঃস্থত ঝিল্লিব আণ্- বুহৎ পুথী হয়। স্থতবাং বক্ষ্যমান ক্ষুদ্র</p>
+<p>বীক্ষণিক পৰীক্ষায় যদি তন্মধ্যে ডেসিয়াল প্রবন্ধে তাহার যথাসন্তব আলোচনা অসন্তব। তচ্জন্য বাধ্য হইয়া অতি সংক্ষেপে গৰ্ভেব</p>
+<p>কোষ কিম্বা কবিয়ানিকভিলাই না দেখা যায়, প্রথমাবস্থায় শোণিতহ্রাব সম্বন্ধে যাহা জ্ঞাতব্য,</p>
+<p>তবে গৰ্ভদঞ্চাব হয় নাই, তাহা স্থিব হইতে</p>
+<p>পারে। উহা কেবল মাত্র আর্ত্তবস্রাব, তং- তাহাই মাত্র উল্লেখ করিব।</p>
+<p>গন্ধর কোন সন্দেহ থাকে না। কিন্তু এই-</p>
+<p>অ ওবহ নল মধ্যে গৰ্ভসঞ্চার হইলে স্ত্রীলোকগণের মনে হয় যে, সে গর্ভিনী হই-</p>
+<p>রূপ পথীক্ষাপ্রণালী আমাদের দেশে বর্ত্তমান</p>
+<p>সময পৰ্য্যস্ত প্ৰচলিত হয় নাই। কথন হইবে শ্বাছে। এতৎসহ গর্কের প্রথমাবস্থার লক্ষণ—</p>
+<p>কি না, তাহাও সন্দেহের বিষয়। কেবল আর্ত্রবন্ধার রোধ, প্রাতঃ বমন, এবং স্তনের</p>
+<p>গর্ভাবস্থায় শোণিতস্রাব। জলাই, ১৮৯৯ ]</p>
+<p>বিদীর্ণ হইলেই শোণিতস্থাব আবস্ত হয়। পুথিগত বিভার জন্ম ইহা উল্লিখিত হইল</p>
+<p>পৈশিক এবং সৈহিক ঝিলি তত্তব বিদীৰ্ণ মাত্র। কার্য্যক্ষেত্রে এইরপ পবীক্ষাপ্রণালী</p>
+<p>হটলে উদব-গহ্বর---অন্ত্রাবরক ঝিলি গহ্বর অবলম্বন স্থদূব পৰাহন; তৎসম্বন্ধে কোন</p>
+<p>(Intra Peritoneal) মধ্যে শোণিত প্রবিষ্ট সন্দেহ নাই।</p>
+<p>হর, যথেষ্ট শোণিতজ্ঞাব হয়--এই ঘটনায়</p>
+<p>মলীয় গৰ্ভসঞ্চাৰ হটলে কোন কোন স্ত্রীলোক নিমোদরে একরপ আক্ষেপজনক</p>
+<p>এত অধিক শোণিতস্থাব হয় যে, চই এক</p>
+<p>ঘটনার মধ্যে মৃত্যু হইতে পাবে। এরপ বেদনা অন্যুভব কবে।</p>
+<p>শোণিতস্রাব জন্ত লেথক দেড ঘণ্টার মধ্যে</p>
+<p>অওবহ নলেব আরুতি, গঠন এবং অবস্থান ইত্যাদিব বিষয় সকলে বিলক্ষণ অবগত</p>
+<p>মৃত্যু হইতে দেখিযাছেন। অপর পক্ষে আছেন। তন্মধ্যে সফল অণ্ড পবিপোষিত</p>
+<p>নলের নিমাংশে—কেবলমাত্র পৈশিক ঝিলিন্তর এবং পণিবর্দ্ধিত হইতে হইলে তাহাব পণি-</p>
+<p>মাত্র বিদীর্ণ হইলে সহসা তত অধিক শোণিত ণাম ফল কিব্বপ সন্তব, তাহাও বিলক্ষণ</p>
+<p>স্রাব হয় না। অল্প পরিমাণ নিঃস্থত শোণিত হাদয়ক্ষ কবিতে সদম। অওবহনল ফল্য---</p>
+<p>ব্রড লিগামেন্ট স্তর ঘায়েব মধ্যে (Extra তিন স্থর আববণ—শ্লৈগ্নিক, পৈশিক এবং</p>
+<p>Peritonenl) ক্রমে ক্রমে প্রবিষ্ঠ হইতে সৈনিক স্তব দ্বাবা গঠিত। এই শেষোক্ত</p>
+<p>থাকে। ব্রড লিগামেন্টের বিধান</p>
+<p>দ্বারা ঝিলি নলেব তিন চতুর্থাংশ পবিবেষ্টন কবিয়া</p>
+<p>বাধা প্রাপ্ত হওয়ায় নির্দ্দিষ্ঠ পবিমাণ শোণিত অবস্থিতি করে। সফল অও দ্রুত প্রিবন্ধিত</p>
+<p>নির্গত হওয়ার পর শোণিতস্রাব বন্ধ হয়। হইতে আরম্ভ কবিলে নল যথাসাধ্য বিস্তৃত</p>
+<p>কিন্তু ইহাই শেষ নহে, কয়েক দিবস পর হইয়া পরিবর্দ্ধিত অণ্ডের স্থান সঙ্গলন</p>
+<p>সাঁথান্ত কারণে পুনর্কার শোণিতস্থাব হয়।</p>
+<p>দ্বি চীয়বারে যে শোণিত স্রাব হয় তাহার করিয়া দিতে আরম্ভ কবে,কিন্তু অণ্ডবহ নলেব</p>
+<p>পবিমাণ অধিক—অস্ত্রাববক ঝিল্লি গল্পর বিস্তৃত হওযার ক্ষমতাব একটা নির্দিষ্ট সীমা</p>
+<p>মধ্যে শোণিত প্রথিষ্ট এবং অজন্স শোণিত আছে। সেই সীমায় অবস্থিত হইলে</p>
+<p>আৰ হওয়ায় এইবাৱে মৃত্যু হওয়াব সন্থাবনা। আর প্রদারিত হইতে পাবে না, কিন্তু সফল</p>
+<p>নলীয় গর্ভের অতি প্রথমাবস্থায় নল অঞ্জ ক্রমে পবিপোষিত হইয়া বন্ধিত আয়তন</p>
+<p>বিদীর্ণ হইলে কিম্বা ব্রড লিগেমেন্টের স্তর হইতে থাকে স্নতরাং তান সঙ্গুলন না হওয়ায় নল বিদীর্ণ হয়। সাধারণতঃ গর্ভ</p>
+<p>ষদ্বে মধ্যে বিদাবণের মুখ হইলে তত অধিক সঞ্চাবের চর্রুথ সপ্তাহ হইতে দ্বাদশ সপ্তাহের</p>
+<p>শোণিত আব হয় না। এইরপে ভলে সফল মধ্যে নল বিদীর্ণ হয়-বিদাবনোমুথবিস্থায়</p>
+<p>অণ্ডের জীবনী শক্তি বিনষ্ট হওয়াই সাধারণ অবস্থিত হইলে অতি সামান্ত ঘটনায়, এমন</p>
+<p>নিয়ম। কিন্তু সর্ব্বত্রেই যে, এরপ হয়, তাহা কি সামাত্ত হাসি, হাঁচি ব৷ কাশীর বেগেও</p>
+<p>নহে, অনেক স্থলে নল বিদীৰ্ণ হইয়া শোণিত নল বিদীর্ণ হয়। কখন বা কোন বিশেষ</p>
+<p>শ্রাব হওয়ার পরেও উক্ত অও পরিপোষিত মান্বাত ব্যতীভও নল বিদীৰ্ণ হয়। নল</p>
+<p>এবং পরিবর্দ্ধিত হয়। এইরূপ পরিপোষিত</p>
+<p>ভিষক্-দর্পণ।</p>
+<p>জুলাই, ১৮৯৯</p>
+<p>নির্ণবের প্রশস্ত উপায়। কিন্তু পাঠক মহা- ३३ ल कमाहिर अंड भूगावडा आह रहेत. 9</p>
+<p>শয়নিগেব মধ্যে হয় তে৷ অনেকেবই অণু- 22(3 91(7)</p>
+<p>বীক্ষণ নাই, স্বতরাং তাহা আলোচনার জরাবু-গব্রবে দফল্ মণ্ড বিনষ্ট হওয়ার গব যে প্রণালীতে গৈশিক মোলেব স্ষষ্টি হয়,</p>
+<p>কল কি १</p>
+<p>নলীয় গত বিদীৰ্ণ হটলে প্ৰায়ই যোনি নলীৱ গৰ্ভ নিনীণ হওবাব পৰ সামান্ত শোণিত</p>
+<p>পথে স্রাব ও তৎসহ জরাযুর ছাঁচ কিম্বা তাহার জান এবং জন বিনষ্ট হওয়ার মনেও তদ্ধপ</p>
+<p>অংশ নিগঁত হয়। পৰস্তনল সহসা বিদীৰ্ণ মোলের উৎপত্তি ২ইতে দেখা গাঁগ। উহা</p>
+<p>হয় স্তবাং গর্ভিনী অকস্মাৎ তলপেটে প্রবল নলেব মধ্যে অৰুঞ্চিত হটযা সময় ক্ৰমে শোষিত, বা নলেব উদ্বিক মৃণ দানা বহিগত</p>
+<p>বেদনা অনুভব কবে। তৎসহ চুর্বলতা</p>
+<p>উপস্থিত হয়। রোগিণী যে পরিমাণ ত্রুবাগ १इगा (Tubal abortion) अतर गरवहे (गालिक</p>
+<p>হয়, বাহু দেশে সে পবিমাণ শোণিত জাব স্রাব ২ইতে পাবে। নলের উদনীয মুখ</p>
+<p>হয় না, কাবণ, নিঃস্থত শোণিতের অবি- অষ্ঠম সপ্তাহে বন্ধ হয, স্নতবাং তৎপূৰ্ব্বেই উক্ত ঘটনা সজ্জটিত হওয়ার সন্তাবনা।</p>
+<p>কাংশ অভ্যন্তরে আনন্ধ ণাকে। অধিক</p>
+<p>ণোণিত স্নাব জন্ত প্রবল অবসন্নাবস্থা উপস্থিত নির্ণ।--নলে গর্ভসঞ্চাব হইলে গর্ভেব ণক্ষণ থাকিতেও পারে। আবাৰ নাও</p>
+<p>যে পর্যান্ত নিঃস্থত শোণিত সংযত এং থাকিতে পাবে। নিৰ্যামত আৰ্ত্তব আৰও</p>
+<p>অর্ম্ব দাকার ধাবণ না করে সে পর্যান্ত যৌণ হইতে দেখা যায়, তৎসহ ঝিলি নির্গত হয়।</p>
+<p>পবীক্ষায় নিশেষ কিছু অবগত হওগা যায় না। কিন্তু ছূৰ্ভাগ্য বশত: ঐ সমস্ত ঘটনা চিকিৎদক</p>
+<p>শোণিত সংযত হইলে জরাযুব কোন এক অন্নই অবগত হন। কাৰণ অধিক শোণিত</p>
+<p>পাৰ্শ্বে কিম্বা সকল দিকে তাহা অনুভৰ কৰা আব কিন্ধা তদ্ধপ বিশেষ ঘটন। উপস্থিত না হইলে চিকিৎদক প্রায়ই আহুত হন না।</p>
+<p>যায়। কোন চিকিৎসকের সৌভাগ্য ক্রমে যদি</p>
+<p>অবিক শোণিত নিগত হইয়া পেরিটো-</p>
+<p>নিযম মধ্যে প্রথিষ্ট হইলে এত অল সময়, তৎপূর্ব্বে আহুত হন, তবে দেখিতে পাইবেন</p>
+<p>মধ্যে মৃত্যু হয় যে, কেবল আভ্যস্তরিক প্রবল যে, জরায়ু অপেক্ষাক্ত বৃহদায়তন বিশিষ্ঠ, তাহার গ্রীবা কোমল এবং জরাযুব কোন</p>
+<p>শোণিত স্রাবের বাহু লক্ষণ ব্যতীত অপর পাৰ্শ্বে কিহা তাহার পশ্চাতে গোলাকাব কোন</p>
+<p>কোন পরীক্ষা করার সময় সঙ্গুলন হয় না। পদার্থ বর্ত্তমান বহিয়াছে। আর একটু</p>
+<p>কিস্ত বস্তি-গহ্বরের ছাদের আবদ্ধ জনিত শতর্কভাবে পরীক্ষা করিলে উহা যে বিবর্দ্ধিত</p>
+<p>বাধা প্রাপ্ত হইলে রেট্রো কিম্বা পেরিইউটি-</p>
+<p>বাইন হিমেটোসিলের উৎপত্তি হয়। ইহাতে অণ্ডাশয় নহে, বিবর্দ্ধিত নল মাত্র, তাহা স্থিব হইতে পারে। ধমনী স্পন্দন স্বস্পষ্ট অমুভূত</p>
+<p>সমস্ত বস্তি গহ্ব গ পবিপুর্ণ বোধ হুইতে পারে। হয়। আৰ হইয়া থাকিলে তৎসহ নিৰ্গত</p>
+<p>জরাযুব সমস্ত পার্শ্ব শোণিত পরিবৈষ্টিত, ৰিলিব অণুবীক্ষণিক পরীক্ষা নলীব গৰ্ভ</p>
+<p>অথবা শোণিত চাপ পশ্চাতে অবস্থিত এবং</p>
+<p>গৰ্ভাবস্থায় শোণিতস্ৰাব। জুলাই, ১৮৯৯]</p>
+<p>ভাহার পার্শদেশে বা পেচাতে গোলাকার জবায়ু সন্মুৰাংশে স্থানভ্ৰত হয়। জরাযুমুৰ</p>
+<p>কোন পদার্থ অনুমিত্র হয় না। আর্ত্তব স্রাব পিউবিসের পশ্চাতে অনুভব কবা যায়।</p>
+<p>সময়ে যকৃৎ প্লীহাদি কোন আভ্যস্তরিক যন্ত্র এইৰূপ স্থানচ্যুতি আবন্ত নানা কাবণে হইতে পারে। পরস্ত জরাযু মুখ পিউবিদের পশ্চাতে</p>
+<p>বিদীর্ণ হওয়াব ফলে প্রবন্গ শোণিত আবের প্রাপ্ত হইলেই জরাযুব অবস্থান অবগত হওয়া</p>
+<p>লক্ষণ উপস্থিত হইলে নলীয় গর্ভ বিদারণেব যার, এমত মনে করা উচিত নহে।</p>
+<p>সন্দেহ উপস্থিত হইতে পারে এবং পার্থক্য নির্ণণ ও</p>
+<p>অত্যন্ত কঠিন। তবে নলীয় গর্ভেব লক্ষণ---</p>
+<p>ব্রডলিগামেণ্ট মধ্যে শোণিত সঞ্চিত হইলে জ্বায়ুর কোন পার্শ্বে দলাব অন্থরপ</p>
+<p>সাধাবণ গর্ভের প্রথমাবস্থার লক্ষণ, জ্বরায়ু পদার্থ অন্থমিত এবং তৎবিপরীত পার্শে</p>
+<p>বৃহৎ ইত্যাদি কোন লক্ষণ অপব যন্ত্র বিদাবণ জরণযু স্থানচ্যত অবস্থায় অবস্থিত হয়।</p>
+<p>সমযে বৰ্ত্তমান থাতে না। ইণ্যিত ও প্ৰকৃত</p>
+<p>পেরিটোনিয়ম গহ্বরে অনাবন্ধ শোণিত</p>
+<p>অবন্থা নির্ণদের সাহায্য কবে। অনেক ন্থলে ধাকিলে যৌন পৰীক্ষায বিশেষ কোন অবস্থা</p>
+<p>কর্ত্তন না কবিলে প্রকুত অবস্থা অবগত হওয়া অবগত হওয়া যায় না, কিন্তু নল বিদীৰ্ণ</p>
+<p>যায়না। কিন্তু তদ্রপ পরীক্ষা কার্য্য বিশেষ হওয়ার পূর্ব্বে যৌন পবীক্ষায় জবাযুব কোন</p>
+<p>আবশ্রুক ব্যতীত অকর্ত্রবা। পার্শ্বে গোলাকার দলাব অন্যুরূপ পদার্থ পবী</p>
+<p>চিকিৎসা।---যে কোন সময়ে সহসা বিদীর্ণ ক্ষায় স্থিব করার পর যদি নল বিদীর্ণ হয এবং</p>
+<p>হ ওযাৰ সৰ্ব্বনাশ হইতে পারে, এই আশঙ্কাৰ দেই চিকিৎসক পুনর্বার এই অবস্থায়</p>
+<p>নলীব গর্ভন্থিব হইলেই অনতি বিশম্বে অস্ত্রো-</p>
+<p>গচাৰ কৰ্ত্তব্য। উদৰ পথেই হউক কিণ্বা পরীক্ষা করেন। তবে যে অবস্থান্তর উপ- স্থিত হইয়াছে, তাহা স্কম্পষ্ঠ অন্থতৰ করিতে</p>
+<p>যোনি পথেই হউক অস্ত্রোণচার কবা যাইতে সক্ষ হন।</p>
+<p>পারে। বর্ত্তমান সময়ে অনেকে যোনি পথে সাধারণ গর্ভের অসম্পূর্ণ স্রাব ও আবো-</p>
+<p>অস্তোপচাব করা সহজ মনে কবেন। কিন্ধু নুখাবস্থা এবং আভ্যস্তরিক কোন যন্ত্র বিদীর্ণ</p>
+<p>প্রাচীন চিকিৎসকগণ উদর প্রাচীন কর্ত্তন হইলেই শোণিত স্রাব হয়। আন্ডান্তরিক</p>
+<p>কবাই সহজ মনে কবিতেন। গোনি পথে যে কোন যন্ত্র বিদীর্ণ হইয়া অভ্যস্তরে প্রবল</p>
+<p>কর্ত্তন কবিলে (১) অস্ত্রোপচাবের ধার্রা অল্প শোণিতস্রাব হইলেই মারাত্মক অবসরাবস্থা</p>
+<p>লাগে। (২) উদব প্রাচীবে দাগ হয় না। অথবা মৃত্যু হইতে পারে। তবে নলীয</p>
+<p>(৩) সহজে আব নির্গত হয। (৪) রোগিণী গৰ্ভেই কেবল জরায়ুর ছাঁচ সন্মিলিত আব</p>
+<p>দহজে অস্ত্রোপচাবে সম্মতা হয়, ইত্যাদি এবং ডেদিডিউয়ার কোষ দেখা যায়। জ্রাযুর</p>
+<p>অনেক স্থবিধার কথা বলা হয়। সাধারণ গর্ড অসম্পূর্ণ আব হইলে জন এবং</p>
+<p>নল বিদীৰ্ণ হওয়া মাত্ৰ সম্ভব হটলে কোরিয়াণিক ভিঙ্গাই দেখা যাইতে পারে।</p>
+<p>উদৰ আচীর কর্ত্তন এবং সংযত শোণিত জরায়ুর সাধারণ গর্ভের আবোমুখাবস্থায়</p>
+<p>চাপ ইত্যাদি বহিৰ্গত করিয়া অবশিষ্ঠ অংশ</p>
+<p>কর্ত্তন করিয়া বহিগঁত করিবে। ৰৱায়ু অপেক্ষাক্লত বৃহৎ থাকে সত্য কিন্তু</p>
+<p>ভিয়ক-দর্পণ।</p>
+<p>জিলাই, ১৮৯৯</p>
+<p>মতের বিরোধী—এমত দৃষ্টান্ত অনেক দেখা অধিক শোণিত স্রাব হওয়ায় অবসাদগ্রস্তা</p>
+<p>গিষাছে যে, শোষণের চেষ্টা কবিলে হয়তো হইলে শাস্ত স্থস্থির অবস্থায় শয্যায় শাণিতা</p>
+<p>গোগিণীৰ জীবন রক্ষা হইত কিন্তু অস্ত্রোপ- রাথিয়া উত্তেছক ব্যবস্থা কবিবে, তৎপর জপেক্ষারুত স্বস্থ হইলে অস্ত্রোপঢাব কর্ত্তব্য।</p>
+<p>চাবের উপসর্গে তাহার মৃত্যু হুইয়াছে।</p>
+<p>হিমেটোসিলে পরিণত হইয়া থাকিলে</p>
+<p>হিমাটোসিলেব যে সংখ্যা দেখিতে পাই, তাহা শোষণের জন্ত অপেক্ষা কবাই সৎ-</p>
+<p>তাহাব অধিকাংশেব উৎপত্তিৰ কারণ কেবল পবামর্শ, তদ্রপ ঔষধাদীর ব্যবহা কবিবে।</p>
+<p>নলীয় গর্ভ। কিন্তু অধিকাংশ স্থলে এই কিন্দ্র অনেক চিকিৎসক এই মতেব বিবোধী</p>
+<p>কাবণ প্রকাশিত হয় না। রোগিণী বন্ত তাঁহাবা বলেন-অতি বিলম্বে শোষিত হয,</p>
+<p>বিলম্বে চিকিৎসাবীনে আসিলে অস্ত্রোপচার ঐ স্থদীর্ঘ সমযে নানারপ বিপদ উপস্থিত</p>
+<p>কবিয়াও জন দেখিতে পাওয়া থায় না। কিন্তু হইতে পাবে, এমতও অনেক স্থল দেখা</p>
+<p>নলীয় গর্ভ বিদারণের অন্তান্ত লক্ষণ স্থস্পষ্ট গিয়াছে যে, সঞ্চিত শোণিতে পূযোৎপত্তি</p>
+<p>দেখিতে পাওয়া যায়। অপব পীডাব দন্দেহে হওয়ায় বোগিণীৰ অৰস্থা এত শোচনীয়</p>
+<p>অস্ত্রোপচাব কবিয়া পবিশেষে নলীয় গর্ত্ত হইয়াছে যে, তদবস্থায় অস্ত্রোপচাব কবিযা</p>
+<p>বিদাবণের শমস্ত চিহ্ন দেখিতে পাওয়ার সন্তোষজনক ফলেব আশা করা যাইতে পারে</p>
+<p>দৃষ্টান্ত লেখক বহুৰাব প্ৰত্যক্ষ করিয়াছেন, না। অথচ তদবস্থায় অস্তোপচার ব্যতীত</p>
+<p>কিন্তু এই কুদ্র প্রবন্ধ তদ্বিষয় আলোচনাব্ অপর কোন চিকিৎসা নাই। স্তরাং প্রথ-</p>
+<p>উপযুক্ত নহে। মেই অস্ত্রোপচাব কর্ত্তব্য। কিন্তু লেখক এই</p>
+<p>ক্রমশঃ ---</p>
+<p>চিকিৎসা-বিবরণ। LACERATED WOUND AND</p>
+<p>নিযোগী পুকুরে দৈবাৎ একখানি অশ্ব- FRACTURE OF THE RIBS WITH</p>
+<p>শকট তাহাব বক্ষেব উপর দিয়া চলিয়া যায়</p>
+<p>GENERAL EMPYSEMA.</p>
+<p>এবং বালকটী মৃতকল্প হইয়া পড়ায় পুলিশে</p>
+<p>সংবাদ পাইয়া উক্ত বালকটীকে অপরাহে Under the care of Dr Zuhiruddin</p>
+<p>৬২ ঘটিকার সময় সম্পূর্ণ অজ্ঞান অবস্থায় Ahamad L M. S F. C. U Teacher</p>
+<p>অত্রস্থ ক্যাম্বেল হস্পিটলে আনয়ন কবে; of Surgery, Honorary Assistant</p>
+<p>পরীক্ষা করিয়া দেখা যায় যে, তাহার নাড়ী Surgeon to the viceroy নিগত মাৰ্চ্চ মাদেব ২৪ শে তাবিথে মহ-</p>
+<p>ক্ষীণ ছৰ্ব্বল এবং দ্ৰুতগামী, খাস প্ৰশ্বাস গদ নামক একটা সপ্র বর্ষীয় বালক অপ-</p>
+<p>কষ্টেব সহিত সাধিত হইতেছে এবং ধৈৰ্য্যাৰ-</p>
+<p>কাদিখন হু গিটা ন</p>
+<p>লম্বনে অসমর্থ, সমস্ত শবীরে (মুথমগুলে,</p>
+<p>দুর্নি, চম্। 1113 জলাই, ১৮৯৯]</p>
+<p>চিকিৎসা-বিবরণ। মন্তকে, স্বন্ধদেশে, উর্দ্ধাথা ও অধোশাখার</p>
+<p>ঔষধ মুলদেশে) বায়ুপূর্ণ ক্ষীততা বর্ত্তমান রহিয়াছে।</p>
+<p>Spirit Ammon aromatic চক্ষুম্বয় ক্ষীত, পল্লত কাৰ্ডক নিমালিত। দক্ষিণ</p>
+<p>Spirit Œthur sulph aa mXX জন উপন ১ ইঞ্চি দার্য 👌 হঞ্চি বিস্তৃত একটা ad z. 1</p>
+<p>Aqua ক্ষত বিদ্যমান। পৃষ্ঠ দেশে ২ ইঞ্চ শীর্ষ এ 👘 ar T to, endeauch out abrasion এবং বক্ষ প্রদেশেব সন্থ ক ? -</p>
+<p>17 - 1</p>
+<p>भ्या १ - १२ : - २२ २ थांडे ग পয় ক্ষুদ্র ক্ষুদ্র abrasion বহিয়াছে। পশু বা বা আভাস্তবিক কোন যন্নেব অপায় ক্ষীততা</p>
+<p>Rum tal . Eran it fast style নিবন্ধন নির্দেশ হয় নাই। একপ অবস্থায</p>
+<p>প্রত্যেক চারি ঘন্টা অর্থ, এক এক বার বোগীকে সার্জিকেল ওয়াডে ভর্ত্তি কবিয়</p>
+<p>সেবন ব বিত্তে উপদেশ দেন। লইয়া ক্যান্বেল মেডিকেল কলেব অস্ত্র</p>
+<p>২৫ নাজ। অন্ত প্রাতে দেখা গেল যে. চিকিৎসক ডাক্তাব শ্রীযুক্ত জহিকদিন অহনদ</p>
+<p>বোগীৰ অবস্থা অনেকটা আশাপ্রদ। নাড়ী মহোদয়কে সংবাদ দেওয়া হইলে পব তিনি</p>
+<p>হর্বল, কোমল এবং মৃত্রগামী ও সম, জি২বা অবিলম্বে আসিয়া যেরূপ চিকিৎসা প্রণালী</p>
+<p>আর্দ্র কোষ্ঠ বন্ধ, চক্ষু পালক</p>
+<p>সমূহে ক্ষবলম্বনে বোগীকে আরোগ্য করেন, তাহাব</p>
+<p>ও বক্ষঃ প্রদেশের সম্মুথে পুনবায় ক্ষীত সংক্ষিপ্ত বিষরণ ভিষ্ব-দর্শণের পাঠক মহা-</p>
+<p>বিভামান বহিয়াছে। বোগীর কতক চৈতন্ত পয়গণ সমীপে উপন্থিত কবিলাম।</p>
+<p>সম্পাদন হইযাছে। অন্ত পুনরায় চক্ষু পালক</p>
+<p>সমূহে ও বক্ষঃ প্রাচীরের সন্মুথস্থ ক্ষীত</p>
+<p>ভর্ত্তির পরে চিকিৎসা।---</p>
+<p>সমূহে কতিপয় ছিন্ত্র উৎপাদন করিয়া</p>
+<p>দেওয়ায় বায় বুদ বুদ সহ বক্তের জলীয়াংশ</p>
+<p>প্রথমে Rum 1 ounce স্বেন ক্বান</p>
+<p>নিগঁত হওয়াতে ক্ষীততাব হাদ সম্পাদন হয়; পরে একথানি সাইমস অ্যাবসেস</p>
+<p>হইয়া গেল। ল্যান্সেটেব তীন্ধাগ্র দ্বাবা প্রষ্ঠ দেশেন ও</p>
+<p>ঔষধ। পূর্ন দিনেব ঔষধ পরিবর্তন বক্ষ: প্রদেশেরক্ষাত স্থান গুলির উপব কতি-</p>
+<p>কবিয়া অন্য নিমলিখিত ঔষধ ব্যবস্থা করা পয় ছিদ্র উৎপাদন কবেন। ঐ বিদ্ধ স্থান সকল হইতে কয়েক মিনিট যাবৎ বাযু বুল</p>
+<p>হইল ৷</p>
+<p>Spt Ammon Aromate বদ সহ রক্তেব জলীয়াংশ নির্গমন হওয়ায়</p>
+<p>Spt Œthur Sulph aa mX ফ্রীতির অনেক হাস হইয়া যায়। পরে পচন</p>
+<p>Potas Bromide giVII নিবারক ড্রেসিং স্থাপন প্রর্কক Body Bandage ছাবা বক্ষঃপ্রদেশে আবদ্ধ করা ad zSS</p>
+<p>Aqua</p>
+<p>M. F. T. one dose, 4 such. every হয় এবং রোগীর জন্ত নিমলিখিত ঔষধ ও<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">2</a></sup></p>
+<p>ভিষক্-দপণ।</p>
+<p>। জুলাই, ১৮৯৯</p>
+<p>পথা৷ ১দেব হন্ধ ব্যবস্থা ও দেশন ৰবান হইল।</p>
+<p>Ammon Carbonas grII অন্য অপরাহ ৪টার মন্য তাপমান যন্ত্র</p>
+<p>Tinct Ipecac ছাবা বোগীর শরীরেব উত্তাপ পরীক্ষা করিয়া</p>
+<p>Tinet Seillæ ad zSS দেখা গেল যে, শবীরেব উত্তাপ ১০১ ডিগ্রি</p>
+<p>Aqua Camphor</p>
+<p>Mist one dose 4 such, 1-E-3 hours. পর্যাস্ত এবং অভাত লক্ষণ পূর্ব্বের তায়</p>
+<p>পথা। হগ্ধ কটি ব্যবহা হইল। বর্তান আছে। ২৬শে মাৰ্চ্চ প্ৰাতে বোগীৰ অবস্থাৰ</p>
+<p>৩বা এপ্রিল। প্রাতে বোগীর জ্বর বিশেষ পণিবর্ত্তন এক্ষিত হইল। অদ্য সম্পূর্ণ</p>
+<p>নাই। কাশী পূর্ব্ব দিন তপেক্ষা কম, বক্ষ: চৈত্র সম্পাদন হইয়াছে। বক্ষঃদেশে ও</p>
+<p>পৰীক্ষায় বিশেষ কোন পরিবর্ত্তন লক্ষিত মস্তকে বেদনা অন্নতব কনিতেছে, শ্বীরেব</p>
+<p>তটল না। ষ্ণীততা প্রাণ একেবাবে বিলুপ্ত হইয়াছে,</p>
+<p>উষধ ও পথ্য পূর্ব্ব দিনেব ভাষ বহিল। কেবল স্কোটমেব ক্ষীততা অৱ</p>
+<p>অপরার ৪টাব সময় বোগীর অবস্থা উত্তম।</p>
+<p>মাৰ বৰ্ত্তমান বহিয'ছে।</p>
+<p>৪ঠা। এগ্রিব প্রাতে রোগীব স্করন্থ। নাডী তুর্বল, কোমল ও সম। উষ্ব ও</p>
+<p>ভাল। জব নাই, কাশী কমিয়া গিষাছে পথা পুর্বা দিনেব ভাষ ব্যবস্থা করা ২ইল।</p>
+<p>বক্ষঃ গণীক্ষায দেখা গেল ফুন্ফুসের অবহ</p>
+<p>তাপমান যন্ত্র ছাবা অপনাহ্ন ৪২টিকার</p>
+<p>উত্তম। সময় দেখা গেল---বোণীৰ শৰীবেৰ উত্তাপ</p>
+<p>৫ই এপ্রিল। বোগীর অবস্থা পুর্ব্য অদ্য বৃদ্ধি হৰ নাই এবং রোগী স্বস্থ</p>
+<p>দিনেব ন্থায়।</p>
+<p>৬ই এ প্রিল। অন্য প্রাতে বোগী বলিল বহিয়াছে।</p>
+<p>যে, সে গত বাত্রে জর অন্তত্ব কবিয়াছে,</p>
+<p>২৭শে মার্চ্চ ২ইতে ১লা এপ্রিল পর্যান্থ রোগীৰ অবস্থা অতীৰ সন্তোষ জনক ছিল.</p>
+<p>তাপমান যন্ত ছাবা পৰীক্ষায় শৱীরেব উত্তাপ</p>
+<p>৯৯ ডিগ্রি দেখা গেল, অন্তান্ত অবস্থা ২বা এপ্রিল প্রাতে নোগী বক্ষঃ প্রদেশে বেদনা অনুভব কবিল ও বক্ষঃ পৰীক্ষা দ্বারা</p>
+<p>উত্তম। এই দিবস পূর্ব্বের ঔষধ পরিবর্ত্তন</p>
+<p>কবিষা নিয়লিথিত ঔষধ ব্যবস্থা করা হইল। জানা গেণ তাহাব বাম পার্শ্বে ফুদ ফুদে ব্ৰহ্ণাইটিস (Bronchitis) হইয়াছে, তাপমান</p>
+<p>Mist Cinchona Feb ozSS যন্ত দ্বাবা প্ৰীক্ষায় দেখা গেল--শ্বীরেব উত্তাপ</p>
+<p>Tinct. Ipecao दृष्टि रग्न नारे, नाड़ी इसल जवर नम, बिस्ता</p>
+<p>Mist one dramch such (E. 4 hours) জান্দ্র ও পবিষ্ণার। প্রাতে একবাব মল ত্যাগ</p>
+<p>অপবাহু ৪টার সময় দেখা গেল, রোগীর</p>
+<p>শবীরের উত্তাপ বৃদ্ধি হয় নাই। করিয়াচে।</p>
+<p>ঔষধ--- ঔষধ পরিবর্ত্তন করিয়া দেওয়া</p>
+<p>१ই এপ্রিল হইতে ১৮ই এপ্রিল পর্যান্ত। 2291</p>
+<p>রোগী দিন দিন উন্নতি লাভ করিতেছে।</p>
+<p><em>Scan pages 29–38 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_৯,_সংখ্যা_১-_২/nid=2677723">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>়াণিতস্থাৰ বন্ধ হইয়া যাওয়া সাধাৰণ ঘটনা।</p>
+<p>পবিণত না হইয়া সম্পূর্ণক্রপে চুই জরায় কিয়া প্ৰদ্ৰ না হওয়া পৰ্য্যন্ত আৰু জবায়ু হইতে&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>hours</p>
+<p>পথ্য ব্যবস্থা করা হয়।&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. শৈশবাময়—কুস্ফুস্ ঝিল্লি প্রদাহ
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. বিবিধ তত্ত্ব">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

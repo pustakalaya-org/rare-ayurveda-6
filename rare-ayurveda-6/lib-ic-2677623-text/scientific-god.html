@@ -1,0 +1,991 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2677623-text/scientific-god.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="earache.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Scientific God - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-scientific-god" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Scientific God
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Scientific God
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="scientific-god.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Scientific God
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-scientific-god" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Scientific God
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="earache.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Earache
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Miscellaneous
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scientific-god-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Scientific God (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dionine-or-ethyl-morphine-hydrochloride.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Dionine or Ethyl Morphine Hydrochloride
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prescriptions-of-calcutta-presidency-hospital.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Prescriptions of Calcutta Presidency Hospital
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Miscellaneous (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. News
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hydrophobia.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Hydrophobia
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abdominal-pain-colic.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Abdominal Pain-Colic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Miscellaneous (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fake-medical-degree.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Fake Medical Degree
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professional-examination-of-sub-assistant-surgeons.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Professional Examination of Sub-Assistant Surgeons
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="questions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Questions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morning-sickness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Morning Sickness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-drugs-for-hiccups.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. List of Drugs for Hiccups
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cholera.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Cholera
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Miscellaneous (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="air-embolism-in-childbirth.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Air Embolism in Childbirth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cholera-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Cholera (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Miscellaneous (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. News (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ganges-night-rituals.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Ganges Night Rituals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pneumonia.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Pneumonia
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="puerperal-eclampsia.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Puerperal Eclampsia
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-scientific-god" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Scientific God
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-scientific-god">Chapter 1: Scientific God<a class="headerlink" href="#chapter-1-scientific-god" title="Permanent link">&para;</a></h1>
+<h2 id="11-scientific-god">1.1 Scientific God<a class="headerlink" href="#11-scientific-god" title="Permanent link">&para;</a></h2>
+<p>ভিষক্-দর্পণ।</p>
+<p>চিকিৎসা-তত্ত্ব-বিষয়ক মাদিকপত্র।</p>
+<p>যুক্তিযুক্তমুপালেয়ং বচনং বালকাদপি।</p>
+<p>অতৎ তু তৃণবৎ ত্যঙ্জ্যং যদি ব্রহ্মা স্বয়ং বদেৎ ॥</p>
+<p>জুলাই, ১৯১৩। ২৩শ খণ্ড।</p>
+<p>\:ম সংখ্যা</p>
+<p>বৈজ্ঞানিক ঈশ্বর।</p>
+<p>(Scientific God)</p>
+<p>লেখক---রায় সাহেব শ্রীযুক্ত ডাক্তাব নিবাবণচন্দ্র সেন। পুর্বকালে পরমাণু বস্তুর স্বন্ধতম অংশ</p>
+<p>পাদন কবে, তথন যে কি একটা ভগ্নানক</p>
+<p>শংঘৰ্ষণ উপস্থিত হয়, তাহা চিতাৰাৱা যত বলিয়া গণ্য হইত; কিন্তু ইদানীং ইহাদেব মধ্যেও শত শত ‘Gorpuscle’’ কুপ্র প্রল</p>
+<p>ধুর অন্নুর্মান করা যায়, প্রত্যক্ষে তাহাব 🖛 ক</p>
+<p>কোটি ভাগের একভাগও অন্তর্ভুত হয় না। বিহ্যন্বেগে বুর্ণায়মাণ হইতেছে বলিয়া স্থিরী-</p>
+<p>যথা চুণ এবং হরিদ্রা মিলিত হইলে সামান্ত ক্বত হইয়াছে। এ অবস্থায় তুইটি ‘‘Hydro</p>
+<p>রকম উন্তপ্ত হইয়া কেবল মাত্র বর্ণ পরিবgen” হাইড্রোজিনে পরমাণু ও একটী "oxygen" অক্সিজেনের পরমাগু একত্র</p>
+<p>ত্তিত হওয়া উপলব্ধি হয়।</p>
+<p>কিন্ধ বান্তবিক</p>
+<p>পক্ষে চিস্তা করিয়া দেখিলে উহা এপটি হইয়া যখন একজুণু জলকণিকা প্রস্তুত হয়, তথন এই সকল " "Corpuscie" কর্পদু-</p>
+<p>ভয়ৰৰ কাণ্ড বলিয়া অন্থমিত হইবে। যেমন</p>
+<p>একখানা জাহাজ মাইনে লাগিয়া নিমেষ- কলের কি একটা ভয়ত্বর সংঘর্ষণ উপস্থিত হয,</p>
+<p>মধ্যে চুলীক্বত হইয়া যে বিস্ময়জনক কাণ্ড তাহা অন্তমান করা কঠিন নহে। বিশেষতः</p>
+<p>ঘটে, পূর্ব্বের্ণিত হরিন্দ্রা ও চুপের রাসায়নিক যখন সহল কোটি কোটি পরমাণু এইরপে সংঘৃষ্ট হইয়া জল উৎপাদিত হয়, 🗢 অঞ্চয়</p>
+<p>পরিবর্ত্তনও প্রায় সেইরূপ। কিন্তু সাধারণ জাতীয় পরমাণু মিলিত হইয়া ডিন্ন পদার্থ উৎ-</p>
+<p>চক্ষে আমাদের ওরপ অন্তুত হয় না। এই</p>
+<p>[ জুলাই, ১৯১৩</p>
+<p>ভিষকু-দর্পণ। অন্তই আমরা চুতুর্দ্দিকে যে সকল নিশ্চল</p>
+<p>পাতা প্রভৃতি সমুদরেবই নিশ্বাণ এইরপ। ৰম্ভ দেখিতে পাই, তাহা নিজ্জীব, নিশ্চেষ্ট,</p>
+<p>মহুষাদেহে অস্থি কঠিন, মাংস্ল কোমল, রক্ত</p>
+<p>বদ তরল, ও ধুদ্রুদে বায়বীয় পদার্থ, এত- ভাবিগা তাজ্হল্য প্রদর্শন কবি। কিন্তু দিব্য-</p>
+<p>ষ্যতীত কতকগুলি জীবস্ত বস্তুর দমষ্টিতে টক্ষে দেখিতে গেলে, সর্বাদাই আমাদের চতু পার্শ্ব ৰম্ভ সমূহে এইরপ ভয়ঙ্কর, ঘটনা</p>
+<p>প্রত্যেক দেহ নির্দ্মিত, তাহাব প্রত্যেকটীকে প্রতিমুহুর্ত্তে ঘটিতেছে বলিয়া প্রবিলক্ষিত</p>
+<p>ভিন্ন ভিন্ন কবিয়া দেখিতে গেলে পৃথক পৃথক হইবে। অথচ আমবা তাহার কিছুই অন্মুভব</p>
+<p>জীবন্তু বন্তু বলিয়া বোধ হয়। মথা,---দেহমধাস্থ কবিতে পাবি না-শক্তিহীন, নিজ্জীব, জ্ব</p>
+<p>ভিন্ন তিন্ন কোষ, রক্তেব ষেত কণিষ্ঠা, রক্ত পদার্থ ভাবিয়া ভুচ্ছ করি।</p>
+<p>ক বি কা</p>
+<p>অগুকোষের "spermatozoa"</p>
+<p>ৰখন আমবা হুৰ্য্যের দিকে দৃষ্টিপাত</p>
+<p>ম্পার্ক্সটোর্জুয়া অর্থাৎ গুক্রকীট ইত্যাদি ইহাঁর করি, তথন উহা একটি ভয়ানক শক্তিমান</p>
+<p>জাজ্জল্যমান দৃষ্ঠান্ত। আবো হুন্দারপে দেখিতে পদার্থ বলিয়া মনে হয়, তথনই ঐশ্ববিক</p>
+<p>গেলে পৰীবেৰ প্ৰত্যেক অংশই জীবন্ত নিশ্বা- শক্তি উপলব্ধি হয় এবং সেই জন্সই হিন্দুবা</p>
+<p>ণেব সমষ্টি, তাঁহাদেৰ প্রত্যেককেতির পদার্থ হুর্য্যের পুর্বাকরেন। দেইরপ যথন ভয়ঙ্কর</p>
+<p>বলিলেও বলা যায়। পক্ষাস্তরে আমরা সেই ঝড় হয়, তথন বায়ুর ভয়ানক শক্তি দর্শন</p>
+<p>ভিন্ন ভিন্ন জীবস্ত পদার্থের - সমষ্টিকে ‘‘আমি’ কিমা যখন কোন পলীতে অগ্নিদাহ কি</p>
+<p>ৰলিয়া মনে করি। এই অনন্ত সৌবজগতেরও</p>
+<p>নির্ম্মাণ এইরপ বিধা;—কোন স্থান কোথাও প্রকান্ত জল-প্রপাত দর্শন কবেন তখনও দেইরপ অর্ভূত হয়; সেই জনাই</p>
+<p>কঠিন, কোন স্থান তরল, কোনস্থান বাষ্পীয়, হিন্দুরা বায়ু, বরুণ, ও অগ্নি দেবতার পুঞা</p>
+<p>বা,তদপেক্ষাও স্থন্ন “ether” ইথারের সমষ্টি। কবিয়া থকিন।</p>
+<p>যদি আমবা বিহ্যৰেগে উত্তব দিকে চলিতে</p>
+<p>কিন্তু থালা, ঘটি, বাটী প্রষ্ঠুতির কেহ পুঙ্গা করেন না।</p>
+<p>থাকি, তাহাহইলেও জঁনস্ত কোটি কোটি</p>
+<p>তাহার কারণ সাধারণ চক্ষে তাহাতে কোন ঐশ্বরিক</p>
+<p>বৎসরে তাহার অস্ত পাইৰ না।</p>
+<p>সেইরপ শক্তি উপলব্ধি হয় না ৷ অথচ ভাৰিতে গেলে</p>
+<p>দক্ষিণ, পশ্চিম, পূর্ব প্রভৃতি দশ দিকের যে</p>
+<p>দিকৈ যাই তাহার অস্ত নাই, উহা অসীম-- হুৰ্ষ্যের মধ্যে যে কাণ্ড হইতেছে পৃথিবীর সর্বতা সর্বস্থানে সকল বস্তুর মধ্যে অহরহ</p>
+<p>অনন্ত। যেরূপ আমরা দেহকে একটি ভিন্ন ৰস্তু</p>
+<p>ৰলিয়া মনে করি, সেইরূপ পূর্ববর্ণিত অনস্ত প্রায় এরপ কাও ঘটতেছে, সে বিষয় কেহ</p>
+<p>ত্রশ্বাগুকেও একটি মাত্র বন্ধ বলিয়া মনে করা ন্থাৰিয়া দেখেন না অথৰা তাছাকে ঈশ্বর</p>
+<p>যাইতেঁ পারে; ৰলিয়া পুজা করেন না।</p>
+<p>অবশ্</p>
+<p>তাহার মধ্যেও আমরা ইতন্তত: যে সকল বন্তু দেখিতে</p>
+<p>কোন অংশ কঠিন, কোন অংশ তরল, কোন পাই তাহার কোন অংশ কোমল, কোন</p>
+<p>অংশ ৰায়ৰীয়, কি “ether” ইথারময়; অংশ তরল, কোন অংশ ৰাষ্ণীয় ; সেইরপ</p>
+<p>ইহার মধ্যে কোটি কোটি গ্রহ-নক্ষত্র বর্ত্তমান মহুবা কি অন্যান্য জীবদেহ ও উদ্ধিশ লতা</p>
+<p>রহিয়াছে; যাহার তুলনায় এই পৃথিবীকৈ জুলাই, ১৯১৩]</p>
+<p>বৈজ্ঞানিক ঈশ্বর।</p>
+<p>ভূতেযু শক্তিরপেণ সঃস্থিতা। আমাদের জানিত একটি বালুকা কণিকার</p>
+<p>নমস্তবৈগ্ৰ,</p>
+<p>नमखटेगा, नमखटेगा, नरम नमः ; या (एवी সদুশ মনে করা অসকত নহে।</p>
+<p>জনাধ্যে</p>
+<p>সর্বভৃতেষু বুদ্ধিরপেণ সংস্থিতা।” এইরপে আমরা একটি কত ক্ষুদ্র জীব. তাহা একটু</p>
+<p>ছায়া, লজ্জা, আলো ইত্যাদি উহার মধ্যে চিন্তা করিলেই বুঝা যায়। এই ক্ষুদ্র জীবের</p>
+<p>সমাবেশ করা হইয়াছে। তাহা হইলে এই উপাসনার জয় ঈশ্বর লালান্বিত মনে করাও</p>
+<p>অনস্ত অধিল ব্ৰহ্মাণ্ড মধ্যে ঈশ্বৰ ব্যতীত বাকি বাতুলতা।</p>
+<p>্মাটামুটি বণিতে গেলে কিছুই</p>
+<p>কি রহিল 💡</p>
+<p>প্রত্যেক পরমাণুবই একটা শক্তি আছে;</p>
+<p>রহিল না। শক্তি ছাড়া পরমাণু হয় না, পবমাণু ছাড়াও শক্তি রহিতে পাবে না। স্থতবাং যদি কেহ</p>
+<p>আৰার</p>
+<p>মোগলমানের</p>
+<p>ধর্মের</p>
+<p>প্রথম</p>
+<p>কথাই “কলেমা”; তাহাবও এইরপ অর্থ। পরমাণুকে শক্তি হইতে তৃফাৎ কবিয়া শক্তি-</p>
+<p>যথা :---- "লাঈলাহা ইল্লাল্ছ মুহাম্মাছর রস্থ- কেই ঈশ্বর বলিয়া কলনা কবেন, তাহা হটলে</p>
+<p>লুল্লাহু" ইহার অর্থ লাই = নেহি, লা = ব্যতীত, তাহা ভূল। সেইরপ শক্তি ছাড়িয়া পব-</p>
+<p>সেওয়া (But except ; হা = অব্যয় অর্থশূন্য মাণুকে ঈশ্বব বলিলে তাহাও ভুল। প্রিকৃত-</p>
+<p>জোর দেওয়া মাত্র। ইল্লালাছ = ঈশ্বর, থোদা, পক্ষে ধরিতে গেলে, আমি যতদুর ব্ঝিয়াছি,</p>
+<p>(God); ইহাৰ অৰ্থ-স্পিখৰ ব্যতীত আৰু কিছুই তাহাতে হিন্দুবা পৰমাণুকে শিব ও গুণকে</p>
+<p>নাই। ইংরাজীতে (There is nothing শক্তি বলিয়া আদ্যাশক্তি-রূহেপ পূজা করিযা- but god) ৷ সেইরূপ ভাবে বলা •হইয়াছে ছেনু। স্থতবাং এ হিসাবে দেখা যায়, সমুদায়</p>
+<p>“শিবোহম্’ অর্থাৎ আমি ঈশ্বর। সমুদ্র অধিন ব্ৰহ্মাণ্ড শিব-শক্তি ভিন্ন আব কিছুই</p>
+<p>হইতে এক কলসি জল উঠাইলে উহা একটি নয়। তাহা হইলে আর একটি কথায় ব্যাঞ্চা</p>
+<p>ভিন্ন পদাৰ্থ বলিয়া অন্থমিত হয়, কিন্তু কৰসি এখানে আসিয়া পড়ে। যথা ‘‘একো• ব্ৰন্ধঃ</p>
+<p>ভালিয়া দিলে পুনরায় সমুদ্রেব জল সমুদ্রেই দ্বিতীয়ো নান্তি” ইহার অর্থি কি এক ঈখব,</p>
+<p>মিলিত হয়, পৃথক্ ভাব থাকে না ; সেইক্লপ কিন্দু ছট্ট কি তিন নহে ? আমার মতে এরপ</p>
+<p>মহুষ্য জীব জন্ত প্রভৃতি সমুদয় বস্ত যাহা অর্থ করা ভূল। আমার ব্যাধ্যা এই যে, এক</p>
+<p>একৰার ভিন্ন বস্তু বলিয়া মনে হয়, তাহা বন্ধ বই দ্বিতীয় আর কিছুই নাই অর্থাৎ</p>
+<p>বিলীন হয়। স্থাবর, •জঙ্গম, থেদব, ভুচর, আবশা, রুক্ষত্র</p>
+<p>আবার</p>
+<p>সেই অনস্ত ঈশ্বরে</p>
+<p>ভাহা হইলে এক্ষণে বলিতে হইবে সমৃদয় চন্দ্র, হুর্যা, যত কিছু তৎসমূদয় ঈশ্বর ব্যতীত</p>
+<p>অনন্ত ব্ৰহ্মাণ্ডই একমাত্ৰ ঈশ্বব।</p>
+<p>অধিকাংশ 🗉</p>
+<p>এই জয়াই বোধ হয় অপর কিছুই রহে।</p>
+<p>লোকে বলেন যে, ঈশ্বর সমুদয় পদার্থের ঈশ্বরের স্তবে বলা হয়, তুমি ব্রন্ধা, তুমি বিষ্ণু,</p>
+<p>স্ষ্টিকন্ত্রা, তাহা হইলে তিনি কোথায় থাকিয়া তুমি শিব, তুমি চন্দ্র, তুমি হুর্য্য, তুমি বায়ু,</p>
+<p>এ সকল হৃষ্টি করিলেন ? এই তুমি ৰৰুণ, তুমি স্থাৰর, তুমি জলম, ইত্যাদি।</p>
+<p>কিরপে</p>
+<p>অনস্ত ব্ৰহ্মাণ্ডে শৃহ্তস্থান নাই, তাঁহার থাকার আৰার চণ্ডীতে ৰলা হইয়াছে “নমন্তদৈী,</p>
+<p>ন্থান কোথায় ৷ ঈশ্বরের স্টেকর্তা কে ৷ তাহার नमछरेत्रा, नमछरेत्रा, नरम। नमः, यां रमवी नर्व</p>
+<p>ভিষক-দর্পণ।</p>
+<p>🛛 জুলাই, ১৯১৩ উত্তরে আর্নেকে বলিতে পাবেন যে, ঈশ্বর</p>
+<p>করে, ইহার কোন অংশই একবারে ধ্বংস চৈতঞ্জস্বরূপ, নিরাকারের আর থাকাব স্থানেব</p>
+<p>হয় না।</p>
+<p>অথবা কোন অংশ ধ্বংস কর প্রযোদ্ধন কি । তিনি সর্ববেই বিদ্যমান</p>
+<p>কাহার ও</p>
+<p>সধ্যায়ত্ত নহে। সেইরপ কোন আছেন। তাগ হইলে, প্রকান্তবে হিন্দুদিগের</p>
+<p>বস্তু স্টি করাও কাহার সাধ্যায়ত নহে বা আদ্যাশক্তি আসিয়া পড়িল, অর্থাৎ প্রত্যেক</p>
+<p>হুষ্টি হওয়াও সম্ভবপব নহে। তবে এই পৰ্যান্ত পরমাণুর অন্তরালে শক্তি নিছিত আডে,</p>
+<p>হইতে পারে যে, মাটি দিয়া একটি ঘট প্রস্তুত সেই শক্তিই হিন্দুদিগের আদ্যা-শক্তি, ব্রাহ্ম</p>
+<p>করিতে পাবা যায়, কিন্তু মাটি ব্যতীত ঘট</p>
+<p>প্রস্তুত করিতে পারিলে তাহাকেই স্ঠে বলা দিগের নিবাকাব চৈতন্ত শ্বরণ সর্বব্যাপ্ট</p>
+<p>যাইতে পাবে; এইরূপ স্ঠি হওয়া অসম্ভব ও পরমেশ্বর। আমার মতে এ শক্তি পবমাণুব সহিত সম্বন্ধযুক্ত। তাহা হইলে; সেই পূর্ব্ব</p>
+<p>বিজ্ঞান সন্মত নহে। কথা আসিয়াপডে। আধাব ব্যতীত শক্তি</p>
+<p>তবে যাহা প্রস্তুত হয়, ভাহা, যেসকল বস্তু থাকিতে পাবে না, সেই আধারই পরমাণু ও</p>
+<p>ৰন্তমান আছে ভাহাম্বাবাই অৰন্থায় পাঁৱিবৰ্ত্তন হিন্দুদিগের শিব ও তাহাদিগের শক্তিই হিন্দু</p>
+<p>করা হয়। আমার মতে ঈশ্বর অনস্তকাল দিগের আদ্যা-শক্তি ও ব্রাক্ষদিগেব প্রমেখন।</p>
+<p>হুইতে আছেন ও থাকিবেন। স্ঠিও হয় আমার মতে শিব শক্তি পৃথক নহে, তাহাই</p>
+<p>নাই, ধ্বংসও হইবে না। কেহ ৰলিতে</p>
+<p>অন্সভাৰে বলিতে গেলে, অনন্ত</p>
+<p>•পারেন যে, বীন্দ পুর্ব্বে হইয়াছে কি গাছ ঈশ্বর।</p>
+<p>আগে হইয়াছে ? ঁহাঁস আগে হইয়াছে কি অসীম, "অনাদি, অনখব, অপবিমিত শক্তি-</p>
+<p>নিধিল ব্ৰহ্মাণ্ডই অসীম বুদ্ধি-সম্পন্ন</p>
+<p>ডিম্ব আগে হটয়াছে ? ঈশ্ববের স্টি-কর্ত্তা সম্পন্ন,</p>
+<p>(জু ? তাহার উত্তর এই যে, ঈশ্বরেব স্থিটি- দ্বীশ্বর । ন্দম্বর ‘‘স্বয়ন্ডু” এই কথাব উত্তর দেওয</p>
+<p>কন্তা ৫কহ নহেন, এ কথাটা অনেকের নিকট</p>
+<p>কেমন ক্রেমন বোধ হইবি ; কিন্তু যদি বলা হয় নাই। বিজ্ঞান জগতে স্বষ্টি ও লয় বলিয়া</p>
+<p>হয় থে, এই অনন্ত ব্রহ্মাণ্ড যে পরমাণুর সমষ্টি কিছুই নাই অৰ্থাৎ কোন বস্তু স্ষ্টিও হুইতে</p>
+<p>সেই পরমাণু সমূহ কেহ স্ষ্টি করে নাই অথবা পারে না, ধ্বংসও হইতে পারে না। তবে অব-</p>
+<p>ক্ষ্টি হর্ডরা সম্ভব নয়, তাহার ধ্বংস হওয়াও স্থার পরিবর্ত্তন হয় মাত্র। একটি দৃষ্টাস্ত দিলে</p>
+<p>অসন্তব। অনন্তকাল হইতেুই উহারা ধর্ষ্ণসান এ বিষয় সম্পূর্ণ বোধগম্য হইবে। যথা :---</p>
+<p>আছে ও বৰ্ত্তমান থাকিবে, স্থতরাং উহাকৈ এক খণ্ড কাঠ অগিতে দগ্ম করিলে উহার</p>
+<p>ঈশ্বর বলিলে সেই ঈশ্বরের হুষ্টি কর্ত্তা থুঁ জিতে ধ্বংস হর না, কেৰল অবস্থায় পরিবর্ত্তন হয়।</p>
+<p>হয় নাঁ ও বৈজ্ঞানিক হিসাধে কোন প্রার উহায় কতক অংশ “ozygen” অকসিজেনের স্হিত মিলিত হইয়া "carbondioxeide"</p>
+<p>হইতে পারে না।</p>
+<p>কারণ বৈজ্ঞানিকগণ</p>
+<p>পরমাণুর স্টি ও ধ্বংস স্বীকার করেন না। ‘‘কার্কানডাই অকৃসাইড”</p>
+<p>রূপে আকাশে<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup></p>
+<p>বৈজ্ঞানিক ঈশ্বর। জ্বলাই, ১৯১৩ ]</p>
+<p>প্রকৃতি পরমাণু সমাবেশের তারতম্য অন্ত্সারে, নিজ্জীৰ জড পদাৰ্থ বলিয়া মনে কবি, বাস্ত-</p>
+<p>বুদ্ধি ও বিচক্ষণতা, ধাবণা, মেধাঁ, বিচাবশক্তি বিঁক তাহা নহে। প্রত্যেক পরমাণুব শক্তি আছে ও তাহাবা জীবন্ত পদার্থেব ভায় কন্মঠ,</p>
+<p>প্রভৃতিব ভাবতম্য হইয়া থাকে। অনুবার শক্তিময় ও বন্ধিমান। তাহাব দৃষ্ঠান্ত এই যে,</p>
+<p>ষণ্ধন মৃত্যুর পব এই সমাবেশ বিচ্ছিন্ন হইয়</p>
+<p>যায়, তখ্বন ঐ সকল পরমাণু নিজ্জীৰ, বুদ্ধি- গভের মধ্যে ৰখন অন্ত শুক্রকীটেব সহিত</p>
+<p>ষ্ঠার, মৃত্তিকাবৎ হই য়া মৃত্তিকায় মিশিয়া যায়। সংযুক্ত হইয়া ভৌতিক নিয়মে পরিবর্ত্তিত,</p>
+<p>পুনবায় ঐ সকল পবমাণু ভিন্ন ভিন্ন জীৰ, জন্ত, পরিবর্দ্ধিত ও গঠিত হয়, তখন তাহা এরপভাবে বুদ্ধির সহিত গঠিত হয়, যাহাতে</p>
+<p>উদ্ভিদ্ প্রভৃতির দেহ নির্দ্মাণ কবিয়া তাহাদের আমবা দেখিতে পাই যে, কোন জীব জন্তু ই</p>
+<p>অৰন্থান্থসাবে ভিন্ন ভিন্ন শক্তির ও বুদ্ধির পরি- চক্ষু পায়েব তলায় হয় না। উহা এমন স্থলে</p>
+<p>চয় দেয়। কোন কোন বিজ্ঞানবিদ পণ্ডিত হয়, যাহাতে চতুর্দ্ধিকে ভালক্ষপে দৃষ্টি কবা</p>
+<p>বৃক্ষ লতাদির অন্থভব শক্তি আছে বলিয়া যায়। আবাব আবো স্থক্ষরপে দেখিতে</p>
+<p>প্রমাণ</p>
+<p>কবিয়াছেন।</p>
+<p>এমন</p>
+<p>কি পাৰ্ব্বত্য গেলে তাহাৰ মধ্যে (Iris) আইবিছ •নামে</p>
+<p>পাথব গুলিতেও সেইক্নপ প্রমাণ কবিয়াছেন। একটি পদ্ধা আছে, যাহার মধ্যস্থিত ছিন্তু</p>
+<p>কিন্তু আমাৰ বিবেচনায প্ৰত্যেক পৰমাণুকে দিয়া আলো চক্ষুর মধ্যে প্রবেশ করে, যদি</p>
+<p>বুদ্ধিমান সঞ্জীৰ ৰস্ত ৰলিয়া জ্ঞান কৰা উচিত। এই আলো প্রথর হয়, তাহা হুইলে, ঐ ছিন্তটি.</p>
+<p>এই বুদ্ধিমান সজীব পরমাণু সমষ্টি ধারাই প্রতিফলন ক্রিয়া দ্বারা সন্ধু চিত হইয়া অতি-</p>
+<p>অসীম ব্ৰহ্মাণ্ড প্ৰস্তুত হইয়াছে।• আমবা</p>
+<p>যদিও ইহাদিগকে ভিন্ন ভিন্ন পৃথক্ বস্তু বলিয়া বিক্ত আলো চক্ষু মধ্যে প্রবেশ করিতে দেয়</p>
+<p>মনে কবি, কিন্তু বান্তবিক পক্ষে ইহাঁ এক</p>
+<p>সেইরপ যথন পাকাশয় শক্ত বুস্তু</p>
+<p>প্রকাও অসীম মহাশক্তিশালী, মহাবুদ্ধিমান পবিপাক করিবার উপযুক্ত হয়, তথনই “দন্তোদগম” হয়। এই সকল দন্তের মোলিক</p>
+<p>বস্তু , যাহাকে শিবশক্তি অথবা পবমেশ্বর বুলা অংশ মাড়ির হাড়ের ভিতর অঁবস্থান কবে,</p>
+<p>যায় । সময় অন্মপারে বাহিরে বহির্গত হইয়া উহার</p>
+<p>কেহ কেহ বলিতে প্লারেন, আমি একটি নিজ নিজ কার্য্য সম্পাদন করে । এই রম্প</p>
+<p>ভিন্ন ৰস্তু, সে আৰ একটি ; ইষ্থারা ষদি সক- মহুষ্য, দেহে দেখিতে গেলে এত কারুকার্য্য</p>
+<p>লেই ঈশ্ব হন, তাহা হইলে “আমি” “তুমি,” ওন্দ্দির সমাবেশ দেখা যায় যে, পঁরমাণু</p>
+<p>এই জ্ঞান কেন ? আমি স্থ শী সে হঃখী, কি সকল যে কেবলমাত্র শক্তি বিশিষ্ঠ, তাহা</p>
+<p>দে স্থী আমি ছ:খী এই ভিন্ন জ্ঞান কেন ঃ নহে, তাহাদের বুদ্ধিও আছে। তবে কিনা</p>
+<p>ইহা কেবল অল্লকালের জন্ত পরমাণু সমা- ষধন উহার বিকাশ হয়, তখন আমরা উহার</p>
+<p>বেশের বিভিন্নতাবশত: ভিন্ন</p>
+<p>ভিন্ন ব্যক্তির অন্তিম বুঝিতে পারি। কিন্তু এই বিকাশ</p>
+<p>বা জীৰ জন্ত প্ৰভৃতি প্ৰত্যেককে ভিন্ন ভিন্ন পরমাণুর সমাবেশের তারতম্য প্রত্নসারি শেশী</p>
+<p>মনে কবে; কিন্তু কালের গতিতে সেই ভিন্ন ও কম হইয়া থাকে। যথা ,----মণ্ডিজের গঠন-</p>
+<p>ভাব কিছুকাল পবে পুনরায় বিলীন হইয়া</p>
+<p>ভিষক্-দর্পণ।</p>
+<p>[ জুলাই, ১৯১৩ ষায়। যেমন সমুদ্র হটতে একবোতল জল</p>
+<p>এক পৃথিবী বলা চইয়া থাকে।</p>
+<p>আৰার উঠাইয়া আনিলে উহা সমুদ্র হইতে একটি</p>
+<p>গ্রহ, নক্ষত্র, চন্দ্র, স্থ্যা এক ,একটি পৃথিবীঁব</p>
+<p>খায় ভিন্ন ভিন্ন বস্তু, ইহাদের মধ্যে সংযোজক পৃথক,বন্ধ বলিয়া বোধ হয়, উহা ভাঙ্গিয়া পিলে পুনরায় সমুদ্রেব জল সমুদ্রে গিয়া এক</p>
+<p>Ether ইথার সহ ধবিতে গেলে, অনস্ত বিস্তীৰ্ণ জলরাশিতে বিল্টান হটয়া এক হটয়া</p>
+<p>ব্ৰন্ধাণ্ড আৰাব এক ৰলিয়াৰ্বরাষায়; সেই</p>
+<p>অসীম এক ব্রহ্নাণ্ডই পরমেশ্বর।</p>
+<p>আমাদেব দেহও কিছুকাল পবে ৰায়।</p>
+<p>বোদ্ধেবা বলেন যে, পৃথিবী কশ্মক্ষেত্র। সেইরপ অবস্থাতে পরিণত হয়,</p>
+<p>তখন</p>
+<p>এথানে কর্ম্ম কবিতে আসিয়াছি ; কর্ম্ম কবিলে আব “আমি” বলিয়া একটি ভিন্ন বন্তুৰ জ্ঞান</p>
+<p>কর্ম্মফল নিশ্চয়ই ফলিবে, পুনবায় ঈশ্বরে থাকে না। আমি যাহাকে “আমি” ৰলি. তাহার মধ্যেও চিন্তা কবিয়া দেখিলে আমাব</p>
+<p>বিলীন হইয়া যাইব; আমি তাহা বিশ্বাঁস ভায় অনেক আমিব সমষ্টি বলিয়া বোধ</p>
+<p>কবি। এই প্রেকাও কর্ম্মকেত্রে আসিয়াছি হইবে। যথা, আমাব দেছের কোষ, বক্তকণা,</p>
+<p>নিজ মিজ কর্ত্তব্য কর্ম্ম কবিয়া যাও. তাগ</p>
+<p>( Phagocyte ) ফেগসাইট,</p>
+<p>হটলেই হইল। তোমাব উপাদনার কোন. শ্বেতকণা, (Antibody) এন্টিবডি প্রভৃতি ভিন্ন ভিন্ন</p>
+<p>প্রয়োজন নাই, কণিলেও তাহাব বিশেষ কোন শক্তিশালী কাৰ্য্যক্ষম পৃথক পৃথক</p>
+<p>ফল আছে বলিযা আমি বিশ্বাস কবি না;</p>
+<p>ৰ স্তব সমষ্টি মাত্র ! উহাদেব মধ্যে আমিত্ব জ্ঞান</p>
+<p>কিন্তু যেরপ কর্ম্ম কবিবে তদরুযারী ফল আছে কিশা, সে বিষয় নির্ণয় কথা কঠিন, তবে</p>
+<p>ফলিবে এ বিষয়েঁ আমি ঘোর বিশ্বাসী। এই পর্য্যন্ত অন্থমান করা যাইতে পাবে যে,</p>
+<p>ছই ব্যক্তি এক সমযে এক অবস্থায় আগুনে কুদ্র কুদ্র কীটের—যাহাব মন্তিঙ্গ আছে, তাহাব</p>
+<p>হাতু দিল, এক ব্যক্তি উপাসনা কবিতে আমিত্ব জ্ঞান সামান্তই হউক আর অধিকই</p>
+<p>কবিতে ঐরপ কবিল আর অন্য ব্যক্তি বিনা</p>
+<p>কিন্ত (Phagocyte) (ফগ- হউর্জ, আছে ।</p>
+<p>উপাসনাফু অগ্নিতে হাওঁ দিল, উহার ফল সাইট, (Antibody) এণ্টিৰডি প্রভৃতির</p>
+<p>কি ভিন্ন ভিন্ন হইতে পারে গ সেইরপ জ্ঞান থাকুক আব নাই থাকুক,</p>
+<p>এবার বৈজ্ঞানিক ভাব ছাডিয়া যেরপ তাহারা যে ভাবে কার্য্য করে, তাহাতে আপন</p>
+<p>ভাবি সাধাবণ লোকে ঈশ্বরকে উপাসনী ও পর এবং আপন ও শক্ষ বুৰিয়া কাজ কবে</p>
+<p>করেন, সেই ভাবে কিছু,আলোচনা করা হুতরাং তাহাদিগকেও মন্তিষ্বযুক্ত কীটের চেয়ে</p>
+<p>गहिल्ला । यथा :-- इहे वाकि इहे वाकिला নিকৃষ্ট শ্ৰেণীর জীবিত বন্ধ বলিলে ভুল ২য়</p>
+<p>অঁকথ্য যন্ত্ৰণা দিয়া জখন কবিয়াছে ; এক না। এক্ষণে দেখা বাইতেছে যে, আমাদের</p>
+<p>ব্যক্তি ঈশ্বরের নিকট ক্ষমা প্রার্থনা করিল,</p>
+<p>“আমি” দ্বারা গঠিত। কেহ ৰহু সংখ্যক</p>
+<p>আর এক ৰ্যক্তি ঈশ্বরেব হুন্মবিচারের উপর আৰার পৃথিৰী বহুসংখ্যক জীব জন্ধ লতা পাতা</p>
+<p>নির্ভব করিল। এ অবস্থায় প্রথম ব্যক্তির প্রভৃতির সমষ্টি, পৃথিৰী বলিতে গেলে সেই</p>
+<p>ক্ষমা ও ৰিতীয় ব্যক্তির ফাঁসী স্থবিচাবের সকল জীৰ জন্ম উদ্ভিদ্ ইত্যাদির সমষ্টিকে</p>
+<p>লক্ষণ নহে। আর এক কথা, এরপ প্রার্থ-</p>
+<p>বৈজ্ঞানিক ঈশ্বর। জুলাই, ১৯১৩ ]</p>
+<p>তাহা হইলে পাপ পুণ্যও থাঁকে নাঁ। যাহারা নার ফলে যদি তাহাকে ক্ষমা কবা হয়, তাহা হহঁলে, যে ব্যক্তিকে এত যন্ত্রণা দিয়া জখম</p>
+<p>উপাসনা বা পুজা বিষাস করেন, কিম্বা করা হইয়াছে তাহাব সম্তোষ কোথায় হইল ?</p>
+<p>সমাজের শৃঙ্খলার জন্ত, পুজা কি উপাননাব</p>
+<p>নিষম নির্দ্ধাবণ কবিয়াছেন, তাঁহাবা যদি দে ৰাক্তি ভিন্ন অপরের ক্ষমা কবিৰার কি অধিকার থাকিতে পাবে গ</p>
+<p>এই অসীম ব্ৰহ্মাণ্ডের কোন অংশ বা ৰস্তকে</p>
+<p>কি তাহাৰ মধ্যে ঈশ্ববেৰ অন্তিত্ব জ্ঞান কৰিয়া ষাহারা এরপ কল্পনা কবেন ষে, ঈশ্বব কোন একস্থানে আছেন, তাঁহাদেব মীমাংসা কবা</p>
+<p>পুঞ্চা করেন বা করান,তাহা হইলে তাহাতে কি উচিত যে, এই পূর্ব্বে বর্ণিত অনস্ত ব্রহ্মাণ্ডের</p>
+<p>কেহ ভুল দেখাইয়া দিতে পারেন গ আমরা কোন স্থানে তিনি আছেন, আব শৃগুস্থানই</p>
+<p>অনন্ত ব্ৰহ্মাণ্ডেৰ তুলনায় কত ক্ষুদ্ৰ জীৰ এবং বা• কোথায় ? কোথাই বা মৃত •ব্যক্তিদেব</p>
+<p>আমাদেব ধাবণা শক্তি এত কম যে, আমরা আত্মা সকল এঁকতা কবিয়া কোন দিনে</p>
+<p>দেই অসীম ব্ৰহ্মাণ্ড ও ঈশ্বব্যয়</p>
+<p>ব্ৰহ্মাণ্ড</p>
+<p>একত্র চিন্তা কি মনের মধ্যে আযন্ত করিবার বিচার করিবেন ? যদি বলা হয়, সর্বন্যাপী</p>
+<p>ক্ষমতা বাখি না। সে অবস্থায যাহা ভাৰিতে তাহা হইলে পবমাণুময় অনস্ত বন্ধাঁওে ব্যাপ্ত,</p>
+<p>পাবি তাহাই তাঁহাৰ ক্ষুদ্রতম অংশ মাত্র। শুভস্থান কোথায় ? স্থতবাং আমাব পূর্ব্ব</p>
+<p>সমগ্র ঈশ্ববকে ধ্যান কবা এই ক্ষুদ্র মন্তিক্ষের ৰৰ্ণিত ৰুথাই আসিয়া পড়ে অথবা সেই পঁৰ-</p>
+<p>কর্ম্ম নহে। এক টুকরা পাথর কি মাটি কি মাণু বাদদিয়া তাঁহাব শক্তিকে অথবা সেই-</p>
+<p>কোন বক্ষ প্রতিমুর্ত্তি যাহাই পূজা করা রূপ শক্তিময় কিছু, প্রত্যেক পবমাণুব সঙ্গে</p>
+<p>যাউক, তাহা ঈশ্ববেব অংশ; এমন কি সঙ্গে থাকা ব্যতীত তাহার আর কি ব্যাথ্যা</p>
+<p>কোন ব্যক্তি নিজকে নিজে পুজা কবিলেও হইতে পারে 🕴</p>
+<p>সেই একই ফল হইল। বৈষ্ণবদিগেঁব একট হিন্দুরা বলেন, আমি কে ? আমার কি</p>
+<p>গাঁনে আছে, “স্থপদ স্বকবে ধবি গুণাকুরৈ ক্ষমতা আছে ? “হৃষীকেশ হৃদিস্থিতন যথা</p>
+<p>বলিছে কাতবে ক্ষম এ কিন্ধরে” এখানেও নিযুক্তোস্মিতথা করোমি”। অাবার যাঁহারা</p>
+<p>•দেখা যাইতেছে যে নিজকে নিজে ঈশ্বর বলেন, ঈশ্বর সর্ব্বজ্ঞ,তাঁহারাও পূর্ব্বের শোকটা</p>
+<p>প্রার্থনা করি-</p>
+<p>ভাবিয়া</p>
+<p>তাহার</p>
+<p>নিকট প্রমাণ করিয়া দিতেছেন। অর্থাৎ ঈশ্বর ভুন্ড</p>
+<p>তেছেন। এষ্টানেবা হিন্দুদিগকে বলেন যে, ভবিষ্যম বর্ত্তমান সকলই জানেন স্থতরাং</p>
+<p>তাঁহারা পুতুল পুজা কবেন। বাস্তবিক পক্ষে অন্মাব জীবনে ভবিষ্যতে কি ঘটিবে সকলই</p>
+<p>হিন্দুরা তাহা করেন না; প্রতিমা নির্দ্মাণ তাঁহার</p>
+<p>জানা</p>
+<p>আছে,</p>
+<p>তাই৷</p>
+<p>অথত্ত</p>
+<p>ভাহাতে দেব দেবীকে (ঈশ্বরকে)</p>
+<p>করিয়া নীয় ভাহাতে অন্যধা করাব ক্ষমতা আমাতে</p>
+<p>আহ্বান করিয়া তাঁহাকে পুজা করেন। আবার আসিতে পারে না: সে অবস্থায় আমার</p>
+<p>পুজা অস্তে সেই প্রতিমা মৃত্তিকাজ্ঞানে কার্য্যের জন্ম আমি দায়ী হইতে পারি না।</p>
+<p>জলে ফেলিয়া দিয়া পদাঘাতে চুর্ণবিচুর্ণ করেন। যিনি জ্ঞানেন ভিনিই ক্রান স্কৃতী্বাং তাহাচত</p>
+<p>এ অবস্থায় হিন্দুরা সেই পুতুল পূজা করিয়া- আমাঁর কোন হাত নাই অথবা অপরাধ নাই।</p>
+<p>ভিষক্-দর্পণ।</p>
+<p>[ জুলাই, ১৯১৩ ছেন ৰণা কি সঙ্গদ হয় ? আর যদি সেই</p>
+<p>কবার ফল সব্বদাই পাওরা যায় ও সকলেরই পুতুল পূজাও কবেন, তাহা হইলেই বা</p>
+<p>প্রাণপণে তাহা করা কন্তব্য।, বৈজ্ঞানিক হিসাবে বৈজ্ঞানিক ঈখরেব পুজা</p>
+<p>হিন্দুরা বলিয়াছেন যে, যেদিন তুমি কবিতে কি দোষ বা ভুল হইতে পাবে ?</p>
+<p>অভ্যাসের ধারা আজ্মপবের বিভিন্নতা ত্যাগ যে খ্টানেবা হিন্দুদিগের ধর্ম্ম নিন্দা কবেন,</p>
+<p>করিতে পারিবে, তখনই তুমি মুক্ত হইয়া তাঁহাবা কি কবেন, একবাব ভাবিয়া দেখা</p>
+<p>যাইবে অৰ্থাৎ ঈশ্বরে ও তোমাতে বিভিন্নতা</p>
+<p>যিশুখৃষ্টকে ঈশ্ববেব পুত্র বলিয়।</p>
+<p>জ্ঞান থাকিবে না ও ঈশ্বরে বিলীন হইয়া দৰকাৰ। তাঁহারা উপাসনা করেন, তাহা হিন্দুদিগের</p>
+<p>যাইবে। তবে এই কথাটা বুঝা কিছু কঠিন প্রতিমা পুজা হইতে কি প্রকাবে শ্রেষ্ঠ হইতে</p>
+<p>যে, এক একস্থানে কতকগুলি পরমাণু বিশেষ পাবে ? হিন্দুদিগেব প্রতিমা পুজা ও খৃষ্টান-</p>
+<p>নিয়মে একত্র সমন্ধ হইয়া একটি পৃথক আঁমি দের ষিশুভজনা একই ৷ প্রতিমা মুদ্তিকা</p>
+<p>তুমি জ্ঞানের উৎপত্তি হয়, যাবৎ না ছিল্ল দ্বাবা গঠিত ও তাহাতে ঐশ্ববিক শক্তি</p>
+<p>বিচ্ছিন হইয়া উহা ঈশ্বরে বিলীন হয় তাবৎ আবোপ কবিয়া পুজা কবা হয় এবং যিশুখুষ্টেব</p>
+<p>দেই ভাৰ থাকিয়া যায়, এই বিলীন হওয়াৰ দেহ অন্থি মাংস প্রভৃতি মৃত্তিকাবৎ বস্তু দাবা</p>
+<p>অর্থ এই যে, মৃত্যুব পব যখন জীব-দেহ মৃত্তি- নিন্মিত ও ডাহাতে ঈশ্বরেব পুত্রত্ব আবোপ</p>
+<p>কায় বিলীন হয়, তখন আমরা উহাকে নিজ্জীব কবিয়া পুৰুদ কবা হয়, এই উভয়েতে পাৰ্থক্য</p>
+<p>জড় পদার্থ বলিয়া থাকি , আমি উহাকেই এই যে, ষিশুখুষ্ট বলিষা এক জন ব্যক্তি</p>
+<p>ৰলি ঈশ্ববে বিলীন হইয়া যাওয়া, বৌদ্ধেরা ছিল্লেন, তাঁহাকে ঈশ্ববেৰ পুত্ৰ মনে ক'বশা</p>
+<p>উহাকেই নির্ব্বাণ মুক্তি বলেন। মধ্য হইতে কল্পনাম্বারা খৃষ্টানেরা উপাসনা কবেন এবং</p>
+<p>ৰুত্তক কতক দিনেব জন্ত “আমি” বলিয়া এক হিন্দুবা জ্রীক্বঞ্চ বলিয়া এক ব্যক্তি, ছিলেন</p>
+<p>জীবেধ সহিত অপর জীবের পৃথকক্বত ভাষ</p>
+<p>হওয়ার উদ্দেগু কি ও স্থৰ চুঃৰ একই রকম তহিাকে ঈশ্বরেব অবতার কল্পনা করিয়া তাঁহাৰ প্ৰতিমূর্ত্তি প্রস্তুত করত: পুজা কবেন।</p>
+<p>জিনিষ বোধ না হওয়ার কাবণ কি ?</p>
+<p>রোমানকেথলিকদেব সহিত তুলনা</p>
+<p>একেতে স্পৃহা, অপবেতে অসন্তুষ্টির কারণ করিতে গেলে আরো অধিকতর সাদৃশ্র প্রতী-</p>
+<p>কি, বুঁঝিয়া উঠাৰড়ই কঠিন।</p>
+<p>এক্ডন ষমান হয় , কারণ তাহাবা যিশুখুষ্টেব প্রতিমা</p>
+<p>হিন্দু,ধা কবিয়া বলিয়া উঠিবেন যে, প্রথ প্রস্তুত ক্রিয়া ঘবে বাথেন ও পুজা কবেন।</p>
+<p>হংখেতে কোনই প্রভেদ নাই ; কিন্তু সেঁটি 'পক্ষাস্তবে অন্নতাগ ও উপাসনা ধার! পাপমুক্ত</p>
+<p>মুঁৰে বলা মাত্ৰ। তবে ইহা অসুস্তৰ নহে যে,</p>
+<p>কেহ অভ্যাদ দ্বারা তথ হঃধর্কে দমান জ্ঞান হওয়ার বিশ্বাস পাপেব প্রশ্রম দেয়, স্নতবাং উহা সমাজেব নিতান্ত অহিতকর ৰাবস্থ।</p>
+<p>করিতে পারেন। পূজা কি উপাসনা দ্বারা চিত্তুন্ধি ও সমাজের</p>
+<p>আর একটা কথা এই যে, সর্বাদাই কোটি</p>
+<p>কোটি জীৰ অন্ধ, বুক্ষ গুন্ম লতা প্ৰভৃতির মঙ্গল বিধান ব্যতীত অন্ত কোন ফল আছে<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">2</a></sup> জুলাই, ১৯১৩]</p>
+<p>বৈজ্ঞানিক ঈশ্বর।</p>
+<p>মৃত্যুর পরে ( ভাল করিয়া বুঁঝিয়া দেখিলে) ফল 🕈 ঈশ্বর নিজ দেহের মধ্যে অহরহ</p>
+<p>সে ভিন্নভাব আর থাকে না। অনেকেই যে এই পরিবর্ত্তন ঘটাইতেছেন ইহারই বা</p>
+<p>'মনে করেন যে, আম্বাদের একটি স্থক্ষদেছ--- উদ্দেশ্ত কি ? এই যে সকল জীৰ জন্ত লতা</p>
+<p>যাহাকে তাঁহারা আন্ধা বলিয়া থাকেন--- গুলাও কীট পতক ইত্যাদির জন্ম মৃত্যু ও</p>
+<p>মৃত্যুর পুরে তাহা পুথক্ হইয়া নানাস্থানে বুদ্ধি হইতেটে; ইহারা ঈশ্বরের দেহাভ্যস্তবে,</p>
+<p>ভ্রমণ করিয়া স্থ হাঁথ ভোগ করে, অথবা ঈশ্বর হুইতে পৃথক নহে; যেমন আমাদেব</p>
+<p>ঈশ্ববেব শেষ ৰিচারের সময় পর্য্যন্ত কোথাও</p>
+<p>রক্তমধাস্থ—খেতকণিকা যাহাকে দেহের</p>
+<p>অবস্থান কবে ও পূর্ব্ব কর্ম্মারুযায়ী ফল ভোগ (Phagocyte) ফেগ্ সাইট বলে, তাহাদের</p>
+<p>কবে। ইহা হইতেই একথা বুঝিতে হইবে কাৰ্য্য দেখিলে পৃথক পৃথক জীবস্ত বস্তু ৰলিয়া বোধ হয়। তাহারা, আমটিদর বক্তে</p>
+<p>যে, এই সকল স্থল্পদেহেব আমিত্বজ্ঞান ও কোন প্রকার জীমাণু শত্রু প্রকেশ কবিলে</p>
+<p>ন্থখ হ:খ বোধ আছে ও ইহারা পুথিবীতে</p>
+<p>বিচবণ করিয়া লোকেব নিকট অবস্থা বিশেষে তাহাদিগকে উদবস্থ</p>
+<p>কবে।</p>
+<p>এইরপে আমরা অনেক বোগের আক্রমণ হইতে</p>
+<p>উপস্থিত হয় ও তাহার উপস্থিতের প্রমাণ মুক্তিলাভ কবি। সেরপ আমাদেব</p>
+<p>পরিচয় দিয়া যায়। বাস্তবিক পক্ষে ইহা</p>
+<p>পেৰে দেহনিশ্মাণের কোষ সমূহ ও ভিন্ন ভিন্ন</p>
+<p>ঘড়ীর আত্ম। থাকার স্তায় কল্পনা মাত্র। জীবের স্তায় হাত বাড়াইয়া ব্রক্ত হইতে নিজ</p>
+<p>যাহা কথনও কেহ দেখেন নাই, কি তিনি নিজ দেহ-পরিপোষক পদার্থ গ্রহণ করে।</p>
+<p>ইন্দ্রির্গন্ধ জ্ঞানের ছারা অন্তিত্ব প্রথমাণ</p>
+<p>কবিতে পাবেন নাই তাঁহাকে একটি বস্তু কিন্দু রক্তে শত্রু প্রবেশ করিলে এই সব</p>
+<p>ৰলা কতদুর সন্ধত, তাহা বুঝা কঠিন নহে। হস্তগুলি ছিন্ন হইয়া যায় এবং এ একখানা</p>
+<p>কেহ কেহ ৰলিতে পারেন যে, তিনি তাহাৰ ছিন্ন হন্তের পরিবর্ত্তে ছই তিন থানা নৃতন</p>
+<p>ৰন্ধ কি স্ত্রীর মৃত্যুর পর তাহাব নিকট উপস্থিত হন্ত প্ৰস্তুত হইয়া, তাহাঁদেব অধিকণ্ডুশও ঐ রপ কৃষ্ঠিত হইয়া, শত্রুদমাগমে বিচ্ছিন</p>
+<p>হইতে দেখিয়াছেন; তাহাদিগকে ক্ষিত্তাসা</p>
+<p>কিরিলে তাহারা কখনই একথা বলিবেন না হইয়া, শুস্ত নিশুস্কের যুদ্ধের রক্তবীব্বের ভায়</p>
+<p>যে এ সকল মৃত ব্যক্তিরা উলঙ্গ অবস্থায় বলবান সৈন্ত প্রস্তুত হইয়া ঐ শত্রু বিনাশ</p>
+<p>তাহাদের নিকট উপস্থিত হইয়াছিলেন। করে। • এইরূপ অনুহরহ: আমাদের দেহাত্য-</p>
+<p>প্রকৃত দেহের স্থশ্নদেহ থাকা অন্থমান করা স্তরেঁ ক্রমাগত যুদ্ধ হইতেছে, আমরা তাহার</p>
+<p>যাইতে পারে; কিন্তু বস্ত্রালঙ্কারাদি ক্রড কিছুই জানিতে পারি না। যখন আমাদেব দেহাভ্যাস্থরের সৈন্দ্যেরা এইরূপ যুদ্ধে পরাস্ত</p>
+<p>পদার্থের হুন্দদেহ বা আত্মা থাকা কেহই</p>
+<p>স্বীকার করেন না। স্নতরাৎ সে অবস্থায় তাহা হর, তথনই আমরা পীড়িত হই;</p>
+<p>দের ঐকপ দর্শন যে ভ্রম মাত্র (Delusin) গকল সৈন্তগণ আমাদের দেহের অংশ বিশেষ। এক সময়ে মনে করা যায় বে,</p>
+<p>ডিলিউসন তাহাতে সন্দেহ নাই। আমরা আমরা ঈশ্বর হইতে সম্পূর্ণ ৰিভিন্ন, আৰার</p>
+<p>ষে সৰুল ব্যক্তিকে দেখিতে পাই, তাহা চুই</p>
+<p>ভিষক-দর্পণ।</p>
+<p>[ জুলাই, ১৯১৩ রকমে ঘটিয়া থাকে;</p>
+<p>এক প্রকার চক্ষুর intendent of Police ) পুলিশ অপারিন মধ্যে কোন ৰাক্তির প্রতিবিশ্ব পড়িয়া তাহাব</p>
+<p>টেওেণ্ট এই ডাইরি (Diary) পাওরা মাত্র উপলব্ধি স্নায়ু দাবা চালিত হইরা মন্তিকের</p>
+<p>তাহার অবসরের (Relive) এর বন্দোবন্ত অবস্থাময়ী পরিবর্ত্তন ঘটায় তাহাতেই ঐ</p>
+<p>করিয়াছিলেন। আরো দেশা যার, লোকে ৰম্বর উপলব্ধি ঘটে। ূষ্ণার এক প্রকার চক্ষুর</p>
+<p>নিজিতাবস্থায় স্বপ্নে নানারূপ অপ্রক্নত বন্ধ</p>
+<p>কিমা ঘটনা সত্য বলিয়া দেখিয়া থাকেন, কি মধ্যে দিয়া প্রতিফলিত না হইয়া মন্তিকের</p>
+<p>শুনিয়া</p>
+<p>থাকেন; অতিরিক্ত (Qunine) মধ্যে কোন কারণে ঐ রূপ পবিবর্ত্তন হইলে</p>
+<p>“কুইনাইন” সেৰনে কাঁণে নানাক্লপ অপ্ৰক্লত চক্ষু মুদ্রিত থাকিলেও সেইরপ ব্যক্তি সন্মুখে</p>
+<p>শব্দ শুনিতে পান, ইহাৰায়াই দেখা যাইতেছে উপস্থিত বলিয়া উপলব্ধি হয়। একটি দুষ্টাস্ত</p>
+<p>যে, মন্ডিকই এরপ উপলব্ধির কারণ। যাহার দিলে ইহা উন্তমরপে বুঝিতে পারা যায়।</p>
+<p>মন্তিক নাই, ভাঁহাব আমিত্বজ্ঞান কি দৰ্শন ষধা ,--- (কান ৰ্যক্তি (Belladonna) বেলে-</p>
+<p>শ্রবণ আন্থাণ, আস্থাদ প্রস্তৃতি কিচুই অন্থ- ডোনা কি ধুতুরা ধারা বিষাক্ত হইলে কিম্বা</p>
+<p>ভূত হইতে পাবে না। কোন ব্যক্তিকে মন্যপায়ীদের (Dilirium trimens) ডেলি-</p>
+<p>(chloroform) ক্লেরোফরম আছাণ করাইলে বিন্নাম টি মেন্স নামক পীড়া হইলে যাহা সন্মুথে</p>
+<p>এক্রমে তাহার আমিত্বজ্ঞান, লোপ হইয়া যায়; উপস্থিত নাই তাহাও উপস্থিত বলিয়া বোধ</p>
+<p>যদি তাহার উপরে আরো (chloroform)</p>
+<p>এক ৰান্তি ভুলক্ৰমে (Belladonna) হয়।</p>
+<p>ক্লোরোফর্ম দেওঁরা হয়, তাহা হইলে, এই ধাইরা তাহাব সম্মুধে কবুতব দেখিয়া উহা</p>
+<p>আমিত্বজ্ঞান, এমন কি সর্ব্বপ্রকার অন্তুভব ধরিতে চেষ্টা করিয়াছিলেন, আর এক ব্যক্তি কয়েকজন মেমকে (Lady he)ৰলিয়াছিলেন.</p>
+<p>শক্তি একেবাবে লোপ হইয়া যায়।</p>
+<p>- অন্ধপরি "Look, Look, that cow is climbing</p>
+<p>আরো (chloroform) ক্লোরোফর্ম মিলেঁ up the tree" দেখ দেখ এ গৰুটা গাছে</p>
+<p>তাহার হুড়্য হয় অর্থাৎ এই সকল অন্থভৰ চড়িতেছে, তথন ঐ (Lady) মেমেরা তাহার</p>
+<p>শাক্ত</p>
+<p>অনস্তকালের</p>
+<p>হইরা</p>
+<p>লোপ দিকে তাকাইয়া, তাহার (Pupil)চক্ষের পুতুলি</p>
+<p>যার।</p>
+<p>পক্ষাস্তরে যদি</p>
+<p>পরিমাপে</p>
+<p>এমন দুষ্টে, তিনি বে ( Baladonna ) বেলেডোনা</p>
+<p>'chloroform" ক্লেরোফরম দেওরা হয</p>
+<p>ষাহাতে মৃত্যু না ষটে,তাহা হইলে আমিজজ্ঞান, ৰারা বিষাক্ত হইয়াছেন তাহা জানিতে পারিয়া- ছিলেন। আর একজন (Police sub ens-</p>
+<p>মন্তিঙ্ক পুনরায় প্রকৃতিস্থ হইলে,ফিরিয়া আদে। pector) পুলিশ সৰ ইন্স্পেক্টর (মন্যপারী)</p>
+<p>'কিন্ধ যদি অপরিমিত ( chloroform )</p>
+<p>ক্লোরোফর্ম দিয়া তাহার মৃত্যু ঘটায় তাহা তাহার ( Diary ) ডাইরিতে লিখিয়াছিলেন</p>
+<p>হইলে তাহার আমিত্বজ্ঞান ফিরিয়া আসিয়া যে, তিনি সেধানে কান্স করিতে পাহিতেছেন না ; কারণ অনেক পরী ও বৃহদাকার অজগর</p>
+<p>তাহার আন্ধার সহিত আকাশে পরিভ্রমণ তাহার চতুর্দ্ধিকে আলিয়া তাহার কার্ব্যে</p>
+<p>করিবে ইহা সন্তবপর নহে। বিজ্ঞানাচার্ব্য ব্যাখাত করিতেছে, বলা বাছল্য যে, ( Super-</p>
+<p>(Metchnikuff) মেচ্নিকাৰ জাঁহার জ্বলাই, ১৯১৩]</p>
+<p>বৈজ্ঞানিক ঈশ্বর। গ্রন্থে বলিয়াছেন, (concious Soul) জ্ঞান,</p>
+<p>পাখে দাঁড়াইয়া তাহার নাম ধরিয়া ডাকাতে</p>
+<p>সে সেইদিকের চক্ষু ঘুরাইয়াছিল ; কিন্তু যখন যুক্ত আন্থা থাকা অসম্ভব অৰ্থাৎ (Soul) এর আন্ধার মন্তিঙ্ক (Brain) না থাকাতে</p>
+<p>•ঐরপ রক্ত-চালন কার্য্য বন্ধ করা হইল, ভূখন</p>
+<p>উহা মরিয়া গেল। ইহা দ্বারাই দেখা ষাইতেচ্চে তাহার আত্মজান (conciousness) থাকা অসন্তব। কেহ ৰলিতে পাবেন স্বন্ধদেহের</p>
+<p>যে, মন্ত্বিষ্কই আমাদেব আমিত্বজ্ঞানের আধার</p>
+<p>উহার ক্রিয়া লোপ হুইলে কিম্বা কোন রকমে ন্তার হুক্স মন্তিঙ্গও আছে, স্নতরাং সেই</p>
+<p>নষ্ট হইলে আর আমিত্বজ্ঞান থাকে না। স্থশ্ম মন্তিষ্কের আমিত্বজ্ঞান থাকা কেন অসন্তব হইবে তাহার উঁতরে আমি এই কথা</p>
+<p>এঅবস্থায় মুত ব্যক্তিব মস্তিঙ্ক পচিয়া গলিয়া ৰলিব যে, আমিত্বজ্ঞান স্থল মন্তিক্ষেবই</p>
+<p>মৃত্তিকাতে মিশিয়া গেলে আমিত্বজ্ঞান কি</p>
+<p>প্রকাবে থাকিতে পারে তাহা বুঝা যায় আছে। স্থতরাং স্থন্ন মণ্ডিক্ষের আমিত্বজ্ঞান থাকা বা হুক্সমতিক বা হুন্স ১দহ থাকা</p>
+<p>না। স্নতরাং যদি মৃত ব্যক্তির কোনরপ</p>
+<p>স্বন্ধদেহ থাকে তাহা হইলেও এ স্বন্ধদেহের কল্পনা মাত্র। আমার কোন</p>
+<p>কোন বন্ধ.</p>
+<p>আমিত্বজ্ঞান কি স্থথ হু:খ বোধ করিবার যাহাদের সহিত জীবিতাৰস্থায় এই লকল ৰিষয়ে নানারণ তর্ক বিতর্ক ঘটিয়াছে ও</p>
+<p>ক্ষমতা থাকিতে পাবে না। সে অবস্থায়</p>
+<p>ঐরণ সুন্দ্রদেহ বা আছা থাকা বানা থাকা যাহাদের সহিত এইরপ প্রতিশ্রুতি হইয়াছৈ</p>
+<p>একই কথা। আমি অমুক ব্যক্তি ছিলাম যে, যিনি পুর্ব্বে মরিবেন তিনি জীবিত, ব্যক্তিকে দেখা দিয়া মৃত্যুব পর কি অবস্থা</p>
+<p>ও মরিয়া গিয়া আমার আত্মা শুনেঃ ৰিচরণ ৰটে তাহা জানাইবেন; কিন্তু ৰান্তবিক পক্ষে</p>
+<p>করিতেছে, যদি এইজ্ঞান না থাকে, তাহা</p>
+<p>হু হল সেই আত্মা আমারই হউক বা অঁপরে- তাহারা কেহই মৃত্যুব পরে আমার নিকট</p>
+<p>⊲ই হউক তাহাতে আমার কোনই ক্ষতি বুদ্ধি 'কোন আকারে কি কোনরূপে এইরূপ</p>
+<p>নাই । আত্মার অন্তিত্ব প্রমাণ করেন নাই 🖌 কোন শরীরজ্ঞ পঞ্চিত একটি কুকুরের মন্তক ধারাল</p>
+<p>এক্ষণে প্ৰশ্ন হইতে পারে যে,ইংগ ৰাবা কি</p>
+<p>•এই প্রমাণ হইল যে, সমুদয় কার্য্যই ভৌতিক অন্তের বারা ছিন্ন করিয়া তাহার (carotid</p>
+<p>নিয়মে হইয়া থাকে ও ঈশ্বব বলিয়া কিছুই artery) কেরটিড আটারির মধ্য দিয়া অপর কুকুরেব্র ধমনির পরিষ্কার রক্ত সঞ্চালন</p>
+<p>নাই ? এরপ অনুমান করিলে তাহাও ভুল;</p>
+<p>কারণ আমরা দেখিতে পাই যে, বেসকল ৰশ্নিয়া সেই মন্তককৈ অনেক্ষণ পৰ্য্যস্ত জীবিত</p>
+<p>কাৰ্য্য ভৌতিক নিয়মে হইতেছে সেই নিয়ম রাখিয়াছিলেন; অথচ উহার দেহ অনেক্ষ</p>
+<p>বুদ্ধিমান। যাহারা নিরীশ্বর-বাদী তাহাদি- পূর্ব্বে মরিয়া লিয়াছিল। যতক্ষণ ঐ মন্তকৈর</p>
+<p>গকে জিল্ঞাস৷ করা যাইতে পারে যে, যদি মধ্যে</p>
+<p>ক্বত্রিম উপায়ে রক্তসঞ্চালন</p>
+<p>করা</p>
+<p>সমুদায়ই ভৌতিক নিয়মে হয়, তৰে ইহার হইয়াছিল, ওতক্ষৰ উহা জীবিত থাকাব</p>
+<p>মধ্যে বুদ্ধি ও উদ্দেশ্ত কোথা হইতে আসিল ? প্রমান পাওরা গিয়াছিল অর্থাৎ ঐসময়ের</p>
+<p>গর্ডের মধ্যে স্ত্রীলোকের অও ("ovom") ও মধ্যে কোন ব্যক্তি তাহার মন্তকের দক্ষিণ</p>
+<p>[ জুলাই, ১৯১৩</p>
+<p>ভিষক-দর্পণ। পুৰুষের উক্ৰকীৰ্ট সন্মিলিত হইলে তথায়</p>
+<p>স্থানও নির্ণয় করিতে হইবে। সে অবস্থায় ভিন্ন ভিন্ন পরিবর্ত্তন হইয়া উহা একটি পৃথকু</p>
+<p>এই অনন্ত সৌরলগতের, এক কোপেঁতে জীরে পরিবর্ত্তিত হয়। তাহার গঠন প্রণালী</p>
+<p>পরমেশ্বরকে রাখিয়া দিতে হইবে , তাহা হইলে •এরপভাবে হইয়া ধাকে যাহাতে ঐ পবমাণুরা</p>
+<p>তাহাকে অতি ক্ষুদ্রভাবে কণ্ণনা করিতে অতীৰ বুদ্ধিমান ও বৈজ্ঞানিক বল্লিয়া মনে</p>
+<p>হইবে কিন্তু বান্তবিক পৰকা মূল বিষয় না করিয়া পারা যায় না।, তবে যদি কেহ</p>
+<p>তদ্বিপবীত অর্থাৎ ঈশ্বর অসীম, অনস্ক, ৰলিতে চান যে, ভৌতিক ক্ৰিয়া বুদ্ধি-বিশিষ্ঠ,</p>
+<p>জন্মলর-বিবর্চ্ছিত, মহাশক্তিশালী। তাহা হইলে আমি সেই ভৌতিক ৰস্ত এবং</p>
+<p>পূর্ব্বে বলা হইয়াছে উপাসনার প্রয়োজন বুদ্ধি বিশিষ্ট ক্ষমতাকেই “ঈশ্বর” বশিয়া</p>
+<p>নাই; তবে প্রয়োজনীয় বিষয় কি ? হিন্দু ত্তান করিব।</p>
+<p>শান্ত্রে বঁলা হইয়াছে, কন্মই শ্রেষ্ট।</p>
+<p>মহিষ্য</p>
+<p>এক্ষণে দেখা যাইতেছে, যে উপায়ে</p>
+<p>দেৰত! পৰ্যাক্ত সকলট নিয়তিয়</p>
+<p>হইতে একটি জীব স্প্ট হয়, সেই সকল পরমাণুও</p>
+<p>অধীম। আবাব সেই নিয়তি কর্ম্মের অধীন ৰুদ্ধিমান এবং তাহারাই নিজ নিজ দেহের মধ্যে</p>
+<p>স্থতধাং দেঁৰগণের উপাসনা না করিয়া কর্ম্মের বুদ্ধিযুক্ত কাজ করে ও তাহারাই ঈশ্ববের</p>
+<p>উপাসনা করাই কর্তুব্য ) কর্ম্ম অর্থ (Duty), অংশ। সেইরপ দ্রুণ-দেহে রক্ত সঞ্চালন.</p>
+<p>কর্ত্তব্য কাজ করাকেই কর্ত্তব্যে উপাসনা খাস প্রখাস ও পবিপাক যন্ত্র এমন কৌশলে.</p>
+<p>বলে, তাহা করিলেই আমাদের ঈশ্বর ইহতে প্রস্তত্রহয় যাহাতে তীক্ষ বুদ্ধির সমাবেশ</p>
+<p>পৃথক আমিত্ব-জ্ঞান যুক্ত জীবরপে আবি- দেখা যায়; জৎপিওের কপাট সমূহের ও</p>
+<p>র্ভাবের উদ্দেশ্র সাধন হইল।</p>
+<p>ভিন্ন ভিন্ন পরিপাক যন্ত্র সমূহের ভিন্ন ভিন্ন অংশের</p>
+<p>ধর্ম্মে ভিন্ন ভিন্নরূপ শিক্ষা দেয়, স্থন্মরূপে কাৰ্য্যাথলি পৰ্য্যবেক্ষৰ কবিলে ইহাদের নিৰ্ম্মাণ</p>
+<p>ভাবিহা দেখিতে গেলে সকল ধন্মেবই উদ্দেশ্র কৌশল ও উদ্দেশ্ত পরিষ্কার রূপে প্রতীয়মান</p>
+<p>কন্তব্য প্ঠালন করা; সেই কণ্ঠব্য কর্শ্বে</p>
+<p>লোকদিগকেঁ চাঁলিত করিবার জন্ম ভিন্ন ভিন্ন হয়; এই বিষয় প্রতীতির জন্স শারীরস্থান ও</p>
+<p>উপায় অবলম্বন করা হইয়া থাকে, তাহাই শরীর বিধান (Anatomy and physic logy) বিদ্যাৰিৎ</p>
+<p>পণ্ডিতদিগের</p>
+<p>সাহায্য</p>
+<p>র্ণভন্ন ভিন্ন ধর্মা ও সমাজ স্থশুআলরপে চালিত প্রবেষনীয় ; তদ্ভিন্ন এবিষয়ে সম্পূর্ণ প্রতীতি</p>
+<p>হইবার হেতু। জন্মিতে পারে না।</p>
+<p>ষত রকমের ধর্ম দেখা যায় তন্মধ্যে চিস্তা ' অনেকে ঈশ্বরেতে স্নায়ৰ গুণ (যথা, দুরা</p>
+<p>কেরিয়া দেখিলে হিন্দুধর্ম্মই সর্ব্বাপেক্ষা অধি- ইত্যাদি) আরোপ করেন, যাহা দেহী ব্যতীত</p>
+<p>কতর চিন্তার ফল বলিয়া বোধ হয়, অন্য কোন অর্থাৎ মন্তিষ্ক শুক্ত কোন পদার্থে আরোপ</p>
+<p>ধৰ্ম্মে, ধৰ্ম্ম বিষয়ে এত গভীর গৰেষণা দৃষ্ট হয় করা সঙ্গত নহে, সেইরাপ করিতে গেলে</p>
+<p>না। হিন্দুদের মধ্যে অনেক কথা এরপ</p>
+<p>আছে ধাঁহা অকের সহিত অপর ৰিক্ষৰাদী একটি দেহ, বে আকারেরই হউক করনা করিতে হইবে, তৎসন্দে সন্দে তাহার আবাস</p>
+<p>হইপেও ৰৈজ্ঞানিক ঈশ্বর সম্বন্ধে সকল গুলিই</p>
+<p><em>Scan pages 5–16 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_২৩_ভাগ,_সংখ্যা_১-_৬/nid=2677623">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>এম্বলৈ অন্নি একটি কথা এই যে, প্রত্যেক উচ্চীয়মান হয়, কতক অংশ</p>
+<p>ৰাষ্পরপে পরিণত হয়, ও অৰশিষ্ট ভস্মরপে অবস্থান</p>
+<p>পরমাণুকে আমিরা যেরপ</p>
+<p>সাধারণ চক্ষে&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>জন্ম মৃত্যু হইতেছে, ইহারই বা কি উদ্দেশ্ধ বা আমি তাহা বিশ্বাস করিনা ; কিন্তু কণ্ঠব্যকার্যা 🖯&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="earache.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Earache">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Earache
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

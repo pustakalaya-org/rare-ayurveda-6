@@ -1,0 +1,1331 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-handbookofindian00mukerich-text/part-ii-implements.html">
+<link rel="prev" href="chapter-x-theories-underlying-cultivation-of-soils.html">
+<link rel="next" href="chapter-xv-water-lifts.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. PART II. IMPLEMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-part-ii-implements" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. PART II. IMPLEMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hand-book of Indian agriculture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-soils.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. SOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-surface-geology-of-the-bengal-districts.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. SURFACE GEOLOGY OF THE BENGAL DISTRICTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-formation-of-soils.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. FORMATION OF SOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-physical-classification-of-soils.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. PHYSICAL CLASSIFICATION OF SOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-fertility-and-barrenness.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. FERTILITY AND BARRENNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-theories-underlying-cultivation-of-soils.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. THEORIES UNDERLYING CULTIVATION OF SOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. PART II. IMPLEMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-ii-implements.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. PART II. IMPLEMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-part-ii-implements" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 PART II. IMPLEMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-water-lifts.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XV. WATER-LIFTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-crops.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PART III. CROPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapters XX–XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxivxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapters XXIV–XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii-indian-corn-zea-mays.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XXVII. INDIAN CORN (ZEA MAYS)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Chapter XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Chapter XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Chapter XXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Chapter XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Chapter XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxvixxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Chapters XXXVI–XXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CHAPTER XXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxixxl-poppy-papaver-somniferum.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTERS XXXIX–XL. POPPY (PAPAVĒR SOMNIFERUM)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTER XLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Chapter XLII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Chapter XLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Chapter XLIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xlvxlvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Chapters XLV–XLVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xlviixlviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Chapters XLVII–XLVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Chapter XLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Chapter L
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-liliii-fibre-crops-continued.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. CHAPTERS LI–LIII. Fibre-crops— continued
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-liv.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHAPTER LIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lvlvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CHAPTERS LV–LVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lviilviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. CHAPTERS LVII–LVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lix.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. CHAPTER LIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lx.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. CHAPTER LX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHAPTER LXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. CHAPTER LXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Chapter LXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Chapter LXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Chapter LXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. CHAPTER LXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxvii-indigo.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Chapter LXVII. INDIGO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. CHAPTER LXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. CHAPTER LXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. Chapter LXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxilxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. Chapters LXXI–LXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. Chapter LXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxvlxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. CHAPTERS LXXV–LXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxviilxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. CHAPTERS LXXVII–LXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. Chapter LXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. Chapter LXXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. Chapter LXXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxxiilxxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. CHAPTERS LXXXII–LXXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. CHAPTER LXXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-manures.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. PART IV. MANURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. CHAPTER LXXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xc.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. CHAPTER XC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xci-calcareous-manures.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. CHAPTER XCI. CALCAREOUS MANURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xcii.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. CHAPTER XCII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xciii.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. CHAPTER XCIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v-cattle.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. PART V. CATTLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xcviiixcix.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. CHAPTERS XCVIII–XCIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. Chapter C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-ciciii.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. Chapters CI–CIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-civ.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. CHAPTER CIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cv.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. CHAPTER CV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. CHAPTER CVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. Chapter CVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-cviiicix.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. Chapters CVIII–CIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cx.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. CHAPTER CX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vi-insect-and-fungus-pests.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. PART VI. Insect and Fungus Pests
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. CHAPTER CXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. CHAPTER CXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. Chapter CXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. CHAPTER CXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. CHAPTER CXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vii-methods-of-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. PART VII. METHODS OF ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-cxxxicxxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. CHAPTERS CXXXI–CXXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. Chapter CXXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-cxxxvcxxxvi-analysis-of-bone-meal.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. CHAPTERS CXXXV–CXXXVI. ANALYSIS OF BONE-MEAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. Chapter CXXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. Chapter CXXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. Chapter CXXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxl-water-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. CHAPTER CXL. WATER ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-viii-famines.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. PART VIII. FAMINES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-cxliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. CHAPTER CXLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-part-ii-implements" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 PART II. IMPLEMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-part-ii-implements">Chapter 11: PART II. IMPLEMENTS<a class="headerlink" href="#chapter-11-part-ii-implements" title="Permanent link">&para;</a></h1>
+<h2 id="111-part-ii-implements">11.1 PART II. IMPLEMENTS<a class="headerlink" href="#111-part-ii-implements" title="Permanent link">&para;</a></h2>
+<p>PART II.</p>
+<p>IMPLEMENTS.</p>
+<p>CHAPTER XL</p>
+<p>MOTIVE POWERS OR PRIME MOVERS. T 7ORK done on the farm may be divided into seven classes in those countries where agriculure has attained a very high state of efficiency. These are : (i) Work of man; (2) Work done by animal-power, viz.^ horses, mules, donkeys, bullocks, &amp;c. ; (3) Work done by wind-power; (4) Work done by water-power; (5) Work done by steam-power; (6) Work done by explosive action of gas and oil engines ; (7) Work done by electricity.</p>
+<p>135. Work of man. — Where work has to be done on a large scale the first form of work is the most expensive, the second less expensive, the third still less, and so on. Wherever therefore animal-power, wind-power, water-power, steam-power, &amp;c. can be made use of, the employment of hand-power should be avoided, as a general rule. In this country the management of labour is of very great difficulty. An Indian labourer who will handweed y^th of an acre a day working for himself, can hardly be got to do TVtn °f an acre for his employer. Habitual dishonesty in work is the exception rather than the rule in European countries. Apart from this, there is the general advantage of mechanical over hand-power. In hilling an acre of maize or potatoes, for instance, with kodalies the cost comes to Rs. 5 or Rs. 6 near Calcutta, while with a ridging plough or a Hunter hoe the same work can be accomplished at an expenditure of only about 8 to 12 annas. Of course, work of such a nature as requires reason tand judgment for guidance must be done by man ; e.g. attendance on cattle and other live-stock ; planting and transplanting, management of machinery, &amp;c. Some work which can be done by machinery is more cheaply and conveniently done by hand power ; e.g. binding of sheaf. In managing Indian labour it is very necessary to have a sirdar, or foreman, or overseer to look after the labourers, unless the proprietor of the farm can do so himself. If the proprietor is himself an expert cultivator accustomed to doing rough work he can always get more work out of labourers by himself working with the gang. Working Indian labourers on the gang system: is very important, and yet each man should be given a separate piece of work to do that the amount and quality of each man's work may be judged. It is not of course necessary to employ all the labourers on the same field and in the same work at the same time. It is enough if the overseer can easily see each man from where he is, doing his allotted piece of work. When labourers distribute themselves in different parts of a farm and work outside the immediate ken of the foreman, they do very little work. There are some works, such as broadcasting, dibbling or hand-drilling of seed, planting cuttings, &amp;c., which need close watching. There are usually two ways of doing a Work, — a careful and a careless way. It is less troublesome doing work carelessly and unless labourers are immediately corrected when they take to careless ways, they get into the habit of working carelessly. A great deal depends upon proper habits being engrafted to labourers. When Indian labourers once get into the habit of doing some work in the proper manner, they continue to do the work in the proper manner even when they are not very closely watched. Some of the cultivators' habits are hereditary, and some castes are therefore found doing work faster and in a neater manner than others. It (is less troublesome, for instance, sticking sugarcane cuttings in prepared soil, any how, so that some are planted 6 inches deep while others only I or 2 inches deep. But whenever a labourer plants a cutting i or 2 inches deep, he must be made to plant it 5 or 6 inches deep, until a proper habit is established. A labourer, however, who is accustomed to do sugarcane planting in his own family, will habitually plant the cuttings 5 or 6 inches deep when planting them erect, or 3 inches deep when planting them horizontally. If expert labourers can be secured it is always better. But cultivators in this country go in for cultivating so few crops that expert labourers can be had only for doing the cultivation of two or three crops properly. An ordinary cultivating labourer will transplant paddy neatly and fast, broadcast jiite and kalai seeds evenly, harvest the paddy and the jute in the proper style, but in doing the cultivation of a new kind of crop he will be found awkward and slow.</p>
+<p>136. The calculation for hand- power is fraught with more difficulty than that for steam-power, horse-power, or bullock-power. An English farm labourer in his own country does far more work than an Indian farm-labourer, and an Indian farm-labourer will do far more work for himself than for another party, while one class of labourers even in the same part of the country do habitually more work than another class of labourers. Further complication arises from the fact that a certain class of labourers will do a certain kind of work well while they will do another kind of work very imperfectly. The Sonthal labourer will dig more than a Bengali labourer, but the latter will transplant more paddy. The Sonthal woman will transplant a great deal more paddy than the Sonthal man. An English farm-labourer in digging does 250 ft.-lbs. of work per minute. In the Bengal Famine operations of 1897 an average quantity of about 100 cubic ft. of earth was raised 3 ft. during 6 hours and the weight of a cubic ft. of earth being taken as 100 Ibs. the work done in</p>
+<p>, ., 100 x 100x3 6 hours was about 100 x 100 x 3 ft.-lbs. or, — ^ — ^ - =about 83 ft.-lbs. per minute. As the famine labourers were mostly non professional diggers and as they were somewhat weak, the work done by the average Bengali labourer habitually employed in digging may be calculated at about 125 ft.-lbs. per minute though cases of 200 to 300 cubic ft. of earth being dug by one man sometimes came to notice even in the famine operation. Basing on this calculation of a Bengali labourer being able generally to perform only half the amount of work of an English labourer, he should be able to show : —</p>
+<p>(1) 125 ft.-lbs. of work per minute in digging.</p>
+<p>(2) 165 ft.-lbs. „ „ ,, ,, filling dung in carts.</p>
+<p>(3) 250 ft.-lbs. „ „ „ „ pitching corn.</p>
+<p>(4) 2,000 ft.-lbs. ,, „ „ „ rowing a boat.</p>
+<p>137. In filling dung in carts, an English labourer will load 30 to 40 cubic yards in 10 hours to an average height of 4 ft. The weight of fresh dung is 12 to 14 cwts. and of well-made rotted dung, i ton, per cubic yard. 50,000 Ibs. lifted into carts 4 ft. high means 200,000 Ibs. raised i ft. high per day of 10 hours, which is equivalent to 330 ft.-lbs. per minute. In pitching corn an English labourer can pitch the corn of i acre per hour, i.e. 2 tons of grain and straw. The average height to which the corn is pitched is 6 ft. 5000 Ibs. lifted 6 ft. high = 30,ooo ft.-lbs. per hour i.e.&gt; 500 ft.-lbs. per minute.</p>
+<p>138. The relation between horse-power and humanpower is as 7:1 in the case of the English labourer. We may approximately put down the relation between horsepower and the power exerted by a Bengali labourer as 14 : i. But it entirely depends upon the character of the particular work whether human power is so much less efficient or still less so. For steady draught purposes a pair of Bengal bullocks is at least ten times as efficient as a labourer, though theoretically a Bengal bullock, as we shall presently see, is only 1 4 times as powerful as a Bengali labourer.</p>
+<p>139. Calculating wages at 3 annas a day, the average cost of the principal farm operations where hand-power is partly or wholly employed, is given below : —</p>
+<p>PER ACRE.</p>
+<p>Rs. A. P. First ploughing with laddering (inclusive of the cost of keep of cattle) ... ... ...i 20</p>
+<p>(exclusive of cattle) ... o 12 o Second and Subsequent ploughing with laddering ... o 12 o</p>
+<p>Ditto (exclusive of cattle) ... o 9 o Grubbing, harrowing, rolling, bakharing (inclusive of Making furrows with ridging plough ... ... 0120 Making furrows with kodalis (country spades) 3^ ft.</p>
+<p>apart and i ft. deep ... ... ...3120 Planting sugarcane or mulberry cuttings or seed-potatoes, including covering with earth ... 4 8 o Irrigating with sewny, or Barrakar pump 3 o o Irrigating with don ... ... ...i 80 Spreading manure in trenches, including covering the manure .. ... ... ...i 80 Spreading manure broadcast ... ... o 60 Hilling with kodalies ... ... "-5 oo Hilling with Hunter hoe (inclusive of cattle) ... o 80 Spading fallow land for thorough digging ... 6 o o Hand hoeing* ... ... ••• 3 o o Wheel hoeing with Planet Jr. hoe ... ... o 90 Cutting and stripping sugarcane ... ... n 40 Cutting paddy with hooks or sickles ... ... i 80 Thrashing and winnowing paddy with hand thrashing and winnowing machines ... 4 8 o Transplanting paddy ... i 2 o Sowing seed broadcast ... ... ... o 60 Sowing seed in drills with Planet Jr. hoe ... i 80<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">1</a></sup></p>
+<p>140. Piece-work. — Wherever possible work should be got done by contract at the above rates, even by labourers employed by the month. Piece-work or work done by contract is however apt to be done carelessly unless proper supervision is exercised.</p>
+<p>141. Animal power. — Horse, cattle, or donkey-power is utilised for three classes of work, (i) For direct draught or haulage, as in drawing carts, ploughing &amp;c. (2) For application to machines to turn a capstan giving motion to a wheel or windlass, e. g. in thrashing corn, ginning cotton, pumping water &amp;c., by animal power. (3) For pedalling to turn a tread-mill for communicating power or lifting water. Work done by draught-animals, aided by human reason, is less expensive per unit than work done by hand-power, and it is by the substitution of hand-power by cattle-power that a great many agricultural improvements may be effected in this country. With a Hunter hoe ( it may be repeated here ) which is easily drawn by a pair of country bullocks, maize or potato fields may be ridged at a cost of about 8 annas per acre, while the same work done by hand-power with kodalies will cost Rs. 5, and if the labourers are not closely watched the cost will even exceed this amount. Hand-weeding is more efficient, but for most crops hoeing with bullock-hoes will be found sufficiently effective. When mechanical power (i.e. steam &amp;c.) cannot be conveniently and extensively employed e.g., when fields are small, uneven and crooked, or cut by natural water-courses, it is better and cheaper to cultivate with the aid of draught animals than with steam. As Indian fields are not like English fields, which are each 10 to 20 acres in area, and as they are enclosed by ahirs or borders and cut by natural water-courses, steam ploughing &amp;c. are quite unsuitable for Indian conditions. The introduction of implements suitable for the employment of bullock-power more extensively than it is now, is of the utmost importance. Native cultivators are, as a rule, averse to using mechanical appliances. In this as in other matters, they have got to be habituated to see the advantage of using machanical appliances before they begin to take to them. Even when the advantage of some mechanical appliance or some new method has been demonstrated to them, they are apt to fall back on their own old appliances and the methods to which they had been accustomed. In dealing with Indian raiyats the questions of habit and of local influence are of considerable importance.</p>
+<p>142. Bullock-power. — Bengal bullock-power may be ascertained in the following way : — A pair of Bengal bullocks, it may be observed, walk about 66 ft. per minute while ploughing, the draught exerted being about 100 Ibs. The fields of the Sibpur Farm being all 66 ft. wide the facts stated here have been constantly tested. The work done per minute by a pair of Bengal bullocks is therefore 66 X 100=6600 ft. -Ibs. per minute, i.e. 3300 ft. -Ibs. per bullock per minute. The work done by one English farm-horse can be similarly ascertained to be about 33,000 ft. -Ibs. (which is the theoretical H.P., the unit of measurement for steam and other high powers ). The Bengal bullock therefore performs ten times less work than the English farm horse. The actual horse or bullock-power is only frds of the nominal horse or bullock-power, as in the above calculation no account is taken of loss of time in turning, for stoppages while the ploughman is smoking &amp;o. So compared to Watt's Horse-power or theoretical H.P. the actual English horse-power and Bengal bullock-power are respectively as 33,000 : 22,000 : 2,200 ft. -Ibs.</p>
+<p>143. Draught animals do not perform the same amount of work while working a chain pump or thrashing machine by walking round and round a track, as they do while ploughing, ist the position of the animals in a bullock-gear is inconvenient ; 2ndly, they cannot exert their full power in a bullock-gear ; and 3rdly force is lost by pulling at an angle.</p>
+<p>144. In England a pair of horses is calculated as sufficient for keeping 50 acres in cultivation ; and our cultivators calculate i yoke of oxen as being sufficient for keeping 16 bighas (about 5 acres) in cultivation. Thus from actual practice also it is deducible that an English farm-horse is able to do ten times as much work as a Bengal bullock, and that the work done by a Bengal bullock, while ploughing, is 2,200 ft. Ibs., as stated above. On light soil 3 horses are kept in England for every 100 acres of land. On this calculation we would require in Bengal 30 bullocks for working 100 acres of light land or about I yoke of oxen for 20 bighas. In stocking a farm in Lower Bengal these figures should be borne in mind.</p>
+<p>145. It will be long before bullock-power will be replaced by steam or electricity in this country, for farm operations. Steam and other engines deteriorate as time goes on ; cattle have a tendency to multiply. That horses are a farm-produce is one of the chief considerations why horses are mainly employed in English farm operations even where steam is applicable. Judiciously managed, the employment of bullock-power in a farm not only costs little; but it actually becomes a source of income to the farm. From the 3rd year of their life to the loth year bullocks can be worked and afterwards they can be fattened and sold off, while a few cows may be maintained on the farm to keep up a supply of vigorous young stock. Such works as churning, thrashing, husking pulping, pumping, which are more cheaply done by wind or steam-power, can be done by bullock-power when the bullocks have a slow time and when there is not much work to be done on the farm.</p>
+<p>146. To help the more efficient employment of bullock-power it is necessary to have a bullock-gin or bullock-gear to which such light machinery such as thrasher, huller, winnower, churn, pump, pulper, chaff-cutter or cake-crusher, can be attached. The attachment is made by means of a leather belt which communicates the motion of the revolving capstan (to which the bullock-shaft is attached by means of a large cog-wheel which turns a smaller pinion-wheel) to the machinery concerned. There are many forms of gearing for obtaining increased speed, even for working such high-speed machines as centrifugal cream separators. The best and most efficient is Messrs. Lister's Triplex Horse-gear (Fig. 5) which requires no intermediate gearing. The lay-shaft makes 64 revolutions to one of the horse, so that by attaching a 24-inch cog-wheel at the end of the shaft working in gear with a small pinion it is possible to drive a cream-separator without ithe intervention of a leather belt or rope.</p>
+<p>FIG. 5.— MESSRS. LISTER'S TRIPLEX HORSE-GEAR.</p>
+<p>147. Wind-power. — Though wind-mills are going out of fashion in highly civilized countries, they seem to be specially appropriate for India. The improved vind-mills or aeromotors, the introduction of which is being attempted by the various Agricultural Departments of India, cost so much at the first setting up, that they do not seem to be adapted for the use of the ordinary raiyat, The old-fashioned English windmills which have been introduced into British colonies of South Africa with such success, seem well adapted for India. Wind-mills of cheap construction are popular in the United States also, whence we get the Chicago aeromotors. A cheap wind-mill is constructed without a vane, and the wheel is so fixed as to he driven only by the prevailing winds during the dry season, which in Lower Bengal are from north and south, or a few points off either way. The sails would catch the wind only when it is about northerly or southerly, and the mill would thus be set in motion. When the wind is easterly or westerly it would not move. It is necessary to enclose the lower part with boards or walls so as to exclude the wind from all sides except from the top, and the aftion</p>
+<p>FIG. 6.- THE HOME-MADE WIND-MILL. of the mill should correspond to that of an over-short water-wheel, The figure given here (Fig. 6) illustrates a windwheel which would cost only about Rs. 50 constructing. There is an iron "axle to which are 6 fans or sails (5ft. x6ft ".) attached. The "Jumbo-box" is 12 ft. long by 8 ft. wide by 6ft. high. The axle is mounted on posts. Such a wind-mill has been known to pump water for 100 head of cattle from an 18 ft, well. The whole arrangement, if a pump is provided, can be set up by a village carpenter and a blacksmith. Any old lumber, such as split rails, old packing boxes, tin from old tin roofs, can be pressed into the service in the construction of these mills. The sails may be constructed either narrow and tall or square or oblong, the object being the offering of a large surface of obstruction for the wind. With proper mechanical arrangements these home-made mills can not only be used for pumping water, but also for working a grindstone, for sawing wood, for churning butter, for cutting chaff, for crushing oil-cake and doing other ordinary barn-door work. The old forms of wind-mill (called post-, tower-, or smockmill) with a 154 ft. radius and with a breeze of i3ft. per second, yield about one horse-power of energy.</p>
+<p>148. Power-Mill. — In a large farm, where it is worth while having chaff-cutters, cake-crushers, &amp;c. worked by wind or water-power, it is important to have the mill working at all seasons, specially at the wet season, when indoor work is preferable to outdoor work. The self-adjusting wind-mills of modern construction are preferable for constant work, as even with very light wind they do fairly good work, and the vane turns the wheel in such a manner that whatever the direction of the wind may be, the sails catch it and work the mill. The whole expense is incurred in the first erection. Afterwards oiling once a week is all that is needed. Rs. 2,000 laid out in the erection of a power-mill, one form of which is represented here (Fig. 7), can be got back in two years, in a properly organised farm.</p>
+<p>149. Wind-mills of modern construction, called also aeromotors, are either vertical or horizontal. The mill represented here in fig. 7 is a vertical mill, the motion of the wheel being vertical. The sails of a horizontal mill move horizontally.</p>
+<p>FIG. 7.— THE AEROMOTOR (POWER-MILL).</p>
+<p>150. Useful tables.— A few tables regarding velocity of wind &amp;c., may be found very useful in connection with the question of efficiency of wind-mills.</p>
+<p>Velocity of wind. Popular Description Equivalent in miles Equivalent in Force exert-</p>
+<p>'123 „ per hour. feet per second, ed per square foot of sail.</p>
+<p>•005 Ib.</p>
+<p>i '47 &gt;&gt; Breeze hardly perceptible</p>
+<p>7'33 »</p>
+<p>•492 ,,</p>
+<p>1*107 „ Gentle breeze *.</p>
+<p>22-00 „ Pleasant breeze</p>
+<p>29-3 „ Brisk gale</p>
+<p>„ 1-968 „</p>
+<p>58-6 „ Very high wind<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">2</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">3</a></sup><sup id="fnref:p147-3"><a class="footnote-ref" href="#fn:p147-3">4</a></sup><sup id="fnref:p147-4"><a class="footnote-ref" href="#fn:p147-4">5</a></sup></p>
+<p>Efficiency of aeromotors.</p>
+<p>Height to</p>
+<p>Diameter of Gallons per Diameter of Gallons per which water pump-cylinder hour when 8-foot pump-cylinder hour when is to be lifted.</p>
+<p>12-foot mill when 8-foot mill used.</p>
+<p>when 12-foot mill used mill used.</p>
+<p>used.</p>
+<p>inches</p>
+<p>3,634</p>
+<p>10 inches</p>
+<p>1,763</p>
+<p>5ft-</p>
+<p>2,644</p>
+<p>1,224</p>
+<p>5,5o8</p>
+<p>689</p>
+<p>3,525</p>
+<p>^,983</p>
+<p>4,700 i,377</p>
+<p>784 i,377</p>
+<p>998</p>
+<p>600</p>
+<p>1,115</p>
+<p>50 M</p>
+<p>882</p>
+<p>882</p>
+<p>440</p>
+<p>248 100 „</p>
+<p>37i</p>
+<p>3X i.</p>
+<p>306</p>
+<p>151. Calibre of pump-cylinder. — The above table gives the efficiency of aeromotors when the velocity of wind</p>
+<p>776 is of the average strength, i.e., about 16 miles an hour.</p>
+<p>586 A mill with a wheel 8 feet in diameter is constructed to have a pump-stroke of 6 inches. A mill with a 12-foot wheel is constructed either with g-inch or i foot pump-stroke. The two pump-cylinders with 8-inch and 6-inch diameters noted with asterisks* in the above table are assumed to have the long stroke (i foot) attachment. With average velocity of wind an 8-foot mill undergoes about 40 strokes and a 12-foot mill about 30 strokes per minute. With lighter winds the efficiency is less and with stronger winds, more, than what is indicated in the table. For irrigation purposes it is best to employ a cylinder of the calibre indicated in the table so as to get the maximum benefit from the aeromotor. But cylinders of smaller calibre than those indicated in the table may be used specially for small depths. The table gives the maximum diameter of the cylinder which can be safely employed for a given depth. Where an 8-inch cylinder may be employed it is false economy (specially when land has to be irrigated) to use a 2 or 3inch pipe ; though it should be noted that a very light breeze (i.e. of the velocity of 2 or 3 miles an hour) will work a 2 or 3-inch pump when an 8-inch pump wi'l require a 15 or 16mile breeze to work it. Local conditions, as to velocity of wind at the seasons in which irrigation is needed, and the depth of water at these seasons, should determine the choice of the calibre of the pump-cylinder. The pump should always be provided with a handle, as when the breeze is light, a little coaxing with the pump-handle, results in the wheel turning and continuing to turn with a comparatively gentle breeze making further working of the handle unnecessary.</p>
+<p>152. Efficiency. — A 1 2-foot mill develops 2 horse-power with average wind (i.e. wind blowing about 16 miles per hour;.</p>
+<p>153. Erection. — The tower should be erected about 15 ft. higher than surrounding trees and buildings. After the tower has been erected the four anchor-posts which form the base of the tower should be protected with masonry work, that the tower which should be set plumb may always remain so. Even rat-holes tunnelled underneath the anchor posts on one side will make the tower lean on that side.</p>
+<p>154. Steel wind-mills constructed by Messrs. S. Freeman &amp; Sons, B. 21 Produce Exchange, New York City, U. S. A.,<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">6</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">7</a></sup></p>
+<p>Attachments for power-mills for feed-grinder &amp;c., are also supplied by the aeromotor companies. The actual cost of erecting the aeromotor at the Sibpur Experimental farm ( which has an 8 ft. wheel and 40 ft. tower ) was about Rs. 900.</p>
+<p>155. Aeromotors with sails moving in the horizontal plane have been also invented. Rollason's horizontal windmotor has been actually utilized in working a complete plant of fifty 16 candle-power incandascent lamps, from which it is easy to judge of its capacity for motive power. Messrs. Rollason calculate that with a wind of 16 miles per hour, an 8-ft. motor wheel ( horizontal ) generates J horse-power j a lo-ft. wheel i horse-power, a i5-ft. wheel 2j, and a 2O-ft. wheel 5 horse-power. A Freeman's i6-ft. vertical wheel ( which is a power-mill ) generates 5 horse-power under the same conditions as a 2o-ft. horizontal wheel of Messrs. Rollason's. With stronger winds up to 8 horse- power is developed. So this represents the maximum capacity of wind-mills, under ordinary conditions. When a storm is blowing the mill should not be geared at all for work, — the vane being disattached from the wheel by pushing the brake up. The vane and the wheel will then both be in the same direction as the wind and little resistance will be offered by either.</p>
+<p>156. Water-power. — In utilising water-power initial expenditure is the only item worth considering. There is no loss of time in utilising wind and water-power as there is in using steam-power, and there is no expenditure on account of coal and cartage of water. If there is a constant flow of water, it is a more reliable and efficient motor than wind. A high elevation or a precipitate fall is not necessary if the current is sufficiently strong. The current, that is, the speed of water, may be measured by a simple means. Measure a distance of, say, 20 yards, along the centre of the stream or channel intended to be utilised, and let a bit of cork or any kind of light float be allowed to pass along this distance of 20 yards. This gives the velocity of the water at the middle of the channel. At the sides and at the bottom, the velocity is less. If the bottom and the sides of the channel are made of bricks, 17 per cent, of the velocity ascertained in the above manner, should be taken off; if the sides and bottom are of earth 29 per cent, should be taken off, and if they are stony, irregular and rough, 36 per cent, should be taken off, in estimating the average velocity of a stream. Then by multiplying the section of the stream utilised by the reduced velocity one gets the quantity of water expressed in the terms of so many cubic feet per minute.</p>
+<p>157. Efficiency. — The effective horse-power of the principal forms of water-motors are : —</p>
+<p>Of the theoretical horse-power. For ordinary Undershot wheels ... ... 35 percent. For ordinary Breast-wheels ... ... 55 „ For ordinary Overshot wheels ... ... 68 „ For Turbines ... ... 70 ,, For new fashioned wheels and turbines ... 75 to 80 per cent.</p>
+<p>The effective power varies according to the ingenuity of construction and erection, which minimises friction. Properly constructed a brea:&gt;t and overshot wheel and a turbine may have a 75 per cent, efficiency. On the 75 per cent. basis, it has been ascertained that the height of the fall in feet multiplied by the number of cubic feet of water per minute, and divided by 706, gives the actual horse power. So, x 706 __ No. of cubic ft. of water required Height of the tall in feet horse-power x 706 quantity of water in cubic feet per minute " height of fall in feet required to produce the horsepower. The undershot wheel though less efficient is more suitable for level countries like Lower Bengal, If the floats are made curved with their concavity backwards, increased efficiency will be obtained to that which is obtained from fldt vanes. The race or channel should be short in the case of all the wheels, though the tank or reservoir of water should be as large as possible, that the current may be even and uninterrupted. If the stream is constant a reservoir is not required but a burnt clay-pipe on a masonry channel or race, increases the efficiency of a wheel. When a water-wheel is drowned i.e., when the tail is not sufficiently low to allow the water to run off freely, its efficiency is reduced by about one-fourth. The breast wheel should have buckets instead of floats, that by means of the weight of the water in the buckets the wheel may go down more readily, the buckets discharging their contents while going down. Thus constructed the breast-wheel may be of the same efficiency as the overshot wheel which receives the impulse earlier. But the bucket arrangement still further improves the efficiency of the overshot wheel. Fig. 8 represents in section an overshot wheel with the bucket arrangement. Fig. 9 repre-</p>
+<p>FIG. 8.— THE OVERSHOT WATER-WHEEL. sents a breast-wheel with the ordinary kind of float, while Fig. 10 represents an undershot wheel with curved floats. The lower portion of the wheels should be encased in brickwork in each case, the axle of the wheel resting on this brickwork whence the power is transmitted to the various machinery worked in the barn. The diameter of the overshot wheel</p>
+<p>FIG. io.— THE</p>
+<p>FIG. 9.— THE BREAST-</p>
+<p>UNDERSHOT WHEEL.</p>
+<p>WHEEL. should be a little less and that of the breast wheel somewhat greater than the height of the fall of the water.</p>
+<p>158. The Turbine (Fig. 1 1.) is a more complicated machine than the ordinary water wheels and not being capable of repair in villages it is not so suited for agricultural requirements,</p>
+<p>FIG. ii.— THE TURBINE. though it will prove far more useful where it can be introduced. It is not necessary to have a very great fall of water to work a turbine and the wheel occupies very little space. As it can be run with high speed it is better adapted for driving machinery of different kinds. The water is received at the supply pipe (A), whence it is directed by curved guide-blades to the vanes ot the wheel which revolves on a pivot. There is a screw arrangement at (C) for raising this pivot. The wheel is rigidly fixed at the bottom of a shaft (B) which communicates the power to the machinery employed. The wheel and the guide-plates are covered by a cast iron case or shell, and the wheel is kept in an exactly horizontal position by a special cover (D). The guide-blades are. also rigidly kept in position by bell-cranks and coupling rods (E, E, E ). The water having exp.ended its force] acting on the vanes at different points, passes out of the centre both above and below. The turbine m ty be placed close to an opening at the bottom of a tank or reservoir of water, or the water may be led by a pipe into the turbine which may be placed in the barn instead of at the foot of the tank. The velocity of the wheel depends upon the height of the fall. But even with a small fall the water has to squeeze its way in different directions between the guide-plates until it reaches the vanesof the wheel which it has to move before it can escape at the centre of the wheel above and below. In the figure the wheel inside the case is barely visible to the right of D, but the guide-plates are entirely hid from view.</p>
+<p>159. The advantages of water-power over other forms of mechanical power are : (n its constancy, (2) its inexpensiveness and ^3) its simplicity. Water wheels and turbines do not require skill to drive them and they do not readily get out of order. (4) There is also less danger in using this mechanical power than any other. A hurricane may bring down the wheel of an aeromotor; steam may burst the boiler and the fuel may burn the fire-box. Men and animals also do many kinds of damage, and where their work can be wholly or partially replaced by the mechanical powers, work goes on more smoothly. The importance of having a farm near a flowing stream of water can never be overstated.</p>
+<p>160. Steam-power. — Steam Engines which are employed in farming in highly civilised countries, are of three descriptions, viz.. Stationary, Portable and Traction. Multitubular boilers are now in general use. Ordinarily 2 to 3lbs. of coal are consumed per H. P. per hour. Low power stationary engines are useful in farms for dairy purposes, e.g. for steaming food, pulping and grinding and working the centrifugal cream separator. Steam is mostiessential for keeping dairy utensils clean and free from germs. Portable engines are in more common use for ordinary farming. These are let out to farmers who use them for thrashing and winnowing their corn. The portable engines in general use are of 8 H P. Traction engines which are more powerful still are used for ploughing &amp;c They are not yet popular even in England and we need mnke no further mention of them here.</p>
+<p>161 . Gas Engines and Oil Engines are worked on the same principle. In each case explosion results in the generation of gases which under ordinary atmospheric pressure occupy more space than the substance which exploded did before explosion. By keeping these gases controlled within a cylinder and preventing their expansion, pressure is generated on the walls of the cylinder. A piston inserted inside this cylinder moves exactly in the same way as the piston of a steam engine cylinder by force of the steam. Explosion of coal-gas is a well known phenomenon. In the case of oil-engines an explosive oil, such as Kerosine, is used. The oil is vapoured and ignited in the presence of air which is introduced into the vapouring chamber at the commencement of each stroke of the piston, — this resulting in explosion. As oil is far more conveniently carried and stored, than coal, oil engines are getting very popular for use in V farms ( which are usually situated in outlying districts where cartage comes expensive. The actual expense is also less. In terms of coal, an oil-engine consumes an equivalent of less than i Ibs. per H. P. per hour against 2 Ibs. consumed by ordinary steam-engines. About of a gallon of oil per H. P. per hour is required to work an oil-engine. The plnnt for generation of gas from coal is also expensive and oil engines are therefore more economical than gas engines. Oil and gas engines require less skill in management and they may be set in motion at less time, but they are, on the other hand, more liable to get out of order, having more little parts where soot may lodge, &amp;c. Where sudden but temporary suspension of work causes great inconvenience, e. g. in electric lighting, steam engines are found more satisfactory than oil or gas engines, but in farm operations such occasional stoppage causes no particular inconvenience. The boiler and the firebox of a steam engine are expensive to renew from time to time as they have to be. Less water also is needed for working gas and oil engines, as the water is required only for cooling the cylinders. Gas and oil engines are particularly suitable for intermittent work. In working steam engines time is taken up in getting up steam and if this has to be done two or three times a day there is waste of resources. Steam engines are however very useful where the use of steam for heating, cooking, clearing and sterilising is of primary consideration as in a dairy-farm or a fruit-farm where jam and jelly are made on the premises. Except for such special purposes, a portable oil engine is to be preferred to a steam engine for farm use, where the owner has the means of introducing such forms of power.</p>
+<p>162. Electricity. — This power is cheaper per unit than either horse, steam or any of the other forms of power we have been speaking of. The use of electricity in agriculture is, on the whole, still in an experimental stage. Electric lights are used for stimulating the germination and growth of plants. The use of electricity on a large scale for driving thrashing machines, chaff-cutters, kibblers &amp;c., and even for ploughing, has been inaugurated by an association of farmers in Bavaria. The current which has a pressure of 5,000 volts, is generated partly by water-power and partly by steam-power, at a distance of seven miles from the district in which it is utilized. In France also, water-power is utilized by means of turbines in generating electricity from dynamos attached to the turbines. Electric cables carried along from tree to tree supply power to homesteads where it is utilized either for tillage or for barn-door operations. Electricity has been most successfully employed for ordinary agricultural work in M. Plat's Estate at Enguibaud in the province of Tarn, and future developments in European agriculture are likely to be mainly in the electrical department. But the subject is too abstruse and remote for detailed consideration in this country, as yet, and we mention it here simply for giving the subject of motive powers a semblance of complete treatment. One point should be however borne in mind, that an Indian capitalist going in for farming should first look to a running stream of water for his ultimate motive power, whatever shape the motive power may take in course of time.</p>
+<p>CHAPTER XI L</p>
+<p>PLOUGHS AND PLOUGHING.</p>
+<p>Indian plough.</p>
+<p>Indian plough, consisting of a tongue of wood fitted with an iron tooth, a stilt for holding and a pole for attachment of bullocks, works the soil to a depth of only 3 to 5 inches. This primitive implement however varies, very much in weight, size and form, and some are very much more effective than others. The Rungpur and Jalpaiguri ploughs which are least efficient scratch only about 2 inches of the soil, while the heavy Bundelkhand plough, weighing nearly 3J maunds stirs the soil to a depth of 9 inches or a foot. This latter implement is worked by 3 pairs of oxen and 9 men, and cultivators club together to use one another's bullocks in their fields. The Bihar ploughs generally are heavier and more effective than the Bengal ploughs, and they work the soil to a depth of 5". The Cuttack and Noakhali ploughs are very heavy and the two sides of their body are shaped like two mould-boards, which give them the appearance of ridging ploughs. The ploughs of Saharanpur, Muzaffarnagar and Meerut districts are shod with a horseshoe-shaped iron round the edge of the tongue and instead of a small iron tooth, are fitted with a long pointed bar of iron which projects out behind the heel, and which can be forced forward as it gets worn out. The 'share' of the Guzerat plough is arrow-shaped and it is fixed on a wooden sole. This share also can be pushed forward as it gets worn out.</p>
+<p>164. The defefts of the native plough are, first that it has no mould-board and it cannot in consequence invert the soil, secondly, that it makes V shaped furrows leaving ridges of unploughed land between, and thirdly, there is waste of power due to rudeness of construction. As a rule also, the native plough stirs the soil to a very slight depth and works only a bigha a day in place of 3 bighas or more which can be worked with ordinary English ploughs. English or American ploughs make rectangular furrows of wider width, and the upturned soil getting inverted the grass and weeds get covered up in the process of ploughing. As a rule, European and American ploughs are too heavy and too expensive. But a Swedish plough is habitually used in preference to all others in the Nagpur and Saidapet Experimental Farms and at Sibpur are used a ridging plough and a turn-wrest plough with a pair of ordinary bullocks. The bullocks of the C. P. and Madras being very much superior to Bengal bullocks the use of the Swedish plough is not considered objectionable. For heavy soils the Swedish plough is unsuitable especially for Bengal bullocks, but for light soils it can be tried with success where a better class of bullocks is available. The European double-mould-board plough or Ridging plough can be worked with success 0« ploughed fields even by Bengal bullocks. There is some advantage in using this plough especially on heavy soil where sowing is to be done on ridges for rainy season crops or in furrows for the dry season, or where subsequent earthing is done as in the case of potatoes, groundnuts, sugarcane and mulberry. The ridges can be split and the earth thrown on the furrows when required, for covering seed potatoes, sugarcane cuttings, &amp;c., or in the subsequent earthings.</p>
+<p>165. Deep ploughing is done with ordinary native plough as also with superior ploughs, by one plough being passed behind another in the same furrow. Deep ploughing with cheap appliances can be done in another way also. The loose soil stirred by the first ploughing can be gathered in the dry season in two rows separated by 8 or 9 ft. by passing a heavy A shaped wedge of wood, which may be called the Meagher Dragger (Fig. 12), through the</p>
+<p>FIG. 12. — MEAGHER DRAGGER. ploughed field. The driver sits on one of the cross-pieces and puts his legs against the other cross-piece when he is driving the bullocks along. The interval can be ploughed afterwards and the loose soil heaped up on the sides then spread over. This method of ploughing in two layers may be utilised with great advantage in introducing sewage farming. The sewage cart may be emptied in a very thin layer in the interval before the loose earth on the sides is spread over it. The deodorising effected is nearly complete. At least 2 or 3 months after the spreading ot the sewage, if it is done between March and June, the land will be found perfectly inoffensive. The addition of a little lime makes the operation still more harmless. Colonel Meagher of the Allahabad Farm has introduced a similar system of sewage farming to what is here described.</p>
+<p>1 66. Of the improved ploughs, the Meston plough may be mentioned as on the whole the raiyat's ideal of an Indian plough. It has been recently invented by the N.-W. P. Agricultural Department who have been experimenting for a number of years on various ploughs imported or constructed at the Cawnpore workshop. Its price is only Rs. 4. It is light and very easy to work. It has a mould-board and its depth is easily adjustable. It is useless for heavy soils. The Watt's Plough, also an N.-W. P. Agricultural Department plough, is stronger and more efficient, but its price is Rs. 7. The Sibpur plough is rather too heavy for ordinary Bengal bullocks, and its price is Rs. 7-8. Both Watt's plough and Sibpur plough can be used for ploughing heavy soils. Jessop and Go's ' Hindustani Plough,' Seeley's ' S. S. plough/ the ' Kaiser Plough' and the ' Baldeo Plough' of the N.-W. P. Agricultural Department, are other improved ploughs that may be mentioned here. The Baldeo plough which has also a mould-board like the other improved ploughs has been actually sold for Rs. 3 each, but it is too light, and inefficient and it is altogether unsuitable for heavy classes of soil. Of the ploughs tried at the Sibpur Farm, the soil of which is very heavy, the Sibpur plough (Fig. 13) has been found the most effective. It does a little over one-third of an acre a day (8 hours) at the first ploughing and a little over J an acre a day at the subsequent ploughings. The bullocks should be at least high class Bengal bullocks.</p>
+<p>FIG. 13. — THE SIBPUR PLOUGH.</p>
+<p>167. These improved ploughs not being provided with a double stilt, the steering of the bullocks can be done by the same man who holds down the plough. The Meston plough is so nicely balanced that it needs little effort on the part of the ploughman to hold it down, but, as already said, it is unsuitable for heavy soils.</p>
+<p>168. Principles of improvement. — As there is no doubt we have not come to the limit o; improvement in the manufacture of ploughs on rational principles for Indian raiyats, it is necessary to have a clear idea of the principles on which the construction of European or American ploughs is based, and of the character of the chief forms of these ploughs and the method of using them.</p>
+<p>(i) The furrow-slices lifted by these ploughs are commonly rectangular in section (Fig. 14), but they are some-</p>
+<p>FIG, 14.— -RECTANGULAR FURROW-SLICE, times parallelogramatic and sometimes crested or trapezoidal (Fig. 15). The rectangular furrow is the best and</p>
+<p>FIG. 15. — TRAPEZOIDAL FURROW-SLICES. ploughs that turn up rectangular furrow-slices are the best, other things being equal. (2) The furrow-slices should be laid evenly at an angle of about 45° to the horizontal. (3) The depth to width should be as 7 : 10 (7 inches being the usual depth and 10 inches the usual width of a furrow made by an English plough). The objects of these angles and proportions are to expose the greatest surface to the action of air and to allow the harrow passing through the crests to form a proper tilth and seed-bed. When the width is too great for the depth, the furrow-slices lie flat and the harrow has not the same effect. If the depth is too great for the width the furrow-slices stand on edge and show a tendency to fall back. (4) There ought to be a coulter to give the vertical cut that the furrow-slice may turn over clean. (5) The mould-board should so curve backwards that it may not offer too great a resistance to the soil.</p>
+<p>169. European ploughs.— The common forms in use in Europe and America are : (i) the Swing Plough, (2) the Wheel Plough, (3) the Double Furrow Plough, (4) the Three-Furrow Plough, (5) the Paring Plough, (6) the Subsoil Plough, (7) the Subsoil-stirrer or Subsoiler, (8) the Ridging or Double-mould-board Plough, (9) the Pulverising Plough, (10) the One-way Plough including the Turn-wrest or Turn-wrist Plough, and the Balance Plough, (u) the Sulky Plough, (12) the Potato Digging Plough, and (13) the Steam Ploughs. We will now shortly go through these that one may judge for himself whether any of these or any portions of these can be introduced with success in this country. As the wheel-plough is practically a swing-plough with wheels put on, the same figure (Fig. 16) will answer for illustrating both the ploughs.</p>
+<p>FIG. 16.— WHEEL-PLOUGH.</p>
+<p>170. The Swing-plough consists of the following parts : (i) The Body (A), or frame to which other parts are fixed. (2) The Sole, Bottom, Slav, or Plough-ground (S) is the part to which the share or cutting part of the plough is attached, (3) the Share or Sock (C) which is often made of wrought iron, when it can be relayed when damaged. For shallow stony soils shares are made more pointed and slightly bent downwards. It is usually fixed at an angle of 7° from the ground to prevent its yielding. For soft or clay soils the shares are made wider. Shares are sold separately for lod. or a shilling each. Cast-iron shares are more common and they are harder. (4) The Heel (H) is the posterior part of the sole which the ploughman uses as his fulcrum in turning on raising the plough. (5) The Beam (B.B.) is the front portion of the plough between the Body and the Bridle. (6) The Head (T) is the front end of the Beam to which the Bridle (L) is fixed. (7) Bridle or Hake (L) by which the depth of the furrow is regulated in the swing-plough. (8) The Coulter (R) or knife which is fixed to the beam and which gives the perpendicular cut to a furrow-slice, slants slightly forwards. It can be easily removed like the share for sharpening or relaying, or replacing. For stony soils, coulters like shares are made of wrought iron or steel, but they are ordinarily made of hard cast-iron (chilled iron). The coulter-blade is 2" to 3" wide, and fixed at an angle of 65° to the share in wet weather, but at a smaller angle and more forward in the dry weather. Using the plough on fallow ground the coulter should point a little behind the point of the share. The coulter has usually a hole in it from which suspends a chain and a small iron ball which presses down long grass or dung as the furrow is being turned, so that these may be better covered. A sharp revolving disccoulter is used on grass land or level lawns where there are no stones. (9) The stilts (SS.) terminating in wooden handles to hold by with both hands. (10) The Mould-Board M) is joined on to the right of the body behind the shoulder of the share and it is so modelled, that it turns over the soil clean. The mould-board is kept smooth and clean and not loaded with earth which would give obstruction in working and thus add to the draught, (i i) The Cheek-plate is just below the landside of the body, i.e. opposite the mould-board, and it slides against the unploughed land. In the figure this part of the plough is not visible. The weight of a swing plough is 3 to 34 maunds and it costs in England 4 to 5 guineas.</p>
+<p>171. The Wheel-plough resembles the swing-plough, but it has two wheels (W &amp; W) attached to the beam (B) by means of two sliding bars or uprights coming down from the beam. One of the wheels (W) called the furrow- wheel marches along the bottom of the furrow and the other (the smaller one) called the land wheel, (W) along the unploughed land to keep the plough in position. The lower end of the larger wheel should be adjusted at the same level with the sole. If one wants to make the furrow an inch deeper than one has been getting, one raises the land-wheel (i.e. the small wheel) an inch, and if one wants to make the furrow an inch shallower he sinks the small wheel an inch down. In the case of the swing-plough the experienced ploughman adjusts the depth by raising or lowering the bridle. The beam in the case of the wheel-plough is a little curved towards the furrow side, and the line of draught is a little higher than in the case of the swing-plough as the depth is automatically adjusted by the difference between the diameters of the two wheels. There is usually a second coulter called the skimcoulter in front of the ordinary coulter which skims dung &amp;c., and spreads them out. The wheel-plough though heavier and costlier ( about £6 to £8 being the price in England ), is lighter in draught and it is easier for the man also to work it. Shallow ploughing can be done more easily with the wheel-plough, which regulates depths to a nicety, than with the swing-plough. The swing-plough requires to be handled by expert ploughmen. But there is waste of time in adjusting the depth in the case of the wheel-plough. In the hands of a good ploughman the swing-plough works at different depths with sufficient evenness for all practical purposes. Then the wheels get clogged in wet weather ; and for steep and rough (i.e. stony) soils, the wheel-plough is unsuitable. The cost of a wheel-pi jugh is also prohibitive for our cultivators, though where the land is suitable and where the workmen are not clever, the wheel-plough comes cheap in the long run. Besides, the wheels with the axle-bars and uprights may be taken off and the plougii used as au ordinary swing-plough, A swing-plough of very much simpler construction but containing all the essential parts, i.e. the share, mould-board, coulter and an adjustable bridle, ought to be introduced into this country. The advantage of wheel-plough over swing-plough in traction is 10 to 15 per cent. In the swing plough the share and the coulter absorb 44 per cent, of the friction or resistance, the sole 15 per cent., the cheek-plate 35 per cent, and the mould-board 6 per cent. The directions of resistance are in three planes; (i) the perpendicular resistance which passes through the plough nearer the land than the furrow side; (2) the horizontal resistance which is along the sole-plate and (3) the curved resistance which follows the course of the outer surface of the mould-board.</p>
+<p>172. Draught. -The weight of the plough in the case of European and American ploughs contributes from 34 1050 per cent, of its draught. The shape of the mould-board also affects the draught considerably, but the depth and width of the furrow and the nature of the soil chiefly influence the draught. A long and gradually curved mould-board offers the least resistance, a point which is generally overlooked in the construction of improved ploughs for India. Dry clay soil offers very strong resistance, if the mould-board is not of the right shape. The draught of ploughs, harrows and other iimplements is measured by the dynamometer which is only a springbalance of a special construction. The draught of Madras ploughs has been found to vary from 280 to 390 Ibs. Some experiments conducted at the Cawnpore Farm showed that draught of ploughs for up-country bullocks should not exceed 126 Ibs. Madras bullocks are very much superior to up-country bullocks, and these latter are somewhat better than Bengal bullocks. The draught of a plough in Bengal should not exceed roolbs. The draught on fallow land is considerably higher than that in tilth, and it is therefore easy with a country or an improved plough to plough half-an acre a day when ploughing for the second or third time, though it is difficult to do one-third of an acre at the first ploughing. With a wheel or swing plough as much as one acre can be ploughed per diem.</p>
+<p>173. As the draught for ploughs used in Bengal should not exceed 100 Ibs. and as the dead weight of a plough properly constructed should account for only 34 to 50 per cent., or say, about 40 per cent, of the draught, the ordinary swing-ploughs or wheel-ploughs which are over 300 Ibs. in weight are clearly unsuitable for use in this country, though a strong pair of bullocks can work the plough for a few days or only for a few hours at a show-yard, to apparent satisfaction.</p>
+<p>174. Swingles and Yokes. — A plough or any other cultivating instrument is attached in European countries to horses or bullocks by means of a Swingle or Whipple tree or trees and ropes or chains. The yoke to which the further ends of the chains or ropes are attached may be only a single piece of wood going across the necks of the animals, or the fraction at the hump may be lightened by having another piece of wood for chest with cross pieces to keep the two in position. The chain or rope to which the whipple-tree is attached is called the draught-rope. The yokes are made of wood with curved notches for the necks of the animals. Yokes furnished with breast-beams (Fig. 17) are used in some provinces. These distribute the resistance to a greater surface and thus lessen the occurrence of yoke-galls. The Bengal method of yoking</p>
+<p>FIG. 18. SWINGLE FOR ONE</p>
+<p>FIG. 17,— YOKE,</p>
+<p>ANIMAL.</p>
+<p>FIG. 20.— SWINGLE FOR</p>
+<p>FIG. 19. — SWINGLE FOR</p>
+<p>THREE ANIMALS.</p>
+<p>TWO ANIMALS.</p>
+<p>FIG. 2i —SWINGLE FIG. 22.— SWINGLE FOR</p>
+<p>FOR FOUR ANIMALS. THREE ANIMALS.</p>
+<p>( Another pattern ). on two sides of a long pole rigidly attached to the plough has the advantage of simplicity and cheapness. It does away with the necessity of reins also, bullocks being guided by a touch or twist of the tail with one hand while the single stilt is held by the ploughman by the other. The improved ploughs recognise the advantage of this simplicity and cheapness. Figs. 18, 19, 20 and 21 illustrate the method of attachment of one, two and three animals respectively to an implement. Fig. 22 illustrates another method of attaching three animals.</p>
+<p>175. Multiple ploughs. — Two furrows are turned simultaneously with a Two-furrow-plough instead of one. The draught is therefore much greater, and as three horses are required to drive this plough, it is clearly unsuitable for Indian bullocks. Having a wider bottom it does as even and steady work on level soils free from stones, as the wheel-plough. There are no side-plates or sole in this plough and it does not therefore form pans. For preparing seed-bed on ploughed land two horses can easily manage this plough. It does twice as much work as the wheel or swing plough. The three-furrow plough turns 3 furrow-slices at the same time, each 9" wide, and it can plough 3 or 4 acres of land per day if the soil is very light. Having a wide-bottom, the draught is very heavy and 4 horses are required for drawing it. The price of the Double Furrow Plough is £7 to £10, and of a Three-Furrow Plough as much as 12 guineas. These ploughs ore altogether unsuitable for Indian needs.</p>
+<p>176. With reference to multiple ploughs, however, may be mentioned the seeding plough of Messrs. Hornsby &amp; Sons, Grantham (England). This implement can be used either with or without the seed-box. Without the seed-box (Fig. 23) it may be used for simple ploughing (3" or 4" deep only) or for covering the seed after it has been broad-casted. It</p>
+<p>FIG. 23. — MULTIPLE PLOUGH can be regulated to any depth up to 4 inches and in width to 6J inches for each furrow. It is well within the power of a pair of light horses to do the work, as it is carried on three wheels. Best chilled iron is used for the shares, and all the wearing parts are easily renewable. Equipped with the seed-</p>
+<p>FIG. 24.— SEEDING PLOUGH. box (Fig. 24), it sows the seed directly into the furrow efficiently, covering it at the same time. The quantity of seed sown per acre is controlled to a nicety by the simple movement of an indicating lever. The Four-Furrow Improved Seeding Plough with seed-box and conductors complete is priced at £j. This plough, used not for the first ploughing but for subsequent operations and specially for sowing, may have a very important future before it, if capitalists go in more largely for agriculture in this country.</p>
+<p>177. The paring plough. — The paring plough is an ordinary wheel-plough fitted with a share 12" broad. It is used for doing very shallow work, and the wheels are adjusted so as to turn up slices i" or 2" deep. The Deccan Bakhar</p>
+<p>FIG. 25.- THE BAKHAR. (Fig- 25) can be used as a paring plough, either for stifle-burning sods or preparing a seed-bed on ploughed up land which is fairly dry. The Bakhar does not work in wet clay land for preparing seed-bed. For ploughing wet fallow land 2 or 3 inches deep, for destroying weeds, and for preparing a fine tilth on fairly dry soil, the Bakhar is a very valuable though inexpensive implement. The knife of the Bakhar is made about 2 ft. long and with a pair of strong bullocks one can prepare 2 or 3 acres of land for tilth and at the same time destroy the weeds.</p>
+<p>178. The Subsoil plough is like an ordinary single furrow plough, but of stronger constru6tion, having a deep body and a large mould-board. It is used behind an ordinary swing, or wheel-plough along the same furrow, and it turns up the subsoil. It is used only where the subsoil is known to be better than the surface soil. Requiring two pair of horses it is clearly unsuitable for Indian use.</p>
+<p>179- The subsoil stirrer or sub-soiler (Fig. 4) moves the subsoil without turning it up.. This is also used behind an ordinary plough. It has no mould-board and it can hardly be called a plough. It moves the soil 12" to 18" deep. A subsoil stirrer is sometimes attached to a strong wheel-plough on the right side and in a line with the point of the share. It passes along the bottom of the furrow raised and moves it. A subsoil plough on wheels adapted for light soils costs 7 guineas and for heavy soils 10 guineas.</p>
+<p>1 80. The Ridging or Double-mould-board plough (Fig. 2) is made like a swing or a wheel plough. It has a mould-board on either side, but no coulter. The mould-boards are shorter and nearly flat. It is used for making ridges and splitting them, also for splitting drills for sowing turnips, potatoes &amp;c. A marker is hinged on to the beam of the ridging plough. It marks on the ground the line where the next ridge is to be. The marker is held in position by a chain. By another chain behind, the ploughman can turn the marker on either side of the plough. The cost is £4 and £i extra for wheels.</p>
+<p>181. The pulverising plough breaks up but does not turn over furrows. The Indian plough and the Subsoiler may be regarded as pulverising ploughs, and the improved ploughs as simple swing-ploughs.</p>
+<p>182. The One-way-plough. — With an ordinary plough ploughing cannot be done line after line in succession, as the slices are turned one way during the forward march and in the opposite way during the return march. The whole of the land cannot in this way be both ploughed and -turned over. With the one-way-ploughs, of which one form is called the Turn Wrest or Turn-Wrist plough, and another the Balance Plough, furrow slices are all laid side by side one against another in the same direction avoiding open unploughed furrows and ridges covered by furrow slices. There are two sets of mould-boards and shares in the Balance Plough. When one set is at work on one side, the other set is kept raised on the other side. At the end of the field the position is reversed, the set which was kept raised being now brought into action, and the plough is turned in the ordinary way as a carriage is turned. In the Turn-wrest plough there is only one set of share and mould-board v which are reversible round a hinge while in the Balance plough there are two sets. In ploughing hill-sides the ordinary system of ploughing round and round a field is unsafe, as the bullocks are liable to go down the precipice or get choked with the ropes with which they are attached to the yoke. It is safer in hill-side ploughing to take line after line in the lateral direction only. If cross-ploughing is done at all, the bullocks should not be made to plough up-hill but simply walked up and the down-hill ploughing if no terraces have been made should be done with the greatest care. Turn-wrest ploughs can be easily introduced into India, as the cost would not be prohibitive and it is easily driven by a pair of bullocks.</p>
+<p>183. The Sulky plough is used in American prairies. The ploughman sits and drives and covers 5 acres a day. 2 furrows 3" or 4" deep are turned over at the same time. It is driven on light but strong wheels almost as fast as a carriage is driven. For perfectly level prairie land it is a very useful kind of plough.</p>
+<p>184. 'It potato digging plough is fashioned like an ordinary plough 5 but it has two shares, one behind the other, both elevated posteriorly and divided or forked. The shares are driven in underneath the ridges to turn out potatoes. The Potato-digger by Story and Son of Jedburgh, Howard and other makers, is not exactly a plough. It consists of a strong frame-work run on 4 wheels, the 2 front ones being smaller than the hind ones. A broad sharp share passes underneath and lifts the potato ridges whtie a set of 8 revolving forks working at right-angles to trre ridges above the share is worked by the hind wheels. This is put on or off gearing at will. It throws as the digger advances all the earth and potatoes from ridges on land that has been cleared, against a screen which keeps them from spreading far and wide. This bruises the potatoes to a certain extent, but when a canvas screen is used hardly any loss occurs. Potatoes are gathered carefully each time, else they get covered up. When potatoes do get covered up, they can be harrowed up again, but constant knocking about especially with harrows reduces the value of potatoes and makes them liable to putrifaction. On light land two horses can work the potato-digger, but on heavy soil, 3 are required. 4 acres can be dug out in a day. The cost of a potato-digger is £12 to £13. On heavy or wet soil it does not work satisfactorily. The work done by a potato-digger leaves the soil beautifully fine and mellow and free from weeds. The remains of the weeds and potatohaulms can be easily raked off and the land used immediately afterwards for growing sugarcane, maize, jowar, groundnuts or arahar. The potato-digger can be used also for digging out groundnuts and yams of different kinds. The implement is unsuitable for the Indian raiyat&gt; but a capitalist going in for growing potatoes or groundnuts on a large scale will find the outlay effecting great saving in the cost of handpicking. Four strong bullocks must, of course, be employed attached to a proper swingle.</p>
+<p>185. Steam ploughs have been found utterly unsuitable tor Indian surroundings. They have been tried by Mr. Archie Hills of Patkabari (Dt. Murshidabad) and by Mr. Armstrong of Dehra Dun, and others also. Skilled supervision and the first outlay cost more in India than in England, and the advantage of steam-plough over horse-plough even in England is only as 10 : 9. Where Englishmen have taken to farming on a large scale, e.g., in the Fiji Islands, and where labour is dear and labourers iscarce, steam ploughs are found of great use. At the first ploughing, the furrows are made 12" deep ; at the second ploughing 15", and at the third ploughing 18", and thus the ground disintegrated in a far more thorough manner than is possible with any other plough.</p>
+<p>If one were asked to judge a competition in ploughing, one should mark the following points : —</p>
+<p>(1) Whether the furrow-slices are clean cut on land side and the bottom.</p>
+<p>(2) Whether they are laid regularly and compactly one against another at an angle of 45°.</p>
+<p>(3) Whether grass, stubbles and weeds are turned in and covered.</p>
+<p>(4) Whether the upper ages of the furrow-slices are on a level, so that an even seed-bed may be formed by harrowing.</p>
+<p>(5) Whether furrows are straight and finished regularly at the ends.</p>
+<p>(6) Whether the &lt;lHintin-Furrow-slice" or the last furrow-slice, is properly turned out and about the size of the rest.</p>
+<p>(7) Whether the depth has been regulated according to the nature of the soil and the crop to be grown and for the time of the year, 4" to 9" being the limit for this country.</p>
+<p>(8) Whether the proportion between depth and width of the furrow-slices tuned over is as 7 : 10.</p>
+<p>1 86. To understand the English system of ploughing) it is necessary to comprehend a number of technical terms. These are (i) Crown, (2) Open furrow, (3) Gathering, (4) Splitting, and (5) Peering.</p>
+<p>(1) The 'Crown' is the highest line of the ridge, running up the middle of one unit of a field under tilth, all the furrow slices sloping up towards it.</p>
+<p>(2) The ' Open-furrow ' is the depression between two ridges, the furrow-slices slanting away from this.</p>
+<p>(3) 'Gathering' is the name given to the system of ploughing in which the horses always turn towards the crown. When ploughing round and round by 'gathering ' goes on in a field for some years, the field begins to have a wavy appearance, the hollows being ' open-furrows ' and the elevated portions * crowns.'</p>
+<p>(4) 'Scattering/ 'Splitting' or 'Scaring' is the name given to the system of ploughing in which the horses always turn away from the crown.</p>
+<p>(5) ' Peering ' is the marking out of land for the first time into sections, or units of tilth, by means of ' feering poles/ indicating where the future ' crowns ' are to be. The width is fixed upon by the foreman or the first ploughman, a width of either 33 ft. or 66 ft. being chosen. Narrow width (i6J ft. or 33 ft.) involving close ridges, is best suited for stiff clay lands inclined to be wet and which are benefited by surface drainage, A feering-pole is 8J ft. i.e. a perch in length. Four or more feering-poles are used when a field is brought under plough for the first time or where no ridges and open furrows are observable for some reason (e.g. after harvesting .a green crop), or where the old ridges are not to be kept up. In very old fields which have been long under plough lines of the old ' open-furrows ' are followed to replace them by * crowns,' ' gathering ' being done round and round the ' open-furrows ' instead of the crowns. This serves to keep the crowns down as low as possible. The two first slices are also cut thinner than the rest to keep down the crown.</p>
+<p>187. Method of ploughing. — It is along the future crown that the feering poles are set up. The line along the poles is first ploughed up ( to get all the land moved ), first one way and then in the reverse way, so that a double furrow is left at the crown and the two slices turned one one way and the other the other way. In setting up the feering-poles half the distance desirable between two ridges is measured from the end of the field, and the feering poles set along this distance. The line along the poles is ploughed as described, and then the poles removed to the full distance between two ridges. This line along the poles where they are removed, is also marked out by the plough as above, and the poles removed to the full distance between the ridges again and the operation repeated until the whole field has been marked out. The ploughing is done round and round these lines by gathering. The horses turn at the headlands which should be fairly broad that no difficulty may be experienced by horses in turning at the ends of the fields. If headlands are left on all sides these may be ploughed up afterwards by driving the plough round and round the field away from the fences and not towards them. When feering poles are set up at the full width between ridges to start with, ploughing is done by splitting. With a 8J ft. staff, 66 ft. or 33 ft. may be easjly measured and an acre being 660 ft. x66ft., these widths are convenient for making mental calculations as to area. Light soil should not be made too wavy by ploughing. Sections of 132 ft. may be taken for each gathering on such soil.</p>
+<p>1 88. Principle of calculation. — A man ploughing an acre and turning over furrow-slices only an inch wide would turn over 99 miles of furrow-slices. If he ploughed 12" wide he would cover T^th this distance, i.e. 8*25 miles. If he ploughed up 6" slices he would cover r6J miles in a day if he succeeded in doing i acre. With an ordinary country plough, or with an improved plough the utmost width obtained is 6", and as i6i miles of walk while ploughing is too much for the ploughman, of an acre which involves a walk of over 5 miles while working should be considered a good day's work for a ploughman, at least for the first ploughing. Attempt should be made to get the plough-man to do 5 or 6 miles of walk per day while ploughing. To get the number of miles walked in ploughing an acre it is only necessary to divide 99 by the breadth of the furrow (in inches) turned out by a particular plough. With ploughs of different widths of share turning out different widths of furrow-slices, the ploughman should show different quantities of work.</p>
+<p>Expert opinions. — With regard to the possible improvements that may be introduced into the native system of ploughing &amp;c. in India, the following remarks of Dr. J. A. Voelcker recorded in his Report on the Improvement of Indian Agriculture are worth noting</p>
+<p>" I cannot help suspecting that the system of shallow ploughing, as practised by the Native, and his aversion to ploughs that turn over a broad slice and form a wide furrow, may have something to do with this matter of the retention of moisture, and that the effect of deep ploughing would too generally be to lose the very moisture the cultivator so treasures" — (p. 43^.</p>
+<p>*' After seeing for myself what is used, and what have been suggested for use, I am obliged to conclude that there is not much scope for improved implements under existing conditions " — (p. 217).</p>
+<p>" Even if a thing be good in itself, patience, perseverance and energy are required to make the Native comprehend its advantages, but when once he is thoroughly convinced of its utility he will not be slow to follow it up. It took several years of waiting before the Beheea Sugar-mill began to make its way, but when once it was introduced into a District the demand for it often exceeded the supply " — (p. 217).</p>
+<p>189. With regard to the relative merits of Watt's Plough and the country plough, Dr. Leather says : - " At Cawnpore an improved plough having an iron share, and ploughing 5" deep, has been tested against the country-plough since 1881. Six years' experiment, during four of which they were made in duplicate, showed with one exception, a distinct increase in the cotton crop ; and eight years' experiment, of which seven years' were in duplicate, and in which wheat was the crop, showed, with one exception, an increase apparently due to the improved ploughs. Leaving out of consideration the actual increase obtained, which varied considerably it must be remarked that assuming no effect on the crop, there is still a saving of half the labour, The improved plough is drawn perfectly well even by a small pair of bullocks, and the number of ploughings necessary is reduced to half."</p>
+<p>190. With regard to the relative merits of the country-plough and the Sibpur plough, the following remarks of Mr. B. C. Basu regarding experiments conducted at the Dumraon Farm deserve attention : —</p>
+<p>''To compare the soil-inverting with the country-plough, two plots, each 800 sqr. yds (a little over 5 local cottahs), were ploughed up and both cropped with wheat, and treated exactly alike in all other respects. The cost of cultivation was the same in both plots. The increase in outturn obtained by means of the inverting plough over the outturn obtained with the country-plough is shown below : —</p>
+<p>STRAW PER ACRE.</p>
+<p>GRAIN PER ACRE.</p>
+<p>YEAR.</p>
+<p>Increase.</p>
+<p>Increase.</p>
+<p>Decrease.</p>
+<p>Decrease.</p>
+<p>Mds. Srs.</p>
+<p>Mds. Srs.<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">8</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">9</a></sup><sup id="fnref:p179-3"><a class="footnote-ref" href="#fn:p179-3">10</a></sup><sup id="fnref:p179-4"><a class="footnote-ref" href="#fn:p179-4">11</a></sup> the same way as with wheat. The results are shown in the following statement : —</p>
+<p>Increase of grain</p>
+<p>Increase of straw per acre.</p>
+<p>Year.</p>
+<p>acre.</p>
+<p>Mds.</p>
+<p>Mds.</p>
+<p>Srs.</p>
+<p>Srs.</p>
+<p>per 1886 1887 1888 1889 1890</p>
+<p>Average</p>
+<p>CHAPTER XIII.</p>
+<p>OTHER CUI/TIVATION APPLIANCES. *l ""HE Grubber. — The ordinary Cultivator or Grubber is a simple enough instrument for Indian use. A five-tined grubber with duck-foot coulters, mounted on two wheels can be easily 'worked by two bullocks on land already ploughed and reploughed, once one way and the second time across. The advantage of using the grubber consists in the fact, that it stirs the soil to a varying depth of 5" to 9", uprooting and dragging weeds and coarse grasses before it. It stirs the soil deep without turning it up. The practice of smashing up land by ; jcultivators instead of systematic ploughing has greatly increased in England and we can take the hint in this country. The grubber used on the Sibpur Farm (Fig. 26) can be easily made in'country places in India, and the cost need not exceed Rs. 20. The price of the * Madras Grubber* is only Rs. 17, For early preparation of land for Rabi crops, for which quick and at the same time deep cultivation is desirable, the Grubber is an invaluable implement. It forms no pans. Grubbing should not be done in the Kharif season.</p>
+<p>FIG. 26.— THE GRUBBER.</p>
+<p>192. The Harrow. —These are either rectangular (Fig. 27) or circular. The frame of the rectangular harrow is several feet wide and long. It is usually divided into 2 or 3 sections carrying equidistant teeth usually 8 to 10 inches long which serve to break the surface clods after the plough or grubber has been used, in order to bring up clods to the surface to be afterwards smashed up by the roller, and to detach weeds from land which has been stirred. It is also used after the seed has been sown, to cover it. Chain-harrows, constructed</p>
+<p>FIG. 27.— THE HARROW. as a coarse coat of mail, are composed of plain, circular, or polyhedral rings, toothed rings and tripods, the latter connected by rings or links, the teeth being longer on one side than on the other, so that either surface of the harrow can be used as the nature of the land or meadow requires. They are serviceable for light action, as when seeds require to be lightly covered or when manures require to be spread on grass land, The ladder, or beam, or levelling board used in this country takes the place of harrow, but the latter is a far more efficient implement especially for uprooting weeds and the lighter kinds can be used with bullocks. Heavy circular harrows, such as the cross-kill roller or clod-crusher, are unsuitable for this country on account of their cost and heaviness ; but as even a chain harrow would cost Rs. 40, the question of replacing onr beams and ladders by harrows may be dismissed for the present. Iron toothed harrows called Bidias are in common use in India and under existing circumstances it is hard to replace this. Steel rakes (Fig. 28) may be used like Bidias. A i5-teeth garden rake would cost only about Rs. 3.</p>
+<p>FIG. 28.— HAND RAKE.</p>
+<p>193. Rollers are useful for obtaining a level and compact seed-bed in which moisture is better retained. But they are too unwieldy and expensive for Indian use. Levelling boards and beams are in common use, especially in south India, and they answer the purpose fairly well. But a light wooden roller would be preferable.</p>
+<p>194. Seed-drills.— When the soil has been prepared by ploughing (and cultivating or grubbing in the rabi season), harrowing and levelling, it is ready for sowing. Sowing is done either by scattering the seed broadcast, or by drilling; or by dibbling. By dibbling the greatest economy of seed is effected, but it is a slow process, and if the seed is not perfect and germination is partial, too many blanks may be left. Dibbling is sometimes done when large sized seeds^ such as arahar^ maize and cotton, of reliable germinating quality, are sown, two in each hole. Smaller seeds should be either broadcasted or drilled. Broadcasting in experienced hands does not involve much waste of seed, nor irregular sowing and it is the cheapest way of sowing. But drilling is the most desirable system, as it does not require an expert hand, and as its application enables one to employ the bullock-hoe and hand wheel-hoe, saving cost of weeding and enabling one to keep the land stirred and aerified. The English and American seed-drills with 8 or 12 tines would be too expensive as the arrangements of these drills are too elaborate. The Madras Three Tined and Six Tined (Fig. 29) Seed-Drills and the Surtha or seed-drilling bamboo cylinder</p>
+<p>FIG. 29. — MADRAS TINED SEED-DRILL. with a funnel shaped hopper at the top, are well adapted for the existing stage of native agriculture. When seeds for a mixed crop, such as arahar and cotton or/o0r and arahar, or maize and cotton, are drilled, the hopper of the 3 or 6 tined seed-drill with one hole stopped is fed by one person, While 'the stirtha dragged behind is fed by another person. Not being provided with wheels the native seed-drills require experienced plough-bullocks and ploughmen to work them and it requires long patience to introduce them successfully in a new locality. On the whole, perhaps, the one-furrow garden drills of American make (Fig. 30) have the best prospect of success in India.</p>
+<p>FIG. 30.— HENDERSON CORN PLANTER AND</p>
+<p>FERTILIZER DISTRIBUTOR.</p>
+<p>195. Some of these hand drills are fitted with two boxes, one for holding seed and the other for some concentrated fertilizer such as super or sulphate of ammonia &amp;c. Fig. 30 illustrates the Henderson Corn Planter and Fertilizer Distributor. One can sow with this 10 acres of land per day, dropping the seeds at any distance apart and sowing at the same time, if needed, any kind of pulverized fertilizer. Each machine is furnished with four dropping rings and pinions to regulate the number of seeds and distance apart of sowing. Extra rings are also supplied for sowing peas, beans and other special sized seeds. The price with the fertilizer box is 1 8 dollars, each extra ring costing 25 cents. Without the fertilizer box the price of the Henderson Corn Planter is only 14 dollars in New York. Planet Jr. Seeder No. 5 (price 13 dollars) is also recommended.</p>
+<p>196. Hoes.— When seed has been sown and the young plants have come up, one hand-weeding with khurpiess necessary for most crops. Afterwards the soil between the rows of plants should be kept stirred and clean as often as conj venient, — say once a fortnight or once a month, according to circumstances— until the plants are about ft. high. 2 or 3 hoeings give the crop a very good start and the land is also left clean. With an American wheeled hand-hoe (Fig. 31) one</p>
+<p>FIG. 31.— AMERICAN HAND-HOE. can easily work i bigha a day. With a bullock-hoe (Fig. 32) however, I acre a day can be done. The use of the hand-hoe or bullock-hoe presupposes the use of a seed-drill. The</p>
+<p>FIG. 32.— MADRAS BULLOCK-HOE. Planet Jr. hoe (Fig. 31) may be used as a seed-drill, or hilling plough, or rake, by substituting one working part by another. A hand-hoe of the American pattern can be constructed for less than Rs. 10. The essential parts are, (i) 4 curved tines screwed on to (2) a bar with a slit in the middle, along which the tines can be arranged close together or somewhat apart from one another according to the width of the drill, (3) a wheel going in front of the tines which serves as a guide, and (4) a double handle for th** labourer to push the implement with. If instead of 4 tines only one tine is used or two tines at the two extremities of the slit, the furrow or the two furrows made by the implement may be sown with seed by a man walking behind who can cover up the furrows with his feet as he walks along. . 197. Madras or C. P. Bullock 'hoes cost only Rs. 5 or Rs. 6. It requires trained bullocks to work these hoes straight. There is always a little damage done by the feet of cattle. The cattle must, of course, be muzzled. The use</p>
+<p>FIG. .33.— THE C. P. DUNDIA. of the hand-hoe is accompanied by no loss if the rows and lines are regular. Where the distance between two rows of plants is sufficiently great a Dundia (Fig. 33) which is a C. P. Bullock-hoe with a single knife may be used. But the combined hoe and rake (Fig. 34) which is used in the vine-</p>
+<p>FIG. 34.— FRENCH COMBINED HOE AND RAKE. yards of Europe, is a more effective instrument for this purpose. For hand-weeding besides ordinary khurpies and niranies certain special forms of weeders (Fig. 35) called Eureka Weeder, Hazeltine Weeder and Excelsior Weeder, have been found very useful.</p>
+<p>FIG. 35.— HAND-WEEDERS.</p>
+<p>198. Mowers and reapers are unsuitable for Indian farming. The machines are too heavy and expensive and the fields in India are too small. Labour being cheap the harvesting sickle must hold its own for a long time to come, as the cost of harvesting is comparatively small. But there is no reason why our labourers should not be trained to use the scythe, which does far more work than the reaping hook (kachi or kastta).</p>
+<p>199. Threshers. — Steam-threshers are unsuitable for Indian husbandry. But hand-threshers could be introduced with success by middle-class men wishing to launch out in farming. Even flailing is a better mode of separating the grain from the straw than treading the corn by bullocks. The bullocks voiding excrements on the straw and grain they tread upon, the system is decidedly objectionable. Instead of flails with wooden handles and leather thongs, flails could be improvised of green bamboos about 8 feet long, ijft. of which can be left cylindrical for the handle and the rest made semicylindrical and cut into three strips. Only the ears of grains should be gathered and the heap of ears beaten with 3 or 4 flails by as many men and the heap stirred and formed again and again and beaten upon until separation of grains from the ears is complete. Beating bunches of straw with grain on boards is another clean and simple method of threshing which is in vogue in some parts of this country. But with the flail work is executed faster and it can be applied to all sorts of crops including pulses for which the beating board is unsuitable.</p>
+<p>200. The European Handthreshers that have been found useful are : (i) Mayfurth and Go's Handthresher price Rs. 85, exclusive of freight &amp;c. which would come to another 50 (2) Ransome's Bullock-Power Thresher and (3) Rustom Proctor and Go's Threshing machine. The first is obtainable of Messrs. Mayfurth and Co. of Frankfort-on Maine, Germany and it can be ordered through any local European firm who deal in argicultural machinery. It is used at the Nagpur Experimental Farm, where it is found to thresh 3^ maunds of grain per hour. It is kept working by 5 labourers. It» is well-made, strong, compact and simple in construction, consisting of a revolving drum on which are fixed strong iron spikes which pass in close proximity along a series of spikes fixed on a curved plate below which the drum revolves. The straw with grain is put in at the hopper or feeding board. The revolving drum sucks it in. The spikes or beaters detach the grains and the straw and the grain fall out at the bottom separated. The space between the spikes on the drum and the spikes on the surrounding plate is adjustable, so that the machine can be used for separating large grains as well as small grains. It does excellent work for paddy, jowar, arahar and Lablab vulgarse, but it does not do so well with wheat, linseed and gram. Ransome's Bullock-Power Thresher is also in use at the Nagpur Farm. It does better work and much faster than Mayfurth's Hand-Thresher, but it is an expensive machine. It is very well adapted for threshing wheat, linseed and gram, as well as paddy,y&lt;?zt;0r and arahar. This machine is obtainable of Messrs. Ransome Head and Jefferies, Orwell Works, Ipswich, England. Rustom Proctor's Threshing machine costs Rs. 1 60. It is worked by 12 persons and it is said to execute the work very rapidly. It has been introduced into and mostly used by the members of the Salvation Army at Ahmedabad.</p>
+<p>20 1. Winnowers. —Dell's Winnower costs Rs. 265. It cleans the grain from the straw and chaff very rapidly. A winnower is made at the Cawnpore Farm which is sold only for Rs. 60. It is said to work as well as Dell's Winnower. The ordinary fan (sup or kuld) helped by a good breeze is well adapted for the system of cottage husbandry prevalent in India, especially if basketfuls of grain and chaff are gradually let fall from a height. A winnower adapted for separating grain from chaff is sold by Messrs. Burn and Co. for Rs, 65.</p>
+<p>CHAPTER XIV.</p>
+<p>THEORIES UNDERLYING THE QUESTION OF IRRIGATION.</p>
+<p>roblem stated. — Before entering into a description of the various irrigation appliances, it is necessary to deal with certain theories connected with this subject. The question of irrigation is not only the most important, but also the most complicated of all questions connected with Indian agriculture. Experienced cultivators in certain localities are of opinion that well-water is injurious to crops. Where canal-irrigation has been in vogue for a long time, eg., in parts of the N.-W. P. and the Punjab, cultivators are of opinion that well-irrigation is to be preferred to canal-irrigation. Again, generally speaking, rain-water has been found to do more good to crops than either canal or well-water, specially at the beginning of rainy season. If well-water or canal-water, or tank-water under certain circumstances, has the property of doing harm to crops, and if rain-water is more generally beneficial, then we must be cautious before venturing on any scheme of irrigation, lest it should afterwards prove to be a thoughtless scheme. A further complication arises from the different effects of irrigation on different crops. At Sibpur Farm, we have observed that the use of the canal water benefits potatoes and cabbages, while it hurts country peas and beans, when owing to late sowing the latter crops had to be irrigated in December and January. Irrigation with this canal water benefits all kinds of crops in May and June, while at the driest season from December to April, this canal water hurts leguminous crops and seedlings of all kinds. What is the explanation of this all ? It is only if we understand the theories underlying the question of water adapted for irrigation, that we can avoid mistakes in the use of irrigation water, both as regards quantity and quality.</p>
+<p>203. Rain-water. — At the beginning of the rainy season rain-water contains in solution and suspension a large amount of foreign substances which are all more or less helpful to agriculture. As the rainy season advances, the water is freer and freer from nitrates, ammonia, organic dust &amp;c. Hence the greater invigorating effect on plant of the early showers of rain. Even in the latter part of the rainy season, 100 cubic inches of rain would contain 2 or 3 cubic inches of&gt;; atmospheric gases. Every 100 volumes of water are capable of holding in solution under normal conditions of temperature and pressure about volumes of N ; about 3 volumes of O; about 100 volumes of CO2 and about 7,800, volumes of ammonia. The capacity of rain-water for holding large quantities of CO, and amtnonia in solution is of special importance for agriculture, We thus understand how rain-water should benefit the crops in more ways than one, and at the early season more than at a later season.</p>
+<p>204. Well and canal water. —But why should not spring, well or canal water do more good than rain-water ? The former contains more substances in solution than rain-water, not only more CO2 gas, but also saline substances of various kinds, most of which are actually required for the growth of plants. The danger in using irrigation water lies, not in the fact of the possibility of this water being too poor in soluble substances, but of its being too rich in such substances. Spring or well-water may look purer than river water, but the latter may contain only about one part or less of solids in solution in every 1000 parts, while the former may contain as much as 2 or 3 parts in a hundred. The water of a low and dirty pool may look very clean, but it contains a high proportion of solids in solution. We have said before that plants can take up nourishment only in a very dilute solution, the dilution best adapted for nourishment of plants generally being one part of solid food in solution in 1000 parts of water. 5 parts in 1000 may be taken as the extreme limit of endurance for plants, while 2*5 to 3 parts of solids in solution in 1000 parts of water indicate the danger point, i.e., the degree of solution at which results of the use of water becomes uncertain, specially for leguminous crops and seedlings. The salts in solution may be one or more of the following: Sodium chloride, sodium sulphate, magnesium sulphate, calcium chloride, magnesium chloride, sodium chloride, sodium bicarbonate, calcium carbonate, calcium sulphate, and some silicate, iron, and alumina compounds, also some nitrates and borates. Of these salts, the calcium carbonate, calcium sulphate, silicon, iron and alumina compounds, do no harm when they are present in large proportions in irrigation water, as upon the evaporation of the water after it has been applied on the land, these compounds crystallize out and donot collect in the soil in a soluble form. The accumulation of the other salts in solution may go on until the proportion of soluble salts in the soil reaches the danger point. Herein lies the danger of irrigating with well water or water from low cesspools or canals which contains a high proportion of undesirable solids in solution. There is another side of the question. Some soils contain a high proportion of these undesirable salts in a soluble state, and when to such soils water surcharged with the same salts is applied, the proportion readily reaches the danger point. Soils containing a large excess of these salts are usar, i.e., altogether barren and unfit for cropping, but soils not containing such excess but only a high proportion, may be rendered usar by injudicious irrigation. What the proportion of solids in solution in a soil is, and what in the water meant for irrigation, may be determined, and roughly speaking half the quantity in each case may be assumed to -be made up of undesirable salts. From these data deduction may be arrived at as to the suitability of the particular, water for the particular soil, remembering always the principle that plants require to be supplied with food at a dilution of about i part in 1,000 parts of water.</p>
+<p>205. Evaporation. — The question of evaporation then comes in, which is further complicated by the fact that evaporation is much slower from land under crop than from bare land, and is different at different seasons, and the whole question, of evaporation is of minor importance when one takes into consideration the loss by percolation in certain soils. But leaving all side issues out of consideration, and assuming that a tank 30 ft. deep loses by evaporation 15 ft. of water in course of the year, it would be obviously an advantage to have irrigation from such a deep tank than from one, say, 20 ft. or 18 ft. deep. Just as the 30 ft. tank would lose by evaporation 15 ft., so would the 20 ft. or 18 ft. tank. Now the remaining quantity of the water in the tank would be more or less rich in solids, and the residual 5 ft. or 3 ft. of water is likely to be too rich in solids unless the water in the tank is rain-water and not water containing an excess of solids in solution to begin with. Here comes the danger of utilising water pumped up from a well or shallow pool of water and stored in a tank for future use for watering plants in the dry season. As evaporation goes on, the residual water becomes more and more concentrated in soluble salts, and the water used for irrigation afterwards may do more harm than good. If storage tanks are made at all for irrigation, and well or pool water stored in such tanks, they must be made as deep as possible, or evaporation should be prevented. But storing of water for agricultural purposes in high level masonry tanks, is not a practicable project, except for such purposes as irrigation of seed-bed &amp;c. But it is in the watering of seedlings specially that the question of the proportion of solids in solution in the water assumes importance.</p>
+<p>206. Quantity. — The question of quantity of water needed for irrigation is also of great importance. Wherever canal irrigation has been introduced there raiyats feel that the more water they use the better value they get for the water rates they pay. This is a very serious error which it is the duty of irrigation officers to dispel. By using too much canal or well water one is bound to suffer sooner or later from the effects of over-irrigation. The complaint is already being heard, that canal irrigation has ruined large tracts of land in the N.-W. P. and Oudh. It is not the fault of the canals, but of over-irrigation, and of utilizing the water at the driest season when it is low down, and when it contains in solution too high a proportion of solids, i inch of water once a month, or at most twice a month, should be the maximum allowance in the cold weather, and 2 to 6 inches in the dry weather, according to the period of growth of the plants. From this the quantity obtained by rainfall should be deducted. For rice a larger amount of water is required at the growing period, i.e. about 12 inches per month for a little over 2 months.</p>
+<p>207. Irrigation of paddy fields. — Suppose one wishes to provide for the irrigation of paddy fields. What provision of water should be made? It is enough if rice plants have an inch of water at their base for 72 days, i.e. if they have 36 inches of rainfall during the three months of vigorous growth from July to September. An acre (4840 sqr. yards) would thus require 4840 cub. yds. of water. An allowance of 2,160 cub. yds. may be made for evaporation and percolation, and the total maximum requirements per acre may be thus put down at 7,000 cub. yds. for the 72 days. Now there are 640 acres in a square mile. If a square mile of rice fields has to be provided with the maximum quantity of water (for a season of severe drought), and the water in the canal runs at the rate of i mile an hour, a vent of only about 9 sq. feet is required. To provide means of irrigation for any considerable agricultural area by means of tanks and wells is not feasible.</p>
+<p>208. Drainage. — We have said over-irrigation or irrigation with water surcharged with soluble salts, results in an accumulation of these salts in the soil which gradually render it barren. Where canal irrigation is provided the means of correcting the evils of irrigation should be also provided. This consists in having drainage channels. Drainage would make usar land fertile. A land which is drained, readily parts with its soluble salts. Irrigation canals should be built with a fall of i foot per mile and the drainage channels should have a fall of 2 feet to the mile, and the drains empty themselves finally into a canal, stream, or river farther down where the level is 6 to 8 feet below the level of the highest portion of the channel where the particular irrigation section begins. Drainage and irrigation channels should be simultaneously provided wherever water other than rain-water is used for growing crops, whether it is well, or canal or tank water.</p>
+<p>209. Purity of waters. — What quantity of solids is contained in solution in a particular water intended to be used for irrigation cannot be determined except by an analysis. This analysis for agricultural purposes need not be an elaborate laboratory analysis at all. The readier method of determining soluble salts in a soil is the electrical method, which is applied in practice in field analysis of mineral substances. We will reserve this subject for consideration in the part devoted to Agricultural Chemistry. Of all natural waters rain-water is the purest and safest to use for irrigation. Water of a river flowing through a granite country is also very pure, containing only 2 or 3 grains of solid matter in solution per gallon (i.e., 70,000 grains). The water of a river flowing through a country containing more easily soluble rocks (such as, limestones) often contains 20 to 30 grains of solid matter in solution in every gallon. Spring or well water contains a larger portion of solids in solution, as under pressure at great depth such water absorbs larger volumes of carbon-dioxide, sulphuretted hydrogen and other gases, and it also dissolves saline matters of different kinds from different rocks. Sea water contains as much as 2,400 grains of solids in solution per gallon, of which about 2,000 grains are common salt. Sea water is thus absolutely unfit for purposes of irrigation.</p>
+<p>210. Depth of water, &amp;*c. — For all ordinary purposes the questions of depth of water, volume of water that can be raised per hour, and cost of the appliance used, are of first consideration. This is the subject of water-lifts with which we will deal in the next chapter.</p>
+<p><em>Scan pages 135–195 of the <a href="https://archive.org/details/handbookofindian00mukerich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p139-1">
+<p>Cultivators usually spend Rs. 6 per acre for hand hoeing paddy, as they have to pay 6 to 8 annas a day to a labourer at the hoeing season.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>,, 7-872 „ Storm</p>
+<p>73^ ii</p>
+<p>i, 12-300 „</p>
+<p>100 „ Hurricane&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>146 6 „</p>
+<p>„ 49-200 „ N.B. — By 'average wind' is to be understood wind blowing at the rate of&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-3">
+<p>to 16 miles an hour.</p>
+<p>Discharge of water by pump. Diameter of pump- Weight of water con- Amount of water dis-</p>
+<p>cylinder. tained in ift length of charged by every inch</p>
+<p>of pump-stroke.</p>
+<p>cylinder.</p>
+<p>inch</p>
+<p>•0076 gallons</p>
+<p>•774 Ibs.</p>
+<p>i-372 „</p>
+<p>•0136 „</p>
+<p>2-159 ii</p>
+<p>•0212 „</p>
+<p>•0306 „</p>
+<p>3-087 „</p>
+<p>•0416 „</p>
+<p>4'2i4 ,i</p>
+<p>•0544 .1</p>
+<p>5-488 „&#160;<a class="footnote-backref" href="#fnref:p147-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-4">
+<p>»» 8-575 „ -0850&#160;<a class="footnote-backref" href="#fnref:p147-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>are priced thus : —&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>ft. wheel (galvanized ... 42 y2 dollars ( x Rs, 3) Galvanized steel tower for 8 ft. mill. 40 ft. high ... 58^</p>
+<p>Ditto 80 ft. high ... 150</p>
+<p>Ditto for 12 ft. mill 40 ft. high ... 87^</p>
+<p>Ditto 80 ft. high ... 210&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>16</p>
+<p>o 14 1885-86</p>
+<p>i 14 1886-87&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>21</p>
+<p>i 35 1887-88</p>
+<p>i 35 1888-89 1889-90</p>
+<p>o 19</p>
+<p>o 30&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-3">
+<p>16 1890-91</p>
+<p>i 24</p>
+<p>Average .-..&#160;<a class="footnote-backref" href="#fnref:p179-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-4">
+<p>IO</p>
+<p>"The effecl: of soil inversion was equally conspicuous on paddy. The trial with this crop was carried out exactly in&#160;<a class="footnote-backref" href="#fnref:p179-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-x-theories-underlying-cultivation-of-soils.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. CHAPTER X. THEORIES UNDERLYING CULTIVATION OF SOILS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. CHAPTER X. THEORIES UNDERLYING CULTIVATION OF SOILS
+</div>
+</div>
+</a>
+<a href="chapter-xv-water-lifts.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. CHAPTER XV. WATER-LIFTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. CHAPTER XV. WATER-LIFTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

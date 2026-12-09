@@ -1,0 +1,664 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-237930-text/chapter-ii-java.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="part-iagricuitural-chapter-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. CHAPTER II. JAVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-chapter-ii-java" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. CHAPTER II. JAVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report of the Indian Sugar Committee (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-indian-sugar-committee.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT OF THE INDIAN SUGAR COMMITTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-indian-sugar-committee-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT OF THE INDIAN SUGAR COMMITTEE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. CHAPTER II. JAVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ii-java.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. CHAPTER II. JAVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-ii-java" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAPTER II. JAVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-iagricuitural-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Part I—Agricuitural. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-bihar-and-orissa.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV. BIHAR AND ORISSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-punjab.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V. THE PUNJAB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-north-west-frontier-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI. THE NORTH-WEST FRONTIER PROVINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII. BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-assam.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII. ASSAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-burma.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX. BURMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-madras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X. MADRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-bombay.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI. BOMBAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-central-provinces.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII. CENTRAL PROVINCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-hyderabad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII. HYDERABAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-mysore.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV. MYSORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-general-agricultural-recommendations.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV. GENERAL AGRICULTURAL RECOMMENDATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-other-sources-of-sugar.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI. OTHER SOURCES OF SUGAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iimanufacture-chapter-xvii-introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Part II—Manufacture. CHAPTER XVII. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-the-manufacture-of-gur.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVIII. THE MANUFACTURE OF GUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-the-sugar-factory-and-its-raw-material.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XIX. THE SUGAR FACTORY AND ITS RAW MATERIAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx-the-manufacture-of-sugar.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XX. THE MANUFACTURE OF SUGAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iiithe-industry-and-its-organisation-the-tariff.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Part III—The Industry and its Organisation. THE TARIFF QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii-statistical.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXII STATISTICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii-formation-of-an-indian-sugar-board.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXIII. FORMATION OF AN INDIAN SUGAR BOARD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv-coimbatore.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXIV. COIMBATORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv-sugar-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXV. SUGAR SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXVI. CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supplementary-note-by-mr-b-j-padshah.html" class="md-nav__link">
+<span class="md-ellipsis">
+Supplementary Note by Mr. B. J. Padshah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-ii-java" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAPTER II. JAVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-chapter-ii-java">Chapter 1: CHAPTER II. JAVA<a class="headerlink" href="#chapter-1-chapter-ii-java" title="Permanent link">&para;</a></h1>
+<h2 id="11-chapter-ii-java">1.1 CHAPTER II. JAVA<a class="headerlink" href="#11-chapter-ii-java" title="Permanent link">&para;</a></h2>
+<p>organisation and methods which have brought the sugar industry in that island to its present dimensions and importance. We wish here to acknowledge our special obligations to Mr. 8. J. Hirsch, President of the Board of the General Syndicate of Sugar Manufacturers in the Netherlands Indies, who scrutinised the draft of this Chapter and made a number of valuable suggestions which have been incorporated in it. It is to him also and to Mr. E. T. Campbell, Senior Partner in the firm of Messrs. McNeill and Co., Semarang, that we owe permission to reproduce the admirable photographs which will be found at thle end of this Report (Plates 9-16) illustrating the efficiency of Java methods both in field and factory.</p>
+<p>12. The political and economic interests of the manufacturers of sugar in</p>
+<p>Organisation. Java are looked after by the ‘‘ Algemeen</p>
+<p>" Syndicaat van Suiker fabrikanten in Nederlandsch-Indie ’’? (General Syndicate of Sugar Manufacturers in the Netherlands Indies) which has its headquarters at Soerabaia, and the agricultural and manufacturing interests by the ‘‘ Vereeniging het Proefstation voor de Java-Suikerindustrie ’’ (Research Station Association of the Java Sugar Industry). These two bodies work in close conjunction, (as is shown by the fact that the Chairman of the Boards, or executive committees, of both is the same) and possess separate but parallel organisations. Whilst the great majority of the manufacturers of sugar in the island are members of both bodies, there are a few who are members of one and not of the other and somé who belong to neither. Neither the Syndicate nor the Association receives any financial assistance from Government ; and we believe we are correct in stating that all research work in connection with the sugar industry in Java. is now carried on only by the latter body, the Government Agricultural Department devoting its attention entirely to other products. ; 13, The work of the sécond association was of special interest and importance</p>
+<p>(a) The General Syndicate of Sugar to us; and all that we need say in re- Manufacturers. gard to that of the General Syndicate of Sugar Manufacturers is that the Syndicate acts as the channel of communication between its members and the Government in regard to the relationship of the factories to the holders of the land, the imposition of an export duty and similar matters. Its organisation, however, is of sufficient interest and importance to the Indian industry to warrant a brief description. It is maintained by a levy on each constituent factory or plantation of 1.25 guilders per bouw of cane cultivation within a limit of area of 1,750 bouws. It is proposed to enhance this contribution in 1921 to 1.45 guilders* per bouw. The powers and functions of the Syndicate are shared between three bodies—the Board, the Assembly of Members and the Council of the Syndicate. Of these-the real executive authority is vested in the Board, which is subject only to the general financial control of the Assembly of Members, a body the constitution of which is sufficiently explained by its title. It is presided over by the President of the Board and meets twice a year to fix the annual contributions of members, to sanction the annual budget and to pass the Board’s accounts : but it may be convened more frequently on the initiative of the Board itself. The functions of the Council of the Syndicate are purely advisory ; but great weight is, we were informed, attached to its advice by the Board, and naturally so in view of its eminently practical and representative character. We .should explain that the jurisdiction of the Syndicate (as also that of the Research Station Association) throughout Java is divided territorially into sixteen departments, the limits of which approximately coincide with those of the Residencies, administrative units of Government corresponding with what are known in India as Commissioners’ divisions. Each of these sixteen local departments has its own Board and its own bye-laws, though these must be approved by the Central Board. The business of the departmental Board is to look after the strictly local interests of all factories within its jurisdiction which are members of the Syndicate, and, if necessary, to represent those interests to the local officers of Government. All other matters are beyond its scope and must be referred to the Board of the General Syndicate. The chairman of a departmental Board is always the manager of one of the factories within its jurisdiction ; and it is the sixteen chairmen of these Boards who collectively form the Council of the Syndicate on the one hand and the Council of the Research Station Association on the other. Half the elected members of the Board are chosen by the Council, the other half being chosen by the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">1</a></sup> ‘Assembly of Members which also appoints the President of the Board. In addition to the elected members, however, the representative of any concern. or group of factories which supplies more than 4, of the total annual contribution to the Syndicate is entitled to a*seat on the Board, if he chooses to claim it. The number of members of the Board is not, therefore, fixed ; but in 1920 it was sixteen. Normally the Board meets onecé a month, and three members, including the President, form a quorum. Between meetings the business of the Board is transacted by the President assisted by a permanent, paid staff. Questions of policy and proposals for action are circulated by the President to the members for opinion and advice ; on receipt of which he decides, with due regard to the importance of the matter under consideration, whether to bring it before a meeting of the Board or to settle it on his own responsibility. Both President and elected members hold office from year te year only ; and they are not necessarily experts in any particular branch of the sugar industry. Mr. Hirsch, for instance, who held the ‘office of President in 1920, is a distinguished member of the legal profession.</p>
+<p>14. The Research Station Association of the Java Sugar Industry consists of three departments, an agricultural 7Z The Research Station Association.</p>
+<p>department located at Pasoéeroean and chemical and engineering departments located at Semarang in Eastern and Central Java respectively. These scientific departments into which the research work of the Association is divided must, of course, not be confused with the territorial departments, into which the jurisdiction of the Association (in common with that of the General Syndicate) is divided. (See paragraph 13 above). Since 1912 all sub-stations of the Asscciation have been abolished with the exception of that at Cheribon in West Java, as it was considered advisable to centralise the scientific work. The fends for the work of the Association are, like those for the Syndicate, provided by contributions from factories and plantations which are levied at the rate of 43 guilders per bouw for the work of the research station and an additicnal half guilder, if there is a group adviser in the group to which the factory belongs, and the factory wishes to have thé benefit of his advice. The functions of the group advisers are explained below. Each factory or plantation thus makes a total contribution of 5 guilders per bouw, but here also the maximum area in each case on which this contribution is levied is 1,750 bouws. We understand that the question of enhancing this contribution is now under consideration. The total amount expended by the Association in 1919-20 was 1,200,000 guilders.</p>
+<p>15. In addition to the research buildines the department at Pasoeroean comi) Pasoeroe prises seme 25 bouws of land for experir a80e POCAN—— . . *,</p>
+<p>(a) The Headquarters organisation. mental purposes, which it takes up on lease every year from the native owners under the usual terms. ‘The executive charge of the departmtent is vested in a Director who has an Assistant Director and a Secretary to relieve him of routine work and thus to enable him to find the time necessary to correlate the work of the scientific sections, to lay down in consultation with the chiefs of the different sections the lines of work which should be taken up and to study and draw conclusions from the experiments carried out on the factory and plantation lands under the supervision of the group advisers. The scientific work is carried out in the following sections, the head of each of which is recruited from Holland—physiology, agrogeology (including chemical analysis of soils), cane breeding, bacteriology, statistics and field experiments. The staff of the department formerly included an entomologist and a mycologist, but these are no longer considered necessary as it is held that proper methods of cultivation and the introduction of good varieties are the most important factors in the control and elimination of diseases. The Director and Assistant Director tour when necessary ; whilst the head of the section which deals with field ex: periments is principally a touring officer. The heads of the other sections only visit factories and plantations when necessary for their investigations.</p>
+<p>Broadly speaking, the aim of the work which is carried on at Pasoeroean is to ensure that the right variety of cane is grown on the right soil, to evolve varieties which will combine hardiness with a heavy yield and to secure control and elimination of disease by proper methods of cultivation. In regard to the second of these, it should be mentioned that at present some of the varieties of cane grown in Java are apt to be weak. In countries where cultivation is less careful than in Java they would be liable to disease. The intensive system of cultivation which is followed is so expensive that heavy yields are essential; and a certain degree of weakness is therefore tolerated, but efforts are made to overcome it by careful adaptation of cane to soil and attention to methods of cultivation.</p>
+<p>16. The necessary link between the department and the factories and planta-</p>
+<p>(5) The field sta f tions is furnished by officers of the Association known as group advisers who hold local charges directly under the control of the Chief of the Field Experiments Section at Pasocroean. There are now eleven of these officers in all, each of whom has from 10 to 20 factories or plantations in his group. They are recruited in Holland and are passed students of the Agricultural High School at Wageningen or graduates in pure science such as botany. Graduates in some science connected with the sugar industry are preferred as group advisers when it is’ possible to obtain them. In addition to being the medium of communication to the managers of factories and plantations of all the information published by the department the group advisers advise managers in regard to such matters as the naming of varieties and plants and the diagnosing of common diseases. They are responsible for the collection of the local information required at Pasocroean regarding soils, climatic conditions, methods of cultivation and varieties of cane grown by different factories in different soils. They make soil surveys and soil maps of all the estates in their group, thus enabling the headquarters staif to make investigations and draw conclusions on: the different subjects under study and consequently to distribute new varieties of cane to the hest advantage. Important as these duties are, the chief work of the group advisers is the conduct of experiments on factory and plantation lands. At least otie series of experiments is carried out on the lands of almost every factory. The cost of these experiments is borne entirely by the factory which receives no assistance from Pasocrocan beyond the services of the group adviser. The factories arc, however, seldom, if ever, involved in any expense, as the crop of cane obtained from the experimental plots is almost always a good one, and the knowledge obtained from these experiments compensates for any extra labour required to conduct them. The plan of the experiments is carefully worked out by the departmental stall and no deviation from it is allowed, when accepted, though the managers of the factories are quite free to decide whether they will carry out the experiments recommended or not. The results are sent to Pasocrocan where they are tabulated and discussed, the conclusions of the whole series being published in the records of the Research Station Association. ‘The mest important experiments are the trials of new varieties, but other subjects at present under investigation are comparison of the value of seed from diitereut sources, such as hill nurseries and plantations in the plains, the possibility of reducing the number of sets required per acre, the depth at which sets should be planted on different soils, the best width between rows, the pussibility of replacing sulphate of ammonia by other manures, the amount of nitrogenous manure per bouw required for every field, the necessity for phosphatic manures, the best time for applying manures and the use of the waste products of factories as manure. —</p>
+<p>17. There are at Semarang, as already stated, two departments, chemical and engineering, which are independent of</p>
+<p>(tt) Semarang.</p>
+<p>each other and have each its own director assisted by a secretary. They have as joint administrative head a vice president of the Research Station Association. The work of the chemical department is carried on in two sections, one of which is devoted purely to scientific and analytical research and the other to technological research and questions regarding the chemical control of factories. The engineering department is also composed of two sections, each under a Head Divisional Chief. The work of the first of these is carried out in the following four sub-sectionsconsulting, technical research, mill control and office,—the Chief of the last of thése being the seerétary of the department. The second sectioniis entirely devoted to electrical work and is directly under its Head Divisional Chief. The Heads of the departments and sections and their assistants are recruited from the Technical High School at Delft in Holland. There is no intermedinte link between the departments at Semarang and the factories, as is the case with Pasoeroean. The Factories correspond directly with the station and the advice and assistance of the staff of the consulting sub-section and electrical section of the engineering department are always freely at their disposal in the factories themselves. The time of fhe staff of the consulting sub-section is, in fact, mainly taken up in visits to the ‘factories with reference to such matters as mechanical troubles, alterations and extensions of installations and alterations in parti cular machinery. Amongst the subjects at present under investigation by the engineering department may be mentioned the briquetting of megasse, the be. haviour of megasse under pressure, the best methods of taking samples of juice for mill work, and the best methods of driving crushing mills by electricity. The two departments publish not only fortnightly figures of the working of the factories, both on the chemical and engineering sides, but also a complete synopsts of these results at the end of each season for the benefit of the mem bers of the Research Station Association. The extraordinary completeness of this synopsis is a point to which we would draw special attention in view of the reluctance we have observed on the part of some factories in India to allow the results of their working to be known outside the factory. The members of the Research Station Association in Java realise that nothing but mutual benefit ean result from the publication of the fullest information of the working of 1! factories. We would mention that any factory can send its daily ernshinfigures to the mill control sub-section of the engineering department, which works them out at once and returns them with any advice which mav appenr called for. Tvidenece of the up-to-date character of the Java organisation is furnished by the fact that all the caleulations in the engineering department are carried out with the aid of clectrically driven calculating machines.</p>
+<p>18. The success of the sugar industry in Java is undoubtedly largely due to Pelitionship of factories to landhold- the possession by the factories of entire ere. " agricultural control over the leased Iands (a) Legal provistons affecting leases. which supply them with cane. Thi arrangements between the factories and the landholders are, in fact, a survival of the culture system introduced about 1833 by the Governor-General, Van der Bosch, though the compulsion underlying that system has long been eliminale:. ‘No person'who is nota native of Java can acquire land outright from a native; and the factory lands are therefore held under leases, the terms of which are régulated by au Ordinance of the Netherlands India Governmént, Staatsblad No. 88 of 1918, which has now superseded the previous regulations embodied in Staatsblad No. 240 of 1900. Its main provisions may be briefly summarised. Leases for longer than 214 years are forbidden. When the lease is for a period of more than 34 years the factory has to pay the minimum rent fixed by the Ordinance. Each factory operates under a license from the Government of Netherlands India which restricts its concession to a specified number of villages within which it is permitted to take up for cane a specified total area, provided that in no village or hamlet may the fraction of the total cultivated area leased in any one year exceed one-third. Subject to these limits, the factory makes its own arrangements with the villagers. In doing so it utilises in tracts in which the communal land tenure obtains the good offices of the village headman, an Official of creat influence in his village who often receives a small commission in proportion to the area obtained. The terms of the lease are serutinised by a Controlleur, an officer whose status corresponds roughly to that of an Assistant Collector in India, before whom both parties to the lease are bound to appear in person. Registration of the lease is refused unless he is ‘satisfied that it has been entered into voluntarily, but an appeal lies to the Assistant Resident, who corresponds to a Collector in Tndia, from his decision.</p>
+<p>19. Until 1918 the factory could lease land at anv rates agreed wpon between it and the commune or individual Jand-</p>
+<p>(5) Rents, premia and advances.</p>
+<p>holder, Under the Ordinance of 1918 minimum rates have been fixed by the Government in respect of those lands only which have been classified at Settlement as rice lands, the rates being based on the assumed net profit obtainable from the one rice crop and two. unirrigated crops which might have been grown during the 18 mouths for which the land is occupied for cane. To this is added an amount which varies from 2 to 74 guilders per bouw for restoring the land to its original condition. The value of rice taken for the purpose of these calculations is the average market price of the previous ten years. At the time the Ordinanee was passed these rates were above those prevailing, but, owing to the great rise in the priec of sugar and of rice during the last two years and its reaction on rents, they are now in many cases considerably below those which are actually paid. The minimum rates fixed by Government are subject to revision every five years. If the lease is for less ‘than two years, an advance can he given by the factory, but not more than 15 months before possession is taken of the land. For leases of 2 to 34 years’ duration an advance may be given to an amount not higher than the rent for one planting period ; but it may not be given more than 15 months before the Ist January of the year in which possession will be taken of the land.. No advance may be made, but payment of a premium is permitted, if the leage is for more than 3} years. The minimum rent of land per bouw is now about 60 guilders per annum or 90 guilders for the cane season. The land revenue, which averages about seven guilders per bouw for rice land but is subject to revision every teu years, is paid by the villager who leases the lands.</p>
+<p>20. It should be mentioned that throughout Java, but more especially in the</p>
+<p>Eastern Regencies, the land in many (e) The communal ‘enure and tts effect.</p>
+<p>villages is communal property. In most eases this means nothing more than that the land is held in individual ownership but cannot be transferred permanently or temporarily to anyone but: a member of the village community, without the consent of at least two-thirds of all the members. In some villages, however, re-distribution is made annually or at longer intervals by the whole village, theoretically with reference to the capacity of each family in the village to cultivate the area allotted to it. Disputes are settled by the Controlleur. It would appear from the statistics published by the Netherlands India Government that communal property is disappearing and that this tendency is particularly marked in villages of which the land has hitherto been shared out afresh eyery year. In such villages the tendency now is for the land to be re-partitioned biennially or not at all, in other words, even in communal villages the greater part of the land continues in the possession of the same persons, although the ultimate communal ownership remains. The communal tenure in villages where redistribution is still practised has the advantage from the point of view of the factory that it enables the village community to provide elsewhere for a recalcitrant villager who is unwilling to lease his !and to a factory and would thus prevent ® from cultivating a compact block of land. The average holding in Java is less than one bouw, so that the agreement with each landholder is for less than one-third of a bouw per year. This means that, but for the communal system, a factory leasing an area of 1,200 bouws, which is the average, would have to enter into more than 3,600 separate agreements. In actual fact, where the communal system prevails, as it docs in the tracts in which most of the factories are operating, the leased area of each village is taken up in a compact block comprising the shares of it may be as many as 60 individual landholders. The agreements of each village are embodied in one list, so that the factory in reality enters into some 60 agreements only. )</p>
+<p>21. An important feature of the Java system is that, although the land is (a) Period of occupation by the fac- cased for lengthy periods, it is actually tory. only occupied by the factory during the period required for cane growing, i.e., from 14 to 18 months. As socn as the cane is eut the commune or the individual landholder resumes possession. Under the Ordinance of 1918 the factory is. required to hand the land back in the same condition in which it was taken over, i.2., the land:should be clearéd and levelled and the‘boundary marks of ‘the plots restored ; but, as in practice this is done by, the villagers themselves, the Ordinance prescribes that in the minimum rate shall be included a fixed amount for this purpose. This varies according to local circumstances, as already stated, from 2 to 73 guilders per bouw. Competition between existing factories for land is impossible under the Government regulations, as no new factory can be erected without a license from Government. ‘This has long been refused in West Java, and for some time past no new factories have been permitted in Central or Eastern Java in order to pre-yent any further reduction of the area under food crops.</p>
+<p>22. One of the most striking features of the work of the Java plantations is</p>
+<p>. Methods of cultivation. the careful attention given to the supply of</p>
+<p>(a) Supply of sels. sets for planting new cane. The planters have still-a lively recollection of the havoc wrought by the sereh disease and now do all in their power to ensure that only sound and vigorous sets are used for planting. Their material is derived from three sources. Hill sets (berg bibits) are immature canes of six to ten months growth which have been grown in nurseries on the hills at altitudes varying from 1,000 to 3,000 ft. These are taken cither direct to the factory fields or to plantations in the plains for the growth of plains sets (vlakte bibits). The plains sets are, like the hill sets, derived from immature canes six months old, but are grown in plantations at lower altitudes and nearer the factory lands when not actually grown on the latter. All the hill nurseries and some of those in the plains are devoted entirely to the production of sets for sale. The third source of supply is the tops of ripe canes which have been cut for milling in the factory. Many factories have nurseries of their own from which they supplement the supply obtained from those devoted solely to raising seed. Plains sets are treated in two ways. Fither the whole cane is cut after six months growth and nsed for planting, each young cane producing at least two but more generally three sets, or the top only is cut off to provide one set. The rest of the cane is then left standing for a period of 10 to 45 days when the whole is cut for sowing, each set being cut so as to consist of one or two young shoots, the leaves of which are cut and trimmed to prevent the set drying by transpiration before the roots develop. Such sets are known as rajoengans. When they consist of one shoot only they are from 35 to 45 days old and are planted upright. Two shooted rajoengans, which are as a rule younger, are planted in a sloping position with the cane completely covered but with the ends of ‘both shoots well above the ground. Rajoengans are generally used for the middle and latér sowings and give as good a crop as when other sets are used. This method is followed only by factories which have nurseries of their .own, owing ‘to the difficulty in transporting sets of this kind.</p>
+<p>It will be understood ‘that it ig an expensive matter to plant large areas of cane on factory lands with sets brought long distances from the hill nurseries, Whilst, therefore, some of the new cane on factory land is always planted with sets from hill nurseries, the. tendency of late .in some districts has been to rely less on the latter and to plant larger areas of cane from. sets obtained from the nearer nurseries which have themselves used hiii sets. hig tendency 1s specially marked in the Djokjakarta tract which js favourably situated clmatically and where only 4 per cent. of the area under cane is now sown with seed from hill nurseries against 66 per cent. from plains nurseries and 30 per cent. from tops of cane milled in the factory. In the remainder of Java the corresponding proportions in 1918 were 35, 81 and 34. The quantity of sets required to plant one bouw of new cane is about 33 to 44 tons, and in 1919 the cost of sets from the hill nurseries amounted to 90 guilders per bouw (that is, 51 rupees per acre) against 40 guilders (or 23 rupees per acre) for sets from those in the plains. It is thus a very heavy item in expenditure and one that appears likely to increase. The cane from which sets are obtained is planted in November and December. It is cut at the sowing season in June and July when it is six months old. As one bouw of seed cane may give in six months sets for eight bouws of new cane which can be sown at once and in another six months give sets for 64 bouws, it will be seen that after two years sets of any new variety it is desired to extend are available for 4,096 bouws. The speed with which new and better varieties of cane have replaced old ones during recent years in Java is thus accounted for, though it is not quite so rapid as the above figures would indicate, as, when a promising cane has been evolved, it has first .to be propagated and tested at the Research Station for sucrose content and purity of juice and its ripening period ascertained, which takes three years. At the end of that period small parcels are sent out to factories with the request that the cane should be multiplied. In the case of very promising varieties these parcels are sometimes sent out after two years. In the event of the tests at the Research Station turning out well a supply of sets is in hand for further work. (We were informed that five years are the minimum required to establish a good néw cane over five to six thousand bouws.</p>
+<p>23. Before passing on to the subject of varieties a word should be said re-</p>
+<p>. . garding the preparation for planting of tha () Preparation of sets for planting. tops of the ripe canes used for milling in the factories. These are collected in the fields when the canes are cut and are taken to sheds which are often of a permanent character. If a permanent shed is not available, a temporary thatched shed is erected near the field for which thé cane is to be used. In this the leaves are carefully removed and the buds inspected, tops with injured or faulty buds being rejected. The sound tops each of which forms one set are then cut at both ends so as to leave threé or at the most four healthy buds. The sets thus prepared are taken in baskets to the fields and planted. In one instance we noticed that the ends of the sets were dipped in tar before planting as a protection against pests. It is, however, more usual to dip the baskets of sets in Bordeaux mixture.</p>
+<p>24, The varieties of cane grown in Java have undergone much change during recent years. The earlier Chunni crosses</p>
+<p>(e) Varieties.</p>
+<p>made by Dr. Kobus and his co-workers, which were so successful owing to their almost complete resistance to sereh, have almost disappeared. Whilst resistance to sereh is as important a quality as ever, the intensive methods of cultivation have made it imperative that heavy yielding varieties should be grown. As we have already stated, in addition to the work which is done at Pasoeroean, many factory managers and owners of nurseries have taken up with enthusiasm the work of producing and selecting new seedling canes and have achieved remarkable success. In fact, most of the varieties we saw on factory land during our visit were selections from crosses made by factory managers and planters. New canes are subjected to very thorough tests by the staff of the department at Pasoeroean, and, if any cane shows undoubted superiority, it is recommended whatever its origin may be. The rapidity with which the variety EK. 28, which was produced by a factory manager, Mr. Emil Karthaus, has spread in the Djokjakarta tract, where in 1920, 50 per cent. of the total area of cane was under this variety as against 2 per cent. in 1915, shows that no time is lost by planters in taking up # new cane which is found suitable for a particular tract. We give below.a table showing the percentages of the cane area in Java planted with the different varieties of cane in 1912, 1919 and 1920 :—</p>
+<p>Percentage of Percentage of Percentage of</p>
+<p>Cane. whole area, ‘whole area, whole area,</p>
+<p>1912. 1919, 1920, 247 BB. , wn te an vee Bd 29 , 26 100 P.O. J. ons ve ane 32 16 10 BK. 38 one ves on ve wn 28 32 D. 1. 52 ooo ve eee aoe one 13 14 EB. K.3 ve 6 6 90 F, we we 4 8 Tep 24 we I 1 8. W.8 1 2 Other varieties bes vee ww 14 7 6</p>
+<p>‘With one exception, 100 P. 0. J. which is a vatittynazalzadseerPths Resdarch Station at Pasoeroean, all the varieties in the above list were originally produced on factories or plantations. The diminution in the area under the well-known varieties 247 B, commonly known in India as J. 247, and 100 P. O. J. is very noticeable,</p>
+<p>25, The éxcellence of the methods of cultivation in use on cane lands in Java</p>
+<p>(d) Féeld methods. has long been recognised. The trench system known.as the Reynoso system is in general use on all factory lands. Cultivation is still carried out almost entirely by hand labour and little progress has been made up to the present in the adoption of mechanical methods. Almost the only crop rotated with cane is rice, and the land is taken over from the cultivators immediately after the rice crop has been harvested in April and May. The first step taken is to construct drains, These are of two kinds, deep drains 2 feet wide and 14 to 2 feet deep and shallow drains 1 foot wide and 1 foot to 1} feet deep. The shallow drains run into the deeper ones. Where the land has exceptionally good natural drainage, the deeper drains are dispensed with. On such lands the shallow drains are made 30 feet apart, but when used in conjunction with deeper drains on land with poor natural drainage they are sometimes closer and may even be only 12 to 15 feet apart. The larger drains are 120 feet apart. This procedure results in a highly efficient system of drainage, and without it it would not be possible to grow cane on much of the land in Java. -A plan of a typical field as drained in Java is reproduced on the opposite page. A prominent feature of the cane cultivation is the rapidity with which land is prepared for cane planting. The structure of the soils is such that they do not pack and dry into a hard mass when worked wet as happens with the soil of the Gangetic plain ; and no harm, therefore, results from working wet land. Immediately after the construction of the drains is completed. the making of the trenches is begun. These are made between the smaller drains and are thus 12 to 30 feet long. The standard dimensions are 4 feet from centre to centre, 1 foot in depth and a little less than 2 feet wide. After the trenches are made, the soil at the bottom is dug to a depth of six inches. The trenches are made gradually as the rice crop is removed and no preliminary ploughings are given. On an estate planting 1,600 bouws of cane, 50 per cent. of the area would be prepared between April Ist and May Ist. The planting season lasts from May till October, but the best results are obtained by planting in June and July. The sets are sown some six to eight weeks after the trenches are made and, as a rule, parallel to the sides of the trenches and only a few inches apart. In some cases the sets are planted at a greater distance from each other than this and at right angles to the trenches, being placed in small holes separated from each other by little dykes. The object of this method is to save water, and it is, therefore, adopted where irrigation facilities are limited or it is desired to avoid putting too much water on heavy soils. The sets with young shoots are, as already stated, planted in a sloping position. Other sets are planted at a very shallow depth in the trenches and are often not completely covered with soil. As soon as the canes are planted, they are irrigated, the drainage channels being used as irrigation channels. The rainfall-in the cane growing tracts varies considerably but almost everywhere the facilities for irrigation are limited. The water requirements of the cane crop have been very carefully worked out and cane is consequently grown with the minimum of water necessary. The early irrigations after planting are very light and water is merely splashed on the trenches which are not flooded as in India. These light waterings are repeated at intervals of a few days until the cane is established. Weeding and shallow cultivation are done as required and, as the young canes grow, the trenches are gradually filled in. The canes are always thoroughly earthed up. This is done in three operations from October to December for canes which are planted in June.</p>
+<p>26. Sulphate of ammonia is the usual form of manure. In some soils which are deficient in phosphorus superphos-</p>
+<p>(«) Manures.</p>
+<p>phate is necessary, but its use is not extensive. Potash salts are not used. We were informed that the economic optimum for most Java soils as worked out at Pasoeroean was 400 pounds of sulphate of ammonia per acre, approximately 80 pounds of nitrogen. Many factories have worked ont the economic optimum for themselves, and the amount of sulphate of ammonia applied to some lands is as high as 550 pounds. The manure is applied in a somewhat unusual manner, being placed in small holes in the bottom of the trenches on both sides of the young plant, and covered with soil. Two doses aré generally given, three and seven weeks after planting; but, if a larger quantity than 400 pounds per acre is applied, there are three. doses, three, seven and eleven weeks after planting. In oné instance we found that on dry soils of coarse structure which contained 40 per cent. of coarse sand molasses was being used with good results at the rate of about 1,500 to 2,250 pounds per acre. This was said to effect a great improvement in the capacity of the soil to retain water.</p>
+<p>27, As the cost of production of cane in Java is a point of great importance in</p>
+<p>_ discussing the possibility of adopting the</p>
+<p>Cost of production of cane.</p>
+<p>Java methods in India, we give below a table containing two typical sets of figures which were supplied to us in Java and also, for purposes of comparison, the costs of improyed cultivation on the Government farms at Shahjahanpur in the United Provineés and Manjri in the Bombay Presidency.</p>
+<p>JAVA. Iypra.</p>
+<p>— Shahjahan- Manjri.</p>
+<p>pur.</p>
+<p>Guilders Rs. per Guilders Res. per Rs. per acre. Rs. per acre.</p>
+<p>per bouw. Bere, per bouw. acre. Rent rv) te 80:0 Bit 90°0 . BL 30-0 80.0 Cultivation including irriga- 160'3 91-4 1700 &#36;71 O50 92-25 tion. Manure ves ons 180-0 102°8 1200 68:6 100°0 128-25 Seta tee oe 80:0 ABT 100°0 571 30:0 82:0 Cutting and transport to fac- 60°0 38 456 26-0 39°0 33°0 tory. European supervision tee 15-0 83 150 85</p>
+<p>15:0 150 Native supervision ws 4°0 23 40 2.3</p>
+<p>Total vee r69°0 B26'4 5146 811-0 300'0 380-5 vee! ‘ +Picols per Maunds per +Picols per Maunds per Maunds per Maunds per bouw. acre. bouw. acre, acre. acre.</p>
+<p>Yield of cane tee 1,200 1,133 1,189 1.075 838 1,069 Cost of cane in annas per wes 475 vee 463 5°73 5:70 maund.</p>
+<p>+1 Picol = 136 lbs.</p>
+<p>The first set of figures of the cost of cultivation in Java given in the table above were supplied to us by 4 group adviser, as were also the first set of figures for yield of cane. The second set of figures for cost of cultivation were supplied by a factory managér, but the yield of cane in this casé has been obtained from the statement published by the statistical section at Pasoéroéan, which shows the average acreage and outturn results of 177 factories, representing 90 per cént. of the area under cane for the harvest of 1918.* Tho costs’ and yields of cane at Shahjahanpur and Manjri were obtainéd from the records of the Sugareane Research Stations at those places. It should bé pointéd out that the high cost of supervision they show is the direct consequence of their, experimental objects, and under this head there is no really valid comparison. *<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">2</a></sup></p>
+<p>The following statement shows the average yield of cane and sugar per acre in 1918 for the 177 factories mentioned above as calculated at Pasocroean. - . Fereentage of 5. No. of factories Standard maunds Standard maunds standard musvovads Percentage of fibre submitting re . Ci cr acre. of sugar per avre. Sree in cane.</p>
+<p>iting returns of cane per acr sugar per acre sugar in cane.</p>
+<p>177 1,075 126-5 11-7 124</p>
+<p>The figure of outturn of sugar per acre given in this statement differs from that given by Dr. Prinsen Gecrhg in the issue of the International Sugar Journal for June 1920, which is the equivalent of 118 maunds of sugar per acre. The reason for this difference is that Dr. Pvinsen Geerlig’s figure is for 100 per cent. sugar obtained by the factories, whereas the outturn im the statement is that of available standard muscovado, te., the amount of sugar calculated as standard musecovado which it is possible to obtain. All the results of the Java field experiments and some of tie factory results are stated in this way.</p>
+<p>98, At the present time the supervision of the agricultural branch of factory work 3s entirely Huropean. An inport-</p>
+<p>Supervision, ant part of the IXurepean staff is recruited in Tolland and many of them are graduates of the Agricultural High School at Wageningen or of the Technical High School at Delft. We were informed that, wherever possible, young chemists are recruited from Holland and employed in the factories for three or four years. They are then offered the opportunity of going out on the plantations as assistant plantation managers, and their chance of promotion to the post of factory manager depends on their ability to master the agricultural side of the work. It is difficult to gauge the scale of salaries of chemists, engineers and agricultural overseers, as, in addition to free quarters, free medical attendance, and in some cases conveyance allowances, their salaries are supplemented by a generous bonus system. The scale of pay ranges from Rs. 200 to Rs. 600 for chemists, from Rs. 200 to Rs. 700 for engineers and from Rs. 250 to Rs. 600 for field overseers. All these participate in a bonus amounting in all to from six to eight per ecnt. of the net profits of the factory. The share of the senior field overseer would amount to 3 or 1 per cent. of the net profits, and some indication of the possibilities may be realised from the fact that in 1919-20 this meant an addition of Rs. 20,000 to Rs. 40,000 to the emoluments of an overseer working in a good factory. It should of course be remembered that the circumstances of that year were exceptional. It has already beew mentioned that the Research Station Association is in no way a Governfent institution. Frequent interchange of officers between its departments and the factories is thus possible and a successful group adviser has every prospect of obtaining a highly paid post in a sugar company. A note-worthy feature of the organisation of the sugar industry in Java is the great importance which is attached to the possession by all the higher officers of a factory, whether chemists or engineers, of knowledge of all branches of factory and plantation work.</p>
+<p>29. The efficiency which, as will be evident from the preceding paragraphs of this Chapter, has been brought to bear</p>
+<p>Factory work.</p>
+<p>on the agricultural side of the sugar in- (a) Delivery and milling of te cane, dustry in Java is equally apparent in the factories. We were greatly impressed by their up to date character. The machinery is of the most modern kind and the roominess and cleanliness of the factories conduce to high efficiency. There ave in all 186 factories in Java. Of these the number which submit returns to the Research Station Association varies from 138 to 145, but only 77 to 100 include information regarding their engineering work. It is on these returns that the information which follows is based. The crushing season is considered to last from May to October, but it begins and ends at different times in different parts of the island. Some factories start work at the beginning of April and others do not close until the end of November ; but the average length of the season for all factories is 126 days, that is, just over 4 months.</p>
+<p>The cane comes into the factory on trucks containing from six to eight tons. These are run alongside the carrier and the contents are hoisted bodily from the trucks by means of an electric cane and deposited on.a sloping platform from which they are fed to the carrier by a rake which is worked mechanically. Few of the mills in the Java factories consist of less than 9 rollers with crushers, or 11 rollers in all, and many have 14 rollers. The figures for the 77 factories which submitted returns in 1919 were as follows :—</p>
+<p>Factories with a crusher and four mills or 14 rollers inall .. 8</p>
+<p>Factories with 4 mills only or 12 rollers in all .. il</p>
+<p>Factories with a crusher and three mills or ll rollersinall .. 24</p>
+<p>Factories with 3 mills only or 9 rollers in all... .. 33</p>
+<p>Factories with a crusher and 2 mills or 8 rollers in all . Ll</p>
+<p>In most factories in India the milling plant consists of a crusher and two-thrée roller mills or 8 rollers in all. Thé advantages the Java factories have in being able to employ adequate maceration and consequently to extract more juice from the cane will be obvious.</p>
+<p>30. The processes adopted in the sugar house are all found in India. They (b) Processes followed in the sugar are ordinary defecation with lime, sulphiyouse. tation in which both lime and sulphurous acid are employed and carbonatation in which lime and carbonic acid are used, the latter being obtained by the burning of lime stone. The ordinary defecation process is that most commonly employed in Java. 49 per cent. of the factories submitting returns in 1919 used it, whilst 38 per cent. used the sulphitation process and 13 per cent. the carbonatation process. The demand for plantation white sugar has in recent years led to the substitution of the sulphitation process for the defecation process in many factories. The carbonatation process is more expensive to instal and to work and gives little better results than the sulphitation process, as will be seen from the table in Appendix TIT showing the results obtained from the three processes in 1918, a particularly good year. Although the cane dealt with by the earbonatation process contained 14.03 parts of sucrose per 100 parts of cane against 13.71 parts in that dealt with by the sulphitation process, the white sugar produced by the former was 10.17 parts per 100 of cane and the raw sugar 1.5 parts against 10.13 and 0.97 parts respectively produced by the latter. The quantity of molasses turned out by the carbonatation process was, however, less than that turned out by the sulphitation process, the figures being 9.46 against 3.04 parts per 100 of cane. About 47 per cent. of the whole outturn of all the factories which submitted returns in 1918 was white sugar and 53 per cent. raw sugar.</p>
+<p>Careful boiling in the vacuum pans and slow cooling in the crystallizers result in the factories in Java securing @ high yield of sugar from thé juice and therefore a much reduced proportion of molasses. The production of molasses in Java during the last five years has averaged 3.01 parts of molasses per 100 parts of cane. That of the 18 factories in India which actually worked on cané in 1919-20. varied greatly, but averaged as much as 4.15 parts per 100</p>
+<p>It need hardly be pointed out that the higher the yield of parts of cane.</p>
+<p>at the price fetched by the molasmolasses, the lower the yield of sugar ; and th ges is low compared with that of sugar.</p>
+<p>31. In 1918 the largest factory + Java, which was one of those we visited during our tour, produced 44,386 tons of</p>
+<p>(c) Some comparative resi ‘s sugar. The following table, which shows the résults of the working of this factory for the fiv® years ending 1919, is of interest :-—</p>
+<p>Parts of sugar</p>
+<p>Parts of lost or left i</p>
+<p>Parts of</p>
+<p>Year Cane crushed Sugar pro- sucrose per jeugar obtained (Ue 0h tim an in tons. duced iu tons, 100 parts of per 100 parts 100 warte of cane. of cane. parts 0:</p>
+<p>f cane. W156. 862,077 24,332 9:0 6°72 2°28 1916 vee . 428,209 88,865 9-88 8:00 1:88 11 ae - we 838,083 29,589 10°74 873 201 1918. tu te 407,955 44,286 12:76 10:88 1:88 1919, te te 890,534 &#36;7,412 11:35 9°57 1-78</p>
+<p>Average oes &#36;84,612 32,917 10°78 8:78 1:97</p>
+<p>It will be observed that the cane worked up in 1918 was so much better than that of 1915 and the efficiency of the factory had so improved that, although only 12.7 per cent. more cane was crushed, 82.4 per cent. more sugar was produced.</p>
+<p>We now give a table showing the analytical results obtained by Java factories for the five years ending 1919, the most interesting feature of which is, as in the preceding table, the difference in the quality of the cane worked up in 1915 and 1918 :~</p>
+<p>Parts of Parts of Parts of glu-</p>
+<p>Number of fibre per 100 sucrose, per Purity of cose per 100</p>
+<p>Year. factories mak- rere per J ing returns. parts of 100 parts mixed juice. parts of mixed ret * cane, of cane. juice, we J 19150 wee 138 13-26 11°63 82:0 1-32 1916 ae ene toe 145 13°14 12°32 84-4 V1 1917 vee 143 13:02 12°82 858 1:63 1918 ae on vee 143 12:99 13°63 865 10 1919... ave Pry 142 13-01 12°38 83°7 111</p>
+<p>Number of Number of</p>
+<p>Parts of sugar Parts of f ictories work- factories work-</p>
+<p>. Purity of obtained per matasses eb- ing on cane ing on cane</p>
+<p>Year. elurified juice. 1U0 parts of tained per with 13 parts with 10 parts</p>
+<p>\: cane 100 parts of or more of suc- |} or Jess of suc-</p>
+<p>. cane, rose to 100 rose per 100 parts of cane. parts of cane, 1915 as tee 83:5 9:36 3:28 8 (5°80 p rent.) 10 1916 86-1 101 2:86 35 (2414 per 4</p>
+<p>Cent.) 1917 873 1063 273 58 (40°36 per 1 cent ) 1918 ws 87:9 11:32 2°73 182 (71-33 per 0 eur) 199 as ses vee t53 101 311 40 (28-17 por 1 cent.)</p>
+<p>The great disparity in the sucrose contents of the canes worked up by different factories in Java should be mentioned. One factory, for example, crushed cane the sucrose contents of which for three years running were 6.75, 7.39 and 8.59 parts per 100 parts of cane respectively. From this it obtained 4.68, 5.58 and 6.59 parts of sugar only per 100 parts of cane. The sucrose content of the cane crushed by another factory in 1916 was only 9.1 parts per 100 parts of cane whereas in 1918 it was 12.9. The purity of juice of the poor Java canes is usually very low, falling to 75 to 77 and in exceptional instances below 70. The factories working on such canes usually produce sugar by the ordinary defecation process. On the other hand most factories work on good cane of high purity as is shown by the tables we give in Appendix III.</p>
+<p>12.50 parts of sucrose per 100 parts of cane may be taken as the average sucrose content of Java cane, and 10.8 parts of sugar and 3 parts of molasses are obtained from 100 parts of cane with this sucrose content. In 1915 the sucrose content of Java cane was 11.63 parts per 100 parts of cane, or less than the 12 parts which our enquiries have shown may be assumed as the average for Indian cane. From cane with this sucrose content Java factories recover 9.75 per cent. of marketable sugar against an average of 6.85 por cent. in Indian factories. These figures show their immense supcrioritv. That suncrioritv has not been obtained by the adoption of any processes which are not to be found in India, but, in the main, by careful planning of the factory, by the use of the best and most up to date machinery and, above all, by careful supervision of all branches of factory work. The largest factory in the island has cightv European assistants in the factory and plantations. This is, of course, exceptional but the number of European assistants, in other words, of trained officers employed by an average factory with 1,200 bouws under cane is about twenty as compared with not more than six in India. A word should be said in regard to the net work of tramways and roads which has been laid out by the factories themselves and enables them to bring in canes from distances of eight or ten miles, although they do not hold an acre of plantation land in absolute ownership.</p>
+<p>82, The labour question in Java is greatly simplified by the density of the</p>
+<p>Labour population.’ Java, though only about</p>
+<p>, 50,000 square miles in extent, has a population of over 34 millions. The Province of India to which it most néarly corresponds in size is Assam, but it has five times as many inhabitants. The labour required on the factory lands is voluntarily furnished by the villagers’ who are paid at fixed daily rates which, at the present time, are equivalent to 8 annas a day for men, 5&#36; annas for women and 4 annas for children. In one ease, which came under our notice, the labour required to start the plantation and factory had: been obtained from the neighbouring island of Madoera, but this was exceptional. Villagers who are temporarily landless have an opportunity, therefore, of obtaining in addition to a reasonable rent per aeré sufficient con- _tinuous employment .to give them the income which they would receive if they cultivated the land themselves. During the milling season those who cultivate their own lands-have a market for their labour at their own doors, and can work on the factory plantation every day that they can spare from their own fields. In the factories Chinese labour is usually employed under European supervision at the evaporators and vacuum pans, the Javanese being only entrusted with the mincr operations. The wages of skilled labour in the factories vary from 10 annas to Rs. 2 per day and those of unskilled from 7 annas to 93 annas. Skilled labour is often trained in the factory itself, children of the factory employees entering the factory to learn the work. The best of it, however, is obtained from machine shops and technical schools. Housing is provided for imported labour, and often for skilled labour, but when it is a small rent is usually charged. Attempts have been made by some factories to promote model villages, but on the whole have not been very successful. Hospitals have also been established and free medical attendance can always be obtained from Government institutions.</p>
+<p>33. This Chapter would be incomplete without some reference to the cand grown by the indigenous population. The</p>
+<p>Indigenous methods.</p>
+<p>area under this is small and the outturn compares most unfavourably with that of the factory plantations. No exact figure can be given of the yields obtained, as neither the cane nor the raw sugar is ever weighed ; but we were informed that the outturn of cané is from 500 to 600 picols per bouw (about 470 to 570 maunds per acre) which, as is shown by the table on page 21, is almost exactly half that obtained from factory lands. The cane is not bought by the factories, but is crushed by the people themselves in small wooden mills worked by buffaloes. The juicé is limed and boiled in open iron pans in which it is concentrated, and is then cooled in bamboo baskets, the process being thus very similar to that employed in making gur in India and equally wasteful. The amount of raw sugar obtained from it is estimated at 30 to 40 picols per bouw (28.3 to 37.8 maunds per acre).</p>
+<p>34, Whilst there can be no doubt that, as the result of the traditions of the forced culture system, the Java sugar</p>
+<p>General conclusions.</p>
+<p>industry has had exceptional advantages in sécufing land and labour for cane production, it is equally unquestionable that these alone would not have been sufficient to ensure it the commanding position it at present holds. This has been secured by an admirable organisation for mutual assistance in all directions, above all in regard to research, generous expenditure on which is recognised to be a most profitable investment, and by the adoption of methods of cultivation and manufacture on which it would be difficult to improve, carried out under highly trained and well paid supervision. The sugar industry of Java was certainly not in a more favourable position for commanding land and labour in 1918 than in 1894, but whereas the outturn of sugar in 1894 was 2.81 tons per acre, in 1918 it was 4.34 tons. In 1919 it fell to 3.86 tons, but owing to prolonged drought the circumstances of the latter year were exceptional. The result is, as Mr. Keatinge, Director of Agriculture, Bombay, stated in 1914, that Java sugar dominates the Eastern markets and that, not only is the industry able to dispense with any protection, subsidy or assistance from Government, but it successfully forces its way through hostile tariffs and pays high dividends on invested capital.</p>
+<p>We have endeavoured to give as accurate a picture as possible of the present conditions of the Java sugar industry. It must, however, be remarked in conclusion that many of these conditions are undergoing rapid and material change. Costs both of cultivation and manufacture are rising, labour difficulties aré increasingly felt and political developments threaten to affect thé hitherto amicable relations between the factories and the land holders. The industry is thus not entirely secure in the position it has so successfully established ; and its difficulties and problems appear likely to multiply rather than to diminish in the years that lie before it, Part I—Agricuitural.</p>
+<p><em>Scan pages 34–54 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_of_the_Indian_Sugar_Committee,_1920/nid=237930">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p35-1">
+<p>*The standard valve of the guilder is Is. 8d. or [Skt.] of the present standard value of the rupee. In view of the depreciation of the rupee, however, we have taken the guilder throughout our Report as the exact equivalent in value of the rupee.</p>
+<p>One bouw == [Skt.] acres,&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>J. Van Harreveld, Statistick van do verbreiding en productic der rietsorten in Oogst, 1918. Land bouw kundige rie, 1920, No. 2.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTORY
+</div>
+</div>
+</a>
+<a href="part-iagricuitural-chapter-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Part I—Agricuitural. CHAPTER III.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Part I—Agricuitural. CHAPTER III.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

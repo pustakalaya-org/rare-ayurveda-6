@@ -1,0 +1,914 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2676683-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. মাধব সিংছের রাণী - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. মাধব সিংছের রাণী
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বামাবোধিনী পত্রিকা, ৩য় ভাগ, সংখ্যা ৩৫২- ৩৫৪ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+সাময়িক প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. নব-বর্ষ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. পরলোকগত বঙ্কিমচন্দ্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. মনুর দীঘি
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. মাধব সিংছের রাণী
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. মাধব সিংছের রাণী
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 মাধব সিংছের রাণী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. সতী ও শান্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ভূতের ভারে মাহবের কি সর্বানাশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+পুস্তক প্রাপ্তি ও সমালোচনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. নুতন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সাময়িক প্রসঙ্গ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সেবানন্দ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. দ্যাকার উপাসক হিন্দুগণের উপাদন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. নন্দ্বশোদার (ভরুগণের) সহিত বে
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ভ্রাতৃদ্বিতীয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বুদ্ধের কথার গভীর মন্দ্র বুঝিতে পারিয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. সতী ও শান্তি (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্রিকাল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মহাত্মা বঙ্কিমচন্দ্র চট্টোপাধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. স্বর-সাধন প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. গুদ্ধগন্থ নিরম্ল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. আশ্চর্য্য অতিথি সৎকার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. আশ্চর্য্য সতীত্ব রক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. সকারা ডবসন কলেট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ভারত সহিত উঁহোর পরিরক্ষুতির সন্থা- হিতৈবিনীর নাম ভারত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. নুতন সংবাদ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. বিলাতী দেশালাই আমদানী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. রামায়ণ ও তদন্তর্গত নীতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. রমণী পরিত্রাণের সহায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. জ্যোতি, সকলে ৰেন পৰিত্ৰতায় দান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. খ্বনি বা শব্দ বিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. পাঁচন ও মুক্তিযোগ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 মাধব সিংছের রাণী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: মাধব সিংছের রাণী<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 মাধব সিংছের রাণী<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>বামাবোধিনী পত্রিকা। ३४२ मर]</p>
+<p>রপে বিশুদ্ধ করা। আমরা দেখিয়া স্থবিজ্ঞ ডাজনর বাবু যহুনাথ মুখো-</p>
+<p>বাহারা জলের বিশুরতা রকা করেন পাধ্যায় বলিয়াছেন যে, "জল পরিষ্ঠত</p>
+<p>ভাগাঁৱাই ব্যাধি হইতে প্ৰমুক্ত থাকেন রাথিবার সহতে আমাদের দেশীয়</p>
+<p>জল পরিষ্কত রাথিবার সম্বক্ষ মহিল লোকে বডই অবিবেচনা গুকাশ করে।"</p>
+<p>গণের বিশেষ দাশ্বিদ্ব আছে। তাহাঁরা বান্তবিক একথা অতি সতা। যে যে</p>
+<p>পুছরিনীতে মঁরলা বস্তু, বাসন ও মৎস্যা কারণে জল অপরিষ্কত হয়, তৎসমূলয়</p>
+<p>(धोउ कतिया थाक्तन। शुक्रतिनी इडेट কারণই এদেশে বিদ্যমান। জল অপরি-</p>
+<p>জল তুলিয়া ঐ সকল কাৰ্য্য অবলীগ হুৱে করিয়া আমরা নিজের মৃত্যু নিজেই</p>
+<p>ক্রমে সম্পাদিত হইতে পারে। সর্বা ঘটাইতেছি। ঐ আবর্জনারাশি পূর্ণ,</p>
+<p>মন্থুর কথা স্মরণ রাখিবেন। জল আম পরিল, পৃতিগর্ময় জলে সমুদয় ব্যাধির</p>
+<p>দের জীবন ; জল নষ্ট করিলে পরোম বীজ নিহিত। হায়! আমাদের নিজ</p>
+<p>ভাবে স্বীয় স্বীয় জীবনকে নষ্ট করা হয় নিজ দোষে বৎসর বৎসর কত লোক</p>
+<p>ভগবান করুন, বঙ্গের প্রতি পরিতে মত অকালে কালগ্রাসে পতিত হইতেছে। কত</p>
+<p>দীয়ি স্থাপিত হউক, জল পরিষ্ণত রাণি গ্রাম ক্ষশানক্ষেত্রে পরিণত হইতেছে ! জল পরিষ্ণত রাখিতে হইলে প্রধানতঃ</p>
+<p>বার জন্য সকলে যুড়নীল হউন ছইটি উপায় অবলম্বন করিতে হইবে।</p>
+<p>আমাদের বিশ্বাস, এরপ হইলে বহু ১ম গ্রামে আমে মন্তর দীঘি রক্ষা করা;</p>
+<p>অন্ধেৰ্ক ব্যাধি কমিয়া ৰাইবে, ম্যাথ ২য় পানীয় জল সাধারণ ভাবেই হউক</p>
+<p>রিয়া বিস্তুচিকার প্রকোপ প্রশানি</p>
+<p>इहेर्द। কিম্বা বিন্নাতি ফিলটার দ্বারা হউক বিশেষ</p>
+<p>মাধব সিৎছের রাণী। আজ কাল অনেক সভ্য ভব্য শিক্ষিত</p>
+<p>অবমাননাকারী ডিগ কেহই প্রকৃত সেব কৃতবিষ্য ব্যক্তি বৈঞ্চবের নাম গুনিলে,</p>
+<p>নহেন। বৈষ্ণবের নাম শুনিলে, আপন জ কুটিত ও নাসিকা কুঞ্চিত করিয়া ম ২</p>
+<p>আপনি, তাঁহাদিগের মনে তৎক্ষণ অদরহীনতার পরিচর দেন। তাঁহাদের</p>
+<p>"নেড়ানেডীর" কথা জাগিয়া উঠে, সং মুখতজি দেখিলে বোধ হয়, যেন "বৈষণ্য-</p>
+<p>নঙ্গে অমনি, অস্পষ্ট হাসি হায গণকে" তাঁহারা ধর্ম-সেবক বলিয়াই</p>
+<p>বৈষ্ণবকে উড়াইয়া দেন ফলতঃ এসক বিবেচনা করেন না। ভাঁহাদিগের বিশ্বাস</p>
+<p>ভাঁহাদিগের কুশিক্ষা, এবং অনভিজ্ঞান্দ উক্ত পদবীধারী ব্যক্তিগণ কেবল ধর্ষের</p>
+<p>গরিচায়ক তাহা নিঃসম্পেষ। কোন কণ</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>ি ৫ম ক-৩য় তাগ। গৰুৰনামধারী ব্যক্তি হারা পবিত্র বৈষ্ণব</p>
+<p>রমণীখদম অপূর্ণ ছিল। অভক্ত মাধৰ শের সমুজ্জল দীন্তি তিমিত হইলে</p>
+<p>সিংছের প্রেমশুন্তচিত্তে সক্রণাই কুফ</p>
+<p>দ্বেম বিরাজ করিত, তালার ফল প্লরণ াদি ধধ্বের উপর দোষারোপ করা,</p>
+<p>রাজান্তঃপুরে কেছই কৃষ্ণ ত্রিন্তার আব- র্থতা ভিন্ন, আর কি বলিব ? বস্তুতঃ</p>
+<p>সর পাইত না। রাণী অতুল ধনৈশ্বর্থ্য- াসকল, আলোচনা করিয়া আমরা উল্লি-</p>
+<p>পরিবেষ্টিড হইলেও ভগবৎপ্রেমাভাবে ত ধৰ্মের যশোবুদ্ধি করিবার বাসনা</p>
+<p>দিন দিন স্নানমুখী হইতে লাগিলেন। রিনা ; তবে, ভক্ত বৈষ্ণবের ধারা, কত সোরাসাক্ত, পাপাচারীর কঠিন জন্য</p>
+<p>যিনি যোডলী সহধৰ্ম্মিণী সহবাস</p>
+<p>ত্যাগ করিয়া নবনীতোপম কোমল গবস্তুক্তিতে তরল হইয়া গিরাছে, তাহা-</p>
+<p>কমনীয় আক্ষের চর্চিত চন্দান মুছিয়া ই হুই একটা কথা আলোচনা করিবার</p>
+<p>ফেলিয়া ‘হুরি হরি’ বলিয়া গভীর নিশীথে ন্য এ প্রস্তাবের অবতারণা ৷-- আমরা, র্বাগ্রে বৈষ্ণর মহিনার একটা উদাহারণ</p>
+<p>সংসার ত্যাগ করিয়াছিলেন, খিনি, রপ® নিয়লিথিত গলটী লিপিবছ</p>
+<p>ম্বকীয় ভগবৎপ্ৰেমের প্রবল প্রেৰাহে</p>
+<p>অম্পশ্য গোথাদক, মুসলমানের কলন্ধিত রিলাম।</p>
+<p>দ্বদয়ের কলন্ধ ভাসাইয়াছিলেন, সেই পুরাকালে, মাধবসিংহ নামে এক- ন পরাক্রান্ত নরণতি ছিলেন। তিনি</p>
+<p>অলোকসামান্য যড়ৈখৰ্য্যশালী জীকৃষণ লীক এখান্য স্থথে মুদ্ধ হইয়া অপণ্য</p>
+<p>চৈতন্য অথবা ভাঁহার কোন সহবাসী নিতা সহবাবে ও রাজকার্য্যে জীবনের</p>
+<p>বৈষ্ণৰ বৰ্ত্তমান থাকিলে আজ মহারাণীকে াধিকাংশ কাল অতিবাহিত করেন।</p>
+<p>প্রেমাভাবে, দ্রানমুখী হইতে হইত না, াহার অগণ্য মহিবীর মধ্যে স্থবুদ্ধি,</p>
+<p>কত শত মাধব সিংহ সেই বৈফব মতি, সক্ষণান্ধিতা, ভোগবিলাসান-</p>
+<p>সহবাসে পবিত্র হইতে পারিত। কিন্তু, তজ্ঞা, একজন পাটরাণী ছিলেন। তাঁহার</p>
+<p>তৎকালে সমগ্ৰ সায়াজ্যে এরপ কোন বিত্র হালয়, দয়া দাফিণ্য সৌজন্য ও</p>
+<p>ব্যক্তি বৰ্ত্তমান ছিলেন না, যিনি, বৈষ্ণব দান্যতায় পূর্ণ থেষহিংসা পরিশূন্য,</p>
+<p>বসিন্থা পরিচিত হইতে পারিতেন। কাধারে সর্বপ্তথের আকর সরপ ছিল।</p>
+<p>বৈষ্ণুৰ অভাবেই মাধৰ সিংহের প্রেমহীন দন্ত, অপ্রমেয় দোখীন সামগ্রী দক্ষিত</p>
+<p>ধদয় এত অত্যাচার করিতে সমর্থ হম্ল্য মণিরত্নাচ্ছাদিত, ত্রিতল হম্ব্য,</p>
+<p>হইয়াছিল; তাই রমণীর চর্বব জদয় মাবস্যার তমসাচ্চর গভীর নিশীথে,</p>
+<p>প্রেমপ্রবণ হইয়াও ফুটিতে পাইত না। কমাত্র আলোকাভাবে যেরপ শোভা-</p>
+<p>যাহাহউক, হিরণ্যকশিপুর অবতার- ন হয়. সেইরণ একমাত্র অশ্বরিক-</p>
+<p>খরপ মহারাজা মাধব সিংহ, বহুদিন<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup></p>
+<p>বামাবোধিনী পত্রিকা। 77550C</p>
+<p>মতী। আজ সক্ষিমী মিলিয়াছে, রাণী ব্যালারে কাবুল রাজ্য শাসনে যাত্রা</p>
+<p>কঠোর রাজ্যশাসন ভুলিয়া গেলেন, উচ্চৈ: করিলেন। রাজা নাই, একনে পাটরানীই অন্তঃপুরে সক্ষপ্রধানা হইলেন, কিন্ত</p>
+<p>খনে অঞ্চলরির ড চক্ষে উদ্ধিমুখে প্রা কার্ঠ সহচরী ও অন্তান্য পুরবাসীলিপের ভয়ে</p>
+<p>প্রকম্পিত করিয়া কহিলেন "হরি, দীন- কুষ্ণ মাম উচ্চারণ করিতে পারিতেন না--</p>
+<p>বন্ধ ৷ এদাসীরে কপা করা" দাসী বিভোর নীরবেই চিষ্ণ করিতে লাগিলেন।</p>
+<p>হইয়া, নিমীলিতনেত্রে বাপাকুলিত কর্ষে ভগবানের অপার মহিমা, অন্তঃপুরে -- দেই</p>
+<p>কম্পিতওঠে ধীরগন্তীর স্বরে কহিল, कुक्रमाय-পরিপুনা অন্তঃপুরে দাসী নামে</p>
+<p>“হরি হে কৃষ্ণ হে। আমি চিরকালই দাসী. একটা পরম বৈক্ষরী ছিল। সে দিবা-</p>
+<p>করুণমির,একহার কৃপা কর। আজ অন্তর- মিশি হরি-প্রেমান্সাদ করিত, জখচ কেহ</p>
+<p>গৃহে দেবলীলা আশানে হরি সন্ধীর্তন।" জানিতে পারিত না। পরম ভজি-</p>
+<p>হরি হরি, বৈষ্ণবের কি আলৌকিক মতী দাসী অন্তঃপুরের প্রধানা রাণীর</p>
+<p>ক্ষমতা--বৈষ্ণব ভিন্ন, এ শুক প্রাবে এত অন্তরের কথা কিছু অবগত ছিল। সে</p>
+<p>ভক্তি মনিল কেহ দিতে পারে কি ? এর দিন, নির্ভয়ে দিবা ধিপ্রহরে হাসিতে</p>
+<p>উভয়ে মিলিয়া এই মপে অনেককণ ফাটিয়া</p>
+<p>গেল। রাণী কহিলেন, "দাসী। আমিত হাসিতে মহারাণীর প্রকোষ্ঠে প্রবেশ করিল। মহারাণী পালঙ্কে শায়িত।</p>
+<p>ভোমার পদ-সেবিকার যোগ্য নই, আমি ছিলেন, দাসী পদপ্রান্তে উপবেশন করিয়া,</p>
+<p>যে তোমাকে দাসী বলি বে আয়ার</p>
+<p>অপরাধ, বিচার করিয়া দেখিলে তোমার পদদেবা করিতে লাগিল, আর আফ ট- স্বরে কহিতে লাগিল, "এ অনিতা</p>
+<p>দাসীর দাসী হটবার উপযুক্তও জামি হুথ তাতে কত বা আস্থান, কৃষ্ণপ্রেম-</p>
+<p>নহি।" আহা। কুকপ্রেম ভিন্ন, আরুকারী ভকতির কি হলের স্বাদ 🖤 স্লোক গুনিরা</p>
+<p>মানবন্ধৰৱেকে এত হীদ করিতে পারে</p>
+<p>কি 🛉 প্রবল প্রতাপাধিত মহারাজাধিরাজ মহারাণীর হৃদয়বেগ উথলিয়। উটিল। অঞ্চ কুঞ্চনায় শুনিলেন, নিজযুখে</p>
+<p>ৰীরশ্রেষ্ঠ মাধবরাজের আণাধিকা একবার উচ্চারণ করিবার ইচ্চা হইল।</p>
+<p>অদ্ধান্ধিনী হইয়া, লামান্যা প্ৰপ্যা লীন দানী কহিল “জনিত্য বিষয়ন্থখ হৈল আর</p>
+<p>চুথিনী দাসীর পদসেবার জন্য বালা-</p>
+<p>রিতা। রাণী আবার সাঞ্চনয়নে নমনুবী গেষ, কৃষ্ণপ্রেম পরাৎপর নিত্য করে वारना।" दांची 'त्थम' अहे कथा छनिए।</p>
+<p>হটয়া কহিলেন, লাসী আমার চরণ আৰ অসাড় থাকিতে পারিলেন না।</p>
+<p>ছাড়িয়া আমার মন্তকে চরণ রাখা, আজি ভক্তিবারি নয়নপ্রান্তে হহিয়া বাছিব</p>
+<p>হটচে তোমাকে শুরুবৎ মানিলাম. इटेन। मामी मछननग्रान कहिल. खीला-</p>
+<p>বিষয়স্থ ত্যাগ করিয়া, কৃষ্ণপ্রেম্ব কান্ডনে বিন্দা হরি হে, কৃষ্ণ হে, উত্তরেই আল-</p>
+<p>রত ছইলাম। দাসী রাণীর সেই ভক্তি</p>
+<p>বামাবোদিনী পত্রিকা।</p>
+<p>৫ম ক-৩য় ভাগ।</p>
+<p>গ্রদিকে প্রধান রাজ-কর্মচারী আলঃ- ভাষ দেখিয়া বিভোৱ হইয়া গোল,</p>
+<p>পুরে অসকোচে পুরুষ সমাগম কেবিয়া উল্লেম্বরে কাঁদিতে লাগিল। আমরা</p>
+<p>चित्र थाकिएक शांतिरतन ना-वीदा धीदा হুটাগা, তাই হাসিবার জন্য ব্যাকুল হই;</p>
+<p>মহিনী সমক্ষে গমন করিষা কহিলেন--- দাসীর মত কাঁদিতে পারিলে বোধ হয়</p>
+<p>মহারাণী ' আপনি রাজরাণী হইয়া,এরপে আৰ কেছ হাসিডে চাহিতাম না।</p>
+<p>লজ্জাহীনার আয়-রাণী বাধা দিলেন, যাহাংউক, রাণী ও লাসী উভয়ে নির্ভয়ে</p>
+<p>দাঙ্গনয়নে যোড়করে কাঁদিতে কাঁদিতে হরিনাম করিয়া অনেক দিন কাটাইলেন।</p>
+<p>কহিলেন--- এইরপে হরিনামায়ত পানে পুলকিত ও বিভোর হইতে লাগিলেন। একদিন</p>
+<p>“আর রাণী না কহিও মোরে--- দাসী কহিলেন, "বৈকৰ সেবন বিনা</p>
+<p>দাসী নাম লিখে দিন্তু যুগল কিশোৱে, কুকেৰ পিয়ীতি, নাহি হয় শুনিয়াছি</p>
+<p>পরণা উঠাইয়া, নৃতন কিশোরের সঙ্গে</p>
+<p>অঙ্গ সমপিন্থ ঢাক বাজাইয়া রক্তে, जलकन खठि।" तांगी चांत्र उधन तांधी</p>
+<p>জাতি পাতি তেৱানিত্র বৈষ্ণব সমাজে, নাই, তিনি মনে মনে কৃষ্ণের দাসী</p>
+<p>চতুবর্গ ভেয়াগিন্থ পিরীতের কাঞ্চে, হইয়াছিলেন। বৈষ্ণব নাম গুনিয়া আক্রাদে বিষ্টা হইলেন। পরস্কিন "ইন্দ</p>
+<p>সরম ভরম যান ধন জন কাম, নীলমণি" ছুই প্রতিমা, প্রিতিষ্ঠা করিয়া,</p>
+<p>যুগলের বালায়ের সনে ত্যজিলাম।" সমারোহে মহোৎসব দিলেন। রাজভয়ে</p>
+<p>দেওয়ান ব্যাপার বুবিলেন : আরু- দেখে বৈষ্ণবেরা কীর্ত্তনাদি বন্ধ করিয়া-</p>
+<p>পুর্ব্বিক মাধবরাজকে জ্ঞাত করাইলেন। ছিলেম, এক্সণে রাণীর আশ্রে নির্ভরে</p>
+<p>রাজ্ঞা পত্র পড়িয়া, পুত্রকে ভাকিলেন, গম্ভীর্ত্তন করিতে অন্তর্ণারে</p>
+<p>এবং কহিলেন ভোমার মাঙা "নেডার"</p>
+<p>সঙ্গে বানেড়ী’ হইয়াছে, বেপর্দা হইয়া প্রবেশ করিলেন। নিতা নৃতন হেখে-</p>
+<p>विक्काठांतिनी वहेसाइ, खेरे लब भज মৰ হইতে লাগিল। অন্তঃপুরে রাতিদিন ভক্তিমানু বৈষ্ণুবপণের সমাগম হইতে</p>
+<p>আসিয়াছে। প্রেমসিংহ পত্র দেখিয়া লাগিল, অন্তঃপুরবাসিনী রমধীগণ আর</p>
+<p>আনন্দিত হই লেন, কহিলেন, — ‘‘বুবিলাম, ধাকিতে পারিলেন না, বৈষ্ণবগণের</p>
+<p>মাতা শ্রেষ্ঠপরে আরোহণ করিয়াচ্ছেন, দাওঁন স্নোতে ভানিতে লাগিলেন।</p>
+<p>কুষ্ণসেরা ধরিয়াছেন, ইহাডে তিনকুল भकरलवरे हत्क खन, मकरलवरे मुरब</p>
+<p>উদ্ধার হইবে, ইহা স্থখেরই বিষয়। হানি। বন্ধুর্বভাব রটে, একাধারে</p>
+<p>রাজা জোধায় হুইলেন, বিরক্তভাবে অত্য, হাগি ! মহারাণী সহচরী, সণস্পী</p>
+<p>রাণীর মন্তকচ্ছেদন জন্য প্তাকে আদেশ নজিৎীগণ লইয়া নব নব আনন্দান্ত্ভব</p>
+<p>করিলেন। এদিকে ‘প্রোমসিংহ কছে করিতে লাগিলেন।</p>
+<p>মোর মন্তক থাকিতে, কার সাধ্য আছে</p>
+<p>বামাবোধিনী পত্রিকা। DOR TR J</p>
+<p>মালা, নাসিকায় তিলক দিয়া, হয়িবোল, যোৰ নাতারে ছিংদিতে ?'' ভজের সহায়</p>
+<p>বলিয়া গাঁচ আলিসন করিতে লাগিলেন। এইরপেই মিলে বটে: রাজা লহ-</p>
+<p>রাজা পার্যের আকোষ্ঠ হুইতে এ দৃশ্য ধশ্বিক্ষিক্ষে হত্যা করিবার অভিপ্রায়ে স্বর্থ</p>
+<p>দেশিলেন, ছিংল পতর সরলতা দেশিয়া স্বাৰ্দ্ধ যাত্ৰা করিলেম, নাজ্যে উপস্থিত</p>
+<p>মুগ্ধ হইলেন, জনয় দ্রব হইয়া গেল। হুইয়া মন্ত্রীর সহিত পরামশ করিয়া</p>
+<p>মনে মনে ভাবিলেন "আমার দৌরান্না ছির হইল, হঠাৎ খহন্তে জীহত্যার প্রয়ো-</p>
+<p>এত কৃষ্ণ না সহিবেঁ হার হার আর জন নাই, পালিত হিলে থ্যায়ের জঠরা-</p>
+<p>ষায় কোথা; গৰ্ম তেজ দৃৱে গেল, নল নির্বাপিত করিবার জন্য রাণীকে</p>
+<p>কৃষ্ণদ্বেষ নয়ন সলিলো ভাসিয়া গোল. দেওৱা হুইবে ৷</p>
+<p>‘‘নিজ জী বলিয়া অভিমান নাহি কৈল।” পরামর্শমন্ত কার্য্য হটন। একদিন</p>
+<p>নিকটে যহিয়া রাজা সাষ্টাক্ষে পভিলেন, মহারাণী গলে তলসী মালা, সর্বাজে</p>
+<p>যোড়হন্তে স্তব স্তাতি আনেক করিলেন নামাবলী, পরিধানে জেগম বসন, সম্বরে,</p>
+<p>এবং অপরাধ ক্রমা কর বলিয়া জাতুতি অভিষ্ঠিত ইন্দুনীলমণি মৃত্তিবয়, নিমীলিত</p>
+<p>করিতে লাগিলেন। নেত্রে সহাস্য আননে যোডকরে উপ-</p>
+<p>রাণী কহিলেন “যাহ কুষ্ণ কুঞ্চ বল যিষ্টা; সেই সময়ে নিষ্ঠুর মাধৰ সিংহ</p>
+<p>মঞ্চল হইবে, মুক্তি ভব অধীনা জায়া ক্ষুধার্থ আর্দ্ধ লের পিঞ্জর দ্বার যোচন ক্রি-</p>
+<p>অবশ্য রাখিব।" রাজার তথন জানোদর लन। त्राध এक लल्फ देवकवी जगरक</p>
+<p>হইয়াছে, নয়নে শ্রোমান্দ গডিতেতে, উপস্থিত হটল, আক্রমণের উদযোগ</p>
+<p>কাসস ভাবে কহিলেন বৈঞ্চয়ী ভয়ি করিল রাণীর চমক ভাছিল, সন্মথে ভীষণ</p>
+<p>স্টিহিতি মাশ করিতে পার, ভূমিভ মুক্ত ব্যান্ত দেৰিয়া রাণী কছিলেন ‘‘আইন</p>
+<p>काष्ट्रात ज्वीम मह। युविलाम, "विलम बाईम राष्ट्र कुछ कुछ तल।" हाम कि मुझजा,</p>
+<p>নাশের হেন্ডু সম্পদের মাতা, ভক্তি মুক্তি শক্ত মিত্ৰ সমজান, এমন না হইলে কি</p>
+<p>আদি কৃষ্ণ প্রেম্বভদ্দিপ্রদা"। বলা বাভল্য বৈষণৰ হয় !-- হলি হবি, ব্যান্ধ থাইবে</p>
+<p>এই সময় হইতে মহারাজ মাধব সিংহ কি হু সে কুৰু নাম গুনিয়া রাণীকে</p>
+<p>একজন ধর্ণার্থ ভক্তিমান বৈক্ষা হটনা- সান্তাক্ষে প্রণিপান্ড করিল in বৈজ্ঞনী</p>
+<p>हित्नन। अन्त राष्ट्रे दिवयानी (य. जिलि- বোগানন হইতে উঠিলেন, ব্যায়কে</p>
+<p>কারচিত্তে হিংল ব্যায়কে কুয়া কুয়া বৈষণ্য সাজহিলেন, ভাছার গলে ভুলসীর</p>
+<p>বলিতে অন্তরোধ করে, যার কৃষ্ণপ্রেমের<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup></p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>িম ক-তয় ভাগ। ভক্তিমানা ভক্ত ভগবানের সহিত একা- তাহাকে বৃৎপথে চালিত করিবার পক্ষ কার হয়। পাপচিত্রের মন্ততা দূর করিয়া । তব্তসহকান ভিন্ন আর উপায় কি জাতে গ Inp. 3883 dt. 27/8/09</p>
+<p>বিবি ফসেট।</p>
+<p>( ৩য় প্রস্তাব) এছলে একটা প্রকুত ঘটনার উল্লেখ</p>
+<p>সভীত্ব রক্ষার উপায় বিধানে তৎপর</p>
+<p>হন। তিনি কণমাত্র বিলম্ব না করিয়া কবিতেছি। একদা এক মানব-পশু দেনিক এক যুবতী পরিচানিকাকে পরি-</p>
+<p>জাতীয় ছনীতি নিবারণী সভার কতকত্তবি মধ্যে দেখিয়া তাহাকে কুপথগামিনী</p>
+<p>ভীমের মত বলবান সভ্যে মিকট</p>
+<p>আদ্যোপান্ত সমন্ত বিষরণ বলিলেন। করিবার চেষ্টা করে। সে হাবা গোবা, বারাসিধে, পাড়াপেঁয়ে মেয়ে; সবে</p>
+<p>আপনি চলিলেন ও ওাঁহাদিগকে সন্ধে ণাড়া গাঁ হইতে পেটের দায়ে লগুন</p>
+<p>লইলেন এবং পরিচারিকাও চলিল। নগরে চাকরি করিতে আসিয়াছে।</p>
+<p>চুরুত্ত দৈনিকও কীচকের মত পুর্ব আসিয়া এক ভদ্র মহিলার পরিচর্য্যা</p>
+<p>হইতে আসিয়া অপেক্ষা করিতেছিল। কার্য্যে নিযুক্ত। এই হহিলার সহিত বিবি</p>
+<p>রমণীকে লেখিয়া যেমন সে তাহার নিকট ফসেটের জানা গুনা ছিল। একদিন</p>
+<p>অগ্রসর হইল, অমনি প্রহার আরস্ত দাসী ভয়ে কাঁপিতে কাঁপিতে কাঁদিতে</p>
+<p>হইল। মার্জার যেমন মুযিক ধরিয়া কানিতে কত্রীর নিকট বলিল যে, গুরু ত</p>
+<p>জৌড়া করিয়া থাকে, তাঁহারা সেইরপ দৈনিক নানাপ্রকার ভয় দেখাইয়া</p>
+<p>তাহাকে লইয়া করিলেন। তাঁহারা পুলিস তাঁহাকে ভয়ানক বিপদে ফেলিবার চেষ্টা</p>
+<p>ডাকিলেম এবং তাহাকে হোদলকুতকুতে করায় নে অগত্যা তাহার মানস পূর্ণ করি-</p>
+<p>সাক্লাইয়া ওকথানি কাগজে কতকণ্ডলি ষার আশ্বাস দিয়া সেই নর-রাক্ষসের হাত</p>
+<p>জবজ্ঞা ও বিদ্রুপপূর্ণ কথা লিথিয়া আল- হুইতে ৰাপাততঃ পরিত্রাণ পাইয়াছে।</p>
+<p>পিন দিয়া ভাহার কোর্টে জাঁটিয়া वानांभी कला म अक मिक्रिटे द्यांस</p>
+<p>দিলেন। চারিদিক হইতে লোক জমিয়া ধাকিৰে বলিয়া দিয়াছে ; সেটা পমনা-</p>
+<p>গেল, সকলে দেখিয়া হাসিতে ও হাত</p>
+<p>তালি দিতে লাগিল। পাপের অভিনয় গমনের পথ, তাহাকে সেই স্থান দিয়া মাইতে হইবেই হইবে। তাহার কর্ত্রী</p>
+<p>এই স্থানে শেষ ২ইল না। কেছ বলিতে সমন্ত বিবরণ বিবি ফলেটকে বলেন।</p>
+<p>লাগিলেন “ভূমি না মহারাণীর সেনাদল- বিবি ক্ষমেট গুনিয়া তৎমপাৎ ভাছায়</p>
+<p>ভুক্ত।" কেহবা সমবেত লোকদিগকে</p>
+<p>ARE HOOK</p>
+<p>বামাবোধিনী পত্রিকা। 322 TE</p>
+<p>বিপনা হয়, সক্ষত হারায়, সন্তীর হারার- ভাকিয়া বলিলেন ভকে কোমরা দকলে</p>
+<p>এমন কি প্রাণও হারায়। জ্রীলোকের একজন সেনাকে দেখ। সে যে সনিতির</p>
+<p>পক্ষে সতীত ৰূপেকা মূল্যবান বহু আঁর সভা ছিল, তাথা হইতে বিদ্রিত হইল</p>
+<p>কি আছে ? খখন তাহাই থেল, তখন নারীসমাজ কর্ত্তক পরিতাজ্ঞ ছইল এবং</p>
+<p>হহিল কি গ কিন্দু এই রগ কত শত ডাহার সহিত যে নারীর বিবাহ হইবার</p>
+<p>क्षीरुड्याकांती (स्वामानित्यात यटमा जी- কথা হইতেছিল, তাহা আৰ হইল না।</p>
+<p>চত্যার অপেক্ষা পাপ নাই) অবলীলা ক্রেমে এই মন দেখিয়াও নিবি ফদেটের অস্তরে</p>
+<p>বিচরণ করিতেছে, কেহ দেখিতেছে না কিছুমার দয়া হইব না, হইবেই বা</p>
+<p>ता मिश्रिय प्रथित रह गां क मोर्डाका কেন १ দুৱের দমন মহম্বের কি একটি</p>
+<p>গমনের কি কোনও উপায় নাই। পরিচয় নাই ? পুর্বেই বলিয়াছি বে</p>
+<p>আমরা সুশিক্ষিত বলিয়া সভ্যজগতে তিনি দেখিতে সীৰ্ণ থখনকায় ছিলেন;</p>
+<p>পরিচিত হইতেছি, ফিন্ড স্থশিকার আগম কিছ তৎসত্বেও কেছ তাঁহার পানে সহসা</p>
+<p>ও প্রধান নিদর্শন অবন্থা নির্বিগেরে জ্বী- চাহিয়া কথা কহিতে সাহস করিত না। উক্ত বিষরণ পাঠ করিয়া আমাদিগের</p>
+<p>সন্থান। জাবার দেখ, ত্রীনতানের পূর্কে নানে একটি বিষয় উদিত গই তেছে, ৰাহা</p>
+<p>জীসংরক্ষণ। আথ্রে রক্ষণ করিলে, তবেতে লিপিবন্ধ না করিয়া আমরা কান্দ্র</p>
+<p>সন্মান করিব। অতএব হে জুশিলিত ধাকিতে পারিলাম না। তাহা এই,---</p>
+<p>ভাতবর্গ, এস ত্রীজাতির রক্ষণ হেতু এই মহানগরী কলিকাতার পরিপ্রাম</p>
+<p>আমরা সকলে বন্ধ-পরিকর হই। আইন হইতে অনেক চংস্থা নারী চাকরীর কর</p>
+<p>আমরাও ছনীতি নিবরণী সভা সংগঠ- আসিয়া থাকে। ইহারা জ্বলা সরলা ও</p>
+<p>করিয়া সমাজের হিতরতে ত্রতী হইয় সচ্চরিত্রা, উক্ত প্রকার সৈনিকের বা</p>
+<p>আপনাদিগকে স্থসত্য ও স্থশিক্ষিত বলিয় অন্ধবিধ নরপশুর সম্মুধে পড়িয়া ইহারা । পরিচয় দিবার উপযুক্ত হই।</p>
+<p>শিশু-শিক্ষাতন্ত।</p>
+<p>ANY STREET PARTY</p>
+<p>শিশুরা মাতৃগত হইতে ভূমিষ্ঠ হইয়াই</p>
+<p>কাৰ্য্য করিতে থাকে। মনও বিধিনির্দ্ধি: বহির্লগতের সহিত এক নৃতন সথছে</p>
+<p>প্রণালী অন্থনারে বহির্জগতের জান ছাপিত হয়। বহিজগতের বিষয় গুলি</p>
+<p>লাতে গ্রের হয়। al march and চক্ষ্যাদি ইন্দ্রি দাহাত্যে মনের উপর । শারীরিক যেমন একটা নির্দ্ধিষ্ট গঠ</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>িঃম ক-৩য় ভাগ। আছে, মনেরও তেমন একটা গঠন</p>
+<p>যথারীতি অনুশীলন হওয়া আবশ্যচা</p>
+<p>जानत्कद्रहे यादना, निकाबाखद्र शत्व आहए। कार्य्य कत्रियोद खभ्य भारीत्रिक</p>
+<p>এই যিষরে মনোযোগী হইবার আবশ্য- ষ্ণ্ণ ভালির বেমন একটা নির্দ্ধারিত প্রধালী আছে, মনেরও তেমন একটা নির্দ্ধারিত</p>
+<p>কতা নাই। এইরণ বিশ্বাস নিতান্ত্রই</p>
+<p>ভয়াত্মক এবং মনোবিজ্ঞানশান্তে জন- প্রণানী জাছে। এই সভাবজাত প্রণা-</p>
+<p>ভিজ্ঞতার ফল। আমাদের দেশে প্রায় খীর অরুসরণ করিয়া অন্মরুগু হইতেই</p>
+<p>৫। ৬ বৎগর বয়সে বালকদের শিক্ষারন্ত মন বহিজগতের জ্ঞান লাভে আরুত হয়। এই বহিরগতের জ্ঞান লাভেই মনের</p>
+<p>হয়। এই ৫। ৬ বৎসরে বলিকেরা বহি- বিকাশ শুপরিপরতা। কি প্রণালী অন্ত-</p>
+<p>জনতের অনেক ক্রান সক্ষয় করিয়া থাকে। শায়ে মনের এই কার্য্য চলিতে থাকে,</p>
+<p>মনোবিজ্ঞানবিদ পণ্ডিতেরা বলেন, শিন্তরা</p>
+<p>প্রথম ২ । ৩ বৎসরে প্রিবীর যত জ্ঞান মনোবিত্তাননিদ পণ্ডিতেরা নানা প্রকারে</p>
+<p>লাভ করে, পরে বছবৎসরেও ভত জ্ঞান ভাহা নিদ্ধাৰণ করিতে চেষ্টা করিয়াচেন।</p>
+<p>লাভ করিতে পারে না। যপা জ্ঞানময়ী শক্তি, ভাবময়ী শক্তি ও</p>
+<p>ফলতঃ মাতা থখন অন্ধূলী-সংস্কৃত ইচ্ছাময়ী শক্তি। মনের কার্যা গুলিও</p>
+<p>দ্বারা বস্তু থিশেষে শিশুর মনঃসংযোগ এইরপে তিন শ্রেণীডে বিভক্ত হইতে</p>
+<p>করিতে পারেন, তথনই শিশুর প্রকৃত পারে--- যথা, জ্ঞান,ভাব ও ইচ্ছা। আমরা</p>
+<p>শিক্ষারস্ত হইল মনে করিতে হইবে। প্রথমে কেবল জ্ঞানের বিষয়েই আলো-</p>
+<p>তথন নৃতন নৃতন আমোগজনক বজর চনা করিব। (भनःनर्टयांग-attention.)</p>
+<p>সাহায়ো মাতা সহজেই শিশুকে নৃতন</p>
+<p>নুতন বিষয় শিক্ষা দিতে পারেন। মনোবিজ্ঞানবিদ পণ্ডিতেরা বলেন,</p>
+<p>অনেকে ধাত্রী অথবা অন্যের হন্তে শিশুর মনঃসংযোগ আনসিক শক্তি বিকাশের</p>
+<p>লালন পালনের ভার দিয়া নিশ্চিস্ত একটা নাধারণ অবন্থা অর্থাৎ জ্ঞানময়ী, ভাবময়ী ও ইচ্ছাময়ী এই ত্রিবিধ শক্তির</p>
+<p>থাকেন। ইহাতে যে কত অনিষ্ঠ হয়.</p>
+<p>একটুকু ভাবিয়া দেখিলেই বুরিতে পারা- বিকাশ পক্ষে মনঃসংযোগ নিতাক্ত আব-</p>
+<p>যায়। বিধাতার বিধানে মাতাই শিশুর লাব। বিশেষতঃ মনঃসংযোগ না হইলে,</p>
+<p>একমাত্র শিক্ষালয়। একজন শিক্ষাভত্ব- জানাক্তনী বৃত্তির বিকাশ ও পরিপক্ষতা হওরা অসন্তর। নিউটন-প্রমুথ পণ্ডি-</p>
+<p>বিদ পণ্ডিত বলিয়াছেন,—"বালকদিগকে তেরা গতীর মনংসংযোগকেই ভাঁহাদের</p>
+<p>গর্কদাই পিতামাতার নিকটে রাথিবে; লোকঅসিদ্ধ অসাধারণ প্রতিভার এক-</p>
+<p>বেশী বয়স না হইলে বিদ্যালয়ে পড়িতে যাত্র কারণ বলিয়া নির্দেশ করেন।</p>
+<p>লাঠাইবে না, জথবা অন্যের সংসর্গে ন্থতরাৎ অতি শিশুকাল হইতেই ইহার</p>
+<p>গাইতে দিবে মা।" শিক্ষিতা মাতা মিজ</p>
+<p>বামাবোধিনী পত্রিকা। ७७२ मर ]</p>
+<p>বালকদের পাঠগৃহ নির্জন ও শোভাশুন্য হলে শিশুর শিক্ষার ভার লইলে, উহা কত ন্যুফলপ্রস্থ ও সুখপ্রদ হয়।</p>
+<p>হওয়া আবশ্যক। বালকেরা স্বভারতঃই চঞ্চলপ্রকৃতি।</p>
+<p>প্রাথমিক শিক্ষার বিষয়গুলি যত</p>
+<p>আমোদজনক হয়, তত্তই ভাল ৷ ৩% তাহাদের মন একবিষয়ে বেশীক্ষণ স্থির থাকিতে পারে না। কোনও বিষয় বিশেষে</p>
+<p>বিষয়ে বালকদের চিত্ত সহজে বলিতে বালকের চিত্র আকর্ষণ করিতে হইলে,</p>
+<p>চার না। এই জন্য সাবধানে পুস্তক অতি সাৰধানে কাৰ্য্য করিবে। বিষয়-</p>
+<p>নির্বাচন করিবে। জোর করিয়া কোনও টীকে ২ত আমোলজমক করিয়া বালকের</p>
+<p>বিষয়ে চিতাকর্ধণ করিবে না: তাহাতে সম্বথে ধরিতে পার, ডতই ভাল। বিষয়টী</p>
+<p>কুফল ফলিখার সন্তাবনা আছে। পড়িতে</p>
+<p>ইচ্ছা না করিলে, তাহাদিগকে আর স্থব্য এবং আয়োদজনক হইলেই, বাল- কের মন সে দিকে সহযে ধাবিত হয়।</p>
+<p>পড়াইবে না। পাঠে অমনোযোগী হইলে,</p>
+<p>বেত্রাঘাত করিবে না অথবা অন্যরগ ইহা শিক্ষার একটা গৃচ তর। বিষয়টা</p>
+<p>কঠোর দণ্ড দিবে না। এরপ কঠোর জটিল হইলে, বিশেষণ ঘারা উহাকে</p>
+<p>শাসনে তাহাদের মন ভাঙ্গিরা মহিতে সরল ও আয়োদজনক করিবে। সর্ব্বদা</p>
+<p>পারে, তাহাদের তেজস্বিতা ৬ পুরুষ্যান্তর প্রকল্প মুখে বালকদিগকে থাঠাভ্যান</p>
+<p>বীজ অন্ধুরেই বিনাশ পাইতে পারে করাইবে। প্রসকক্রমে তুই একটা গর</p>
+<p>প্রসিদ্ধ শিক্ষাতত্ববিদ্ধান লক্ষলেন বলিয়া তাহাদের চিন্তরঞ্জনের প্রয়াস</p>
+<p>"প্রশংসা ও ভৎ সনাই শিক্ষার সময় পাইবে। কতকগুলি অসম্বদ্ধ বিষয় এক- সময়ে বালকদিগকে অভ্যাস করিতে দেওয়া</p>
+<p>বালকদের একমাত্র পুরস্কার ৩ লণ্ড অথবা এক বিষয়ে অধিকহুল ভাহা-</p>
+<p>বেত্রামাত কিন্দা অন্যরপ দাওের উপ- দিগকে নিবিষ্ট রাখা অন্যায়। একবিষয়</p>
+<p>কারিতাতে আমার বিশ্বাস নাই । পাঠের কিছুক্ষণ শিক্ষা দিয়া, তাহাদিগকে কিছু-</p>
+<p>সময়ে বালকের চিন্ত বিষয়ান্তরে ধারিত कालिव कना व्यवभव फिरव। रंग वियरम्</p>
+<p>হইলে, তাহাকে ভৎ সনা না করিয় একটুকু গভীর মনঃসংযোগের আবন্ধ্য-</p>
+<p>ধীরে ধীরে নানা কৌশলে তাহার চিন্তবে</p>
+<p>নিদ্দিষ্ট বিষয়ে টানিয়া আনিবে। কতা, ক্লান্তি ও আন্তির সময়ে এরপ</p>
+<p>मलम বিষয়ে তাহাদিগকে প্রবৃত্ত করাইবে না।</p>
+<p>হইলে, এরপ অমনোযোগের কগা ভগত শারীরিক অথবা মানসিক উত্তেজনার</p>
+<p>তাহাকে আদবেই বলিবে না।" সময়ে কোনও বিষয় শিক্ষা দিবে না।</p>
+<p>শিশুরা হুদ্ধ অথবা অন্য জিনিষ খাইকে यिष्टाल गणिल, अन्यनिक महाकरे</p>
+<p>না চাহিলে-কন্দন করিতে থালিলে চিতাকর্ষণ হইডে পারে, এরপ হানে</p>
+<p>অথবা বিষয়ান্তরে তাহাদের চিন্তাকর্যটো বদিয়া তাহালিগকে পিক্ষা দিবে না।</p>
+<p>প্রাকন হইলে, এলেশের গৃহিণীর</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>িম ক-তয় 'ড়ত" "প্রেড" কিমা "কুন্তারের" তার</p>
+<p>তাহারা বাল্যকাললক অনেক কৃসংস্কার ও</p>
+<p>কদন্ড্যাসের হাত হইতে সম্পুর্ণরূপে পরি- শেখাইয়া থাকেন। এইরপ প্রধা যে থিখেয় অনিষ্ঠকর, শিক্ষিত ব্যক্তি মাত্রেই</p>
+<p>ত্রান পাইতে পারেন নাই।" ভাহা বুঞ্চিতে পারেন। কঠোর শাসন</p>
+<p>ইংরাজ প্রভৃতি ইয়োরোপীয় জাতি-</p>
+<p>দের মধ্যে এইরাপ ভন্ত প্রদর্শনের প্রথা 🕫 ভর প্রাপশন এই উতরের ফল আয়</p>
+<p>নাই বলিলেই চলে। এলেশে খনেক একপ্রকার। পরত এইরপ ভর প্রদর্শন হায়া তদতিরিক্ত একটা কুবংস্কারের শিক্ষা</p>
+<p>বুদ্ধিমান ও শিক্ষিত লোকের গৃহেও এরপ</p>
+<p>প্রথার বছল প্রচলন দেখিয়া অনেক সময় तिहत हरा खानक समन्त्रीतः वविधारहन. । আনেক চেষ্টা করিয়াও পরিণত জীবনে</p>
+<p>বিশেষ চুঃখিত হইতে হয় । (ক্রমশঃ)</p>
+<p>বার মেসে চাস আবাদ। জ্যৈষ্ঠ।</p>
+<p>কেবল এইডাবে একটু দৃষ্টি রাথিতে হইবে এই চাস আবাদ সম্বক্ষে বৈশাখ</p>
+<p>যেন, এ গণ্ড সকলে তৃণ বা অন্য উত্তিদ ালের কন্তব্য কর্ম্ম আমরা চৈত্র মাসের</p>
+<p>জন্মিয়া গৰ্ভত যুত্তিকাৰ তেজ হৰণ না নাতিকার প্রকাশ করিয়াছি, এক্ষণে জ্যৈষ্ঠ</p>
+<p>করে। জোষ্ঠ মাসে এ গর্ভ সকলে শিত, ননের কন্তব্য এই বৈশাথের পত্রিকায়</p>
+<p>শেগুণ, বেল, নিয়, কনম, চাপা, বকুল, রকাশিত হইবে।</p>
+<p>শিরীয়, আমলকী, হ্রীতকী ইত্যাদি জ্যৈষ্ঠ নাগে অধিক কন্ম নাই।</p>
+<p>বড় বড় বুক্ষের চারা রোপণ করিবে।</p>
+<p>আম, জাম, কাঁঠাল, খেছুর, লিচু, লেবু, মনেক রহুত্ব স্বস্থ ভদ্রাসনের পার্বে, বা গণ উত্তানে বৃহৎ বৃহৎ বৃক্ষের চারা</p>
+<p>গোলাপন্ধাম প্রভৃতি বিবিধ ফলের বীজ, রাগাইতে ইক্তা করেন। ধাহাদিগের</p>
+<p>চারা বা কলমও এই মাসে রোপণ জনগ ইচ্ছা হয়, তাঁহাদিগকে মাৰ মাস</p>
+<p>করিবে। বেগুন ও ডাঁটার যে হালোর হিতে কিছু কিছু আয়োজন করিয়া</p>
+<p>চৈত্র বা বৈশাথ মাসে প্রস্তুত করা হট- নসিতে হয়। ঐ আয়োজন আর কিছুই</p>
+<p>য়াছে, তাহাদিগের চারা হাপোর হইতে াহে, নাৰ মাগে ৮ হস্ত অন্তর এক একটা</p>
+<p>উঠাইয়া কথিত সমভূমিতে ছই বা দেড় ই হস্ত গভীর গর্জ খনন করিয়া তাহা</p>
+<p>হস্ত অন্তর সারি করিয়া পুঁতিয়া দিবে। কলিম সায়যুক্ত আটাল মতিকাছারা</p>
+<p>তৃণ, পত্র, গোবর ইত্যাদি পচিরা মাটার পি করিমা রাখিতে হয়। চারি মাস</p>
+<p>উপনিভাগে যে সার জন্মে, বেগুণের াল সমান পৰিমাণে উহাতে ৰায়, উত্তাপ</p>
+<p>পক্ষে তাহাই উত্তম দার। অতএব বেন্ডন ত্বন্তিবারির সংযোগ হইবে। উহাতে</p>
+<p>ক্ষেত্রে ঐরপ সার দেওয়া উচিত।</p>
+<p>বামাবোধিনী পত্রিকা। ००२ गर ]</p>
+<p>তথন গৃহত্বের বাড়ীর মাচায, চালে, বা ষেটেল জমিতে আর বালি মিশাইয়া তাহাতে ভাঁটা বোপণ করিতে হয় ৷</p>
+<p>ছাদের উপর দশ পাঁচটা কুমড়া ফলিলে</p>
+<p>বড়ই আনন্দ হয়। কৃমড়া ও পুঁই নতুবা ভাঁটা মিষ্ট হর না। আমন ডাঁটা</p>
+<p>শাকের চারা স্থানান্তর করণ কালে উহার অগ্ৰহায়ণ নাস পণ্ঠিত ৱাধা ঘাইতে</p>
+<p>গোড়ার অনেকধানি মাটী গুদ্ধ তুলিতে</p>
+<p>হয়; নতুবা চারা বাঁচে নাঁ। প্রের পাক সাচি কৃমড়া ও পুঁই,--এই তুই</p>
+<p>ও ওঁটিা অনেকে আদরপূর্বক আহার প্রকার চারা বর্ধার জলে সারস্তপে প্রায়</p>
+<p>করেন; কিন্তু উহা অতিশয় চুম্পাচ, আপনিই জন্মিয়া থাকে। আহাত ও শ্রাবণ মানে যেথানে দেখানে যথেষ্ট</p>
+<p>এজন্য উহা অধিক থাইলে আমাশয়</p>
+<p>পীড়া হইতে পারে। সাধারণতঃ একটা পরিমানে ঐ চই প্রকার চারা দেখা যায়। ষদি পাওয়া যায়, তবে এই মাসেই এ</p>
+<p>কথা সকলেরই মনে রাখা উচিত। যে</p>
+<p>দকল শাক, সবলি ও তরকারী পাক ছই প্রকার চারা সংগ্রহ পূর্ব্বক যথাস্থানে রোপণ করা উচিত। এই মামে রোপণ</p>
+<p>করিলেও ভাহার হরিৎবর্ণ যায় না বা করিতে পারিলে, কিছু অগ্রেই কুমড়া</p>
+<p>কমে না, তাহা প্রায়ই হুপ্রাচ। সেইগুলি</p>
+<p>আছার কালে একটু সতর্ক হইলে ভাল পাওয়া যায়। সাচি কুমড়া অনেক কাজে</p>
+<p>Ral and share and the লাগে। কচি কুমড়ায় উত্তম তরকারী</p>
+<p>हनून, कृष्टु अ जाना; धरे मक्रम হয়। পাকা কৃষড়ায় বড়ি, মোরব্বা</p>
+<p>ফসলের ভূমিতে যদি উত্তমরূপ চারা হয়। তত্তির কুমড়া অনেক উৎকট রোগের ঊষধে ব্যবহাত হয়। বিখ্যাত</p>
+<p>বাহির হইয়া থাকে, তবে সেই সেই</p>
+<p>ক্ষেত্রের ঘাস নিড়াইয়া জনি অৱ পরি- "কুমাণ্ডখণ্ড" ঔষধ এই কুমড়া ভিন্ন</p>
+<p>মাণে থনন করা ভিন্ন এমাসে উহাদিগের হয় না। ইহা ছাড়া হিন্দু রমণীগণের অনেক ত্রতাদি কার্য্যে ঐ কুমড়া আবশ্রক</p>
+<p>অন্য কোন কাৰ্য্য নাই।</p>
+<p>বৈশাথ মাসে যে সকল ফসলের रुष। जे मगरा जातक म्ला जिल्लो जे কুমড়া ক্রয় করিতে হয়। আমরা তন-</p>
+<p>চাদ আবাদ করিতে হয়, যদি দৈব হুয়োগে য়াছি, কোন নমধ্যে বৈঁচির বাজারে কোন</p>
+<p>বা জন্য কোন কারণে তাহানা ঘটিয়া বতের নগয়ে চুইটা বড় মারুষের ভুত্যের</p>
+<p>থাকে, তবে এই মাদে সে সকলের জিলাজিলিতে একটা সাচি কৃমজা শতা-</p>
+<p>জাবাদ হইতে পায়ে। ভাষাতে ফুনল ধিক মুদ্রার বিক্রীত হইয়াছিল। যথন</p>
+<p>কিছু রিলম্বে হইবে, এইমাত্র ; নতুবা সময়ে সময়ে কৃমড়ার এত আলর হয়,</p>
+<p>তজ্জন্য অন্য কোন ক্ষতি হইবে না।</p>
+<p>新新学(4)(5)</p>
+<p><em>Scan pages 18–28 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_৩য়_ভাগ,_সংখ্যা_৩৫২-_৩৫৪/nid=2676683">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>প্রমাধুনা হওয়ার উল্লিডি, নক্ষণ্ডণপূর্ণ</p>
+<p>পরে প্রাণোপম পুত্র প্রেমসিংহ সমভি-&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>তক্তমালে যেরপ ধর্মন আছে, এই আপা-</p>
+<p>উন্মততার বিষ্ণুগ্বেষী ঘোর পাষও মাধব দ্বিকাচে তাছাই উলিখিত গ্রইয়াছে। এ বর্ণন मालोकिक छ प्रश्नित प्रहेरतत अवकाल काम्यव रक</p>
+<p>রাজের গর্কা চুর্ণ ছইল। বলিবে গ রস্তর লছরীতে যখন বনের পান্ত মোহিত হয়,</p>
+<p>মহারাণীর একমাত্র বল হয়িছকি। চতের দায়িকভাবে সুশংস গণ্ডও শাস্ত হুইতে গারে।&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. মনুর দীঘি">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. মনুর দীঘি
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. সতী ও শান্তি">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. সতী ও শান্তি
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

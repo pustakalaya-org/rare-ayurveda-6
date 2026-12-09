@@ -1,0 +1,692 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2677620-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. চিকিৎসার হেরফের - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. চিকিৎসার হেরফের
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ, ২১ ভাগ, সংখ্যা ১- ৬ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. শুদ্ধাচার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দেশ ভ্ৰমণ ও তত্ত্বাহুসন্ধান
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. চিকিৎসার হেরফের
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. চিকিৎসার হেরফের
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 চিকিৎসার হেরফের
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. রক্তোৎকাশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. দেশ ভ্ৰমণ ও তত্ত্বানুসন্ধান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. কাণে আব-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিসুচিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="3.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিবিধ তত্ত্ব (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. শিশু-খাদ্য
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. দেশভ্ৰমণ ও তত্ত্বান্যুসন্ধান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. বিবিধ তন্ত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. সৎবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মেডিকেল কলেজ হস্পিটালের ব্যবস্থাপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. দধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. শিশু-খাদ্য (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. স্বাস্থ্য তন্ত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. রাণাঘাটের স্বাস্থ্য ও কুইনাইন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 চিকিৎসার হেরফের
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: চিকিৎসার হেরফের<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 চিকিৎসার হেরফের<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>জান্মুরারী, ১৯১১ ]</p>
+<p>চিকিৎসার হেরফের ।</p>
+<p>হইতে সাগরে রক্ত চুষিয়া বায়ুরাশী আনিয়া ভারতেব পূর্ব্ব ও পশ্চিম উপকৃল হুইই</p>
+<p>উচ্চ পর্বতশিবে ঢালিয়া দেয়। সে জল দেখিলাম। প্রাকৃতিক দুশ্র ও ভুগকৃতি, ত্রইয়ে সম্পূর্ণ ভিন্ন ভিন্ন। ছুই উপকৃলেই</p>
+<p>গড়াইয়া অল্ল অংশ মালভূমির উপর দিয়া উত্তর দক্ষিণ বাহিনী উচ্চ পর্বৎমালা প্রাচীর</p>
+<p>দক্ষিণে আরব সাগরে ক্ষুদ্র কুন্ত নালায়</p>
+<p>প্রৰাহিত হইয়া, পরে অধিকাংশ গড়াইয়া রপে প্রবাহিত হইয়াছে। পশ্চিমে স্থানে স্থানে পর্বতশিধন ৪৷৫ শত ফুট উচা, পুর্বে ২০০০</p>
+<p>বলে†পসাগরে পড়ে।</p>
+<p>মেম্ব কিন্তু পশ্চিম ফুট মাত্র উচা। পরিসরে পূর্ব্ব উপকৃল পশ্চিম</p>
+<p>ঘাট অতিক্রম কবিয়া আর পূর্ব্ব উপকৃল হইতে অনেক বড়। পশ্চিমে উঠিয়া</p>
+<p>কুলে আদিয়া পৌছিতে পারে না।</p>
+<p>পূর্ব্ব বড় বড় নদী-যথা মহানদী, গোদাবরী, ক্লফা</p>
+<p>উপকৃলে বৃষ্টি নাই তবে প্রবাহের জল ভূরি কাবেরী পান্নায় আদি পুর্ব ঘাট ভেদ করিয়া</p>
+<p>প্রমাণে আসিয়া থাকে। শীতকালে যথন উপকৃল প্লাবিত কবিয়া সমুদ্রে পড়িযাছে।</p>
+<p>উদ্ভৱ পূৰ্ব্ব হুইতে ৰায়ুস্ৰোত ৰহিতে থাকে পশ্চিমে উপকূলে ঘোর বর্ষা, পশ্চিমে অতি</p>
+<p>তথন বঙ্গোপদাগয় হইতে মেদ্ব আসিয়া সামান্স। কারণ মবস্থম ‘বায়ু দক্ষিণ পশ্চিম</p>
+<p>সামান্ত বুষ্টি পাত করে মাত্র।</p>
+<p>( ক্রমশঃ )</p>
+<p>চিকিৎসার হের-ফের—৪।</p>
+<p>লেখক প্রীযুক্ত বমেশচন্দ্র রায় এল্, এম্, এস্ !</p>
+<p>আইদে। কিন্তু, এখনো নুতন প্রাণদানকারী</p>
+<p>আমরা যে শতাক্ষীতে চিকিৎসা ব্যবসায়ে</p>
+<p>উপায় স্থিরীক্বত হয় নাই বলিয়া আমাদের প্রবন্ত আছি, তাহাতে অনেক যুগান্তবকারী</p>
+<p>হতাশ হইবার কাবণ নাই, যে হেতু স্বয়ৎ ষটনা নিয়তই ঘটিয়াছে। নিযতই নুতন ঔষধের আবিষ্কার, নৃতন ভাবের অবতারণা,</p>
+<p>দেবতারাও অনেক আয়াস করিয়া তবে ন্তন যন্ত্রের প্রচলন, ন্তন পরীক্ষা প্রণালীর</p>
+<p>অমৃত সংগ্রহ কবিতে পারিয়াছিলেন। তুমি উদ্ভৰ পরিলক্ষিত হইতেছে; এত নৃতনত্বে</p>
+<p>আমি কতটুকু আয়াসেব স্পৰ্দ্ধা রাখি ৷ মধ্যে নিজেকে প্রকৃতিস্থ বাথিয়া চিকিৎসা</p>
+<p>অতএব, সর্ব্বাস্তঃকরণে নৃতনের ভূয়োপ্রসিদ্ধি করাই ছরহ ব্যাপার হইয়া দাঁড়াইতেছে।</p>
+<p>প্রার্থনা করি। এই নিত্য-নৃতনেব আবর্ত্তমধ্যে পড়িয়া</p>
+<p>কিন্তু এই নুতনের দাৰুণ আবর্ত্তে পড়িয়া কিন্তু যখন আকুল প্রাণে চিন্তা করি---</p>
+<p>আমরা অনেকটা ক্ষতিগ্রস্ত হইয়া পড়িয়াছি। একটি প্রাণী বাঁচাইবার নৃতন উপায়</p>
+<p>দেই সকল গুলির কথঞ্চিৎ আলোচনা করা নিশ্চিত নির্দ্ধারিত হইয়াছে কিনা,-তথন</p>
+<p>একান্ত প্রয়োজন বোধ হইতেছে। এলো- হতাশের খনান্ধকার চতুর্দ্দিক হইতে অভাইয়া</p>
+<p>পাাধি ৰা অন্যান্য চিকিৎসক গণের মধ্যে</p>
+<p>চালনা না ক্রিলেন, বন্দি তিনি যোল আনার কোনও কালে নাড়ীজ্ঞানের দিকে বিশেষ</p>
+<p>উপরে বরিশ আনা পরমুধাপেক্ষী হইলেন, দৃষ্টি ছিল না। মধ্যে মধ্যে পুরাকালের</p>
+<p>তবে নে জড়পিও কাৰ্চ পুত্তলিকার প্রয়োজন কবিবাজদিগের</p>
+<p>নাডীক্তানের</p>
+<p>আন্চর্যাকব</p>
+<p>কোথার ? আমরা এমনু বলিনা, যে ঐ কিশ্বনন্ধী শুনা গিয়া থাকে। অস্থদ্দেশীয়</p>
+<p>সকল বিশেষ পৰীক্ষার আশ্রের লওয়া গঠিত অতিরঞ্জিত করিবার স্পৃহা কতক পরিমাণে</p>
+<p>কাৰ্য্য; আমাদের ৰক্তৰ্য এই যে. প্ৰত্যেক বাদ দিয়া ধবিলেও, প্রক্লুতই বিস্মযকর অনেক</p>
+<p>চিকিৎসকেরই কর্ত্তবা নিজ ইন্সিয় মন ও ঘটনার প্রমাণ পাওয়া যায়।</p>
+<p>কবিষাজেরা</p>
+<p>বুদ্ধির সাহায্যে রোগ নির্ণয় করিয়া, কেবল নাড়ীম্পর্শে মনোভাব, ব্যাধির প্রক্নতি, স্থিতি,</p>
+<p>মাত্র সংশয়স্থলে বা নিজেব মনস্কটির জর্জ ঐ ফলাফল, ইত্যাকার অনেক বিষয়ের স্থন্দব ও</p>
+<p>সকল বিশেষ পৰীক্ষাৰ আশ্ৰয় লওয়া উচিত। সঠিক নির্ণয় কবিতে পাবিতেন</p>
+<p>আমাদেব</p>
+<p>নতুৰা যদি প্ৰত্যেক স্থলেই ঐক্নপ করা যায় মধ্যে জনেক চিকিৎসক নাডীধরিয়া যন্ধা</p>
+<p>তবে চিকিৎসা ব্যবসায়ের সমূহ ক্ষতি হইয়া রোগের স্থাবাত, বুরুক গ্রন্থিব দোষ, যরতেব</p>
+<p>থাকে। হোমিওপ্যাথি চিকিৎসক গণেবা বিক্নতি অনেক সময়ে অনুমান করিতে পাবি-</p>
+<p>অতীৰ স্বন্ধদৰ্শী; রোগীর কখন কি হইতেছে, লেও, (পাশ্চাত্য চিকিৎসক গণের কথা</p>
+<p>তাহারা তৎক্ষণাৎ তাহা লক্ষ্য করিতেচেন; আমরা বলিতেছি না ), অধিকাংশ চিকিৎসক</p>
+<p>আমি হোমিওপ্যাথির পক্ষপাতী নহি, কিন্তু নাডী ধরিয়া জর আছে কি না, একথাও</p>
+<p>হোমিওপ্যাথি চিকিৎসকগণেৰ স্বন্দ্ৰষ্টির ৰড়ই যথাযথ ৰলিতে পারেন না।</p>
+<p>অলমুল্যের</p>
+<p>পক্ষপাতী। কিন্তু আমাদেব পৰ্যাবেক্ষণশক্তি থাম মিটার বা তাপমান যন্ত্রই</p>
+<p>আমাদের</p>
+<p>ক্রমশঃ ত্যাগ্র করিতে শিথিতেছি। একট কর্ণধার। ইহা অতীব পরিতাপের বিষয</p>
+<p>রোগী লইয়া এই ৰিষয়টি বুঝাইতে চেষ্টা সন্দেহ নহে। কি অধ্যয়ন কালে, কি বোগীর</p>
+<p>কবিৰ । শয্যার পাখে, কখনও এবিষয়ে কোনও</p>
+<p>কোনও হিন্দুবালিকা সেপ্টেম্বর মাসে চিকিৎসকের যন্ত দেখি নাই। কাজেই</p>
+<p>সন্তান প্ৰসৰ করেন।</p>
+<p>প্রসবের সময়ে, চাত্রেরা এবিষয়ে একপ্রকার উদ্বাসীন 🕫 সেই</p>
+<p>কোনও অস্বাভাবিক কিছু দেখা শান্ন নাই। প্টদাসিন্যের ফল-মুর্থতা।</p>
+<p>প্রদবের সাত আট দিবস পরে জর আরম্ভ</p>
+<p>কোন রোণীর যদি স্বল্লাধিক জ্বর হইল,</p>
+<p>হয়। রক্তব্রাব (শোকিয়া) প্রথম দিন তবে ষতক্ষণ না তাহার বক্ত, মল, মৃত্র, নিষ্ঠী</p>
+<p>হইতেই অতি সামাক্স ছিল, জ্বা হইতেই স্রাব ৰন প্ৰভৃতির বিশেষ পৰীক্ষা হইবে, ততক্ষণ</p>
+<p>বন্ধ হইয়া যায়। গুনহন্ধ ও আবের ন্যায় চিকিৎসক কর্ণধার হীন নৌকা বিহারীর ন্যায়</p>
+<p>বরাবরই অতি কম। জ্বরের সঙ্গে তাহা বন্ধ নিশ্চেষ্ট. নিরপায়. ও বোধ হয় নির্লজ্জ !</p>
+<p>হয় নাই, সমভাবেই ছিল। সামান্যাকারে বদি চিকিৎসক স্বীয় চক্ষু কর্ণাদির ব্যবহার</p>
+<p>ত্রকটু প্লীহা পাওরা যাইত--অতি সামান্য। না করিলেন ; যদি তাঁহাব অভিততা ফুৎকারে উড়িয়া গেল, যাদ তাঁহার চিস্তাশক্তির পরি-</p>
+<p>সপ্তাহকাল জর হইবার পরে, রোগিণী রাত্রে জানুয়ারী, ১৯১১]</p>
+<p>চিকিৎসার হের ফের। হিমে মল্যত্যাগ ক'বিতে যান। ঐরপ উপধ্য-</p>
+<p>কবা হইত। অদ্যাৰধি বোগিণীৰ কাশে পবি তিনরাত্রি কবিবাব পবে তাঁহাব দক্ষিণ</p>
+<p>টিউবাবকেল জীবাণু পাওয়া যায় নাই, কিন্তু ৰক্ষোদেশেৰ উপৰাৰ্দ্ধ moist crepita-</p>
+<p>যক্ষাৰ এমন স্থলৰ দুষ্ঠান্ত বিবল হইলেও tions শ্রুত হয়। ক্রমে, এই ক্রেপিটেসন</p>
+<p>অনেকে এখনো বোগনির্ণযের বিষয়ে দ্বিধা গুলিব পশ্চান্দিক হইতে অন্তর্ধান হইতে</p>
+<p>কবেন। অন্য কোনও জীবাণও কাশে</p>
+<p>পাওয়া যায় নাই। তাই বলিতে ছিলাম, থাকে এবং সম্মুথ দিক হইতেও তাহাবা ক্রমশঃ কমিতে থাকে; কিন্তু দক্ষিণ এপেক্সে</p>
+<p>এখন যতক্ষণ না pathological report</p>
+<p>পাওয়া যাইবে, ততক্ষণ হাত গুটাইয়া বসিয়া ত্রক্কিয়াল শ্বাসশব্দ শোনা হায়। এয়াবাৎ এক দিনের জনাও জব বন্ধ হয় নাই; বোগি-</p>
+<p>থাকিতে হইবে—এইকপ কতকটা ব্যবহার ণীৰ ঘাম হইত, থুক থুক কৰিয়া কাশী হইত</p>
+<p>আমাদেব এলোপাঃথিক চিকিৎসকদেব মধ্যে কিন্তু সদ্দি উঠিত না।</p>
+<p>র্ ট</p>
+<p>বোগিণীকে</p>
+<p>প্ৰিলক্ষিত হইতেছে।</p>
+<p>এই সকল বিশিষ্ট পৰীক্ষাৰ একটি সৃষ্টাস্ত কোনও থ্যাতনামা চিকিৎসক সিদ্ধান্ত কবেন যে, উহা colon-infection বা অন্ত্রন্থিত</p>
+<p>দিব ! কোনও মদ্যপ যুবকেব পিত্তশীলা</p>
+<p>ব্যাধি ছিল; উপৰ্য্যপৰি তিন চাৰ্বেটি শুল কোলাই কমিউনি নামক জীবাণুৰ বিষদাবা</p>
+<p>ৰাথা বা কলিক পেন ধৰিয়া তাঁহাৰ দাকণ বিষাক্ত হওনের ফল। এবং বক্ষের ব্যাধিটি</p>
+<p>কামনা উপন্তিত হয়। সেই কামলা প্রায় “পুৰাতন নিউমোনিয়া”। অপৰ বিথ্যাত</p>
+<p>দেড মাসকাল অতি তীব্ৰ ভাবে বৰ্ত্তমান এক চিকিৎসক জ্ববের কারণকপে septic infection from genitals ( অর্থাৎ যোগি</p>
+<p>থাকে। সেই সময়ে কোনও চিকিৎসক</p>
+<p>ৰলেন যে, ধোগা শিতশীলা বৰ্ত্তক পিতত- পথে পচনকাৰী জীৰাণুম্বাৰা বিষাক্ত হওন)</p>
+<p>নলীব অববেধিজনিত কামনাগ্রস্ত নহেন. কে নির্দেশ কবেন। তৃতীয এক প্রবীণ</p>
+<p>তিনি মাবাত্মক যুৱতেব তুকুণ হবিদ্রুক হ্রাস চিকিৎসক বলেন—গন্মানি</p>
+<p>শেষ অগ্ৰা</p>
+<p>বা ‘‘আাকুট ইযোলো আট্টোফি অফ দি বোগিণীকে আশ্রয কবিয়াছে ৷ চতুর্থ একজন চিকিৎসক বলেন—উহা ম্যালোবযা ও পুৰাতন</p>
+<p>লিভাব" বোগগান্ত। মতদৈপ হওয়াৰ বোগীৰ বস্কাইটিন। আবো হুই চাব জনকে দেখা-</p>
+<p>এক দিনেৰ প্ৰস্ৰাৰকে ছই ভাগে বি ক্ৰ ইলে, আবে আরব্য-উপন্যাদেব বচন হুইত,</p>
+<p>কবিয়া হুইটি বিখ্যাত পৰাক্ষককে দেওবা সন্দেহ নাই। যে চিকিৎসকই আস্থন, তিনি</p>
+<p>হয়; মুত্র দিবাব কালীন উভযুকেই বলিয়া রোগিণীকে পর্বীক্ষা কবিবার পুর্ব্বেই সাগ্রহে জিজ্ঞানা করেন ‘‘প্রস্রাব, বতে, যোনিস্রাব ও</p>
+<p>হওযায বিশেষ সতর্কতা সহ পবীক্ষা করিতে কাশ পরীক্ষা হইয়াছিল কি ?” পরীক্ষা করা</p>
+<p>रुटेरि, পरोकार कल এकज्जन भरोकक त्य হইলেও, এ সকলেব ফলাকল তাহাদের</p>
+<p>जिनिय अञ्चाद आफो नार्ड, दलिलन ; अभव দেওয়া হইত না; তাঁহাদের মতামত প্রকা</p>
+<p>পরীক্ষক দেই লিউদীন ও টাইবোসিন শের পরে ঐ সকল পরীক্ষার ফল প্রকাশ</p>
+<p>অসংখ্য রহিয়াছে, ৰ লিয়া দিলেন।</p>
+<p>ভিষক-দৰ্পণ।</p>
+<p>জিম্যুয়ারী, ১৯১১</p>
+<p>আশ' কবি, কোন নবীন চিকিৎসক</p>
+<p>পড়িতে হয়, কাজেই সে বিষ-ঘটিত উগ্ৰ আমাকে এবদেশদর্শী প্রাচীন মনে কবিবেন</p>
+<p>ক্ষমতা বিশিষ্ট ঔষধ মাত্রই পরিহার করিবাব না। আমিও নবীন: পবন্ত যন্ত সাহায্যে</p>
+<p>চেষ্টা কবে; দিতীযতঃ, যে পেটেন্ট ঔষণ</p>
+<p>কবে তাহাব প্রাধান উদ্দেশ্র হয় যে, তাহাব বিশিষ্ট পৰীক্ষাৰ নিন্দা কৰা আমাৰ উদ্দেশ্য</p>
+<p>ঔষধ সেবনে বোগীব বোগেব উপশম হউক নহে, যন্ত্রাদি সাহায়ে। বিশিষ্ট পরীক্ষাকে</p>
+<p>কিন্তু দ্রুত আবোগ্য না হয় , কাবণ. একশিশি চিকিৎসকের একমাত্র অবলম্বন মনে করার বিরুদ্ধবাদী। আমার নিজেব শামান্য বুদ্ধিতে</p>
+<p>ঔষধ খাইয়া বোগী আরোগ্য হইলে, এই মনে হয় যে, নিজেব নিজেব চক্ষু কর্ণাদি ও</p>
+<p>শিশি বিক্রেব আশা কোথায় ৪ তৃতীয়ত: মন, বুদ্ধি, অভিজ্ঞতা, পর্য্যবেক্ষণ ক্ষমতাকেই</p>
+<p>পেটেণ্ট ঔষধ অনেকদিন ধবিয়া যে দে অব-</p>
+<p>স্থায় লোকে খাঠতে পাবে-এইকপ উদ্দেশ্রে ষথাসন্ধর ব্যবহার কবিতে চেষ্টা</p>
+<p>কবাই</p>
+<p>আবিষ্ণত হটলে, তাহাতে কোনও উগ্ৰ বা সমীচীনঃ বর্ত্তমান কালে. আমরা সে সকল</p>
+<p>বীর্য্যশীল ঔষধ দেওয়া চলে না; পেটেণ্ট গুলিকে অগ্রাহ্য কবিষা নৃতন কল কজাদিব</p>
+<p>ঔষধ আবিদ্বাবের চতুর্থ উদ্দেশ্য---যথা মোহে মুগ্ধ হইয়া আত্মহাবা হইয়া পড়িতে বসিয়াছি। ইহাই আমাদেব প্রথন ক্ষতি।</p>
+<p>সন্তুৰ অনেক ব্যাধিব উপশ্যমৰ ক্ষমতা থাকা। আমাদেব দ্বিতীয় ক্ষতি, আমবা পেটেণ্ট</p>
+<p>সাগারণত: যে কোনও পেটেণ্ট ঔষধেব</p>
+<p>ব্যবস্থাপত্র পড়িয়া দেখিবেন, যে পেটেণ্ট ঔষদের দাস হইয়া পডিতেছি। সব্বাঙ্গ স্থন্দর প্রেস্কৃপসন লিখিবাব চেষ্টা, ক্ষমতা ও</p>
+<p>ঔষৰ সেৰনে এক কথায় গৰু হারাইলেও</p>
+<p>তাহাকে খুজিয়া পাওয়া যায়। ৰিদ্যা একে একে সব লোপ পাইতেছে।</p>
+<p>এই সকল পেটেণ্ট ঔষৰ মাত্ৰেই চাৰ্বিটি জিনিষেৰ উপরে</p>
+<p>যুক্তি ত্যাগ কবিলেও আবো অন্ত কথা</p>
+<p>বলিবাব থাকে : তাহাদের চুই একটিব মাত্র সতীক্ষ লক্ষ্য শখিয়া স্ঠি হয়; সেগুলি এই</p>
+<p>উল্লেখ কবিব । অনেক পেটেণ্ট ঔষধেব গায়ে এই : মুল্যের স্বল্লতা, লাভের আধিক্য, ঔষধেব</p>
+<p>ম্পষ্টাক্ষবে লেখা থাকে Not to be reim- মুত্ত ক্ষমতা, যথাসন্তব অনেক ব্যাধিব উপ- শমের ক্ষমতা। এই কয়টি কথার গুড মর্শ্ম ported into ( অর্থাৎ ‘’যে দেশ হইতে এই একট চিন্তা কবা প্রয়োজন। যে ব্যক্তি</p>
+<p>ঔষধটির বপ্তানি হইল, সে দেশে যেন সেই</p>
+<p>ওষনটি আব ফিবিয়া না আসে’) অন্ত শিশিব পেটেণ্ট ঔষধ কৰিবে. যেখানে হীবাকস দিলে চলে, সেধানে টিংচাব ফেবি পার ক্লোবাইড</p>
+<p>গাত্তে হয় ত লেখা থাকে For Indians কেহ দিবে না। স্থবিচেক চিকিৎসক মাত্রেই only (অর্থাৎ ‘ভারতবাসীদেরই জন্স’)। জ্ঞানেন যে, হীবাকস ও টিং ফেবি পাৰক্লোব</p>
+<p>এই প্রসঙ্গে আমাব একটি গল্প মনে পড়ি- উভয়ের কার্য্যের ও প্রয়োগেব বছল পার্থক্য</p>
+<p>তেছে ; কোনও চিকিৎগকেব একটি নিবক্ষর আছে। তৃতীয় কথা, ঔষধেব মৃত্র ক্ষমতা।</p>
+<p>সহকাবী ছিল; সে ছই চারি মাস এ যে পেটেন্ট ঔষধ কবে. তাহাকে বিষাক্ত দ্বব্য</p>
+<p>চিকিৎসকেব নিকটে থাকিয়া আপনাকে মিশাইতে হইলে আইনের কবলে আসিয়া কিতবিদ্য জ্ঞান করিয়া একদিবস চিকিৎসকের</p>
+<p>ফাবমাকোপিয়াৰ ঔষধেব সঙ্গে তিন চাবিটি অক্তাতসাবে দেশে পলাযন কবিয়া সেই দেশে চিকিৎসা ব্যবসায় আরম্ভ কবিষা দিল।</p>
+<p>পেটেণ্ট ঔষধ মিশ্রিত কবিষা রোগীকে</p>
+<p>খাইতে দেন। সে চিকিৎসক-কুলধুরদ্ধরেবা কোনও বোগী উপলক্ষে এই চিকিৎনক</p>
+<p>হিদাৰ কবিয়া দেখিয়াছেন কি একত্ৰে কয়ট ৰচকাল পৰে সেই দেশেই উপস্থিত হন; সেখানে তাঁহাৰ পুৰাতন ভূতাটকৈ পুৰ্ণাৰতাৰ</p>
+<p>মশলা বোগীব উদবে যায় এবং কতগুলাব দষ্টে তিনি তাহাকে উপদেশ বাক্যরূপে বলেন</p>
+<p>কাৰ্য্য হয় ? আমাৰ জ্ঞৰ ধাৰণা হইয়াছে যে.</p>
+<p>যে চিকিৎসকেব যত চিন্তাশক্তি ও বিচাব -দেখ বৎস, চিকিৎসা ব্যবসায়ে প্রবৃত্ত</p>
+<p>শক্তি কম, সে তত পেটেণ্ট ঔষধের ব্যবহার হইয়াছ বটে, কথনো নিষ্ণ্রেব বাটীৰ কাহাবো</p>
+<p>কবে। আমাৰ একটি বন্ধ একবাৰ বলিয়া- চিকিৎসা কবিও না, সন্তা পংবাদ পত্ৰে ও ভাকের কল্যাণে, প্রতি সপ্তাহে হুই শত পাঁচ</p>
+<p>ছিলেন এলোপাথি মতে চিকিৎসা কবিতে</p>
+<p>অসমর্থ হটয়া লোকে হোমিওপ্যাথিব আশ্রষ শত বিজ্ঞাপন চিকিৎসকের করতলগত হট- তেছে, এবং ৰাঙ্গচ্ছলে ( তা বৈ আৰু কি ? )</p>
+<p>লয, আমাৰ পেটেণ্ট ঔষণ ৰাৰহাৰ কাৰী নস্থদান কল্প শিশিতে 'নমুনাব' অভাব নাই।</p>
+<p>চিকিৎসকগণের সম্বন্ধে অনেকটা ঐ মত। তাহাব ফলে এই ‘স্বদেশী’ আন্দোলনেব</p>
+<p>পেটেণ্ট ঔষধ ব্যবহাবের বান্তলোর আবো দিনে 'বিদেশী' পেটেণ্ট ঔষধেব ছড়াছড়ী ও</p>
+<p>একটি কাবণ আছে। চিকিৎসকেরা স্বয়ং হডাহুড়ী ! বিজ্ঞাপনের চটক দৃষ্টে ঔষন এদেশে</p>
+<p>অতি সামান্তই কম্পাইণ্ডাবি কাৰ্য্য করেন। গৌছিৰাৰ পুৰ্ব্বেই অনেক চিকিৎসক তাহা-</p>
+<p>আমাৰ মতে প্ৰত্যেক চিকিৎসকেৱই উচিত দের ব্যবহারেব আদেশ করিতে কুণ্ঠা বোধ</p>
+<p>যথাসন্তব নিজ হন্তে ঔষধাদি প্রস্তত কবা।</p>
+<p>ইহাতে লজ্জ। নাই, ইহাতে মানেব হানি হইবাব কবেন না। চিকিৎসকের দেথাদেখি সাধাবণ লোকেও, সম্পূর্ণ অব্যবসায়ী হটলেও, ভূবি</p>
+<p>ভয নাই, কর্ম্মেব গবিমা চিবকাল অক্ষুণ্ন থাকে। ভূবি পেটেণ্ট ঔষধ সদা সর্ব্বদাই ব্যবহার</p>
+<p>আমাদেব তৃতীয় ক্ষতি---আমবা বোগী কবিয়া থাকে। তাহাবা চিকিৎসকেব অন্ত-</p>
+<p>ছাড়িয়া বোগ চিকিৎসা কবিতে শিথিতেছি। মতিব অপেক্ষা রাখে না, সাধাবণের হস্তে</p>
+<p>আমবা যদি কোনও জ্ববোগী পাইলাম.</p>
+<p>তবে তাহাকে পবীক্ষা কবিতে যে সময় বায় পেটেণ্ট ঔষধেব যথেচ্ছ ব্যবহাব দেখিয়া চিকিৎসক মণ্ডলী ভীত হওয়া দুবে থাকুক,</p>
+<p>করি, তাহাব চিকিৎসাব বিষয়ে তদপেক্ষা অবাধে অবোধেব ফ্রায়, চক্ষু মুদ্রিত কবিয়া</p>
+<p>বেশী যত্ন ও সময় ব্যয কবি না। জব বোগী সেই কার্য্যের সমর্থন করিয়া থাকেন। যে</p>
+<p>পাইলেই বিভীষিকা দেখি, ঐবে টাইফা-</p>
+<p>যেড্। বুকে সন্দিব লেশ পাইলেই নিউমো- চিকিৎসকগণ এইরপ</p>
+<p>কবেন.</p>
+<p>ষ্ঠাহাব কাণ্ডজ্ঞান হীন। কাণ্ডজ্ঞানেব লোপের এই</p>
+<p>নিয়াৰ বিভাষিকা দেখি, ইত্যাদি। আমি পর্য্যস্ত মাত্রা হইলেও স্থ্যী হইতাম। কিন্তু</p>
+<p>সন্দেহস্থলে বিভীষিকা দেখাব কথা বলিতেছি তাহাব উপরেও কিছু দেখা যায়। এমন</p>
+<p>না, বিনা লক্ষণে, বোগী নির্বিশেষে, জয় চিকিৎসক দেখা যায়—যাঁহোৱা তিন চারিটি হইলেই টাইফায়েডেব বিভীষিকা দেখার</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিান্যুয়ারী, ১৯১১ কথা বলিতেছি। বোগীর যদি নিঃসন্দেহ</p>
+<p>যায, তাহাব মন্ত্রতের বামভাগে টিপিলে অল্ল টাইফযেড, হইয়া খাঁকে.তবে তাহাকে অলীক</p>
+<p>বেদনা অনুভূত হইত ; তাহাব ক্রিহ্বার সামান্ত ৰিভীষিকা বলিব কেন ?</p>
+<p>মৰলা, তাহাৰ উদৰে ফাঁপ ছিল; অতএৰ</p>
+<p>সন্দেছ স্থলেও</p>
+<p>চিকিৎসক তাহাকে টাইফয়েড বোগ নির্ণয় কেহ</p>
+<p>কল্পনা বহন্স</p>
+<p>কবে গ তাই ৰলিতেছিলাম যে, বোগীকে পৰীক্ষা কৰিয়া</p>
+<p>কবিষা দ্বীকনিন, মুগনাভি,</p>
+<p>ডিজিটেলিস, টাইফয়েড বলিবাব যো নাই। এমন স্থলে</p>
+<p>ব্রাণ্ডি ও ক্লোরোফবমের অবতারণা কবিলেন;</p>
+<p>চাবি পাঁচ দিবস ঐরুণ চিকিৎ সাব প্রকোপে টাইফযেডেব বিভীষিকা দেখা, আব বোগী ফেলিয়া বে†গকে চিকিৎসা</p>
+<p>বোগীৰ মন্তিক্ষেৰ বিক্লৃতি ঘটিতে লাগিল;</p>
+<p>ক্তরা</p>
+<p>একট</p>
+<p>জবেব হ্রাস হওমা দুবে থাকুক, জ্বের বুদ্ধি নহে কি, যদি বোগ যথাযথ নিৰ্ণীত চইল,</p>
+<p>হইতে লাগিল, এবং তৎসঙ্গে তাহাব ৰিভীষিকামণ স্বপ্নবাজ্য অতিক্ৰান্ত হইষাও নিস্তাব নাই গদি সভা সভাই কোন</p>
+<p>পেটেন ফাঁপও বাডিতে লাগিল। এই সকল বোগীৰ টাইফযেড পীড়া হইয়া থাকে, তৰে</p>
+<p>দেখিয়া চিকিৎসক উল্লাসিত হইলেন যে</p>
+<p>তিনি ষথাগঁই বোগ নির্ণম কবিষাছেন এবং বিষম সমস্থা উপস্থিত হয় Stimulant plan</p>
+<p>(तांगीन तफरे रूखनज्ञ अन्हे (य, जिनि यथा- of treatment हलित कि ? ना, intestinal antiseptic plan অথবা Expect-</p>
+<p>কানে এবং যথাসময়ে উত্তেজকেব ব্যবস্থা</p>
+<p>কবিষাছেন। সৌভাগ্য ক্রমে, এইরপে এক treatment চলিবে গ</p>
+<p>অর্গাৎ ant</p>
+<p>সপ্তাহ কাল যাইবাব পৰে, বোগীৰ স্বজনেবা বোগীকে ক্রমাগত উব্রেজক ঔষণ দিতে হইবে, না তাহাব অন্ত্রপথে পচন নিবাবণ</p>
+<p>চিকিৎসকের পরিবর্ত্মন করিলেন। চিকিৎসক</p>
+<p>বুঝিলেন, বোগীব চিকিৎসা হইতে ছিল না। কবিলেই চলিবে, না, সাদাসিধা একটা মৃত্র</p>
+<p>বোগেব চিকিৎসা হইতেছিল। উত্তেজক জবদ্ন ঔষধ দিয়া বাখিব—এই কপেব বিত-</p>
+<p>ঔষধেৰ প্ৰকোপে বোগীর জীবন সংশয় হইয়া জ্ঞাব পবে একটা লাইন ধবিয়া চিকিৎসক</p>
+<p>উঠিতেছিল। উত্তেজক ঔষ্ধ বন্ধ করিয়া চিকিৎসায প্রবন্ত হন। বোগী এক পার্শ্বে পড়িয়া রহিল, তাহাকে পবীক্ষা কবিযা</p>
+<p>বোমাইড ও জোলাপ দিয়া কুইনিন ছুই দিন তাহার শাধীবিক অবস্থা এক পার্শ্বে পডিযা</p>
+<p>দিবা মাত্রেই বোগী স্থস্থ হইয়। গেল। এই</p>
+<p>কপ ভূবি ভূবি দৃষ্টান্ত দেওয়া যায়। আরো রহিল: তাহাকে "টাইফযেড ফিবাব' এই সংজ্ঞায় “গে দাগ” কবিষা চক্ষু মুদ্রিত কবিষা</p>
+<p>কত যে ক্ষতি হইযাছে, তাহাব এখন বিচার</p>
+<p>কবিবাৰ সময় আদে নাই, ভবিষ্যতে তাহাদের uकहो (य (वांनड plan of treatment</p>
+<p>আলোচনা কবিৰাৰ মানস বহিলা আশা (চিকিৎসা প্রণালী) অন্ধ বিশ্বাসে চলিল।</p>
+<p>কবি পাঠকগণ আমাৰ ধুইতা মাৰ্চ্জন কৰিয়া রোগী ফেলিয়া বোগের চিকিৎসার স্তত্রপাত হটল।।! চিবিৎসাৰ পৰাকাষ্ঠা হটল। একটি</p>
+<p>নিজ নিজ অভিজ্ঞতা অনুসাবে অপরাপর দুষ্টাস্ত দিব। কোনও যুগকেৰ জব হয়,</p>
+<p>দৃষ্টান্ত দিয়া এ বিষয়ে সধাবণ চিকিৎসক তাহাকে পথীক্ষা কৰিয়া স্বল্প প্ৰীহা পাওয়া</p>
+<p>মণ্ডলীব দৃষ্টি আকর্ষণ করিবেন।</p>
+<p><em>Scan pages 24–29 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_২১_ভাগ,_সংখ্যা_১-_৬/nid=2677620">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. দেশ ভ্ৰমণ ও তত্ত্বাহুসন্ধান">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. দেশ ভ্ৰমণ ও তত্ত্বাহুসন্ধান
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. বিবিধ তত্ত্ব">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

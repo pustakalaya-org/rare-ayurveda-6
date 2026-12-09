@@ -1,0 +1,910 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ic-2676683-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. পরলোকগত বঙ্কিমচন্দ্র - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. পরলোকগত বঙ্কিমচন্দ্র
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বামাবোধিনী পত্রিকা, ৩য় ভাগ, সংখ্যা ৩৫২- ৩৫৪ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+সাময়িক প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. নব-বর্ষ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. পরলোকগত বঙ্কিমচন্দ্র
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. পরলোকগত বঙ্কিমচন্দ্র
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 পরলোকগত বঙ্কিমচন্দ্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. মনুর দীঘি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মাধব সিংছের রাণী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. সতী ও শান্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ভূতের ভারে মাহবের কি সর্বানাশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+পুস্তক প্রাপ্তি ও সমালোচনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. নুতন সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সাময়িক প্রসঙ্গ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সেবানন্দ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. দ্যাকার উপাসক হিন্দুগণের উপাদন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. নন্দ্বশোদার (ভরুগণের) সহিত বে
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ভ্রাতৃদ্বিতীয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বুদ্ধের কথার গভীর মন্দ্র বুঝিতে পারিয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. সতী ও শান্তি (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্রিকাল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মহাত্মা বঙ্কিমচন্দ্র চট্টোপাধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. স্বর-সাধন প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. গুদ্ধগন্থ নিরম্ল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. আশ্চর্য্য অতিথি সৎকার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. আশ্চর্য্য সতীত্ব রক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. সকারা ডবসন কলেট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ভারত সহিত উঁহোর পরিরক্ষুতির সন্থা- হিতৈবিনীর নাম ভারত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. নুতন সংবাদ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. বিলাতী দেশালাই আমদানী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. রামায়ণ ও তদন্তর্গত নীতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. রমণী পরিত্রাণের সহায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. জ্যোতি, সকলে ৰেন পৰিত্ৰতায় দান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. খ্বনি বা শব্দ বিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. পাঁচন ও মুক্তিযোগ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 পরলোকগত বঙ্কিমচন্দ্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: পরলোকগত বঙ্কিমচন্দ্র<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 পরলোকগত বঙ্কিমচন্দ্র<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>িম ক-তয় ভাগ।</p>
+<p>জননীর শ্ন্য কোল পূর্ণ ছোক পুনঃ, যা গিয়াছে পুন: তাহা হটবে উনয</p>
+<p>জননীর অঞ্জল হউক মোচন, নবভাবে, প্রচারিতে তাঁহার মহিমা ৷</p>
+<p>জাগভরি গাই সবে বিধাতার গুণ, এস এস নবযুগ নববর্ষ সাথ</p>
+<p>নবভাবে তাঁর লীলা করিয়া দর্শন। বিশ্বাস, আনন্দ, আশা জ্যোতি পরকাশ,</p>
+<p>ভ্ৰয়োগশ জন্মদাতা যাও আশীৰিয়া, তব সচ্চ বিশ্বদেবে করি প্রবিপাত,</p>
+<p>চতুন্দশে পুণ্যলোকে যাইব চলিয়া। জীবনের ত্রত পালি পুর্ণ করি আশ।</p>
+<p>পরলোকগত বঙ্কিমচন্দ্র।</p>
+<p>তাঁহা দাৱা বন্ধ সাছিত্য যে ন্দারও লাভ- গত ২৬ এ চৈত্র বন্ধ সাহিত্য আকা-</p>
+<p>ৱানু হুইত, সন্দেহ নাই। বঞ্চশনি (मंत खेळ्ळल हम वातू वकिंगहन हाडी- পাধ্যার অন্তমিত হইয়াছেন। তাঁহার</p>
+<p>প্রকাশ করিয়া তিনি একটা নৃতন বিয়োগে সমগ্র বঙ্গসমাজে হাহাকার</p>
+<p>আলোক প্রাপ্ত হন এবং সেই সময় জনি উঠিয়াছে। ইহা হইবারই কথা।</p>
+<p>হইতে তাঁহার জীবন ও কার্য্যে ওত- তিনি একতন অসাধারণ প্রতিভাসম্পন্ন</p>
+<p>পরিবর্ত্তনও লক্ষিত হয়। ধর্মাই যে মানব লেখক ছিলেন। তিনি বন্ধীয় উপ-</p>
+<p>জীবনের শ্রেষ্ঠ উল্ছেশ্য এবং ধর্মচার্চাই ন্যাসের স্তিকর্তা, একথা বলিলেই বথেষ্ট</p>
+<p>সর্বাপেকা শ্রেষ্ঠতর চিন্তার বিষয়, শিক্ষিত হইল না; তিনি একজন সিদ্ধগন্ত লেখক</p>
+<p>সমাজে তিমি এই মহাসত্যের মাক্ষাদান --বিজ্ঞান, কবিতা, ইতিহাস, ধর্মনীতি,</p>
+<p>করিয়া গিরাছেন। মজলময় প্রমেশ্বর সমালোচনা, যাহাতে হস্তকেপ করিয়া-</p>
+<p>ইহলোকে ভাঁহাকে যেরূপ কীর্জিমান তেন তাহাতেই তাঁহার প্রতিভার পরিচয়</p>
+<p>ও যশন্বী করিয়াছেন, পরবোকে তাঁহার দিয়া পাঠকসমাজের চিত্ত আকৃষ্ট ও</p>
+<p>আত্মার পরম শান্তি বিধান করুন।</p>
+<p>করিয়াছেন। বঙ্গদর্শন ভাঁহার</p>
+<p>বক্ষিমচন্দ্র জেলা ২৪ পরগণার আন্তঃ-</p>
+<p>ভাব্য অক্ষয়কীর্ত্তি। তিনি রাজ-</p>
+<p>পাতী কাঁটাল পাড়ার ভূতপূর্ব ডেপুটা সেবায় অধিকাংশ জীবন কেপণ করিয়াও</p>
+<p>কালেক্টর বাবু যাদবচন্দ চটোপাধ্যায় বঙ্গাহিত্যের যেরপ শ্রীবৃদ্ধি করিয়াছেন,</p>
+<p>মহাশরের ভৃতীয় পুরু। তাঁহার জ্যেষ্ঠ তাহাতে তাঁহার সমধিক প্রশাসা।<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">1</a></sup></p>
+<p>বানাবোধিনী পত্রিকা। の32 万之う</p>
+<p>পড়িয়াছে, তোৰ নাকি শেষ ধৰাসক নাই, বিধবা পত্নী ও সভানের মধ্যে দুইটা</p>
+<p>ফুরাইয়াছে, জোর না রু বগাঁয় আভ কন্যা মাত্র আছেন। ৫৭ বৃৎসর বহুগে ৰহুমত্ৰ হোগে তিনি কলেষর পরিত্যাগ</p>
+<p>চরি নিয়াছে--তোর হৃদয়াকাশের</p>
+<p>চন্দ্র, তোর অহস্কার স্বরপ 'বিহিমচন করিয়াছেন।</p>
+<p>নাকি তোধ কোল পুন্ত করিয়া গিয়াছে বন্ধিম বাবু হুগলী কলেজে শিক্ষা ৰাভ করিয়া সিনিয়ার ছাত্রবৃত্তি আস্ত</p>
+<p>আহা। সেই বন্ধিমচন্দ্র, সেই মাতৃ-বন্ধে এবং তৎকালীন ছাত্রদিগের মধ্যে লব্ব</p>
+<p>উজ্জল রত্ন বঙ্গ-দাহিত্যের নবজীবনলাও</p>
+<p>বঙ্গবাসীর নৰজীবন-পথের-নেতা, রাজ প্রতিষ্ঠ হন। তিনি প্রেমিডেন্সী কলেজে আইন অধ্যয়ন করেন এবং কলিকাতা</p>
+<p>বিশ্বস্ত, গৌরবাস্বিত কর্মচারী--আহ বিশ্ব-বিদ্যালয়ে বাবু যন্ত্ৰাথ বস্থুত স্বহিত</p>
+<p>लाई रक्तिमहता, लाई अरत "अक महत প্রথম বিএ, পরীক্ষায় উত্তীর্ণ হন। পিতার</p>
+<p>বঙ্গাকাগের জব নক্ষ্যা, যাহাকে পাই</p>
+<p>বসবাসী অবস্তুত হইয়াছিল, বলজন ন্যায় তাঁহারা চারি সহোদরই ডেপুরী মাজিষ্ট্রেট পদ ভূষিত করেন, কিন্তু তাঁহার</p>
+<p>গৌরবাধিতা হইয়াছিল, ভারতভূমির খ</p>
+<p>জাধার করিয়া চলিয়া গিয়াছে। আ মত উন্নতি ও রাজসন্থান লাভে কেহই মূহুর্থ হন নাই। তিনি রায় বাহাতুর ও</p>
+<p>আর ক দিবার ভাষা নাই। বন্ধিয়চন্তে</p>
+<p>অভাবে আমাদের জন্মভূমির যে ব मि, खाहे, हे छेलाबि खाख रून। वालाकाल</p>
+<p>সর্বনাশ হইল, সে সব কথা বলিবার- হুইডে মাহিত্যান্দরাগী এবং নাহিত্য-</p>
+<p>সকল গুলি কথা বলিয়া প্ৰকাশ কৰিব সংসারে পরিচিত । জীবনের শেষাংশ</p>
+<p>সাধ্য নাই। বাজালার সাহিত্যক্ষেত্র সাহিত্যদেষতেই পরিসমাপ্ত করিয়াছেন।</p>
+<p>আজি সর্বনাশ ংইল, আর সেখা বন্ধিমচন্দে র বিয়োগে শিক্ষিত পুরুষ</p>
+<p>তুংগশননিদনী, মুণালিনী, বিষবুক্ষ, কমল সমাজত আক্ষেপ করিবেনই, বঙ্গুমহিলার চিন্ত কিরপ ব্যথিত ও আলোড়িত</p>
+<p>काङ, खानन मठे, रम्बी टोबुदा-</p>
+<p>সীতারাম প্রভৃতি অপূর্ব গ্রন্থ সব ছইয়াছে, নিম্নলিখিত শোক দন্ত থ জনযের</p>
+<p>জন্মিৰে না। বাজালাৰ দৰ্শন শায়ে উচ্ছাস তাহার পরিচায়ক।</p>
+<p>আজি সক্তনাশ হটল, যে যাথায় "বং শোক-সন্তপ্ত-হাদয়।</p>
+<p>দর্শন'' পত্র জাগিয়াছিল, আজি সে মা</p>
+<p>বামাবে বিনী পরিকা। _িম ক-৩য় ভাগ</p>
+<p>স্থ-দৌভাগ্য লাভ করিবে না। আর ্যাণাসুষ্ঠান, মানবজীবনের সার্থকরা</p>
+<p>বঙ্কিম শুনিস্কুন্দরের বাঁশির গীতির মত, রবার জন্ত সন্দসাধারণকে উৎেজিত</p>
+<p>মধুর, বামত কোকিলের কাকলীর মত, রবে না। আজি বাঙ্গালার ধর্মজগ-</p>
+<p>দিগতপ্রাবী, নারদের বীপাবান্ধারের মত রও দাকুণ ফতি হইল, আঁর বন্ধি-চন্দ্র</p>
+<p>পবিত্ত মাতৃগাথা মাতৃ-স্তোত্ত গুনাইবে না ৷ গে ধর্মা উদ্ধারের জন্য ধর্মাত যের অনৃত-</p>
+<p>আর নিগদিগতে অনৃতল্পেত ছুটাইয়া ব্যাখ্যা, কুষ্চরিত্রের অনুতম্যী</p>
+<p>“বন্দে মাতরম্” গীত প্রবাহিত ছইবে না; (a), ভগবালীতার অসতমগী ব্যাথা.</p>
+<p>আর মাতৃঃক্তির উচ্ছাসে ‘’বাহতে মা গর করিবে মা! তাই বলিতেছি</p>
+<p>তৃমিশক্তি জলয়ে মা তুমি ভক্তি" গাহিয়া জনচন্দ্রে অভাবে আমাদের যে কত</p>
+<p>প.রর প্রাবে মাতৃভক্তি আগাইয়া দিবে হিনাশ হাইল, সে কথা বলিশার ভাষা</p>
+<p>না। আরু সর্বর পণ করিরা মাতৃপূজা লেমা। গোপাল বাবুর মত মাজুয রলে তাহারই জীর সিঁথির সিঁচয</p>
+<p>করিতে কেহ শিক্ষা দিবে না !--তাই</p>
+<p>বলিতেছি ওমা৷ জন্মভূমি৷ ওমা৷ হয় যায়, তাহারই নতান ও পোষ্য- শোকাকুল হইয়াথাকে, কিন্তু আয়া-</p>
+<p>বন্ধিনচন্দ্রের "সুজনা, স্ফলা, মনমজ া বন্ধিনচন্দ্রে সহধর্মিণীর সিঁথির</p>
+<p>শীতলা” স্থামাস্করি ! যে মুহুটে তেরে ছির মুছিয়াছে বলিহা, আমাদের মাক্ষ</p>
+<p>ৰঞ্চিমচন্দ্ৰ জন্মের মন্ত তোৰ নিকট দ্র কন্তাগৰ পিছহীনা হইগছে</p>
+<p>হই ত বিদায় লইয়াছে, সেই মুহতে গণা আজি আমরা সকলেই যহিয়া</p>
+<p>তোর শেষ সৌভাগ্যরেথা মুছিয়া য়াছি । জামাদের মা': – আমাদের</p>
+<p>গিরাছে ! বন্ধগাহিত্যের সন্ধে আনরা রেডাবিনী হয় জননীর নৌতালোর</p>
+<p>বন্ধবাসীও অতলসাগরে ডুবিয়াছি— য চিক মুছিয়া লিয়াছে ! মা আজি</p>
+<p>আজি মায়ের কোল থালি করিয়া</p>
+<p>আনাদের বন্ধিনচন্দ্র চলিয়া গিয়াছেন। हिरि बरनछाडा, आमादत धन रहिम- রকে হারাইয়াছে।</p>
+<p>আজ আর আয়াদের সে বন্ধিমচন্দ্র নাই ! আজি বঙ্গভূমির বক্ষে বন্ধিমচন্দ্র</p>
+<p>বস্কিমচন্দ্রের অভাবে আমরা হহিয়। ই !- এ যে শত বজাঘাতের অপেকা</p>
+<p>গিয়াছি !-এ সংসারে তোমার আমার দারুণ শব্দ ব জালায় আজি বন্ধিমন্ত্রে</p>
+<p>মত প্রাণী কত আসে, কত হায়; কিন্তু ই !! আর মায়ের কোল আলো</p>
+<p>&lt;জিমচন্দ্র মত মহাত্মার অভাবেই রিয়া 'বছিমচন্দ্র' হালিবে না। জার</p>
+<p>মদেশবাদী বহিরা গিয়া থাকে। কেন প্রাণ দিয়া মায়ের সকল অভাব</p>
+<p>বহিরা গির। থাকে, সে কথা কিছু বলি- কিরিতে চাহিবে মণা আর একমাত্র</p>
+<p>বামাবোধিনী পত্রিকা। 002 72 Tel</p>
+<p>নীয়। ব্রিরা বন্ধিমচ দের "সমান शाहे, हेडाव खालिक खाल किछू कलि मा।</p>
+<p>চনা পরিয়াছেন, তাঁহারা জানেন ভ কাজে কাজে তোমার আমার মত</p>
+<p>গ্রহণ করিতে, পরের প্রাথের জীবাণুর জীবন মরণে প্রকৃত পক্ষে সংযা-</p>
+<p>युतिएड, वच्चिमहरसात कि व्यमाधावन कर्मद বের লাভ ক্ষতি বিশেষ কিছুই হয় না।</p>
+<p>বল্পিমচন্দ যেমন ভাবুকতায় সেইরং কিন্দ যন্ধিমচন্দ্রের মতা মহান্দানিদোর</p>
+<p>ভাব-আহিতায় বজবাসীর শীর্ষ-ছানী কথা স্বতন্ত্র। তাঁহারা জগত আইগেন</p>
+<p>যাঁহাগা বন্ধিনচন্দ্রের কমলাকান্ত, লো অপর্ণ জগৎকে পূর্ণতার দিকে লটমা</p>
+<p>রহস্য প্রভৃতি এন্থ পড়িয়াছেন, বিং যাইবার জন্ম, জগতের কাজ করিবার জন্য, ভগবানের ইচ্ছা পূর্ণ করিবার</p>
+<p>রসিকতাঃ পরের চিন্ত বিলোদন করি</p>
+<p>वहिन्छटलाव करलोकिक देनशूद्रनाव शा জন্য। বাঁহারা বরিনচন্দ্রের ধর্মগ্রন্থ ও</p>
+<p>চঃ তাঁহাৰা অবশ্যই পাইয়াছেন। বন্ধি প্রবন্ধতলি পড়িয়াছেন, তাঁহারা জানেন</p>
+<p>চন্দ্র কুরুচরিত্রের এক স্থলে লিথিয়ায় ‘শরীর মন ও আত্মার সর্বাংশে সম্পৃর্ণিতা’ ইহাই বক্ষিয়চন্দ্র ‘‘মানবজীবনের উদ্দেশ্য’’</p>
+<p>“আমি রাজনীতিজ নহি,” কিফ ক বলিয়াছেন। তিনি এই বিশ্বাস কর্ত্ত ক</p>
+<p>চনিত্র ও বঙ্গদর্শনের অনেক প্রাবন্ধ পড়ি পরিচালিত। যাহাংটক, সে সম্পৃতি।</p>
+<p>বুকিতে পার। বায় বন্ধিনচন্দ্রে মত রা লাভের জন্ম তিনি দৈবের বা আবৃষ্টের</p>
+<p>নীতিত্ত, বস্কিমচন্দ্রে মত দার্শনি উপরে নির্ভের করিতে বলেন নাই. শারীব</p>
+<p>এদেশে অতি অৱ লোকই আছে: ম্ন ও হৃদয়ের শক্তি অনুশীলন, পরি-</p>
+<p>বস্কিমচন্দ্র ভাঁহার শেষ পুত্তকগুলি। ক্ষুট ও চরিতার্থ করিতে পারিলেই বস্থিম</p>
+<p>তাহার ধর্মান্যুরাগের, তাঁহার ধর্মনীতিঃ বাবুর মতে মানবের সম্পৃতি লাভ</p>
+<p>তার যে পরিচয় দিয়াছেন, তাহা হইতে পারে। এই শেষোক্ত মত যে</p>
+<p>তাহাকে "সার্বভৌমিক গুরু" বলিলে সর্কাবাদি-সম্মত নহে তাহা আমরা জানি,</p>
+<p>অত্যক্তি হয়না। পদেশের ও পজাতি আমাদের মতামতের বিচারের দিন আজি</p>
+<p>হিতাৰ্থে বন্ধিনচন্দু যে আমাজ্যিক ভ</p>
+<p>করিয়া গিয়াছেন, তাহা বোধ হয় এন कात पिरन, यक्तालल, वक्षिमघटलात कीयन</p>
+<p>শের অনেকেই জানেন। এতরি</p>
+<p>অর্থোপার্কন করা মন্ত্রাত্বের প্রধান সহ বাস্তবিকই অনেক অংশে সম্পূর্ণ। বঞ্জিম</p>
+<p>জানিয়া বন্ধিয়চন্দ্র অর্থোপার্জন করিতে ৰাবু কবি-পত্ত নহে, বঙ্গভাষায় গদ্য কান্য বন্ধিমচন্দ্রেরই স্বন্ধি। বঙ্গভাষায়</p>
+<p>কখন বিমুখ হন নাই। রাজকাথ্যি গদ্য কাব্যকার বহিমচন্দ্র অভ্যাপি অদ্বি-</p>
+<p>নিপুণতাম রাজন্বারেও উচ্চগৌরব-রা তীয়। বন্ধিমচন্দ্রে ভার, ভাষা, বিষয়-</p>
+<p>বাহাছর উপাধি লাভ করিয়াছেন নির্বাচন, সরই বাঙ্গালা সাহিতো অভুল-</p>
+<p>হিংসা ও থেষের জন্য চুই চারিজন অন</p>
+<p>বায়াবোধিনী পত্ৰিকা।</p>
+<p>িম ক-৩য় ভাগ</p>
+<p>অভএব ব্যান্ধম চন্দ্রের জন্য দিগদিপত্ত- । आमासित सिम्ब अत्तरक</p>
+<p>ভেদী, ছাহাকারই করি, বন্ধিমচন্দ্রের যা থাকিবেন, এদেশে বক্সিম</p>
+<p>জন্য অনন্ত অভাবই অন্তত্ব করি, গলেই যশসী। সেক্সীয়ার</p>
+<p>বন্ধিমচল্ল-বঞ্চদেশে বন্ধিম চিরদিনই कवियार्डन, कीदरनंत्र भरतः</p>
+<p>জীৱিত বহিবেন। মা'র "বস্থিম" মা"র ধস্থদন পত্ত কবিষণ-লাভ</p>
+<p>কোলে অমর, অক্ষয়, হইয়া রহিবেন। সেও জীবনের শেষে : কিন্ত াচল জীবিতেই তাঁহার মহতী</p>
+<p>বলিয়াছি মা'র বন্ধিমচন্দ্র একাই এক</p>
+<p>সহস্র। যে দিকে চাহিব, সেই দিকেই াপুজা পাইয়াছেন। দেবতার করিয়াছেন ! তাই বলিতেছি,</p>
+<p>वक्रिमाठलाक (मबिडि भारेव ! मा'त पान নে, খন, লোকশিক্ষার উপ-</p>
+<p>পরমাণুতে মা'র "বন্তিমচন্দ্র" তাঁহার চন্তিমচন্দ্র সকলই লাভ করিয়া-</p>
+<p>জ্যোৎস্না চডাইতেছেন।-- বন্ধিমচন্দ্র ।রই সথ্যর করিরা গিরাচেন।</p>
+<p>যাহা করিয়াছেন, তাহাতেই তিনি অমর। পাইলে মাতা পিতা রতার্থ</p>
+<p>ইংরাজী সাহিত্যে সেক্ষণীয়ারের আসম</p>
+<p>যেখানে, সংক্রত সাহিত্যে জালিদাসের মী পাইলে ভার্য্যা কুতার্থা হন,</p>
+<p>আসন যেখানে, বাঙ্গালা সাহিত্যে বন্ধিন পাইলে সন্তান কৃতাৰ্থ হন, পাইলে বন্ধু কুতার্থ হন,</p>
+<p>চন্দ্রে আসন সেইখানে। যতদিন বল্প- দেশে জন্মিলে সদেশীয় মানব</p>
+<p>সাহিত্য জ বিত রহিবে, ততদিন বস্তিম এমন লোক জগতে আসিলে</p>
+<p>চল্র অভার, আমর, আক্ষয়।—শরীর সহজে কৃতকৃতাৰ্থা হন ! এমন</p>
+<p>যাহাই হউক, বঙ্গভূমির স্নেহের কোল মন দেবতল'ড অমৃল্য রড়</p>
+<p>হইতে, বজভাষার সোহাগের আঁচল লে, মাতামবৰ্ষ বহুলে হারা-</p>
+<p>হইতে, আর বঙ্গবাসীর হাদয়মন্দির হইতে t আমেরা বহিয়া গিয়াছি।</p>
+<p>বন্ধিমচন্দ্রকে কাড়িয়া লইতে কোন যমের দের এ শোক “অত্রন্ত”</p>
+<p>সাধ্য ?</p>
+<p>আর কি বলিব—যাও দেব ৷ বন্ধিম দ্র সাতার বর্ষ পালচায় মাত্র</p>
+<p>চন্দ্র। বন্ধবাসীর নবজীবনের ওরু। ন। কিন্তু সাতামব্য শ্ব-</p>
+<p>আজ অমরহামে যাইতেছ, যাওঁ। যাও তিনি বঙ্গভূমির, বঙ্গভাষা</p>
+<p>দেব ! তোমার গুভজীবনব্রত সম্পূর্ণ শীর উন্তি ও দ্বধের জন্য</p>
+<p>বা শা, আজপ্রসাদের হাসি মুথে লইয়া গছেল, তোগার আমার মত</p>
+<p>ফিছি যাইডেছ, আমরা কাঁদিয়া</p>
+<p>বাধা দিব নহ আমরা তোমার' স্থান্ধর নব মাত হাজার বংসক পর- । ও তাহা করিতে পারে নান</p>
+<p>পৰেন কাঁটা ২৬ ব না। যাও দেব</p>
+<p>বামাবোধিনী পত্রিকা। 582 FR ]</p>
+<p>জননীকে যে রাজরাজেশ্বরী দেখিতে बास, याकामांत जेन्द्रण तड़ ! वाकाणोंत</p>
+<p>চাহিয়াছিলে, মা'র এ অধম সন্তানেরা পৌষর। যাও, অমরাবতীতে যাও। যে</p>
+<p>भा'रक रहम रगहे बालबारक्षको रहबिया দেশে তোমার যশের মত সবই শুল,</p>
+<p>মরিতে পারে। জাশীর্কাদ করিয়া যাও, স্বই পবিত্র, যাও সেই অমরপুরে যাও।</p>
+<p>ভূমি খেমন ভগবানের চরণে আস্থাসমর্গণ যাও দেবা যে দেশে তোমার উপন্যাসা-</p>
+<p>করিয়া জীবনের কর্তব্য পালন করিয়া दलीत गठ मवरे हित नूछन, नदहे खानम</p>
+<p>গেলে, এ অধম জীবাণুরা যেন সেই ও স্থাগের প্রবাহ, যাও নেই দেব-দেশে</p>
+<p>আদর্শ গ্রহণ করিতে পারে। তবে আয় যাও। যাত দেব। যে দেশে তোমার</p>
+<p>ভাই ৰক্ষবাসী ! আজ বল্প-ভূষণ যদ্ধিম ধগাগ্রন্থাবলীর মত সবই নিরপেক্ষ, সবই অমৃতময়, যাও সেই বৈকুঠপুরে যাও।</p>
+<p>চলের চিতার পাশে দাঁড়াইয়া, একত্রে</p>
+<p>প্রাণ খুলিয়া ডাক ভগিনি, একবার প্রাণ আশীর্বাদ করিয়া যাও, আজি নিমতলার यागान-ज्या साधिया, रक्षकामीत ७ व्यथम</p>
+<p>খুলিয়া ডাক--- সন্তানেরা যেন তোমার "শিষ্য" বলিয়া</p>
+<p>"হরে মুরারে মধুকৈটভারে,</p>
+<p>लाभाग लगाविक मुकुक स्पोद्र !!" পরিচয় দিতে পারে: যেন তোমার দেব-</p>
+<p>লেথিকা- প্রাণে অন্তপ্রাণিত হইতে পারে। আশী- র্ব্বাদ করিয়া যাও, তুমি তোমার জন্মভূমি</p>
+<p>छ भा ।</p>
+<p>সঙ্গমিত্রা। বৰ্ত্তমান সময়ে ভারতবর্ধের অনেক</p>
+<p>সর্গ করিয়াছেন। এই রমণী প্রচারিকা- স্থানেই ইয়োরোপীয় রমণী প্রচারিকা দৃষ্ট</p>
+<p>দল এ দেশে আসিয়া ভারতীয় তপশ্বিনী- হয়। ইহাঁয়া মুক্তিফৌজ নামে অভি-</p>
+<p>গণের ন্যায় গৈরিক বসন পরিধান হিত। খষ্টধর্ম প্রচার এবং নানা উপায়ে</p>
+<p>করেন, সর্কা প্রকার বিলাসিতা পরি- জনসমাজের সেবা করাই ইহাঁদের জীব-</p>
+<p>ত্যাগ করিয়া অভি সামান্যভাবে জীবন নের ত্রত। বিলাভের অনেক সম্রান্ত ও</p>
+<p>অভিবাহিত করেন। ইউরোপীয় জান্তি থনাত্য বংশের কন্যাগণ সমুদয় সাংসারিক</p>
+<p>মাত্রেই মৎস্য মাংসাহারী। মৎস্ত মাংস স্থথ স্থবিধা পরিত্যাগ পূর্বাক এই মহাত্রত</p>
+<p>ভির ভাহালের আহার সম্পূর্ণ হয় না। অবলম্বন করিয়া এ দেশে আসিয়াছেন।</p>
+<p>এই প্রচারিকা ভগিনীগণ অনেকে কেহ কেহ বা চির-কৌমার্থাব্রতে দীক্ষিত</p>
+<p>নিরামিষ ভোজন করেন; তর তাহা হইয়া দেছ মন প্রাণ ধর্ম্ম প্রচারার্থে উৎ-</p>
+<p>নহে, এদেশীয়দিগের মত কেবল ডাল</p>
+<p>িম ক-৩য় ভাগ।</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>অভএব বন্ধিম চন্দের জন্য দিগদিপত্ত- यनिलिख खायासित्र मिल्बत खानाक</p>
+<p>ভেদী, হাহাকারই করি, বন্ধিমচলের াক্ষ করিয়া থাকিবেন. এদেশে বল্পিম</p>
+<p>জন্য অনন্ত অভাবই অন্তৰ করি, জীবিতকালেই যশসী। সেক্ষপীয়ার -यमनाज कत्रिताहून, जीवरनव भरतः</p>
+<p>বস্তিমচন্দ্র-বঙ্গদেশে বস্তিম চিরদিনই</p>
+<p>জীবিত বহিবেন। মা'র "বন্ধিম" মা'র কেল মধুস্থদন দত্ত কবিষশ-লাভ য়াছেন, সেও জীবনের শেষে : কিন্তু</p>
+<p>কোলে অমর, অক্ষয়, হইয়া রহিবেন। াল বন্ধিমচন্দ্র জীবিতেই তাঁহার মহতী</p>
+<p>বলিয়াছি মা'র বন্ধিমচন্দ্র একাই এক</p>
+<p>সহঅ ! যে দিকে চাহিব, সেই দিকেই গভার মহাপূজা পাইরাছেন। দেবতার ধশোলাভ করিয়াছেন ! তাই বলিতেছি,</p>
+<p>বঙ্কিমচন্দ্রকে দেখিতে পাইব ! মা'র অণ্ জ্ঞান, ধন, ধন, লোকশিক্ষার উপ-</p>
+<p>পরমাণুডে মা'র “বস্কিমচন্দ্র” তাঁহার ক্ষমতা, বন্ধিমচন্দ্র সকলই লাভ করিয়া-</p>
+<p>জ্যোৎত্না ছড়াইতেছেন।- বন্ধিমচন্দ্র</p>
+<p>যাহা করিয়াছেন, তাহাতেই তিনি অমর। ---সকলেরই সম্ব্যর করিয়া গিরাছেন।</p>
+<p>ইংরাজী সাহিত্যে সেক্ষণীয়ারের আসন ন সন্তান পাইলে মাতা পিতা হতাৰ্থ এমন স্বামী পাইলে ভার্যা তুতার্থা হন;</p>
+<p>যেখানে, সংক্তৃত সাহিত্যে কালিদাসের ন পিতা পাইলে সন্তান কৃতাৰ্থ হন,</p>
+<p>আসন যেখানে, বাঙ্গলা সাহিত্যে বন্ধিন ন বন্ধ পাইলে বন্ধু কুতার্থ ছন,</p>
+<p>চন্দ্রে আসন সেইখানে। যতদিন বল্প- ন লোক দেশে জন্মিলে স্বদেশীর মানব</p>
+<p>সাহিত্য জ বিত রহিবে, ততদিন বস্থিম াৰ্থ হন, এমন লোক জগতে আসিলে</p>
+<p>চন্দ্র অজর, অমর, আক্ষয়।--শরীর সম্বন্ধে বন্মতী কৃতকৃতার্থা হন ! এমন</p>
+<p>যাহাই হউক, বঙ্গভূমির স্নেহের কোল নগা এমন দেবতুল ভ অমৃল্য রক্ত</p>
+<p>হইতে, বন্ধভাষার সোহাগের আঁচল লগা অকালে, সাতলিবৰ্ষ বয়সে হারা-</p>
+<p>হইতে, আর বঙ্গবাসীর হাদয়মন্দির হইতে াশ তাই আমরা বহিয়া গিয়াছি !</p>
+<p>বন্ধিমচন্দ্রকে কাড়িয়া লইতে কোন যমের ই আমাদের এ গোক “অভুরন্ত”</p>
+<p>मांश १</p>
+<p>আর কি বলিব—যাও দেব ! বস্কিম য়াছে ! বজি চন্দ্র সাতার বর্ষ পালায় মাতা</p>
+<p>চন্দ্র। বঙ্গবাসীর নবজীবনের গুরু। ইয়াছিলেন। কিন্তু সাতামব্য াব-</p>
+<p>আজ অমরধামে ঘাইতেছ, যাও। যাও রু পাইরা তিনি বঙ্গভূমির, বঙ্গভাষাত</p>
+<p>দেষ। তোমার গুভদ্ধীবনব্রত সম্পূর্ণ াং বজ্বাসীর উন্তি ও পথের জন্য</p>
+<p>বা পা, আত্মপ্রসাদের হাসি মুখে লইয়া হা করিয়াছেন, তোমার আমার মত</p>
+<p>ফিছিল যাইডেছ, আমরা কাঁদিয়া ধারণ যামৰ মাত হাজার বংমর পর-</p>
+<p>বাধা দিব নম আমরা তোমারা স্বাধর যু পাইলে ও ডাইগ করিতে পাইখ লান</p>
+<p>পৰে কাটা হল লা৷ যাও দেয়।</p>
+<p>বামাবোধিনী পত্রিকা। 1 282 797</p>
+<p>জননীকে যে রাজরাজেম্বরী বেথিতে যাও, বাঙ্গালার উজ্জ্বল রহা বাজালীর</p>
+<p>চাহিগাছিলে, মা'র এ অধম সন্তানেরা পোৰুৰ। যাও, অমরাবতীতে যাও। যে</p>
+<p>मा'रक रान रगहे तालतारलयती राषित्र দেশে তোমার যশের মত সবই শুল.</p>
+<p>মরিতে পারে। জাশীকাদ করিয়া যাও, সবই পবিত্র, যাও সেই অমরপুরে যাও।</p>
+<p>ভূমি যেমন ভগবানের চরশে আত্মসমর্পণ যাও দেবা যে দেশে ডোমার উপন্যাসা-</p>
+<p>করিয়া জীবনের কর্তব্য পালন করিয়া বলীর মত সবই চির নৃতন, সবই আনন্দ ভ স্থের প্রবাহ, যাও সেই দেব-দেশে</p>
+<p>গেলে, এ অধম জীবাণুরা মেন সেই</p>
+<p>আদর্শ গ্রহণ করিতে পারে। তবে আয় যাও। যাও দেব। যে দেশে তোমার ধগাগ্রমাবলীর মত সবই নিরপেক্ষ, সবই</p>
+<p>ভাই বন্ধবাসী ! আজ বন্ধ-ভূষণ বন্ধিম</p>
+<p>চলের চিতার পাশে দাঁড়াইয়া, একত্রে অমৃতময়, যাও সেই বৈকুঠপুরে যাও।</p>
+<p>প্রাণ খুলিয়া ডাক ভগিনি, একবার প্রাণ আশীর্বাদ করিয়া যাও, আজি নিমতলার শ্বশাল-তন্ম মাথিয়া, বঙ্গজননীর এ অধম</p>
+<p>খুলিয়া ডাক---</p>
+<p>“হবে মুরারে মধুকৈটভাবে, সন্থানেরা যেন তোমার ‘‘শিষ্য’ বলিয়া</p>
+<p>গোপাল গোবিক মুকুক সৌরে !!" পরিচয় দিতে পারে; যেন ভোমার দেব-</p>
+<p>লেথিকা- প্রাণে অনুপ্রাণিত হইতে পারে। আশী- ৰ্ব্বাদ করিয়া যাও, তুমি তোমার জন্মভূমি</p>
+<p>छी भा ।</p>
+<p>সঙ্গমিত্রা। বর্ত্তমান সময়ে ভারতবর্ধের অনেক</p>
+<p>দর্গ করিয়াছেন। এই রমণী প্রচারিকা- স্থানেই ইয়োরোপীয় রমণী প্রচারিকা দৃষ্ট</p>
+<p>দল এ দেশে আসিয়া ভারতীয় তপস্থিনী- হয়। ইহাঁরা মুক্তিফৌজ নামে অভি-</p>
+<p>গণের ন্যায় গৈরিক বসন পরিধান হিত। খষ্টধর্ম প্রচার এবং নানা উপায়ে</p>
+<p>করেন, সর্কা প্রাকার বিলাসিতা পরি- জনসমাজের সেবা করাই ইহাঁদের জীব-</p>
+<p>ত্যাগ করিয়া অভি সামান্যভাবে জীবন নের ব্রত। বিলাভের জনেক সম্রান্ত ও</p>
+<p>অতিবাহিত করেন। ইউরোপীয় জ্রান্তি ধনাত্য বংশের কন্যাগণ সমুদয় সাংসারিক</p>
+<p>यांखई भवमा मारमाहाती। मदख मारज স্থধ স্থবিধা পরিত্যাগ পূর্বাক এই মহাত্রত</p>
+<p>ভিনতাহাদের আহার সম্পূর্ণ হয় না। অবসন্ধন করিয়া এ দেশে আসিয়াছেন।</p>
+<p>এই প্রচারিকা ভগিনীগণ অনেকে কেহ কেহ বা চিন্ন-কোঁমাৰ্য্যত্ততে দীক্ষিত</p>
+<p>নিরানিষ ভোজন করেন; শুধু তাহা হইয়া দেছ মন প্রাণ ধর্ম্ম প্রচারার্থে উৎ-</p>
+<p>নহে, এদেশীয়দিগের মত কেবল ডাল</p>
+<p>৫ম ক-৩য় ভাগ।</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>গাপে তাপে অভিভূত শ্বাশানসম ভারত- ভাত থাইয়া জীৱনধারণ করেন। ভারত-</p>
+<p>বর্গকে মরণের গ্রাস হইতে উদ্ধার বাৰ্ষ বমনীগণের বক্ষান্থল সম্পূর্ণ আর্ত রাথা ধেমন গামাজিক নীতি ও সভ্যতা-</p>
+<p>করিবার জন্ত সর্গ হইতে এই দেবীগণ</p>
+<p>অবতীর্ণ হইয়াছেন। মূলক, বিলাতের রমণীগণের পদম্বয়</p>
+<p>কিন্ত এইরপ ধর্ম-প্রচারিকার. অভ্য- সম্পূর্ণ আরুত রাখার নিয়মণ্ড সেইরপ</p>
+<p>দয় এদেশে নৃতন ব্যাপার নহে। মহাত্মা গভ্যতা অন্তমোদিত। রম্পীর জনাবৃত</p>
+<p>মোক্ষমূলার বলেন ‘ভারতবর্ষ আধ্যাত্মি- পদ ভয়ানক পুণা ও লক্ষার কারণ। রমণী প্রচারিকাগণ এদেশে আসিয়া</p>
+<p>কতার জন্মভূমি।” বাস্তবিক এদেশে</p>
+<p>ধর্মের উচ্চ নীতি, গভীর জ্ঞান, যোগ তাহাদের সামাজিক প্রথা লজ্খন করিয়া</p>
+<p>ভক্তি প্রভৃতি যেমন সাধকগণের প্রাণে এদেশের মহিলাগণের স্থায় পদন্ধয় অনা-</p>
+<p>প্রক্ষটিত হইয়াছে, সেই স্বগীয় অনৃত- বুত রাখেন, সামাত্র জুতা পরিধান করেন</p>
+<p>রাশি আজ সমাজে বিতরণ করিবার মাত্র 1</p>
+<p>জন্মও তেমনি আয়োজন হইয়াছে। পতিতা রমনীদিগকে সৎপথে আনয়ন করিবার জন্ত এই প্রচারিকাগণ কলি-</p>
+<p>অদ্য আমরা কেবল রমণীদিগের কথাই কাতায় একটা আশ্রম স্থাপন করিয়া-</p>
+<p>উল্লেখ করিব। ব্রহ্মবাদিনী মৈত্রেয়ী, ছেন। যে সকল হতভাগিনী ব্যণীর আর</p>
+<p>গাগী প্রভৃতি পরব্রক্ষের তথ গভীররপে</p>
+<p>শিক্ষা করিতেন এবং প্রচার করিতেন। ইহ জীবনে সাধুপথে নাধু সহবাসে যাই- বার উপায় ছিলনা, এই দেব কন্যাগণের</p>
+<p>বৰ্ত্তমান সময়ে শত শত বক্তৃতায় যাহা যত ও উদ্যোগে তাহারা দিন দিন নীতি</p>
+<p>मा रुव, जीशांमन अक अकछि कथीत्र जन- ও ধর্ম্মের পথে অগ্রসর হইতেছে। মাতা</p>
+<p>পেক্ষা অধিক ফল প্রস্থত হইয়াছে।</p>
+<p>তাহারা মানবের চিন্তাসাগরে এমন যেমন কন্তাকে লালন পালন ও শিক্ষা দান করেন, রমণী প্রচারিকাগণ সেই</p>
+<p>তরঙ্গ তুলিয়াছেন যে, তাহার ক্রীড়া</p>
+<p>এখনও চলিয়াছে। বৌদ্দসমাজে, মহা- তাবে পতিতা রমণীদিগকে পালন করি- তেছেন ও শিক্ষা দিতেছেন। ইঁহা-</p>
+<p>রাজ্ঞা অশোকের সমর রমণী প্রচারিকা-</p>
+<p>গণের দ্বারা অত্যস্তুত কার্যা মাধিত হই- দের স্বার্থত্যাগ, ইন্দিয়সংযম, বৈরাগ্য,</p>
+<p>য়াছে। সে সময়ের একজন বরবর্ণিনী সেবা, ধর্মবিশ্বাস, জনহিতৈষণা এবং</p>
+<p>প্রচারিকার কথা অন্থ আমরা সংকেপে কর্ত্রবানিটা, প্রমন্যীলতা প্রভৃতি সদ্গুণ দর্শন করিলে দেবী বলিয়া ভক্তি ও</p>
+<p>বর্ণন করিব। শ্ৰদ্ধায় প্ৰাণ পূৰ্ণ হয়-শত কণ্ঠে ইহাঁদের</p>
+<p>অশোকের ন্যায় মরপতি ভারতবর্ষে ধ্বশংসাম্বনি করিতে ইচ্ছা হয়। মনে</p>
+<p>অতি অল্পই অন্মগ্রহণ করিয়াছেন। কিন্তু হয়, যেন ব্যাধি-প্রপীড়িত, তুর্ভিক্ষগ্রন্ত,</p>
+<p>তিনি প্রথম ধরদে জয়ানক ত্র র প্রকৃতির</p>
+<p>ৰামাবোধিনী পত্ৰিকা। ००२ मह ]</p>
+<p>পুত্র নগরীতে বক্ষচধ্য-বতধারিণী আমার লোক ছিম্বেন। তিনি নাজপদে অভিনিক্ত</p>
+<p>ভগিনী সঙ্গমিত্রা ধর্মপ্রচার করিডে- হইবার পূর্ব্বে উজ্জারিনী প্রদেশের শাসন-</p>
+<p>ছেন। তিনি এখানে আসিয়া আপনা- কন্তা ছিলেন। সেই সময় তাহার ছইটা</p>
+<p>দিগকে শিক্ষা দান করিতে পারেন।" সন্থান জন্মগ্রহণ করে—একটা পুত্র একটা</p>
+<p>মহেন্দ্রে নিকট সঙ্গমিত্রার বিবরণ কন্তা। প্রের নাম মহেন্দ্র, কন্তাটীর</p>
+<p>ন্তনিয়া বাজা এবং মহাবাণী-প্রমুথ মহিলা- নাম সঙ্গমিত্রা। কালক্রেমে অশোক ভার-</p>
+<p>গণ অতিশয় আনন্দিত হইলেন। সঙ্গ- তের অনিতীয় সম্রাট হইলেন। বৌদ্ধধ্য</p>
+<p>মিত্রাকে জানহন করিবার জন্য তাঁহারা চতন্দিকে প্রচার করিবার জন্স ভিক্ষুক-</p>
+<p>মহেন্দ্রকে সামুনয় অন্তরোধ করিলেন। দিগকে পাঠাইলেন। জ্বোকের সময়</p>
+<p>উৎসাহী এবং ধর্ম্মপ্রাণ মহেন্দ্র ভগি- বৌদ্ধগু প্রথম বন্যার ন্তার জগৎকে</p>
+<p>নীকে আনয়ন করিবার জন্য তৎক্ষণাৎ ষেরপ প্লাবিত করিয়াছে, এরপ আর কোনও ধর্ম কোনও সময়ে করে</p>
+<p>পাটলীপুন্ত্র নগরে স্বীর জনকের নিকট</p>
+<p>লোক পাঠাইলেন। মহারাজ অশোক নাই। তথন লক্ষাধিক প্রচারক চীন,</p>
+<p>আনন্দচিত্তে মহেলের আবেদন গ্রহণ ব্রক্ষ, সিংহল প্রভৃতি স্থানে প্রচার করেন। বৌদ্ধধৰ্ম্মের বিজয়-ভেরী চতুন্দিককে নিনা-</p>
+<p>করিয়া স্বীয় কন্যাকে লঙ্কায় গিয়া মহিলা- দিত করিল।</p>
+<p>দিপের মধ্যে বৌদ্ধধর্ম প্রচাব করিতে অশোক রাজপদে অভিযিক্ত হওয়ার</p>
+<p>আদেশ দিলেন। গুভদিনে গুভক্ষণে</p>
+<p>পাটলীপুত্র হইতে সঙ্গমিত্রা নম্বায় গমন ৬ বংসর পরে তাঁহার পুত্র মহেন্দ্র ভিক্ষু ব্রন্ত অবলম্বন করিরা বৌদ্ধ ধর্ম অচার</p>
+<p>করিলেন। সঙ্গে আরও অনেক প্রচা- আরস্ত করেন। ইনি প্রচারার্থে বহুতর</p>
+<p>বিকা গমন করেন, তন্মধ্যে কয়েক জনের ভিক্ষুণহ লক্ষায় গমন করিলেন। তথন</p>
+<p>নাম উল্লেখ ফরিতেছি:-উত্তরা, হেমা, গঙার তিয্য নামক নরপতি রাজত্ব</p>
+<p>মালাগলা, অগ্নিমিত্রা, তপা, পর্ব্বভচ্নিরা, করিতেছিলেন। মহেন্দের দেবোপম</p>
+<p>মঙ্গা, ধর্মদাসী। এই প্রচারিকালল</p>
+<p>সিংহলে উপনীত হইয়া নবোৎসাহ এবং ধর্ম্মভাষ দর্শন এবং অমৃতময় বাক্যাবলী</p>
+<p>অক্লান্ত প্ৰবিত্তমের সহিত বৌদ্ধধর্মের দ্রাবণ করিয়া তিনি নবধর্ম গ্রহণ করি- লেন। রাজা বৌদ্ধধর্ম গ্রহণ করিলেন</p>
+<p>সত্য সমূহ মহিলাগণের আবে মুদ্রিত দেথিয়া রাণী অন্থলা এবং তাঁহার সহচরী-</p>
+<p>করিয়া দিতে লাগিলেন। তাঁহাদের গণ বিশেষরপে নবধর্ম সাধন ভজন ও</p>
+<p>মধুর উপদেশে নারীশণ দলে দলে ভিক্ষুকী হইবার জন্য অভিলাষ জ্ঞাপন</p>
+<p>'অনলে পতক্ষের ন্যায়' নবধর্মে আত্ম- করিলেন। মহেন্দ্র মহিলাগগের অভি-</p>
+<p>সমর্পণ করিতে লাগিল।</p>
+<p>বামাবোধিনীর পাঠক পাঠিকাগণ প্রায় বুকিতে পারিয়া কহিলেন “পাটলী-</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>িম ক-৩য় ভাগ। মানস চক্ষে সেই ভারতের বৌদ্ধ ধর্মের</p>
+<p>করিয়া জনসমাজকে মোহিত করিতেন।</p>
+<p>"অহিংসা পরমো ধম?" এই মহাবাক। রাজর দর্শন করুন। এখন যেমন ভারতে</p>
+<p>বৌদ্ধধাই কাৰ্য্যতঃ প্রচার করিয়াছেন। নলে দলে ইরোজ রমণীগণ গৈরিক বসন পরিধান করিয়া এটি ধর্ম্ম প্রচার করিতে-</p>
+<p>বৌদ্ধধন্মের বাঞ্চিক কলেবর এদেশ</p>
+<p>হইতে দুরীভূত হইয়াছে বটে; কিন্তু ছেন, তজাপ ঐ দেখুন ভারত, সিংহল, চান, তিরাৎ প্রভৃতি দেশে পাঁড বসনে</p>
+<p>বুদ্ধের সার উপদেশ ভারতবাদীর রক্ষ আচ্চাদিতা, ধর্মভূষণে ভূষিতা বৌদ্ধ</p>
+<p>মাংসের সহিত মিশ্রিত হটরা গিয়াছে। ভিক্ষুকীগণ বুদ্ধের যোগনিশান হন্তে</p>
+<p>ভগবান ককন সঞ্চমিত্তার ন্যায়-ভিজুকী ধারণ করিয়া শ্রমণ করিতেছেন। তাঁহারা</p>
+<p>দিগের ন্যায় শক্ত শত রমণী প্রচারিকা ষেমন উপদেশ ঘারা ধর্ম প্রচার করিতেন,</p>
+<p>পুনরার অভ্যুদিত হইয়া অবসব্ধাণা তেমন রোগীর দেবা, উপবাসীকে আহার</p>
+<p>ভারতরমণীদিগের প্রাণে বৈচ্যতিক দান, পশু পক্ষীর প্রতিও প্রেম স্থাপন</p>
+<p>শক্তির সঞ্চার করুন।</p>
+<p>পারিবারিক সঙ্গীত।</p>
+<p>বুদ্ধ ৷</p>
+<p>গিয়াছে অমার,</p>
+<p>खावत गरगात,</p>
+<p>স্থথ তথ আর নাহি প্রাণে;</p>
+<p>শিশ-একতালা।</p>
+<p>ছুটেছে বিহন্ন অনন্ত আকাশে,</p>
+<p>( শহুধা সাগরেম্ব তীরেতে বসিয়া" হব )</p>
+<p>পরম চৈতন্য জ্যোতির পরশে, বট তক মৃলে,</p>
+<p>বসিয়ে বিরলে,</p>
+<p>যত চলে ৰায়, ততই দুৱে যায় ?</p>
+<p>মগন পরাণ ধ্যানে;</p>
+<p>কে তাঁরে জার পায় ভবনে ? ছাড়ি রাজ্য আশ, পরি চীর বাদ,</p>
+<p>বাস গহন বনে ৷</p>
+<p>গভীর গভীর হইল বন্ধনী,</p>
+<p>নিদ্রিত মানব নিদ্রিত অবনী, নিরজনা বহিতেছে ধীরে ধীরে,</p>
+<p>লভিল সিন্ধাৰ্থ অমৃতের খনি, খুমায়ে বন্থধা রজনীর জেনাডে.</p>
+<p>নিক্ষাণ পরম ধনে; মীৱৰ নিশীথে, পরিশ্রাস্ত চিতে</p>
+<p>সংসার তিমির করি পরিহার,</p>
+<p>সিন্ধাৰ্থ বত সাধনে।</p>
+<p>সত্যালোক প্রাণে হইল বিস্তার,</p>
+<p>সংসার সাগর হইলেন পার, কোধা গোপা-কোথা রাজা ওতেদেন, কোথা কপিলম্ভন স্থ্রমন্ত ভনন,</p>
+<p>বুদ্ধ নিত্য সত্য জানে।</p>
+<p><em>Scan pages 5–15 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_৩য়_ভাগ,_সংখ্যা_৩৫২-_৩৫৪/nid=2676683">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p5-1">
+<p>मध्रमाखल रातृ भारमाहद्र र मधीवहना সাহিত্য সেবার সমস্ত জীবন উৎসর্গ তাহার পূর্ব্বে ইহলোক পরিত্যাধ করেন। করেন নাই বলিয়া তিনি নিজে দুঃখ ভাঁহার কনিষ্ঠ পূর্ণচন্দু তাঁহার মৃত্যুশন্যায় করিয়া গিয়াছেন, ইহা করিতে পারিলে উপন্থিত ছিলেন। তাঁহাৰ পুত্ৰ সন্থান লইয়া কেহ কবির ভাষায় দর্শন শ ফলিবে এমন রব্ন ?--ফলিবে কি আর ? বুণাইতে বদিৰে না৷ আজি বাঙ্গাল সামাজিক জীবনেরও সন্মনাশ হইন ওমা ! অভাগিনী মাতৃত্মি ! আজ আজি বুকতরা প্রীতির উচ্ছালে বে মা, তোৱ একি সর্কনাশের কথা গুনি- লাম ? তোর নাকি মণিরত থসিয়া জাতীয় জীৰদেৱ কৰ্ত্তব্য: সংগণে তেছি। তুমি আমি জগতে আসি, থাই ত্ত্রের গৌরবে মা শত পুত্রবতীর অবিক দাই, ঘুরিয়া ১২ড়াই, দিন ফুরাইলে চলিয়া&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. নব-বর্ষ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. নব-বর্ষ
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. মনুর দীঘি">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. মনুর দীঘি
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1815 @@
+
+<!doctype html>
+<html lang="te" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-chakradatta-text/chakradatta.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="chakradatta-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Chakradatta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#chakradatta_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chakradatta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chakradatta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#chakradatta_1" class="md-nav__link">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chakradatta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Chakradatta (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jvara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Jvara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atisara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Atisara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atisara-adhikaram-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Atisara Adhikaram (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grahani-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Grahani Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arsas-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Arsas Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agnimandya-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Agnimandya Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krimi-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Krimi Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pandu-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Pandu Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rakta-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rakta Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajayakshma-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Rajayakshma Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasa-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Kasa Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hikka-shvasa-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Hikka Shvasa Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swara-bheda-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Swara Bheda Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arochaka-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Arochaka Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chardi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chardi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trishna-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Trishna Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murccha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Murccha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mada-atyaya-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Mada Atyaya Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dah-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Dah Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unmada-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Unmada Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apastara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Apastara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vata-vyadhi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Vata Vyadhi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vata-rakta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Vata Rakta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amavata-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Amavata Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parinama-shoola-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Parinama Shoola Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udavarta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Udavarta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gulma-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Gulma Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hrid-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Hrid Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutrakrichchra-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Mutrakrichchra Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutraghata-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Mutraghata Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashmari-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Ashmari Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prameha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Prameha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shotha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Shotha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udara-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Udara Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pleeha-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Pleeha Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shotha-adhikaram-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Shotha Adhikaram (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vridhi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Vridhi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gala-gandha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Gala Gandha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shripada-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Shripada Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viddha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Viddha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vrana-shotha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Vrana Shotha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nadi-vrana-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Nadi Vrana Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagandara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Bhagandara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upadamsa-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Upadamsa Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagna-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Bhagna Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kushtha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Kushtha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udardaka-sita-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Udardaka Sita Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amla-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Amla Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amra-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Amra Adhikaram
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#chakradatta_1" class="md-nav__link">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chakradatta">Chakradatta<a class="headerlink" href="#chakradatta" title="Permanent link">&para;</a></h1>
+<h2 id="chakradatta_1">Chakradatta<a class="headerlink" href="#chakradatta_1" title="Permanent link">&para;</a></h2>
+<p>All Rights Reserved. నుండెననియును, తండి పేరు నారాయణసూరి యనియును, భాను కిధ కులీను: డనియును తెలియుచున్నది. ళ్లో. శాడాధినాథ రసవత్యధికారిషాత్ర నారాయణస్య లేన మొకి సునయాంకిరంగాత్,</p>
+<p>భానోరను ప్రథితి కా ఉని పరీశరీని తీచ్క దత్త ఇహా కర్పైపదాధికారి.</p>
+<p>ఇట్టి ఈ గ్రంథమును య శాశ్క్షి సరళమగు తెలుగుతాత్పర్య ముతో ముద్దంచి పాఠకుల కుపాయన మిచ్చుచున్నాము. ఇందలి స్టాలి త్యాదులను మన్నించి ఆంధ్ర వైద్యలోక మీగా గ్రాథమునకు తగిన యాద రమిచ్చైద రని విశ్వసించెదము.</p>
+<p>ఇదివఱలో తెనుఁగులిపిలో అచ్చుకాని గదని గ్రహము, వైద్య శతర్లోకి, అజీర్ణమంజరి, భేషజకల్పము, శౌర్హధరకృత త్రిశతి, రాజమా ర్తాండము, రావణకుమారతం త్రము, వృత్రాము ర్వేదము మున్న గం గ్రంథ రత్నములా ఔక్కింటి సుబోధమగు తెనుగుతాత్పర్యాదులతో ముద్రించి యున్నాము. యూనాసిగ్రంథరత్నమగు ఇలాజల్గుర్బా ఆంధ్ర ముస చక్కగ ముద్రిచి స్రాచురించినాము. ఇవిగాక అనుపానమం జరి, నాడీజ్ఞానము, లోలంబరాజీయము, శౌర్హధరసంహిత, సుశ్రతశా రీరము, కాలజ్ఞానము, షడ్రసనిఘంటువు మొదలగు వైద్య గ్రంథముల చక్కగ సంస్కరింపించి స్రామరించియున్నాము. సంస్కృతిభాషామ యంబులై ఆంధ్ర దేశపు వైద్యులకు జెలిసికొన నకక్య బులై యున్న చరకసంహాత, భావ ప్రకాశక మున్నగం గ్రంథరాజముల అచినకాల మున ముదించ దలచినారము. అంధ్రదేశమ:న హాచ్చుగ ప్రచార మున యున్నట్టి బసవరాజీయమా, వస్తుగుణరత్నాకరము మొదలగు గ్రంథములం త్వరలో ప్రకటింషంబూనుకొని యున్నారము. కావున, సహృదయులు ప్రాచీన వైద్య గ్రంథములన్ని యుc ద్వరలో 22 లువడు నట్లు పోత్సాహమును గలుగంజేయుడురని ప్రార్థన.</p>
+<p>ఇట్లు,</p>
+<p>వావిళ్ల. రామస్వామిశాస్త్రులు అండ్ సన్స్,</p>
+<p>ప్రకాశకులు. విషయము</p>
+<p>పుట విషయయ</p>
+<p>ఫ్రట</p>
+<p>ఆన్నము మున్న స్వానిని సేవించుట</p>
+<p>౧. జ్యరాధికారము.</p>
+<p>లో కలుగు నరుచిని పోగొటులేహాల మంగ భాచరణము</p>
+<p>దులు, జ్వరభేదయలు, ఆమజ్వర , గంథ సంకలనవి భానము</p>
+<p>ళులందు ఔేషధము సేవింపరాద వైద్యు నికృత్యము, జ్వర వర్ష్ణ నారులు</p>
+<p>నుట, పక్వజ్వరలక్షణము లంఘనవిభానము, లంఘనావశ్యకత</p>
+<p>, లి, దో షజ్వరార్ల ము పాచనక షాయ లంఘనార్త, తశ్వానపక్రలక్రణం,</p>
+<p>ము, శోధ నేచేయదగనివారు, స్ర్మీ లంఘనాధ్యాయు గల్లినవానిలత్.ణము</p>
+<p>లు పిల్లలు ఔేషధమును సేవించు</p>
+<p>టలో గమనింపడగినవిధి, ఔేషధ షమనచున కర్తగలవారు, చచనము</p>
+<p>ము జీరించి: 4లు లెలిసికొనుగు రులు,</p>
+<p>చేయించున్నును గమనింపనలసిన</p>
+<p>అట్లే జీర్యించిగుగులు, జీర్యించక</p>
+<p>ొన్ని ముఖ్యవిషయములు</p>
+<p>ముందు ఆహారాదులను సేవించిన దాహజ్వరములకు పడంగ సాసీయా</p>
+<p>యెడల వచ్చు ప్రమాదములు, (స్క్రి దులు, మందాగ్ని గలవానికి పానీ</p>
+<p>బాలవృద్దులు జొషధానును సేవించ యకల్పనములు, యవాగూపాని</p>
+<p>షలసిన రీలి యమా, శ్రుధితజ్వరునకు పిప్పల్యాది</p>
+<p>ఔెషధమును సేవించునప్పడు గమనిం</p>
+<p>లాజే యములు, శిగోగో గికి గోత్తు రిపేయము, కోషటంధమనకు నా</p>
+<p>భచలసిన మార్రైపరణాచుయ, కార్ష</p>
+<p>థారిఔాషధముల విషయమలా జాదిశృతము, పంచమూలయవాగు,</p>
+<p>గల పరిమాణము, క్రూయానిషయ మృదుమధ్యాద్యనుసార యవాగూ కల్పనామా, మంథ పేయాదికల్పారు,</p>
+<p>మున పై డ్యులఫరిభాష</p>
+<p>య వాగ్పక ల్పము</p>
+<p>పలపరిమాణవిషయమున చెంకాడుల యవాగును చేసెడికీతియువు, దానిని</p>
+<p>చులో భేద ములు సేవింపవలనిన కాలమును</p>
+<p>వాతబ్వరమునకు చికిశ్సలు, బిల్వాది పి త్రజ్వరములలో చేయదగిన పాంచన</p>
+<p>సంసమూల కోషాయము, ేనలోవి ్ల విధానము, ఆభిమాతాదులయందరి</p>
+<p>యుకపాయము, రాస్పాదికపాయ పథ్య విధానయా, ముద్దయూాచ ఆమ</p>
+<p>ము, ఓప్పలాడిక షాయాములు, జా ల్యాపాదలు</p>
+<p>ష్షోది క్వాథములు</p>
+<p>పం చ§ో లక పా సిత్రజ్వరచిక్రత్సలు, కళింగాదకషాయ</p>
+<p>క ఫ వాతజ్వతముల్లె</p>
+<p>యాము, పిప్పలీశృతము, ఆరగ్యధా ము, తికాదిచూర్ణము, గుడూ-చీ</p>
+<p>దిక్వాథయ</p>
+<p>క్వాథము, పటోలాదిగుడికలు,</p>
+<p>ತ್ತುದ್ದಾದಿಗಣಯು</p>
+<p>త్రాయమా దూలగొండిస్పరసయ,</p>
+<p>క ఫాదిజ్వరములను దళమూలీర సము, ణాది క్వాథ ములు, మృద్వీ కొదిక</p>
+<p>ముసాదిక షాయాయు దేవదార్పాది పాయములు, పర్పటక క్వాధము,</p>
+<p>క్వాథము,మాతులుంగాదికల్రాము ,, శుంత్యాదిక షాయరు, దాత్రాదిక</p>
+<p>సన్ని పాఠజ్వర చికిత్స, త్రిదో చజ్వరచి సాయ్య</p>
+<p>కిత్సారంభ క్రమము మున్న గ:న ని పి త్రజ్వరముగలచానికి</p>
+<p>శీత్తియలు,</p>
+<p>సన్ని పాఠమున మధూక సారశస్యము ఛాన్యాక్శులేము, ఆభ్యంజనము,</p>
+<p>ైసెంధ వాదినస్య ను, అంజక్ష క్రియ శిగో లేపము, ఉద్వర్థనాడులు,</p>
+<p>ఆష్టాంగా వలేహానము కాంజిక గ్రమ్త భారణము, మాతు</p>
+<p>పంచను ష్టికక షాయాము, స్పర్షు ష్టిక లుంగబంధనము మొ కఫజ్వర చికిత్స, మాతులుం గాదిక షా</p>
+<p>యూాషాయ యము కాపజ్వరహారద్ద వ్యములు,</p>
+<p>సన్ని పాఠములకై చాతుర్భదకావంచ కటుకాది క్వాథయలు, నంబాదిక</p>
+<p>మూలము షాయములు, దీపనపాచనయోగ</p>
+<p>దశమూలక పాయము ములు, త్రిఫలాముస్తాదిక్వాథములు18</p>
+<p>చతుర్ద శాంగక షాయము చాతుర్భద్రావ లేహిక, శ్వాసాదులకుపి</p>
+<p>అషాదశాంగక షాయము స్పరీచూర్ణము, ద్వంద్వజ్వరచికిత్స 20</p>
+<p>పి త్రేషాతిశయమనకై</p>
+<p>యపాదశాం నవాంగక సాయము</p>
+<p>గక షాయము వాతపి త్రజ్వ రాలకు నిరిద్ది కొదికి షాయ</p>
+<p>శ్ ల్యాదిగ్ణాయు మ, పంచభ ద్రాయ, మధు కొదిశీతము 21</p>
+<p>బృహత్యాదిగణము పితేశ్వ ములక్ పటోలాదిగణము,</p>
+<p>భార్జీగణామ, చతుర్ద శాంగము, అభి గుడూచ్యాదిగణము</p>
+<p>స్న్యాసజ్వరచికిత్స మున్న గునవి కంటకార్యాదివర్గము, వాసాకేషాయ</p>
+<p>సన్ని పాఠములకు త్రవృదాదిక పాయ ము, చటోలాదిక షాయ్యు</p>
+<p>ములు</p>
+<p>జీర్త జ్వరచికిత్స, నిదిగ్గి కా క్వాథము అమృతాష్టకను, పంచతిక్రము</p>
+<p>విషయా న్విరమున ముస్తాదిక షాయము, క ఫపి తజ్వరముల్లైకి కటుకారియాగ</p>
+<p>అజాజీకల్పయ, రసీనాతైలము ములం, భాన్య కాదియోగము ము న్న సనవి</p>
+<p>మున్న గుగబీ</p>
+<p>మ, వి≾ాగాది క్యాథము, కిరాతె జ్వరములకు ఆహ్రాగ డ శాంగ క షాయ</p>
+<p>ది క్యాథము</p>
+<p>ము, అపరాజితాధూపను మున్న స ని కాహిక జ్వర నూశ నమంత్రాడులు</p>
+<p>3. అతిసారాధికారము. జ్వరమునండు ఘృశ్భద్రాగము</p>
+<p>అతిసారహన సామా స్యూపాయములు 56 జ్వితునకు ఆహారనియామము,</p>
+<p>పిప్ప</p>
+<p>బృహాచ్ఛాలిపర్షీ చూర్ష ను,లఘు కాలిపర్ణీ</p>
+<p>ఘృతపాక మున</p>
+<p>ల్యాద్యఘృతము</p>
+<p>క్యాధాదులు</p>
+<p>షస్తుపరిణామము.</p>
+<p>డాన్యాప్య, త్రికటుకాదిక్వాథ ్ట్రీ రషట్పిళ్ళుత్రము</p>
+<p>ము, సిప్పల్యాది చూర్ఘాదులు దశమూలషట్నలఘృతము, కషాయశ్రీ</p>
+<p>అంకోలవటకము, నిశంగాదిక్వాథయ 64</p>
+<p>రాడల పరిమిశి</p>
+<p>వత్సాదియోగములు, దాడిమానికోషా వాసాడిళ్ళుశము</p>
+<p>ములు మున్న గునవి గుడూచ్యాని పంచళ్ళుతములు, ఔష</p>
+<p>కుటజరసాయనము, గుడభ్రింశములకు</p>
+<p>శ్రీ రవిషయంము</p>
+<p>ధదాన కాలము,</p>
+<p>క షాయాము, కుటజార్రటపాకము</p>
+<p>నందు విధినిషే ధాదులు</p>
+<p>కుటజలేవా ము షట్కు ట్వర్ లే లయ</p>
+<p>శుటజాష్షకయోగ సులు అభ్యంగాడుల కంగారక తెలము</p>
+<p>షడంగళ్ళుతయు శీతజ్వరములకు లా క్షాద్ తెలను,</p>
+<p>శ్రీ గద్దు మాదిళ్ళుతము</p>
+<p>వాదితెలము, సర్జాదితెలము మున్న</p>
+<p>గు న వి</p>
+<p>ర. గ్రహణ్యధికారము.<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">1</a></sup></p>
+<p>تفزية</p>
+<p>ఫ్రుట విషయ ము</p>
+<p>విష్ణ మున్ను</p>
+<p>బిజయయార్త ముఆ అష్టఫలఘృతాదులు</p>
+<p>బాహుశాలగుడ ను ళు ఠీఘృశము</p>
+<p>గుడ్ భల్లా తకను</p>
+<p>101 చిత్ర కళ్ళుతము బిల్వాదిఘృతము</p>
+<p>ఛల్లాతక ఘృతము</p>
+<p>103 చాం గే నీళ్ళుతము</p>
+<p>-చవ్యాదిఘృతము. మ నీచాదిళ్ళుతి ము</p>
+<p>వ్యో షాదిఘృతము. మహాషట్నలఘ్పత య</p>
+<p>ఉదకషట్పలభ్భుతేము.</p>
+<p>102 లఘుచ్చిక్రము</p>
+<p>సింహ్యామృతమృతము. బృహాచ్ఛు క్రత్యణాయ</p>
+<p>పిప్పల్యాద్య తైలము తక్రారిష్టము</p>
+<p>104</p>
+<p>కుటజలేహాము కల్యాణానడము</p>
+<p>క్టజరస్త కి యా</p>
+<p>105 కూ ప్రాండగుడ కల్యాణక ము</p>
+<p>శ్రేటజాది ఘృతము</p>
+<p>106 రసపర్పటిక</p>
+<p>చాం గేరీఘృతము 🖍 లా ప్రయోగము</p>
+<p>హైరపాక ము</p>
+<p>108</p>
+<p>109</p>
+<p>ష్టారసూ త్రము</p>
+<p>౫. అర్ఫోరోగాధి కారము.</p>
+<p>చ్ తిపారణీయ భార చ్ర యోగ విధిఆగ్ని మాఖలేహాయ మూలరోగమన్ చేయదగిన నాలు</p>
+<p>110</p>
+<p>ఉ పాయ సులు</p>
+<p>భల్లాతక లేహము</p>
+<p>111 మలబద్యూలరో గాములకు చికిత్స తిలాదియోగములు</p>
+<p>ఆగ్నిమాంద్యాధికారము. దంత్యారిషయ</p>
+<p>113</p>
+<p>హింగ్వషకచూగను. పాణదగుటిక ా కాం కాయన మోదక ములు</p>
+<p>ొ్రాందిమార్షము</p>
+<p>తీహ్హాగ్ని చికిశ్స</p>
+<p>114 మాణిభ ద మోదకములు</p>
+<p>హరీశ్ క్రియోగము</p>
+<p>115<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">2</a></sup></p>
+<p>రకపితయుశమించు శ్రీరాదులు</p>
+<p>141</p>
+<p>121 ము స్టాషట్నలకి ఘృతము</p>
+<p>142</p>
+<p>ఎ్-దిగ్గుటికలు బృహదగ్నిముఖఘృతము</p>
+<p>పృథ్వీ కా స్థ యోగములు</p>
+<p>143</p>
+<p>122 వ్రారగుడము</p>
+<p>123 నాసారోగములకు చిత్కగుడము</p>
+<p>దూర్వాద్యమనుఘృతము</p>
+<p>144</p>
+<p>124</p>
+<p>శతాశరిఘృతము ఆజీస్ణ మునకు ప్రతిక్రియ</p>
+<p>125</p>
+<p>ెండ వదియగు శతావరిఘృతము విషనాచికాచికిత్సే</p>
+<p>145</p>
+<p>126 దప్పికి చికిత్స</p>
+<p>వాసాఘృతము</p>
+<p>కామదేవఘృతము</p>
+<p>146</p>
+<p>2. క్రిమిరో గాధి కారము.</p>
+<p>147</p>
+<p>స ప్ర స స్థఫ్యుత్రము</p>
+<p>148</p>
+<p>ఖండళూ పాండ క ము</p>
+<p>128 కి మిరో గ-చికిత్స</p>
+<p>వాసఖండ కూ షాండక రసాయనము</p>
+<p>149 విడంగళ్ళుతే ము</p>
+<p>129</p>
+<p>వాసాఖండకరసాయనము</p>
+<p>ఖండ కాద్యలో హము</p>
+<p>150</p>
+<p>రా. పాండురోగాధికారము</p>
+<p>ఛాగమాంసాదిపథ్యములు</p>
+<p>151</p>
+<p>130 విరేచనార్థము త్రఫలాతైలాదులు అయశ్చూర్త నటి, మండూరము, న నాయ</p>
+<p>೧೦. రాజయమాధికారము.</p>
+<p>131</p>
+<p>శ్చూర్ణ ము</p>
+<p>శ్రయం74గ ములందు శాల్యాది ప్రయో</p>
+<p>132 యోగరాజ మను రసాయనము</p>
+<p>153</p>
+<p>న ములం విశాలాద్యయార్హ ము</p>
+<p>154</p>
+<p>దశమూలసలలితాది పయోగము పాండ్వాదులకు లో హశ్రీరము</p>
+<p>133</p>
+<p>సితో పలాది లేహ్యము</p>
+<p>155 కా మెరలకు త్రిఫలాద్యాషధములు</p>
+<p>ల వం గా ద్యాచూర్ర ము నిడాగాద్యల-7హాయ</p>
+<p>154</p>
+<p>తాడిశ చార్ణము</p>
+<p>156</p>
+<p>135 హ్ర్యాషణాదిమండూరయు</p>
+<p>వింధ్యా వాసియోగము</p>
+<p>157 పునర్న వామం డూ రము</p>
+<p>136</p>
+<p>ర సేం, ద ,గుటిక మండూర వ్రజ్తుకు ము</p>
+<p>158</p>
+<p>ఎలాదిమంథము థా త్ ్యరిష్ణము</p>
+<p>137</p>
+<p>స్పిర్దుడయు</p>
+<p>159 దాత్రా ఘృత ము</p>
+<p>చ్యవస్త్రాశము</p>
+<p>160 హ్రద్రాఘృతము</p>
+<p>జీవంత్యాది ఘృతము</p>
+<p>162 మూర్వాద్యఘృతము</p>
+<p>138</p>
+<p>హ్పిలీఘృతము న్యోషాద్యఘృతము</p>
+<p>పారాశర్ ఘృతము</p>
+<p>163</p>
+<p>ఛాగలాద్య ఘృతము</p>
+<p>౯. ర క్ర జిత్తాధి గారము.</p>
+<p>ఛాగ ఘృతము</p>
+<p>164</p>
+<p>అజాపంచక ఘృతము తర్పణాదులు</p>
+<p>139 ర్కప్ తములలా ఏరోచనయోగాడులు ，</p>
+<p>బలాగర్భ భ్రాతము నాగ బలా ఘృతము</p>
+<p>165 ი3. స్వరభేదాధికారము. నిర్దండీ ఫృుతము</p>
+<p>స్వర్ భేదమునందు కొన్నియుపాయము బలాద్య ఘృతము</p>
+<p>166</p>
+<p>184 చందనాద్య తెలయ</p>
+<p>చవ్యాదియార్హము బలా నాగ బలా ఘృతము</p>
+<p>167</p>
+<p>కంటకారీ ఘృతము</p>
+<p>185</p>
+<p>భృంగరాజ ఘృతము</p>
+<p>-186 იი. కాస రోగాధికారము, కాపరోగమునందు సామాన్యోపాయ</p>
+<p>గర. అరోచకాధకారము.</p>
+<p>168 ములు</p>
+<p>అరోచకమునకు సాధారణములగు ను అపరాజితా లేహము</p>
+<p>187</p>
+<p>పాయములు ళొంఠి లేహాము మున్నగునవి</p>
+<p>169</p>
+<p>అరో-చిక మును</p>
+<p>పోగొట్టు నుపాయ పుష్రమూలాది క్యాథయ</p>
+<p>170</p>
+<p>ములు కట్పలాది క్వాథము</p>
+<p>171</p>
+<p>యమానీక సాయము</p>
+<p>189 వాశుడు మొదలగు కషాయుములు</p>
+<p>కలహంసక ఘృతము మరీచాద్య చూర్ణ ము</p>
+<p>172 సమశర్కర చూర్లము</p>
+<p>గాగి. ఛర్ద్యధికారము. హరీత క్రీ మోద ము మున్న గునవి</p>
+<p>173</p>
+<p>190 దశమూలఘృతము</p>
+<p>పి తేఛర్తికు పాయములు</p>
+<p>174</p>
+<p>చందన కల్లాను</p>
+<p>ముదాదిషాయ ద శ మూలాద్యఘృత ము</p>
+<p>ములు ను</p>
+<p>191 దశమూలషట్పలమృళము</p>
+<p>175 క ంట కారీఘృత ము</p>
+<p>శభఛర్రికి సాయములు బృహాత్కంట కారీఘృతము</p>
+<p>త్రి విధఛర్లులకు ఉపాయమలు</p>
+<p>192 రాస్నాద్యఘృతము</p>
+<p>176</p>
+<p>ఏలాది చూరము</p>
+<p>193 అగ స్త్య హారీతకి</p>
+<p>177</p>
+<p>లోలాది లేహాము వ్యాఘ్ర హారీతకి</p>
+<p>పద్క ఘృతము</p>
+<p>194 ౧_౨. హిక్కాన్వోధికారము.</p>
+<p>౧౬. తృష్ణాధికారము. దశమూల క్వాథము</p>
+<p>180</p>
+<p>వాఠేమువలన నగు తృష్ణలు</p>
+<p>195 హింస్తాద్యఘృతము</p>
+<p>181</p>
+<p>పి తతృష్ణలు లేజి వతీఘృతము</p>
+<p>182</p>
+<p>ఛర్దితృష్ణలకు ఔకిత్స</p>
+<p>196</p>
+<p>లాలు హీషలను చికిత్ప</p>
+<p>197 కులుత్త ఘృతము</p>
+<p>183</p>
+<p>తృష్ణలకు సామాన్యచికిక్స n?. మూర్ఛాధికారము.</p>
+<p>లళునాద్యఘృతము</p>
+<p>211</p>
+<p>ైపెశాచభుపిచ్చికి మంత్రాదులు</p>
+<p>212 మూర్చలయిందు ఊపాయములు</p>
+<p>199 క షాయమును బ్యాగించవలసిన తెఱం</p>
+<p>గులు</p>
+<p>_9೧. అపస్తారాధికారము. భ)మలయందు త్రిఫలముల వయాగము200</p>
+<p>అపస్తారమునండు సామాన్యములగు ను</p>
+<p>పాయములు</p>
+<p>214 ా. మదాత్యయాధికారము.</p>
+<p>అపసారమునకంజనాదులు</p>
+<p>అపసారయనకు ధూపనవర్తులు ్రత్సిదోషమునందు ఖర్దూరాదిమంథము 201</p>
+<p>అపసారమునకు లేపములు చున్న గునవి 215 వాతమువలనను తాగుడువలననుక లిగిన</p>
+<p>దో చనుంట చికిత్సలు</p>
+<p>216</p>
+<p>స్వల్ప పంచగవ్య ఘృతము</p>
+<p>బృహత్పంచ యూలఘృతయ ద్దాది భయాగములు</p>
+<p>202</p>
+<p>మహాచైతసఘృతము</p>
+<p>217 పునర్న వాదిఘృతము</p>
+<p>కూషాండక ఘృతము</p>
+<p>218 ఆస్టాంగలవణయ</p>
+<p>బౌహిఘృతము సవ్యాదులకు నుపాయ సులు</p>
+<p>పలంక షాద్య తెలయు</p>
+<p>తలంటులు</p>
+<p>೧೯. దాహాధకారము దాహళమ సూపాయములు</p>
+<p>204</p>
+<p>____. వాతవ్యాధ్యధికారము. కుశాదితెలమును ఘృతమును</p>
+<p>సామాన్యోపాయము</p>
+<p>వాతవ్యాధిలో ఫలిన్యాదిలేపయ</p>
+<p>205</p>
+<p>219</p>
+<p>స్సే హావి రే చనయులు వ స్త్రి శోధ నాదు</p>
+<p>ఉన్నాదాధికారము. వాతమువలన నగు పిచ్చికి యుపాయ</p>
+<p>వి రే చనాదులు</p>
+<p>220</p>
+<p>ములం</p>
+<p>206</p>
+<p>కల్యాణక లేహాము</p>
+<p>221 సరప తెలాదులు</p>
+<p>మాషబలాది ఘృతయు</p>
+<p>222 తా స్పాపణములవర్తులు</p>
+<p>207</p>
+<p>అపతంత కదశమూలాది క్వాథము అంజనతాడనాదులగు నుపాయములు 208</p>
+<p>స్వల్ఫరసాన పిండము</p>
+<p>223 లేపమును ఘృతపానమును</p>
+<p>దధ్యమ్లాది ్ ప్రయోగము</p>
+<p>224 కల్యాణఘృశము, క్షీరకల్యాణఘృతము209</p>
+<p>గృధ9స్యాదులకు దళమూలాది మహాకల్యాణ కళ్ళు తము</p>
+<p>210</p>
+<p>క్వాథనులు -ైచెతసఘృతము</p>
+<p>గృధ9సియం దితరములగు నుపాయ మహాైపెశాచిక ఘృతము</p>
+<p>225</p>
+<p>ములు హింా్వదిఘృతము</p>
+<p>211</p>
+<p>గృధ)సికి దాహాదికియలు</p>
+<p>226 కటి శూలలయందు సామాన్యోపాయ</p>
+<p>అష్టాదశశలిక ప్రసారణీ కైలము</p>
+<p>249</p>
+<p>ములు</p>
+<p>న ఖిశుద్దిధ</p>
+<p>252 ఆదిత్య పాకగుగ్గులు వటకయ</p>
+<p>227</p>
+<p>నుహారాజ, క్రసారణీతే లము</p>
+<p>255 త్రయోదశాంగగుగులుయు</p>
+<p>228</p>
+<p>మహా సుగంధితైలల శ్రీ విలాసతైలములు 257 వాఠహరో పాయమలు</p>
+<p>229 ్లాద్, ప, దేహము</p>
+<p>_93. వాతరక్రాధికారము</p>
+<p>230 సాల్వన స్పేదము</p>
+<p>వాతర క్రమునకుసామాన్యో పాయములు259 అశ్వగంధాఘృతము</p>
+<p>231</p>
+<p>గుడూ-చీస్వరసాదులు</p>
+<p>260 ద శ్మూ-లఘృతము</p>
+<p>నవవార్షి క క్యాథము</p>
+<p>261 ఛాగలాచిఘృతము</p>
+<p>గుడూ చి భృతము</p>
+<p>262 ఏలాది తెలయు</p>
+<p>232</p>
+<p>శతావరీ ఘృతము బలా శెరీయ తెలము</p>
+<p>263</p>
+<p>అమృతాద్య ఘృతము బలామహాబలా తెలములు</p>
+<p>233</p>
+<p>దశ పాక బలా తెలము విష్ణు తెలము</p>
+<p>234</p>
+<p>గ్రూచ్యాని తెలయ</p>
+<p>264 నారాయణైతెలము</p>
+<p>235</p>
+<p>ఖుజాకపద్క తెలము మహానారాయుణ తెలము</p>
+<p>236</p>
+<p>4్ జో లేె పెదముత్తు వచ్చలగపు తైలయ అశ్వగంధా తెలము</p>
+<p>237</p>
+<p>పిండ్ తెలము</p>
+<p>265 మూల కాద్య ్లము</p>
+<p>238</p>
+<p>మహాపిండ తెలము రసోన తెలము</p>
+<p>కెశోరక గుగులము</p>
+<p>266 -కేతెక్ట్ తెలము</p>
+<p>239</p>
+<p>అమృతాద్య గాగ్దులము</p>
+<p>267 'ైసెంధవాద్య తెల: పు</p>
+<p>అమృతగుగ్దులయు</p>
+<p>268 స్వల్పమాష్ తెలము</p>
+<p>239</p>
+<p>యోగసారామృతము మా ష తెలము</p>
+<p>240 ఇంకొకవిధనుగు మాష్ తెలము</p>
+<p>్రండారు సంభాధికారము. మూడ వవిధమగు మాష లై లయ</p>
+<p>241</p>
+<p>ఊర్గంభమునందు సామాన్యోపా ల్సహనాచ తెలము<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">3</a></sup></p>
+<p>. 92. పరిణామనూలాధికారము.</p>
+<p>273 అల్లంబుషాచూర ము హంగ్యాదిచూర్లో ము</p>
+<p>291</p>
+<p>274</p>
+<p>పగిణామా కాలల కుపాయములు</p>
+<p>నాగర కొడిక ల్కాము యోగరాజగుగులుము</p>
+<p>ణాహ చూద్దాది ప్రయోగములు</p>
+<p>292 సింహనాదగుగులుము</p>
+<p>275</p>
+<p>సామద్రాద్యయార్హము అలంబుషానియార ము</p>
+<p>293</p>
+<p>సప్రామృల ైలయు</p>
+<p>276 అజిమోదౌద్య షటక ము శుంఠీఘృతయ</p>
+<p>గుడపిప్పలీ ఘృత సు</p>
+<p>294</p>
+<p>277 గుడూ చీఘృతము</p>
+<p>పిప్పలీ ఘృతము</p>
+<p>లోలాడి మండూరము ాకాంజిక షట్పలఘృత ము</p>
+<p>భీమంజటక చుండూరయు శుఁఠీఘృతము</p>
+<p>278</p>
+<p>శ్రీ రమండూర ము</p>
+<p>295 రసోనపిండము ప్ర సారిణీసంధానము</p>
+<p>చవికాది మండూరము</p>
+<p>శతాపరీమండూరము ກສາະສາກ</p>
+<p>279</p>
+<p>తారామండూరమం</p>
+<p>296</p>
+<p>280 సిధ్ర</p>
+<p>రామమండూరము ్తుఆమవాఠమున నపథ్యములు</p>
+<p>281</p>
+<p>రసమండూరయు</p>
+<p>297</p>
+<p>త్రిఫలాలా హాము</p>
+<p>____ శూలాధికారము.</p>
+<p>లోహనంటిక</p>
+<p>298 శూరియందు వమనాద్యపాయములు 281</p>
+<p>ధాత్రీ లోహాము యామినీసు రామండాడ్య పాయములు 282</p>
+<p>లో హామృతము</p>
+<p>299 సౌవస్ప లాదిగంటిక</p>
+<p>283</p>
+<p>ఖండామలక్రి పి తశూలలను గుడచికిత్ప</p>
+<p>234</p>
+<p>నార్కేళ ఖండము</p>
+<p>300 శ తావరీసం స్కృతోదక ము</p>
+<p>285</p>
+<p>కలాయయారాద లు శ్లేష్యాధిక్యమునకు ఛర్దనాదులు శూలామ పాచనమునకు మ సాదులు</p>
+<p>286</p>
+<p>_ి. చరిణామశూ లాధికారము. బృహస్విశ్వాదిచూర్ణము</p>
+<p>237</p>
+<p>302</p>
+<p>నారాచయారము</p>
+<p>522</p>
+<p>288</p>
+<p>303 రు-చకాదులు</p>
+<p>మది రాది చ యాగ ములు</p>
+<p>హింగ్స్టార్గాంటికలు హింగ్వా సిచూర్ష ము ద్వితీయహింగు మార్ణ ము</p>
+<p>శుప్రమాలాద్యఘృతము</p>
+<p>289</p>
+<p>506 ఏరండ ద్వాద శక ము</p>
+<p>స్థి రాద్యఘృత ము గో మూ త ముడూ గము .దాధిక ఘృతయ</p>
+<p>్రా. గుల్తాధికారము.</p>
+<p>290</p>
+<p>గుల్రోగుల భోజన పదతి ధూపాదులు</p>
+<p>306</p>
+<p>ఇత రవిధ ములు</p>
+<p>307</p>
+<p>308</p>
+<p>శతావరి ఘృతము వాతగుల ముల కుపారుములు</p>
+<p>327</p>
+<p>309 క ఫగుల్యులకు ఘృతాదులు</p>
+<p>328</p>
+<p>ల్రి కంటకళ్ళుతము సన్ని పాతగుల్ల ములకు చిక్త్స</p>
+<p>310</p>
+<p>328</p>
+<p>సుకుమారఘృతయు హింగ్యాదియార్ణము హింగ్వాది ప్రతివాపయ</p>
+<p>311</p>
+<p>3_9. యూలెభూతాధికార్తము.</p>
+<p>313 కాంకాయనగుటిక</p>
+<p>మాత్ఘాలో పాయములు</p>
+<p>329 హాఫుషాద్యఘృశ్రము</p>
+<p>తి కంటకాదిపయస్పు</p>
+<p>330 ఒంచపలక ఘృతయు</p>
+<p>చ్ త్రాణిస్థుత్రము</p>
+<p>331 త్యూ) చణాదిఘృతము</p>
+<p>316 ధా తీ పట్పలఘ్ర వరు</p>
+<p>33. అశ్చర్యధికారము. భార్జీ షట్పలక ఘృతము</p>
+<p>అశ్రర్ోగమునకు సామాన్యో పాయ శ్రీ నా షట్పలక ఘృత ము</p>
+<p>332</p>
+<p>ములు</p>
+<p>పాషాణ భేదాడిఘృతము</p>
+<p>333 భల్లాతకళ్ళుతము</p>
+<p>317</p>
+<p>ఈ ష కొదిగణము రసో నాదిఘృత ము</p>
+<p>కుశాది ఘృతము దంతీహారీతగుడ ములు</p>
+<p>334 వృశ్చీరాద్యరిష్టము</p>
+<p>318</p>
+<p>వరుణాది ఘృతనుు ర క్రసలో పాయములు</p>
+<p>వరుణాదికషాయాయు</p>
+<p>335</p>
+<p>ఏలాది క్వాథము</p>
+<p>30. హృద్రోగాధికారము.</p>
+<p>336</p>
+<p>త్రికంట కొదిచూర్య ము వాతిక హృదో)గో పాయములు</p>
+<p>పాషాణ భేదచూర్ల ము</p>
+<p>320</p>
+<p>కులుత్రచ్చాగ్ల ము ఇతరయులగుశీత్త జేహాద్య పాయచులు ,,<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">4</a></sup> ,త్రికంటక్తెలయు</p>
+<p>543</p>
+<p>361</p>
+<p>మాణాద్య గుటి కా ఛాన్వంతరఘృతము</p>
+<p>రోహి తాదిచూాస్త్రము</p>
+<p>ిపిప్పలీవర్ష మానములు త్యూ)షణగుటికలు</p>
+<p>544</p>
+<p>362</p>
+<p>షి ప్పలీ చి త క ఘృతము శిలాజితుయోగము విడంగా ది లే హ్యాయ</p>
+<p>345</p>
+<p>పిప్పలీఘృతము పుక్షి కౌద్యు సాయఘులు</p>
+<p>ద్వి తీయ చ్రీ త క ఘృత ము</p>
+<p>గేహితక ఘృత ము</p>
+<p>363</p>
+<p>మహారో హెత్క ఘృత యి</p>
+<p>3%. స్థాల్యాధి కారము. ສາຍາສາ6້ ສຳయ యులుຊຸ້າ</p>
+<p>346 హ్యేషాద్చి యోగములు</p>
+<p>3ర... శోధాధికారము. అమృతాదిగుగ్గులు</p>
+<p>547</p>
+<p>శోధకు సామాన్యో పాయాములు</p>
+<p>364 న వక సుగులు</p>
+<p>ఫుర్న వాష్కము</p>
+<p>565 లో హరసాయనము</p>
+<p>శోధయందు సుడయు కార్ద్రకరసాదులు 330 తి ఫలాద్య తెలము</p>
+<p>349</p>
+<p>పద్రలాగ్రామలు</p>
+<p>367 శరీషాది ప్రేపము</p>
+<p>ష్రారగుటి కా</p>
+<p>పునర్న వాడిఘృళ సు</p>
+<p>368</p>
+<p>3౬. ఉదరరోగాఢి కారము.</p>
+<p>శు0ఠీఘృతము ఉదరరో గ మునండు సామాన్య ములగు</p>
+<p>చి త్రకాద్యఘృతము</p>
+<p>369</p>
+<p>నుపాయములు</p>
+<p>330</p>
+<p>పంచణోలాద్య ఘృఠము</p>
+<p>369 త్రక్రయు క్రమద్యాదులు</p>
+<p>351</p>
+<p>చిత్ర ఘృఠము సామద్రాదియార్లములు</p>
+<p>352</p>
+<p>మాణక ఘృత ము పితోదరాదులకు విరేచనాదులు</p>
+<p>స్థలవద్ద్ర భృతయశైలేయాది భృతము</p>
+<p>370 పటోలాదిచూర్ణము</p>
+<p>554 నారాయణమార్థము</p>
+<p>శుష్రామాలాద్య భ్యుతము దంత్యాదికల్కములు</p>
+<p>355</p>
+<p>•తనర్న వా.లేహము దేషదారుక షాయము</p>
+<p>356</p>
+<p>ద శయాల హారీతి కి</p>
+<p>371 ఫునర్న వాష్టక ము</p>
+<p>కంసహరీతకి -చిత్రకళ్ళుతేము</p>
+<p>558</p>
+<p>వాపునకు లేపాదులు</p>
+<p>372 బిందుఘృతము</p>
+<p>358 నారాచఘృతము</p>
+<p>ర్. వృద్ధ్యధి కారము.</p>
+<p>32, ప్లీహరోగాధికారము.</p>
+<p>వాత వృద్ధికి గుగ్గులు ైలాదులు</p>
+<p>373 శ్లీహాకు సాయాన్యోసాయములు</p>
+<p>రాస్నా క షాయము</p>
+<p>359</p>
+<p>374 . ఇతరములగు ను పాయములు</p>
+<p>360</p>
+<p>గవ్య ఘృతాది ప్రయోగములు</p>
+<p>375</p>
+<p>ర3. వ్రణశోధాధికారము.</p>
+<p>375 బిల్వాది క్వాథమార్లములు</p>
+<p>376 బృహాత్సెంధవ లెలము</p>
+<p>వణశోధ కుపాయములు</p>
+<p>390</p>
+<p>391</p>
+<p>392</p>
+<p>గళగండాధి కారము.</p>
+<p>లిలాపకము</p>
+<p>393</p>
+<p>నింబప్ ల్ర లేపాడులు</p>
+<p>' ಸ್ಯಾ<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">5</a></sup></p>
+<p>405</p>
+<p>మనశ్శిలాదీతర బ్రదేహ సులు</p>
+<p>417 హంస్థాదాది తెలము</p>
+<p>భాత్యాది లేపములు</p>
+<p>418</p>
+<p>ప్రపున్నా డాది ఉద్వ రనము</p>
+<p>419</p>
+<p>రిగి. భగందరాధికారము.</p>
+<p>శ్ షాది లేపయులు</p>
+<p>420 భగందరళునను సామాన్యోపాయను</p>
+<p>ఫడగజాది లేపనములు</p>
+<p>405</p>
+<p>గో మూ "త్రపానాదులు</p>
+<p>421</p>
+<p>406 నవాకారి కగుగులము</p>
+<p>హరిగా) లేపము</p>
+<p>422 స్తు పుబంశాలిగుగ్గులు</p>
+<p>467</p>
+<p>నపక షాయము</p>
+<p>423 విష్యంతద ౌలయ</p>
+<p>ఛిన్న స్వరసాది సేవనము కరప్ రాద్య తెలము</p>
+<p>408</p>
+<p>నయస్యాది లేపములు</p>
+<p>424 నిశాద్య తెలము</p>
+<p>408</p>
+<p>ఛాతీ) క్వాథయలు</p>
+<p>425</p>
+<p>కుష్ట హార చూడ్ల ములు</p>
+<p>ఎక ఓంళతి గుగ్గుల ను</p>
+<p>ర్ద. ఉపదంశాధికారము,</p>
+<p>426 ఊపదంశమునందు చ్యయోగింపవలసిన</p>
+<p>తిలషట్నల ఘృతము</p>
+<p>427 తంత్ర ముఉపదంశమునండు సామాన్యోపాయ</p>
+<p>పంచలికక ఘృతము</p>
+<p>409</p>
+<p>428</p>
+<p>లి కక ఘృతము</p>
+<p>ములు</p>
+<p>మహాలి క్ ళ ళుృలేము</p>
+<p>సుహా ఖాదిర ఘృతము భూనింబాద్యఘృతము</p>
+<p>410</p>
+<p>429 క రంజాదిఘృతము</p>
+<p>పంచతి_క క గుగ్గులము</p>
+<p>430</p>
+<p>వజ్ర ఘృతము అగారధూమ తెలము</p>
+<p>411</p>
+<p>కే ల తెలము</p>
+<p>431</p>
+<p>రం. శూకదోషాధికారము.</p>
+<p>తృణక తెలము ళూకదోషములకు సామాన్యోపాయ</p>
+<p>మహాతృణక తెలము</p>
+<p>411</p>
+<p>వ జ క తెలయు ములం</p>
+<p>432</p>
+<p>మరిచాద్య తైలను</p>
+<p>బృహన్ర రేచాద్య తెలము</p>
+<p>రూ. భగ్నా ఫికారము.</p>
+<p>433</p>
+<p>విష తెలము భగ్నమునకు సామాన్యోపాయములు 412 లాహ్రాగుగ్రులు</p>
+<p>413</p>
+<p>క రపీర తెలము</p>
+<p>434 అంబాగుగులు</p>
+<p>తెల్ల &gt; శ్నేరు</p>
+<p>414 గంధ తెలము</p>
+<p>సిందూ రాది తెలము</p>
+<p>మహాసిందూరాది_లెలను</p>
+<p>ఆదిత్యక తైలము</p>
+<p>435</p>
+<p>ర్. కుష్ణాధికారము.</p>
+<p>దూర్వాద్య తెలము కుషుకు పంచకపాయములు</p>
+<p>416</p>
+<p>అర్క_ తెలము విరేచనాదులు గండీరాది తెలము</p>
+<p>మహాపద్ష క ఘృతము</p>
+<p>స్నాయు ອັບສັລາ ຄຽວ ເວັນ పృధ్వీసార 😇 లను</p>
+<p>450 సోమరాజి తెలము</p>
+<p>456 రేచనాది తెలము</p>
+<p>%3. మసూర్యధికారము.</p>
+<p>మసూరికను సామాస్యాపాయములు 450 ౫. ఉదర్దకోఠశీత పిత్రాథి కారము.</p>
+<p>ఊప్ప)మూలాంబుపానాదులు</p>
+<p>451</p>
+<p>హంజములందు గుడూచ్యాదులు</p>
+<p>452</p>
+<p>436 ఉదర్ధ కాదులకు అభ్యంగాదులు</p>
+<p>నింబాచులు</p>
+<p>453</p>
+<p>437 నింబపత్ర సేవనాదులు</p>
+<p>పటోలాదిజలము</p>
+<p>ఖదిరాషక్య</p>
+<p>454</p>
+<p>౫ం. ఆమ్లపిత్తాధికారము,</p>
+<p>అమృతాదిక్వాథములు</p>
+<p>సామాన్యోపాయ ఆమ్లపి త్రమునకు</p>
+<p>ధన్వమాంసరసాదులు</p>
+<p>455</p>
+<p>438</p>
+<p>ములు</p>
+<p>హరిద్రా ప్రేహాములు</p>
+<p>456</p>
+<p>439 వాసాద శాంగ ము వాసాదిగుగులము</p>
+<p>సిర. క్రూద్రోగాధికారము. పటోలాదికి షాయము</p>
+<p>440</p>
+<p>శత్ర్రములు మున్నగువాని ప్రయోగ</p>
+<p>441 పంచనిం బౌదిచూర్ణ ము</p>
+<p>ములు</p>
+<p>458 లాహకిటాది ధాతుశోధనయలు</p>
+<p>ప,సారణాదులు</p>
+<p>459 మ్రధావతేగుటిక</p>
+<p>442</p>
+<p>.స్త్ల స్థాదులు</p>
+<p>460</p>
+<p>443 జీరకళ్ళుతము</p>
+<p>_____చాం 7ేరీ ఘృతను . పటోలశుంఠీఘృతము</p>
+<p>మాషి కాద్య తెలము</p>
+<p>461</p>
+<p>444 పిష్పలిఘ్పతము</p>
+<p>పరిక రిక చికిత్స దాత్షాద్యఘృతము</p>
+<p>తారుణ్య పిడికా రోగచికిత్స</p>
+<p>462 ్రశతావరీఘృతము</p>
+<p>ముఖకాంతికై మారికొన్నియు చాయ</p>
+<p>463</p>
+<p>ములు ౫_ె. విసర్పవిస్ఫోటాధికారము.</p>
+<p>హరిదా )ద్వయ తెలము విసర్పివిస్ఫోటములకు ఉపాయములు 445</p>
+<p>కనక తెలము</p>
+<p>464 వాతమునందు కోష్టు మున్న గు చికిత్సలు ,,</p>
+<p>మంజిస్టాది తెలము ఖదిర లేపాదులం</p>
+<p>446</p>
+<p>కుంకుమాది తెలము</p>
+<p>447</p>
+<p>మరియొక విధమగు కుంకుమాదితెలము465 నవక షాయ గుగులు అమృతాదిక్వాథము</p>
+<p>వర్ణక ఘృతను</p>
+<p>466</p>
+<p>హరిదా)ద్వయ తెలము పటోలాదిక షాయమ:లు</p>
+<p>448</p>
+<p>467</p>
+<p>త్రిఫలాద్య తెలము</p>
+<p>449 వృషాద్యఘృతము</p>
+<p>భృంగ రాజ తెలము పంచతి కకళ్ళుతను విషయము</p>
+<p>ఫుట</p>
+<p>విషయము మాలత్యాది తెలయు</p>
+<p>౫౬. కర్ణరోగాఫికారము.</p>
+<p>469 ະເນຼ ສຳ ເລີ້ອຍ ໜ</p>
+<p>కరరోగమునందు చేయదగు నుపాయ ఆదిత్యపాక గుడూ చీతెలయు</p>
+<p>470</p>
+<p>491</p>
+<p>ములు చ:దనాది తెలము</p>
+<p>దీపికాతె లము</p>
+<p>492 మధుకాది తెలము.</p>
+<p>49.3</p>
+<p>ష్రాం తెలము శంఖచూర్ణ ము మున్నగు లేపనచులు</p>
+<p>472</p>
+<p>అపామారత్వారతె లము ష.హా సీల తె లము</p>
+<p>సి కాది తెలయు</p>
+<p>494</p>
+<p>ద్శ్యూల్ తెలము భ్బంగ రాజఘృ తాదులు</p>
+<p>473</p>
+<p>బిల్స్ తెలయ</p>
+<p>ఇ. ముఖరోగాధికారము,</p>
+<p>జం బ్యా మ్రత్రిల్ 🗤</p>
+<p>495</p>
+<p>నా ీశోధన తెలము ఓషరోగమునకు సామాన్యాయలగు</p>
+<p>స్నేహాము స్వేదయు ముస్నగం నుపాయ</p>
+<p>474</p>
+<p>నుపాయములు</p>
+<p>ములు దంతరోగమున కుపాయములు</p>
+<p>475</p>
+<p>497</p>
+<p>కు షాది తెలయ పండుపటుకొనిపోవుటకు చికిత్పలు</p>
+<p>476</p>
+<p>వి దృధి మున్న గువాని కితరము లగం ను పండ్ల నూడ బెఱకుట</p>
+<p>478</p>
+<p>పాయ సులం దంత పాలి కారో గ ముల చికిత్ప</p>
+<p>479 విదార్యాదితెలము</p>
+<p>నిరి. నాసారోగాధికారము. జిహ్వారోగచికిత్సా, సూటిపూతలు</p>
+<p>480</p>
+<p>నాసారోగో పాయాయలు</p>
+<p>498 కంఠ సోగ చికిత్పా</p>
+<p>వ్యోషాదియార్ల ను</p>
+<p>499 ొ కాలకచూర ము</p>
+<p>483</p>
+<p>పా రాదులగు వివిధ తెలములు సీతక చూర్య</p>
+<p>484</p>
+<p>వాలిక ములగు నాసారో గాములకు ఘృ జారగుటికా</p>
+<p>500</p>
+<p>తపానాచులం ముఖరో గ మునకు నితర ములగు చికిత్సలు 485</p>
+<p>502</p>
+<p>గ స్పేరు తెలము</p>
+<p>486 పటోలాదిక పాయము</p>
+<p>శిఖరి తె లయు</p>
+<p>487 మహాసహ-చర తెలము</p>
+<p>చిత9క తెలయు<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">6</a></sup></p>
+<p>ఏషయ సూచిక.</p>
+<p>పుట విషయము</p>
+<p>ఫుట</p>
+<p>విషయము వాతాధిక్యమునందు భిన్నో పాయములు ,,</p>
+<p>೫೯. శిరోరోగాధికారము. బిల్వాంజనము</p>
+<p>508</p>
+<p>వాతశిరోర్గచికిత్ప</p>
+<p>534 షడంగగుగిలము</p>
+<p>509</p>
+<p>ైపె లికశిరోరోగచికిత్స</p>
+<p>535 వాసకాద్వోషధయ</p>
+<p>కళశిగో రోగ చికిత్ప</p>
+<p>536 బృహద్యాసాది క్వాథము</p>
+<p>శ తా హ్వా తే లనుు</p>
+<p>537 పథ్యాది క్వాథములు</p>
+<p>510</p>
+<p>జీవ కాద్య తే లము సెంధవాది ప్రయోగములు</p>
+<p>511</p>
+<p>బృహాజ్జీవక తెైలము ేత్ర పణములకు పడంగగుగ్గిలము</p>
+<p>512</p>
+<p>షడ్బిందు తెలయు సేచినాదులు, దంతవ ర్తి</p>
+<p>513</p>
+<p>అపాయార్తెలను</p>
+<p>538 పటోాద్యఘృతము</p>
+<p>514</p>
+<p>దశమూల క్వాథాదులు</p>
+<p>539</p>
+<p>515 కృష్ణాద్య తేలము శశ కాద్యఘృతము</p>
+<p>516</p>
+<p>యష్యా దిళ్ళు తముట</p>
+<p>540 లి, ఫలాది సేవనయు సుఖాతీతవ రి, చంద్రాదయవ రి</p>
+<p>మయూార్త ఘృతే ము</p>
+<p>517 కుమారికావరి, తిఫలాడివర్</p>
+<p>ప పౌండరిక తెలము</p>
+<p>541</p>
+<p>518</p>
+<p>లు హాన్తర్జులయాబృ హాన్లయా రోజైలయు</p>
+<p>నాగార్జునీయాం చంద్ర భావర్త, జనము</p>
+<p>519 పిప్పల్యాద్యంజనము</p>
+<p>520</p>
+<p>౬ం. అసృగ్దరోగాధికారము. సీలక మలాద్యంజనము</p>
+<p>520</p>
+<p>ఆసృగరము≾కుపాయములు</p>
+<p>542 క జ్జలాంజన ము</p>
+<p>521</p>
+<p>జ్రీ ప్రదరమునకు దశమూలాదులు</p>
+<p>543 చించాదిచూర్ణ ము</p>
+<p>522</p>
+<p>ప్రామ్యాన్ గా స్పార్ణ ము</p>
+<p>543 శ్రింగి బేరనస్యాచులు</p>
+<p>523</p>
+<p>య దాదిఘృత ము</p>
+<p>544 దూర్వారసాదుల చేతముఖలేపములు</p>
+<p>524</p>
+<p>బృహచ్ఛతావరీఘృతయ</p>
+<p>545 వ ర్యంజనము గుటి కాంజనము</p>
+<p>525</p>
+<p>౬౧. యోనిరోగాధికారము. త్రిఫలాఘృతము మహాత్రిఫలాఘృతం 526</p>
+<p>యోనిరోగముల కుపాయములు ారండవత్రెఫలఘృతము</p>
+<p>545</p>
+<p>527 భృంగరాజతైలం నృ పవల్లభ తెలము</p>
+<p>గోరో చనా చూర్ణ ము</p>
+<p>5.47</p>
+<p>528</p>
+<p>ళ త పుష్మతే లాదిచ్చూర్ణ ములు అభిజి తెలము</p>
+<p>529</p>
+<p>బిచపల్ల వఘృతము శు కజరోగములకు ఛేదనాదులు</p>
+<p>548 సంధిజముల కుపనాహములు</p>
+<p>550</p>
+<p>గర్భోత్ఫత్తి కుపాయములు</p>
+<p>549</p>
+<p>ల్ల్లేజననో పాయములు బ తిసారణాదులు</p>
+<p>ఆశ్వగంధిఘృత..మ</p>
+<p>569 బృహచ్ఛతావరీఘృతము</p>
+<p>552</p>
+<p>బాలచాం గేరిఘృతము ఆరగ్వధాదితెలము</p>
+<p>553</p>
+<p>కుమారక ల్యాణఘృతము</p>
+<p>570 ష్రాత్ లము</p>
+<p>553</p>
+<p>అషమంగళ ఘృతము</p>
+<p>లొ క్రాది తైలము</p>
+<p>౬౨. (స్క్రీనో గాధికారము.</p>
+<p>, గ్ర హ పీ డారా స్నా దులు</p>
+<p>571 గర్బహితములగు నుపాయములు</p>
+<p>554</p>
+<p>బలిమం త్రములు సే విధు అంను గర్భము నిలంచుటకు దుగము</p>
+<p>555</p>
+<p>పథమషర్ష మాసదినములలోని నాభీలేపనులు మున్న గుశేవి</p>
+<p>ఏషయ సూ చికి. విషయము</p>
+<p>విషయము బౌహ్తిణి ఘృతము</p>
+<p>587</p>
+<p>ఓరె. స్నేహాధికారము.</p>
+<p>558 ఉపిపానయ</p>
+<p>613</p>
+<p>స్పేహవిచారము లోహరసాయనపురీతులు</p>
+<p>స్నే హపానమునకు యోగ్య కాలములు 614 లో హాశుద్ధికంణములు</p>
+<p>589</p>
+<p>615</p>
+<p>స్నే హాచ్త్రాణాదులు కాంతాదిలా హమారణవిధులు</p>
+<p>590</p>
+<p>కోష్ట భేద మువలన సేవనపరిమాణను</p>
+<p>616 సాలీ పాక విధి</p>
+<p>591 ఫుటపాక విధి</p>
+<p>592</p>
+<p>٤ . స్వేదాధికారము. లో హ పా కామృత సార ములు</p>
+<p>593</p>
+<p>స్పేహాధికారులును తదపాయులును</p>
+<p>617</p>
+<p>594 రెండవ పాక విది</p>
+<p>అతిస్వేదనమున కుపశమనపురీతులు</p>
+<p>618 ಅ ಭ ಕ ಐಧಿ అభ్ క పుసమంత్ర కమగువిథి</p>
+<p>595 అ భ క మును సేవించురీతులు</p>
+<p>ఓ్. వమనాధికారము.</p>
+<p>596</p>
+<p>వమనవిధులు అభ్రక సేవనయునకు పధ్య ములు</p>
+<p>596</p>
+<p>619 అభక సేవనమునందు హాసవృద్ధిరీతులు 597</p>
+<p>పంచక షాయయులు</p>
+<p>620</p>
+<p>598</p>
+<p>వాంతిపరీత్</p>
+<p>621 లో హ సేవనమునక ను పానాదులు</p>
+<p>599 తెమయా గము</p>
+<p>వమనాదులకు నూనము తామ భస్త ఫుటపాకనవిధితాను సేవనము</p>
+<p>600</p>
+<p>601</p>
+<p>20. విరేచనాధికారము. శిలాజితుళసాదులు</p>
+<p>విరేచన విధులు</p>
+<p>622 శిలాజితభ స్త్రము</p>
+<p>సేవించుటవలని</p>
+<p>623</p>
+<p>అభయాది మోదకము</p>
+<p>602 లము</p>
+<p>624</p>
+<p>వి రేచన మొనవాని లక్షణయు</p>
+<p>603 శిలాజితూద్భవములగు శిలాగుటికలు</p>
+<p>పిత్తాదుల్య్ భిన్నములగు విరేచనములు625</p>
+<p>604 శివాగుటి కా సేపననిధి అమృభిల్లాత కి</p>
+<p>605</p>
+<p>20. అనువాసనాధి కారము.</p>
+<p>626</p>
+<p>అనువాసనారు లు</p>
+<p>౬౬. వృష్యాధికారము.</p>
+<p>ဆ ္ဂ္ဂိုိလာ္ ဗိုဂိုင္ရာအపျပိဳမ်ားစာ</p>
+<p>627</p>
+<p>607 వాజీకరణి ే పాయము</p>
+<p>వ సివిధికి</p>
+<p>608 ఘృతేభ)ప్రమా సాద్యాపధయలు</p>
+<p>అశుద్ధియందు నిరుాహములు.</p>
+<p>629 నారసింహయార ము</p>
+<p>వస్టాస్ట్రదులంద్రపరిణామయలు</p>
+<p>610 గోధూమథ్య మార్ల ము శ తావరీఘృతము</p>
+<p>611</p>
+<p>2___. నిరూహాధి కార ము. గుడళూ ప్రాండ క ము</p>
+<p>నిరుాహావిధియును సమయమును</p>
+<p>630 అశ్వగంఛాతెలయ</p>
+<p>నిరూహాయ చేయురీతులు</p>
+<p>631 జీతరములగు వాజీకరణా పాయములు 612</p>
+<p>నిరూహాము లేనివారిశుపాయములు అర్ధమాతృకనిర్రూహము</p>
+<p>632</p>
+<p>ేస్త్రయులకు తర్పణము</p>
+<p>641</p>
+<p>633 త్రారవసువులు</p>
+<p>ేనిత్రమాలకు పుటపాకము వై తరణవస్యాదులు</p>
+<p>22. సిరావ్యాధ్యధికారము.</p>
+<p>23. నస్వాధికారము.</p>
+<p>సిరావ్యధనమునకు అధికారులు</p>
+<p>642</p>
+<p>634 నస్య ఐధిపై కారము</p>
+<p>ర కాలిసావములకుశమనో పాయ సులు 643</p>
+<p>635 నస్య, ప్రమాణాదులు</p>
+<p>సిరా వేధనస్థానములు శిరో వి రేచనములు</p>
+<p>644 నస్యవిధయందు కాలపరిమాణము</p>
+<p>636</p>
+<p>25. సుస్టాధికారము.</p>
+<p>రి. భూమాధికారము.</p>
+<p>దినచారవిధులు ధూమారులు, తదుపాయములువా</p>
+<p>645</p>
+<p>637</p>
+<p>అభ్యంగాదులు</p>
+<p>646</p>
+<p>గమనాద్యుపకరణములు 2%. కవలగండూ షాధి కారము. క వలగండూష ఫారణార్తు లువా</p>
+<p>ఋతు చర్య</p>
+<p>638</p>
+<p>647</p>
+<p>వసంతవిహోరాగులు</p>
+<p>648</p>
+<p>౭౬• ఆశోచ్పి కత నాంజన</p>
+<p>శరత్కాలపదార్ధములు</p>
+<p>649</p>
+<p>తర్పణపుటపాకాధికారము.</p>
+<p>్గంధక ర్జుసార్చిన ప్రశంస</p>
+<p>650 షేత్రరోగములకు ఆశ్చోళతనాదులు 639 ేస్త్రమలమునరు అంజనములు</p>
+<p><em>Scan pages 1–21 of the <a href="https://archive.org/details/Chakradatta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p5-1">
+<p>, గ్రాజీ, పైకారములు</p>
+<p>చిత్కాదముటికలు, (శ్రీఫలాదిసుటికలు, జ్వర-ఒకిత్సలు</p>
+<p>నాగర క్వాథాదులు ఆలిసారమలకు నాగరాడిక్వాథము</p>
+<p>నాగ రాద్యచూర్ణ ము గఁడూచ్యానిషియము</p>
+<p>భూనింబాదిమార్హము, అగ్నిదీపశిధి ఉళీరాదిక్వాఢము</p>
+<p>చు గ్న గుగవి సంచమూలక పాయము, కళింగాదిక షా</p>
+<p>పాఠాదిచూర్త ము</p>
+<p>యాము, పత్సకాదియోగ ము, నా</p>
+<p>గరాదిక్వాథము, ముస్తికిదిక్వా</p>
+<p>క సిత్రాషక చూగ్ల ము</p>
+<p>థము</p>
+<p>దాడి మాషక చూగ్ల యు కళింగాదిఘుటికలు, ఉత్పలాదియోగము5ి</p>
+<p>వార్షాకుఘుటికలు&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-1">
+<p>i లఘుసూరణ మోదక ములు బృహత్సూరణమోదకను.లు</p>
+<p>శార్రూల కాంజిక్యస</p>
+<p>116</p>
+<p>ఆగ్ని ముఖచూర్ణ ము సూరణపిం డి</p>
+<p>117</p>
+<p>పానీయభ క్రగుటిక వ్యోషాద్యచూర్భ ము</p>
+<p>బృహదగ్ని ముఖచూర్య ము సమశర్కరచూస్ణయ</p>
+<p>118</p>
+<p>భాస్క_రలవణయార్త ము లవణి త్రమాదిచూర్ణమునాగార్జునయోగము</p>
+<p>119</p>
+<p>ఆగ్ని ఘృతము&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>269</p>
+<p>య ములు</p>
+<p>మహామాష్ తె లము</p>
+<p>242</p>
+<p>అష్టకట్వర తెలము</p>
+<p>ెండవమహామా చెలెలము</p>
+<p>270</p>
+<p>243</p>
+<p>మజ్ఞస్నే హనుు</p>
+<p>244</p>
+<p>[Skt.] ఆమవాలాధికారము.</p>
+<p>చతుః స్నే హాము</p>
+<p>245</p>
+<p>కుబ్బాచ సారణీ తెలయు</p>
+<p>రాస్నాదశమూలకము</p>
+<p>271</p>
+<p>జ 🕖తి,శతి,పసారణీ తెలము</p>
+<p>ాస్నా పంచకము</p>
+<p>246</p>
+<p>272</p>
+<p>స ప్రశత్త్ ప్రసారణి తెలను</p>
+<p>247</p>
+<p>రాస్నాస భక ము</p>
+<p>ఏకాదశశలిక, ప, సారణీ తెలము</p>
+<p>ైవెళ్వానర చూర్ర ము&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>శ రాదీపంచేయూలఘృతము</p>
+<p>337</p>
+<p>321 పిప్పల్యా సిచూర్ణము</p>
+<p>వరుణాదిఘృతము</p>
+<p>322 నాగ బలాదియార్త ము</p>
+<p>పీరత రాదిఘృత ము మాంసాశనమునుస్త్ర సల్ల భఘృతమును</p>
+<p>323</p>
+<p>338</p>
+<p>వరుణాద్య తెలము శ్వదంష్ట్రాదిఘృతము</p>
+<p>శల్యాద్ధరణాద్యు పాయములు</p>
+<p>324 బలాఘృతమును నర్జునభృతమును</p>
+<p>3ర. ప్రమేహాధికారము. 30. యూత్రివ్ఫాధిధికారము.</p>
+<p>ప మేహో పాయములు</p>
+<p>339</p>
+<p>324 అభ్యం గాద్యు పాయములు</p>
+<p>లో (ధ్రాదిక పాయము</p>
+<p>340</p>
+<p>325 శతావర్యాది క్వాథములు భిన్న భిన్న కృచ్ఛ)యలకు భిన్నభి స్కో</p>
+<p>ఛిన్నాది క్వాథములు</p>
+<p>341</p>
+<p>మానిశ సపుక పాయము</p>
+<p>341</p>
+<p>326</p>
+<p>పాయములు ళిలాజిత్తు లేహ్యాయ</p>
+<p>342</p>
+<p>స్యగ్రోధయార్జ్ ము&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>గళగండమున యవయదాది</p>
+<p>స ప్రదళదుగ్గాడ ఌం</p>
+<p>376 గములు</p>
+<p>395</p>
+<p>జీవికాకల్లో ములు</p>
+<p>377 కుంబీ తెలాదులు</p>
+<p>396</p>
+<p>శ షాయ లేపాదులు</p>
+<p>378 అమృతాద్య ఘృతము</p>
+<p>397</p>
+<p>త్రిఫలాగుగ్గులము ొశాత్రీనస్యము</p>
+<p>379 చుచుందరీ శాభోటక</p>
+<p>బింబ్యాదితే</p>
+<p>చటి కాగుగులయు</p>
+<p>అమృతగుగ్గులు</p>
+<p>398 లయు నిరుండీ తెలము</p>
+<p>జాతికాద్యఘృతము</p>
+<p>380</p>
+<p>గారాద్యఘృతము కొర్బాస్ కాపూ పాడులు</p>
+<p>399</p>
+<p>క రంజాద్యఘృతము వ్యో షాద్య తైల ము</p>
+<p>ప్ర పౌండరీక తెలయ</p>
+<p>381 చందనాద్య తెలయ</p>
+<p>లి కాదిఘృతము గుంజాద్య తెలము</p>
+<p>400 గంథుల్డు శోధన క్రియలు</p>
+<p>విఫరీతమల్ల తెలయు</p>
+<p>382 వికంక తాది లేపయు</p>
+<p>అంగారక తెలయు గంధిపాచనవిధి</p>
+<p>రెండవచ పాండరీక తెలయ నిష్టావానిలేచములు</p>
+<p>383</p>
+<p>491</p>
+<p>దూర్వాళ్ళుతము</p>
+<p>శుంజిష్టాఘృతము</p>
+<p>రం. స్లోపదాధికారము.</p>
+<p>పాటల్లి తెలయు</p>
+<p>384</p>
+<p>చందన తెలము శ్రీ పదయినకు సామాన్యచికిత్స్రలు</p>
+<p>మనశ్శి లాసి లేపమలు</p>
+<p>402</p>
+<p>385 వృద్ధదారకచూస్ణ ము</p>
+<p>386 ఓ స్పల్యాది చూర్త ము</p>
+<p>387</p>
+<p>రర. నాడీవణాధికారము. కృష్ణాద్యమోదక్య సౌ రేశ్వరఘృతము</p>
+<p>402</p>
+<p>నాడీప)ణయన కుపాయసులు</p>
+<p>388 విడంగాదిమారము</p>
+<p>కృశాదులగు శిరో వ్యాపో పాయములు 403</p>
+<p>సప్రాంగశుగ్రులు</p>
+<p>404</p>
+<p>ర_. విద్రద్యధికారము.</p>
+<p>404</p>
+<p>సికాదితెలయు</p>
+<p>కుంభే కాది తెలము వి,ధ్రధికి సామాన్యోపాయములు</p>
+<p>388</p>
+<p>405</p>
+<p>భల్లాత్ తెలయ&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>చండ్ర తెలము</p>
+<p>చిత్ర రసాయనము</p>
+<p>లా శ్రాది తెలము</p>
+<p>488</p>
+<p>౫ురా. నేత్రోగాధికారము.</p>
+<p>పకు ఔది తెలము</p>
+<p>489</p>
+<p>ేసే త్రోగములకు సామాన్యము లగు</p>
+<p>సహకారగుటికలు</p>
+<p>స్వల్పఖిధిరవటిక</p>
+<p>503</p>
+<p>ను పాయములు</p>
+<p>490</p>
+<p>ేనత్రాభిష్యందనమునళు సేకాదులు</p>
+<p>బృహశ్ఘదిరగుటిక</p>
+<p>504</p>
+<p>నింబప్పత్సిక ల్కాదులు</p>
+<p>506 యారాంజనను 531 ఫలఘ్పేలేము 550 తుత కాంజనము రెం వవఫలఘృ తము 532 550 ర్హ్హవజములకు ఘృతాదిచోస్టతనం సోమఘృఠము 533 551 నీలాత్పెలాదిఘృతము పీడలు 572 మం తి, తోదక సు ఖ చ సవయునకు ాండ వయేడు ములు 556 మూడ వయేదు 573 గర్భయంతాదులు 556 నాల్గవయేడు 574 గర్భిణికి విశల్యక రణమం త్రేము 537 అయిదషయేడు 575 మదిరా సేవనాదులు 557 ఆరవయేడు 558 ఏడవ యేడు 576 చెజ కాంజికము ఎని దివయేడు పంచ జీరక గుడము 559 తొప్పిదవయేడు దుగ్గ వర్షనే పాయమలు 577 పదియవయేడు 578 సన్ శోధలకు చికిత్ప 560 పదునొకండవామేడు శ్రీ పర్రీ తెలము 560 ొండాకాళీన సిదతెలాదులుఇండా పెన్నెండ నయేశు 579 561 ఒర. విషాధికారము. 23. బాలరోగాధికారము. అరిష్టాబంధనమానే మం త మును విషహ బాలురకు దుగ్గాదులు హరములగు చికిత్సలంను 580 మయూరి శిఖా ధారణాదులు 562 త్రివృతాది చూర్ణము 581 తెలాభ్యం గాదులు 563 వృశ్చికాది విషములు 582 564 హరివా9దులు సోమవల్కలాది క్వాథములు 583 బాలచతుర్భద్రిక 564 ధాతు క్యాదులు ౬౫ి. రసాయనకాంత శృంగ్యాదిలేహము 565 బిల్వ క్వాథాడులు రసాయన పౌ హాచరసాదియవాగు ఫ 566 తిఫలా రసే ి పృలీ లేహాదులు 567 మండూక పా పండ్లువచ్చువప్పటిరిో గ ము 567 వృద్ధదారక ఉ సీరిలేప్ప తీ 🕇 తృషాశాంత్యుపాయములు 568&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="chakradatta-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: Chakradatta (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Chakradatta (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

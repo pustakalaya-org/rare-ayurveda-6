@@ -1,0 +1,988 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094665-text/chapter-21.html">
+<link rel="prev" href="chapter-20.html">
+<link rel="next" href="chapter-22.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. मकाराद्यः ॥ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. मकाराद्यः ॥
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Āyurvedaśabdārṇavaḥ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयुर्वेदशब्दार्णवः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विज्ञापनम्।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आयुर्वेदशब्दार्णवः ॥ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. इकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. जकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ककाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. खकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. गकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. धकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. चकाराद्यः ॥ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. छकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. जकाराद्यः ॥ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. द्काराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. धकाराद्यः ॥ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. नकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. पकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. षकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. घकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. फकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. बकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. भकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. मकाराद्यः ॥
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-21.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. मकाराद्यः ॥
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 मकाराद्यः ॥
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. यकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. रेफाद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. शकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. वकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. शकाराद्यः ॥ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. सकाराद्यः ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. हकाराद्यः ॥
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 मकाराद्यः ॥
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23">Chapter 23: मकाराद्यः ॥<a class="headerlink" href="#chapter-23" title="Permanent link">&para;</a></h1>
+<h2 id="231">23.1 मकाराद्यः ॥<a class="headerlink" href="#231" title="Permanent link">&para;</a></h2>
+<p>मिज्ज. द्रखत का सत।</p>
+<p>मज्जाज-पुर्ण भूमिजात. गुगगलु। गूगल । मकर-पु० जलजन्तुविशेष । मगर ।</p>
+<p>मज्जारस-पु० शुक्र। मनि। मकरन्द-पु० पुष्परस. किञ्चलक. केशर</p>
+<p>मज्जासार-पु० जातीफल । जायफल । (न) को किल. मधुकर । फूलों का रस</p>
+<p>मज़र-न० मुक्ता. तिलकवृक्ष । मोती. फलों के बीच की तिरी. केाइल. भेंगा।</p>
+<p>सेरसा का पेड़ । म कुर-पुः वकुलपुष्प. केारक. आद्र्श ।</p>
+<p>मझिष्ठा-स्त्री० समझा । मजीठ । कचनार का फूल. आरसी. सीसा।</p>
+<p>मङजुमगाि-पु० पुष्पराग । पुषराज । मकुछ ] - पु० मोठ. मोथी ।</p>
+<p>मज्जूषा-स्त्री० सज्जिष्ठा । मजीठ । मकुष्ठक j</p>
+<p>मगि-पु० रत । मकूलक-पु० लघुदन्ती। छोटी दत्तनि ।</p>
+<p>मणिच्छिद्रा-स्त्री० सेर्रीषधि । मकल-पु० शिलाजतु । शिलाजीत ।</p>
+<p>मणिवर-पु० हीरा । मक्षबीय-पु० प्रियालवृक्ष । चिरींजी का</p>
+<p>मणिमन्थ-पु० सैन्धवलवगा। संधानिमक पेइ. गादनी का पेड़ ।</p>
+<p>मगुठक-न० माठ । मठोलिया । मच-न० पुष्यविशेष (स्त्री) (घा) स्रोष-</p>
+<p>मराड-न० पुः सर्वात्रायरस (पु) एरराड- धिविशेष ।</p>
+<p>वृक्ष. शाकविशेष. । मांड. एररडी का मङ्गलच्छाय-पु० वटवृक्ष । बड़ का पेड़ ।</p>
+<p>पेड़ । कि विकेश भङ्गलप्रदा-स्त्री० हरिद्रा । हल्दी ।</p>
+<p>मरहक-पु० माधवीलता. मांड। माधवी. मङ्गल्य-न० द्धिः चन्दनः स्वर्णः सिन्दूरः</p>
+<p>मांड़ । (पु) अप्रवत्थ. विलव. सलूरक. जीरक.</p>
+<p>मग्डलिन्-पु० विडास. वटवृक्ष. गानाश (स्त्री) (ल्या) शनी. शुक्तत्रचा. रोचना.</p>
+<p>(स्त्री)(ली) दूर्बा. समाज। विल्ली. वड प्रियङ्गु. हरिद्रा. दूर्बा. नारिकेल. क-</p>
+<p>का पेड़. गाह. सांप. दूब. मजलिस। पित्थ. । दही. संदल. सोना. सेंदुर.</p>
+<p>मरहली-स्ती० गुहूची। गुरच. गिलोय। पीपल. बेल. मसुरी. जीरा. छोकुरि.</p>
+<p>मगढा-स्त्री० सुरा. ग्रामलकी. सिष्टान- सुपेद बच. गालोचन. प्रियङ्ग. हल्दी.</p>
+<p>विशेष । शराब. आंमला. संदेश । दूव. नारियल. कैथा।</p>
+<p>मगडूक-पु० भेक (स्त्री) (का,की) मच्चि- मङ्गल्यनामधेया-स्त्री० जीवन्तीशाकवि-</p>
+<p>ष्ठालता. ब्राह्मी । मेडक. मञ्जीठ को</p>
+<p>शेष। जिवई। मङ्गर-पु० मत्स्य विशेष। मङ्गुरी मच्छली</p>
+<p>बेल. ब्राह्मी बूटी।</p>
+<p>मराडुकपर्शा-न० इपीनाक (स्ती०) (गाँ) मज्जा-स्त्री० अस्थिसार. वृक्षमारांश।</p>
+<p>खदि्रवृक्ष. वकुलवृक्ष. (स्त्री) (ना) सजीठ तत्र के सामग्री का है न मराडूर-न०पु० लोहमल। लोहेकी कीटी।</p>
+<p>म्रङ्गश. खुरा. शारिका. (स्त्री) (नी)</p>
+<p>मृगनाभि । धत्त्रह. मोम. सयनफल. मति-स्ती० बुद्धि. मुक्ता. शाकविशेष ।</p>
+<p>भारा. उड़द. खैर का पेड़. आंकुश. ञ्रकल. सोती. एक खास साक। सत्क-त्रि० सत्कुगा। खटमल. जरिस।</p>
+<p>शराब. सयना चिड़िया. कस्तूरी । सत्कृग-पु० सत्क. निः इमश्रुपुरुष. नारि-</p>
+<p>सद्नक-न० सिक्थक। भोस। केल. (स्त्री) (गा) अजातभगलोमा ।</p>
+<p>मद्नकाकूबर-पुरु पारावत । कबूतर । खटमल. खोजा झाड्मी. नारियल.</p>
+<p>मद्नपाठक-पु० कोकिल । कोइल । मत्त-पु० धत्त्रवृक्ष. केाकिल. महिष</p>
+<p>मद्नशलाका-स्ती० सारकपक्षी. को कि- (स्त्री) (त्रा) सुरा। धत्तूरे का पेड़।</p>
+<p>ला। सयना. कोइल। काइल. भेंसा ।</p>
+<p>सद्नालय-पु० भग. पद्म। कुन्त. कमला। मत्स-पु० मीन । मच्छली ।</p>
+<p>मद्यन्ती-स्त्री० मल्लिका । चम्बेली । सत्सरा-स्त्री० मक्तिका । सक्खी ।</p>
+<p>मद्यित्नु-न० मद्य । शराब । सत्स्य-मीन । मच्छली ।</p>
+<p>मदाड्य-पुः तालवृक्ष (स्त्री) (ह्या) लो-</p>
+<p>हितकिरडो । ताल का पेड़. बांसा । मत्सगन्धा-- स्ती० होवेर. मत्स्याक्षी. सकुलादिनी। हौहबेर. मछेन्दी का</p>
+<p>नदाम्यद-पु० फलकमत्स्य । फलूईमच्छी</p>
+<p>मदाहू-पु० सगमद् । कस्तूरी । पीधा. पनिसगा. जलपिपली । मत्स्या रह-न० मळली के अरहे।</p>
+<p>मदिर-पु॰ मत्त. खज्जनपक्षी. (स्त्री) (रा) मत्स्यपित्ता ] स्त्री० कटुम्बरा। कुटकी.</p>
+<p>रक्तबद्रिः सुरा। लाल खेरा. मस्त.</p>
+<p>मलोला पक्षी. शराब। गत्सशकला / २ २</p>
+<p>मदिष्टा-स्ती० महिरा । शराब । सत्स्याक्षी-स्ती० गरहदूवा. सत्स्यादनी ।</p>
+<p>मदोत्कटा-स्ती० मदि्रा। दास । दुविया. मछेद्वी ।</p>
+<p>मट्गर-पु॰ मत्स्यविशेष। नाम एक मच्छी गत्स्याद्नो-स्त्री० मत्स्याक्षी. जलपिष्य- ली। मळेळी. पनिसगा। मधन-पु० गगडेरीवृक्ष । गगोरीद्रखत ।</p>
+<p>मद्य-न० खरा। सद्।</p>
+<p>नधु-न० मद्य. क्षीर. (पु०) मधुद्रम. मथित-न० निर्जलघोल। सही. महा। सदकट-पु० खरह.। चीनी।</p>
+<p>वसलाऋषु. अशोकवृक्ष. यष्टिमधु(स्त्री)</p>
+<p>जीवन्तीवृक्ष (त्रि) सिष्ट। शराब. दूध. गद्न-पु० कामदेव. वसन्त. धूश्तर. जेठीनधु ।</p>
+<p>मधुपुष्प-पु० मधूकवृक्ष । मौहा । सधुक-न० यष्टिमधुका. त्रपु । जेठीमधु.</p>
+<p>मधुव्रत-पु० अनर । भींरा । टीनः।</p>
+<p>मधुमक्षिका-स्त्री० कीटविशेष । शहद मधुकग्ट-पु० कोकिल । कोइल ।</p>
+<p>को मक्खी । सधुकर-पु० अमर. भृङ्गराजवृक्ष। भारा।</p>
+<p>मधुमाक्षिक-न० स्वर्णसाक्षिक । सोना- खलिरां। हा सामग्रिक हरा ह</p>
+<p>मक्खी धातु । मधुकक्तंही-स्ती० बीजपूरभेद्। चको-</p>
+<p>मधुर-न० विष. बङ्ग (पु) सिष्टरस.</p>
+<p>जीवकवृक्ष. रक्तेक्षु. गुड़। जहर. टीन, तरा, निस्बू। मधुकारि } पु० अमर । भारा ।</p>
+<p>मीठा, जवक का पेड़. लालऊख. गड़। मधुकत</p>
+<p>मधुरसा-स्त्री० सूर्बा. ट्राक्षा. अङ्गर. दु- मधुगन्ध-पु० वकुलवृक्ष । मौलसिरी का</p>
+<p>ग्धिका. गम्भारीवृक्ष । मुरहरी. दाख. पेड ।</p>
+<p>अङ्गूरफल. दूधी. खस्भारी का पेड़ । मधुगायन-पु० कोकिल । कोइल ।</p>
+<p>मधुरा-स्ती० शतपुष्पा. मधुयष्टिका. मधुच्छद्रा-स्ती० मयूरशिखा । मोरशि-</p>
+<p>काकोली. शतावरी. बृहज्जीवन्ती। खा बूटी ।</p>
+<p>सैांफ. जेठीमधु. काकोली. छतावरि. मधुज-न० शिक्थक. (स्त्री) पृथिवी.</p>
+<p>बड़ी जीवन्ती। शिता। सोस. जुमीन, सिसरी।</p>
+<p>मधुरामिसि-स्त्री० शोआ का पौधा ॥</p>
+<p>मधुरेगु-स्त्री० कटमी। मधुतृग-पुः इस् । जख ।</p>
+<p>मधुल-न० मद्य । शराब । मधुटूत-पु० आखवृक्ष. (स्त्रो) (ती) पाटला। जास का पेड़. पागडरि।</p>
+<p>मधुल-न० मद्य । शराब ।</p>
+<p>मधुलिका-स्त्री० राजिका । राई । मधुद्र-पु० खमर । भींरा ।</p>
+<p>मधुलिह नधुधातु-न० स्वर्णमाक्षिका । श्रोनाम-</p>
+<p>मधुलेहिन् पु० छलि । मैांरा. शहद् क्वी घातु।</p>
+<p>मधुलोलुप की मक्खी। सधुप-पु० असर । भारा ।</p>
+<p>मधुसूद्न मधुपर्शिका-स्ती० गम्भारी. नीलिका.</p>
+<p>मधुशेष-न० शिक्थक। मोम। सुदुर्शन । खस्भारि. नील. सुदुर्शन ।</p>
+<p>मधुन्नेगी-स्ती० मूर्वा । सुरहरी । मधुपगी-स्ती० गुडूचोलता. गम्भारीवृक्ष.</p>
+<p>मधुष्टीला-स्त्री० वनमधूकवृक्ष । वनमौहा</p>
+<p>मधुसियु-पु० वृक्षविशेष । सीठासोहा- नीलीवृक्ष। गिलोय. गुस्भारी का पेडु. मधुस्तवा-स्ती० जीवन्तीशाकविशेष ।</p>
+<p>मन्था-स्त्री० वनमेथिका । वनमेथी ।</p>
+<p>मन्दट्-पु० पारिभद्रवृक्ष। फरहद् का पेड जिवई ।</p>
+<p>मन्द्सान-पु० आग्नि. प्रागा. निद्रा । मधूक-पु० वृक्षविशेष। मौहा का पेड़ । मधूकका-पु० वनमौहा ।</p>
+<p>न्त्राग. जान. नींद्। मधूच्छिष्ट-न० शिक्थक। मोम।</p>
+<p>मन्दाग्नि-पु० अल्पजठरानल । बदहज़मी अधूलिका-स्त्री० उग्रेष्ठीमधु. सूर्बा। जे-</p>
+<p>मन्दार-पु० स्वर्गीयवृक्ष । पारिजात । ठीमधु. मुरहरी. चूर्णहार।</p>
+<p>सन्मथ-पु० कवित्यवृक्ष । कैथा । मधूली-स्त्री० क्षुद्रगोधूम । छोटा गेहूं ।</p>
+<p>मन्मन-पु० गद्गद्धवनि. अमर । गुनगु-</p>
+<p>नाना. भेंगरा । मध्वित-न० शिक्थक। मोम। मध्यन-न० पु० देहगध्यभाग. (पु) सृग-</p>
+<p>मप(पु)ष्ट(क)-पु० वनमुद्ग । वन के सूंग विशेष. (स्त्री) (मा) अङ्गुलिविशेष।</p>
+<p>के पौधे। कमर. मृगा. बीच की जंगुली।</p>
+<p>मय-पु० उष्ट्र। जंट। मध्यस्थल-न० कटिदेश । कमर ।</p>
+<p>मयन-न० शिक्थक । भोम । मनःशिल-पु॰ मनोग्मा। मंछत्त.मैनशिल</p>
+<p>मयु-पु० हरिगा। छगा। मनीक-न० प्रञ्जन। काज़ल।</p>
+<p>मयूर-पु० स्वनामख्यातपक्षी । मोर । मनोग्प्रा ] स्त्री० मनःशिल। मंछिल.</p>
+<p>मयूरक-न० तुरथक(पु) अपासार्ग। तूति- मनोजा र अन्तेनशिल।</p>
+<p>या. लटजीरा । मनोरमा-स्त्री० गोरोचना । गोलोचन ।</p>
+<p>मयूरबिद्ला-स्त्री० माचिका । केवैया।</p>
+<p>मयूरारि-पु० ककलाम । गिरगट । गनोहर-पु०ं कुन्द्वृक्ष. (न)सुवर्ग्त(स्त्री)</p>
+<p>611</p>
+<p>(रा) जातीपुष्य । कुन्द की बेल. सोना.</p>
+<p>मयूराहू शिखा-स्ती० मयूर शिखा । मो-</p>
+<p>चम्बेली की बेल वा फूल।</p>
+<p>रसिखा बूटी । से विकिश्व के साम मनोह्या-स्ती० मनःशिल । मंछल. मै-</p>
+<p>मरकत-न० हरिद्र्र्शमगिविशेष। पन्ना।</p>
+<p>सरन्द (क) -न० मकरन्द् । फूतों का</p>
+<p>नशिल। मन्त्रदीधिति-पु० बहूि। आग। मन्दार--पु० इवेतार्कवृक्ष. पारिभद्रवृक्ष ।</p>
+<p>मरिच-न० स्वनामल्यातवर्तु लाकारौष धि।</p>
+<p>सुफेद् ज्याक का पेड़. फरहद का पेड़।</p>
+<p>मिरच। मन्ध--पु० दिवाकर. नेत्ररोगविशेष ।</p>
+<p>मरिचपत्रक-पु० शालमेद् । शालई ।</p>
+<p>भूरज. आंख की बीमारी।</p>
+<p>मरीच-न० खनामख्यातकटुद्रव्य। मिर्च मरुन् ) गिस्तान. मरुआ का पीधा।</p>
+<p>मर्स्सी-पु० हरिद्रा । हल्दी । महत्पल-न० घनोपल । आला ।</p>
+<p>मल-पु० न० पाप. विष्ठा. किट्ट. कर्पर. मरुन्माला-स्ती० समुद्रान्ता । लाकोइ-</p>
+<p>वात पित कफादि । गुनाह. मयला.</p>
+<p>मेल. काफ्तर। कपुरी. सुगन्धिद्रव्य ।</p>
+<p>मलज-न० पूर्य। पीप। मरुवक-पु॰ मरुवृक्ष। मरुआ का पौधा। सरुभूमि-स्त्री० निर्जलदेश। रेगिस्तान।</p>
+<p>मलद्राविन्-पु० जयपाल। जमाल गोटा मसमूसह-पुः करोरवृत । करीर का</p>
+<p>मलभुज-पु० काक । को आ। पेड़ ।</p>
+<p>मलयज-पु० न० चन्दन । संदल । महल-पुः बकः । बगुलाः ।</p>
+<p>मलयू-स्त्री० काकादुम्बरी । कठू भरिबूटी</p>
+<p>मलिन-न० तक । नहा छाछ । मरुसम्भव-न०लघुमूलिका। छोटी मूली। मह्तक-पु० सृगविशेषः मयूर । खास ह-</p>
+<p>मलौमस-न० लोह । लोहा । रिगा. मृगा. मोर।</p>
+<p>मलूक-पु० क्तनिविशेष ।</p>
+<p>मल्ल-पु० कपोल. मत्स्यविशेष (स्त्री) (ल्ली) गरोल-पु० जलजीवविशेष । मकर । मर्क-पु० देह. वायु. वानर. भेक।</p>
+<p>ला) मालती । गाल- खास मच्छली.</p>
+<p>मालती की बेल । जिसम. हवा. बन्दर. मेडक। मर्कट-पु० वानर. जर्गनाभ. विषविशेष.</p>
+<p>मल्लिक-पु॰मलिनचरणचक्षयुक्तहंस (स्त्री) मत्स्यविशेष. दुत्य । बन्दर. मकड़ी.</p>
+<p>(का) स्वनामख्यातपुष्पवृक्ष। सुपेट्हंस</p>
+<p>मालती की बेल ग एक जहर. एक खास मछली।</p>
+<p>मझिकापुष्य-न० कुटजवृक्ष । केरि आ । मर्कटतिन्दुक-पु० कुपीलु। केचिला का द्रखत. मकरतेंदू।</p>
+<p>मल्लू-पु० ऋक्ष । रोछ । सकटाम-पु० आमलकाम । रीरीआम ।</p>
+<p>मशक-पु० कीट विशेष. चर्म्स निर्मितज-</p>
+<p>लाधार. रोगविशेष । मच्छर. मशक. मर्कटी-स्ती० कर्ज्जीवृक्ष. कपिकच्छु. छand the second and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second sec पामागं। कड्जी का पेइ. किमाच का</p>
+<p>मशा ।</p>
+<p>माशपर्णी-स्त्री० माषपर्णी । वनउदीं । पेड. लटजीरा । मकर-पु० मृङ्गराजवृक्ष । घलिरा का</p>
+<p>मशुन-पु० कुक्तर । कुत्ता ।</p>
+<p>म(षि) सि-स्त्री० नसी । स्याही । यौधा ।</p>
+<p>मषिकूपी-स्ती० मस्याधार । दुआत । मत्र्यकद्ली-स्त्री० कद्ली भेद्। केला का</p>
+<p>मसरा-स्त्री० नसूरिका। नसूर की दाल भैद् ।</p>
+<p>का पुष्प । संदल. कुरैआ का पेड़. जल म(मु)सूर-पु० कलापविशेष । मसूर ।</p>
+<p>वेत. गुरशंकरी । मसूरविद्ला-स्त्री० रुष्णानिवृता । स्या-</p>
+<p>महागे।धून-पु० बृहद्वोधून । बड़ा गेहूं. हनिशोथ।</p>
+<p>दाउद्खानी गेहूं। मसूरिका-स्त्री० वसन्तरोग । चेचक की</p>
+<p>महाघोषा-स्ती० कर्कटण्डङ्गी । ककड़ा बीमारी. मसूर. अन ।</p>
+<p>श्रुङ्गी । मसगी-स्त्री० अतसी । अलसी ।</p>
+<p>महात्रम्बू-स्त्री० फलेन्द्रातम्बू। फरेद् सरकर-पु० वंश सरन्ध्रवंश। वांस. सुरा-</p>
+<p>जामुनी । खदार वांस।</p>
+<p>महानाति-स्ती० वासन्तीलता। माघवी. मस्त-न० मस्तक । माथा । मस्तक-न० प्रधानाङ्ग । माथा ।</p>
+<p>लताः।</p>
+<p>महाजाली-स्त्री० कर्कोटकीलता। खेख- मस्तिष्क-न० मस्तकभवघृताकारस्तेह ।</p>
+<p>शा की बेल। भउजा भगज ।</p>
+<p>महातर-पु० रनुही वृक्ष. बृहर्बृक्ष । सेहुं इ मस्तु-न० द्धिमगढ. द्धिजल. छाछ। मह-पु॰ महिष । भैंसा ।</p>
+<p>का पेड़. बड़ा पेड़। महती-स्ती० बहती । बरहगटा. बड़ी</p>
+<p>महादास-पु० देवदारुवृक्ष । दियार का भटकटेया ।</p>
+<p>द्रखत।</p>
+<p>नहानिम्ब-पु० विषसुष्टिकावृक्ष । वका- महाकन्द-पु० रसोनक. मूलक. राजप-</p>
+<p>इन का द्रखत. नेपाली नीम का लागडा लहसन. सूली. पियाज़।</p>
+<p>पेड़ा महाकपित्थ-पु० बिल्ववृक्ष । बेल का</p>
+<p>महानील-पु० गुगगुलु । गूगल । पेड़ । सहाकरञ्ज-पु० बृहटकरञ्ज। बडाकरंजा।</p>
+<p>महाप्राग-पु० द्रोगकाक। पहाड़ी कीवा। सहाकुसारी-स्त्री० सेवतीगुलाव ।</p>
+<p>महाफला-स्तौ० ऐन्ड्रीलता. फलेन्द्रावृक्ष. महाकुसुमिका-स्ती० गम्भारी । खम्भारि</p>
+<p>हस्तिघोषा. कट्तुम्बी । इन्दोरनि. महाकेाशातकी-स्ती० हस्तिघोषा. सहा-</p>
+<p>फरेंदजामुनी. नेनुआ. कड्ई तोंबी।</p>
+<p>महाबला-स्ती० सहदेवी। सहदेघिया। फला। नेनुआ। महागद-पु० ज्वररोग । बुखार की बी-</p>
+<p>महामाष-पु० राजनाष । लोविया ।</p>
+<p>महासुनि-पुः ग्रगस्त्य. तुम्बुह्रवृक्ष (न) मारी।</p>
+<p>C PLOTTEDE SPIN महागन्ध-न० हरिचन्दन (पु) कुटनवृक्ष</p>
+<p>धन्याक। अगस्यतुम्बुसबीज. धनिया। महामूल-पुः राजपलारङ् । बड़ा पियाज.</p>
+<p>महाबीरा-स्त्री० जोषधिविशेष। पातालगरुडी. छरहटा ।</p>
+<p>महाशङ्घ-पु० मनुष्यास्थि. ललाट । इ- महामेदा-स्ती० आषध विशेष ।</p>
+<p>न्सान की हड्डी. माथा। महामोही-स्त्री० धूस्तरवृक्ष । धतूरे का</p>
+<p>महाशतावरी-स्ती० बृहच्छतावरी । बड़ा पेड़ ।</p>
+<p>शतावरी ।</p>
+<p>Contract 1 महायोगेश्वरी-स्त्री०नागद्मनीका पौधा</p>
+<p>महाशलक-पु० सरस्यविशेष । चिंगड़ा महारजत-न० सुवर्गा. धूस्तरवृक्ष । सोना.</p>
+<p>मच्छली ते हरत है कर दर्शनि कर धत्तरा । अन्य मेन मेन मेन मेन मेन</p>
+<p>महाशालि-पु० ठंढकालीधानविशेष । महारजन-न० कुसुरमपुष्प. स्वर्ण । कु-</p>
+<p>महाशुभ्र-न० रजत । चांदी । सुम्में का फूल. सोना।</p>
+<p>महाशोषिर-पु० द्न्तनांसपकनावे और महारस-न० काञ्जिक (पु) रसराज ।</p>
+<p>मुख में पीड़ा हो।</p>
+<p>E COMPTONIO INC. कांजी. पारा ।</p>
+<p>महाम्रावणिका-स्त्री० सुरखी। गोरखमु- महारसाष्टक-न० अष्टधातुविशेष. तद्य-</p>
+<p>गडी बूटी । था । १ दरद. २ पारद. ३ सस. ४</p>
+<p>महाषष्टिक-पु० गर्भपक्तधान्यविशेष सेढ़- वैक्रान्त. ५ कान्त. ई अस्रक. ७ मा-</p>
+<p>धानना, प्रकृत अलग हो सिक ८ विमल।</p>
+<p>नहासफर-पु० पपतामच्छली । महाराज-पु० नख। नाखून।</p>
+<p>नहासह-पु० वागापुष्प(स्त्री)(हा) माव-</p>
+<p>पर्णी. कुलक । वाणपुष्प. वनउदी. महाराष्ट्री-स्त्री० गजपिप्पली। गजपीपरि महारूप-पु० सर्जरस । राल ।</p>
+<p>कृता । महारोग-पु॰ पापरोग अष्टविध यथा-</p>
+<p>महिल्या-स्त्री० रेणुकानामगत्यद्रव्य. प्रि- १ उन्माद. २ त्वग्दोष. ३ राजयत्मा.</p>
+<p>यङ्गलता । खुराबूदार चीज (रेगुका) ४ रवाम. ५ मधुमेह. ६ मगन्दर. ७</p>
+<p>मिरच के सदूश होती है। उद्र. ५ अप्रमरी।</p>
+<p>महिलाहूया-स्ती० गत्वप्रियङ्ग । खुशजू- महालोल-पु० काक। कौद्वा।</p>
+<p>दार चीज. मेहदी के बीजा।<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">1</a></sup> मही-स्त्री० हिलमोचिका । एक साग-</p>
+<p>मांकन्द-पु॰ आम्नबृक्ष(स्त्री)(न्दी) आम-</p>
+<p>विशेष । महास तेम् महास</p>
+<p>लकी. पीतचन्दन। आम का पेड़. महीन-न० आर्द्रक। आदरक।</p>
+<p>आंसला. जुर्द्सन्दल। महेर(फ) गा ] स्त्री० शज्जकी खदु।</p>
+<p>माक्षिक-न० मधु । सहद । महेस्सा ्रिंश्वर व्यानाय</p>
+<p>माक्षिकधातु-न० स्वर्णमाक्षिक । सोना- महैल्या-स्त्री० स्यूलेला। बड़ी इलाइची</p>
+<p>मक्खी।</p>
+<p>माक्षिकवान्तपुष्परस-न० मधु। सहद । सहोत्पल-न० कमल । कवल ।</p>
+<p>भागधी-स्त्री० यूथिका. विष्यली. श- कहोद्री-स्त्री० महाशतावरी । बड़ी छ-</p>
+<p>र्करा. । जूही. पीपल. चीनी ।</p>
+<p>तावरि । महोन्नत-पु० तालवृक्ष । ताड़ का पेड़।</p>
+<p>मांगल्या-स्त्री० रीठा।</p>
+<p>मार्गविशोधन-न० मूत्रपुरीषसंगेविकर्षणं महोरग-न० तगरमूल। तगर की जड़।</p>
+<p>विगृह्य कर्षगां। विद्य के विद्यालय कर महोष्ट्री-स्ती० बृहती। बड़ी मटकटैया।</p>
+<p>माचिका-स्त्री० प्रस्थिका. सक्षिका । महौषध-पु॰ शुंठी(न)लशुन (स्त्री)(धि) दूर्वा. लज्जालु लता. महास्तानीय दू-</p>
+<p>केवे आः सक्खी।</p>
+<p>मार्गक-न० कन्द्विशेष(पु) स्वनामच्या- व्यविशेष. (स्त्री) (धी) ब्रह्ममगडुकी ।</p>
+<p>तवृक्ष। मानकन्द. माग्राक का द्रखत। सोंठि. लहसन. दूब. लाजवन्तीवेल.</p>
+<p>मागिषय-न० मगिविशेष (स्त्री) (क्या) न्हानेकी द्वाई यथाः-१ सहदेवी. २ व्याघी. बला. ४ प्रतिबला. ५ शङ्ख-</p>
+<p>पद्धी। मानकरत. छिपकली।</p>
+<p>माशिवयकद्ली-स्त्री० कद्लीभेद । बड़ा पुष्पी. ६ चिही ७ अष्टमी. ८ सुवर्चला.</p>
+<p>केलाणाः ३ अध्यम् २ स्थाकः १ ब्रह्ममराडूकी बूटी।</p>
+<p>मा शिमन्थ-न० सैन्धवलवरा। संधानिसक मांस-न० रक्तजधातुविशेष (पु) कालः</p>
+<p>मागडूकी-स्त्री० ब्रह्ममागडूकी । ब्राह्मी। कीट । मास. गोइत. वक्त. कीड़ा ।</p>
+<p>मातुल-पु० ब्रीहिविशेष. मद्नवृक्ष. सांसफला-स्ती० बृन्ताकी । बेंगन ।</p>
+<p>धूस्तरवृक्ष। धान. सयनफल. धत्तरा। मांसरोहिगी-स्ती० रोहिगी झोषधि।</p>
+<p>मातुलपुत्रक-पु० धत्तूरवृक्ष । धत्तरा । मांसश्टङ्गाटक-न० किमामगोइत।</p>
+<p>मातुलानी-स्त्री० भंगा । भांग । मांससार(स्नेह)-पु० मेद, सिज्ज। चर्बी। मांसिनी-स्त्री० जटामांसी । जटामां-</p>
+<p>मातुलुङ्ग-पु० बीजपूर. दाडिम। विजौरा</p>
+<p>निम्बू. श्रनार।</p>
+<p>1. 117. 2 सी द्वाई। माद्क-पु०दात्यहपक्षी । पपीहा ।</p>
+<p>माकेव (र) पु० भृङ्गराज । घमिरा । मादन-न० लवङ्ग. (पु) कामदेव. मद-</p>
+<p>मार्का राडका ] स्त्री० भूककोंटकी ।</p>
+<p>मार्कगडी / अुइखेखसा । नवृक्ष. धूस्तरवृक्ष. (स्त्री०) (नी) विजया। लौंग. मयनफल का पेड़.</p>
+<p>माग-पु० पथ. गुद्, अपान. मुगमद । धत्तरे का पेड़. भांग।</p>
+<p>वाट. गुदा. कस्तूरी । मादिनी-स्त्री० विजया । भांग ।</p>
+<p>मार्ज्जार-पु० रङ्गचित्रक. विडाल. (स्त्री) माधव-पु० वसन्त. मधूक. (स्त्री) (वी)</p>
+<p>(री) विडाली. मृगमद्। विल्लार. स्वनामच्यातलताविशेष. मदिरा. तु-</p>
+<p>विल्ली. कस्तूरी।</p>
+<p>1. 1977 1 1 S लसी । मोसम वहार. मौहा. माधवी</p>
+<p>माज्जीरगन्धिका-स्त्री० मुद्गपर्शी । वन- बेल. शराब. तुलसी का पौधा।</p>
+<p>मंग। माधुर-न० मल्लिका (स्त्री) (री) मदिरा.</p>
+<p>मार्जित-त्रि० शोधित. तीक्ष्णीकृत (स्त्री) माधुर्य। मालती. शराब. मिठास।</p>
+<p>(ता) रसाला। साफ किया हुआ. माध्याह्निक-पु० जपापुष्प। दुपहरिया।</p>
+<p>तेज़ किया हुआ. द्ही. घी. निरच. माध्वक-न० मधुजातमद्य । मधुकपुष्पों</p>
+<p>शहद वगैरह चीज़ें मिला. काफूर की</p>
+<p>CONTRACT OF D की शराब।</p>
+<p>खुशवोई देकर बनाई हुई चटनी। माध्वी-स्त्री० मद्य. मतस्य । शराब.</p>
+<p>मार्तगड-पु० सूच्ये. अर्कवृक्ष. शूकर । मच्छली ।</p>
+<p>आफताब. आक का पेड़. सुआर । माध्वीक-न० मद्य. (पु) मधु । शराब.</p>
+<p>मार्तिक-पु० शराब (त्रि) मृत्तिका नि- सहत ।</p>
+<p>मित। प्याला मट्टी का।</p>
+<p>HAR IN MARK मान-न० मानकन्द् ।</p>
+<p>मानसाः-पु० रजस्तमः सम्भूताः कामा- मानिका-स्त्री० मद्य । शराव ।</p>
+<p>द्यः । मानुषमूत्र-न० मनुष्यमूत्र । आद्मो का</p>
+<p>माच-पु० मारिषशाक। मरसा का साग. मूत्र in the allered above allered</p>
+<p>मालक-पु० निम्बवृक्ष. (न०) स्यलपद्म. मान्द्य-न० कुन्दपुष्य ।</p>
+<p>(स्त्री) (का) । नीम का द्रखत. सू- मायु-पु० पित्त । धातुविशेष ।</p>
+<p>र्यमुखी का फूल. माला। मार-पु० धूस्तर । धत्तूरा ।</p>
+<p>मालती-स्त्री० जाती । चम्बेली । मारष-पु० मारसासाग. महसका साग।</p>
+<p>मालतीपत्री-स्त्री० जातीपत्री । जलव- मारीच-पु० एला । इलायची ।</p>
+<p>त्री. जवित्री ।</p>
+<p>मालतीफल-न० जातीफल । जायफल । माहत-पु० महजा। भालव्य-पु० चन्द्नवृक्ष। सन्द्लका वृक्ष</p>
+<p>टामासी (क) (क) केल केल के कि मालातृगाक-न० भूस्तृगा । खूंब. भूचास.</p>
+<p>मिष्टनिम्बूफल-न० मिष्टनिम्बू । बताई.</p>
+<p>मीठानीबू । का को को को का रहाता धरती का फूल।</p>
+<p>निष्टाल-न० मधुरद्रव्य । निठाई । मालिक-पु० नल्लिकापुष्प। मालती का</p>
+<p>मिश्रपुष्पा-स्त्री० मेथिका. वनमेथिका । मालूर-पु० विल्व. कपित्थ। बेल. कैथा।</p>
+<p>मेथी. वनमेथी। मालेया-स्त्री० स्यूलेला। बड़ीइलायची।</p>
+<p>मिशि-स्ती० शतपुष्पा । सेंग्म । माष-पु० ब्रीहिविशेष. परिमागविशेष।</p>
+<p>मिन्नेया-स्ती० शतपुष्पा । सोंछा ।</p>
+<p>मिहिका-स्ती० नीहार. पाला । कारा उड्द. नासा ।</p>
+<p>मिहिर-पु० सूर्य्य. अर्कवृक्ष । आफताब. सावक-पु० मासक । मासाभर ।</p>
+<p>आकका पेड़ । माषपर्धी-स्ती० माषपर्धी । बनउइद । माषबटी-स्ती० मेथौरी। बरी।</p>
+<p>मीन-पु० मत्स्य ।मच्छनी । मास (स्)-पु० माषकपरिनाग. मासा.</p>
+<p>मोनागड-न० मत्स्यागड (स्त्री) (गडी)</p>
+<p>शर्करा। मच्छली का अखडा. चीनो । सहीना। सासन-न० सीमराजी । एक द्वाई ।</p>
+<p>मुकन्द्क-पु० पलागडु । प्याज ।</p>
+<p>मुकुन्द-पु० रत्नविशेष. कुन्दुरुवृक्ष. पार- सासर-पु० भक्तसमुद्भवमगढ । माग्ड । मासुरी-स्त्री० रमश्रू। दाढ़ी।</p>
+<p>द्र। एक खास जवाहर. कुन्दफूल का</p>
+<p>द्रखत. कुंदुरू यह सुगंघद्रव्यशलको माहिष-न० महिषदुग्धघृतादि. (त्रि०)</p>
+<p>गोंद् है पारा । महिषम्रङ्गादि । भैंस का दूध वगैरह. सेंस के सींग वग़रह।</p>
+<p>मुकुरू-पु० दर्ण्यग. बकुलवृक्ष. कोरक. साहिषघृत-न० सहिषाउय । भेंस का</p>
+<p>कुलालद्राड । शीशा. मालती का</p>
+<p>पौधा. कली. कुम्हार की लकड़ी। ची। माहिषद्धि-न० महिषद्धि। भैंस का द्ही ।</p>
+<p>मुकुष्ट (क)-पु० वनमुद्ग । मोथी. मोठ । माहिषनवनीत-न० महिषनवनीत ।</p>
+<p>मुक्तपत्राह्य-न० तालशीपत्र । भेंस का सक्लन।</p>
+<p>मुक्तबन्धना-स्त्री० वार्षिकबेलानामक- माह्यी-स्ती० गौ। गाय।</p>
+<p>लता । वर्षाती बेला । मिथिनि-स्ती० मेथिका.</p>
+<p>मुक्ता-स्त्री० मौक्तिक । मोती ।</p>
+<p>वनमेथिका. सेथी, वनमेथी।</p>
+<p>मुक्ताफल-न० कर्पूर- भौक्तिक. लवली- फल। काफ्रा. मोती. सीताफल।</p>
+<p>मुद्ग-पु० धान्यविशेष । मूंग । मुक्तामोद्क-न० निष्टानविशेष । मोती-</p>
+<p>मुद्गपर्शी-स्त्री० वनमूंग । चूर के खडू।</p>
+<p>सुद्रबटका ] स्त्री० मूंगवरी । मुंगीरी ।</p>
+<p>मुद्भवटी जे स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का स्वयं का मुक्ताशुक्ति-स्त्री० शीपी । शीप ।</p>
+<p>मुद्गभुज-पु० घोटक। घोड़ा। मुख-न० वक्त. (पु) लकुच । मुंह. बढ़-</p>
+<p>मुद्गर-न० मल्लिकापुष्यविशेष । मालती हल. ढेजद्रखत ।</p>
+<p>का फूल ा मुखज-पु० दन्त । दान्त ।</p>
+<p>मुद्गन-म० रोहिषतृगा । हरद्वारीकुश. मुखदूबक-पु० पलाराडु । प्याज ।</p>
+<p>ज्य रांकुशाः। मुखपूरग-न० गरह्व. ग्राम । चुली. लुक्मा । हिंदे । स्वयन्त्र हा देवना विव</p>
+<p>मुद्गार्द्र कबटा-स्ती० प्रद्वरा ।</p>
+<p>मुनि-पु० बङ्गसेनवृक्ष. पत्ताशवृक्ष । मुखप्रिय-पु० नारङ्गी।</p>
+<p>अगस्त्यवृक्षः दाख का पेड़ा मुखर-पुः काक. शङ्ख । कौआ. शङ्ख । मुखरोग-पु० आस्यरोग । सुंह की बी-</p>
+<p>मुनिद्रम-पु० वङ्गसेनवृक्ष । अगस्त्यवृत्त ।</p>
+<p>मुनिनिर्मित-पु० डिंडिश । मारी यह ६५ प्रकार की होती है।</p>
+<p>मुनिपित्तल-न०ताम्र। तांघा । मुखशोधिन्-पु० जम्बीर। जम्भीरीनिम्बू मुख शोष-न० पिपासा। प्यास।</p>
+<p>मुनिपुत्र-पु० दमनक । द्वना मुचक-पु० लाक्षा । लाख । लिख</p>
+<p>सुनिपुष्य-पु० अगस्त्यवृक्ष । अगस्त्य का सुचुकुन्द-पुः पुष्पवृक्षविशेष । मो तिये</p>
+<p>पेड़रा, राष्ट्र मालकार गार्थ :------</p>
+<p>मुनिपूग-पु० गुवाकविशेष । रामसुपारी। का पौधाः। स्टाइट स्टीमेरे व मुझ ो पु० मुझुतृ गविशेष । मूंज ।</p>
+<p>मुनिभेषज-न० अगस्त्य. हरीतको. ल- मुञ्जातक 🥤</p>
+<p>द्धन । अगस्त्य का पेड़ । हरड. फाकह सुगड ो न० शिर. सस्तक।</p>
+<p>मुरा-स्त्री० मूर्वा । मुरहरी एकाङ्गी । मुराडक) न० सर. माथा।</p>
+<p>मुश(स)ली-स्त्री० तालमूली. गृहगोधि-</p>
+<p>का। मुसली द्वाई. छिपकली। मुगडतिका-स्त्री० मुगडी । मुंडी बूटी ।</p>
+<p>मुष्क-पु० अगडकेष. वृक्षविशेष। अगड- मुग्डित-पु० लोह । लोहा ।</p>
+<p>केाष. कठ पांडरि बूठी । मुगडी-स्त्री० मुगडी. ष्टङ्गहीनमृग मुर्खीबूटी. हरनी ा हिन्हती</p>
+<p>मुष्टि-पुं० स्त्री० पलपरिमाग. बदुपागि।</p>
+<p>चार तोले. मुद्दी । । गण्ण मुद्रि-पु० मेघ. कामुक. भेक। बाद्ल. अर्याश. मेडुक ।</p>
+<p>मुष्ठक-पु० राजसर्वप । राई. सरसों ।</p>
+<p>1. 2010 मुस्त ] -न० मुन्धा । नागरमोधा ।</p>
+<p>मूषीक-पु० स्त्री इन्टुरु चूहा। मुस्तक हो हे रे शिवन हो जिल्ला है कि जिल्ला है कि जिल्ला है कि जिल्ला है कि जिल्ला है कि जिल्ला है कि जिल्ला है</p>
+<p>मृक्षग-न० नवनीत । नेनू ।</p>
+<p>मृग-पु० पशुमात्र. हस्तिविशेष. मृगना- मुस्ताद-पु० शूकर । सुन्नर ।</p>
+<p>भि. कुरङ्ग । हैवान. खास हाथी. क- सुस्ताभ-न० नागरमुन्था । नागरमोथा। सूत्र-न० उपस्यनिर्गतजल । पेशाब ।</p>
+<p>स्तूरी. हरिगा। मूत्रल-न० त्रपुष (त्रि) मूत्रवर्द्धक (स्त्री)</p>
+<p>मृगधूर्त(क)-पु० ऋगाल। गीदड़. सियार</p>
+<p>मृगनामि(जा)-पु०स्त्री०सृगनद् । कस्तू री (ला) कर्कटी । भखड़ा. पेशाब बढ़ा- ने वाली दवाई. खीरा. ककड़ी।</p>
+<p>मृगपालिका-स्त्री० कस्तूरी सृग । मूत्राघात-पु० मूत्ररुच्छूरोग । पेशाब ब-</p>
+<p>मृगमद्-पु० मृगनाभि । कस्तूरी । न्द्की बीमारीहारहरियात कंट-मी</p>
+<p>मृगा-स्त्री० इन्द्रवारुगी । इन्दोरगि । मर्च्चा-स्ती० रम्मोह । बेहोशी ।</p>
+<p>मृगाक्षी-स्त्री० इन्द्रवारुगी। इन्होरगि</p>
+<p>मृगाङ्क-पु० चन्द्र. कर्पूर. वायु । चांद्. मूर्च्छापह - न० जल । पानी । मूच्छोपिपासापह</p>
+<p>काफूरः हवाः। मूर्दुपणिं े -स्ती० आतपत्र। द्वाता।</p>
+<p>मृगाद-पु॰ व्याघ्र । चीता । मूर्दुकर्पारी जिल्ला समस्य महानेह</p>
+<p>मृगादिनी-स्ती० बृहदेन्द्री । बड़ी इ- मूर्दुज-पु० केश । बाल ।</p>
+<p>न्दोरनि । इत्रक्ष ३ तप्राहर अवन्तर हा मूर्दुन्-न० शिर. मस्तक । सर. नाथा।</p>
+<p>मृगान्तक-पु० चित्रव्याघ्र । चीता वाघ।</p>
+<p>मृगारि-पु० सिंह. व्याघ्र. कुक्तूर. रक्त- मूर्बा-स्त्री० मुरा । मुरहरी । मूलक-न० कन्द् विशेष । मूली ।</p>
+<p>शियु। शेर. बाघ. कुत्ता. लालसुहां- मूलकपत्र-न० मूली के पत्ते।</p>
+<p>जने का पेड़ा। का किस्ताहर मूलकपोतिका-स्त्री० लघुमूली । छोटी</p>
+<p>मृगी-स्त्री हरिग्री. अपस्माररोग । हthe other that the party - मूली भा गो झलाल करितन किर्त</p>
+<p>रनी मिरगी।</p>
+<p>मृणाल-न० पु० पद्मनाल (न) बीरगा- मूला-स्त्री० शतावरीलता । छतावरि ।</p>
+<p>मूल । कमल की नाल. खस । मूलिन्-पु० वृक्ष (न) मूलक (स्त्री) ज्येष्ठी ।</p>
+<p>मृगारभमूल-न० भिसिग्ड । असेड़ । पेड़. मूली. छिपकली । मूब(बिक)-पु॰ मूबिक (स्त्री) (का)। मूसा</p>
+<p>मृणालिन्-पु० कमल (स्त्री)(ली) पद्मिनी चूही।</p>
+<p>सृत्ता-स्ती० सौराष्ट्रीमृत्तिका । सोरठी मूण(षी)-स्ती० तैजसवर्तिनी. स्त्री मू-</p>
+<p>मांदी । a chiere</p>
+<p>1.1000.0000</p>
+<p>पानी. ज्रोला. द्रिया का पानी। मांटी ।</p>
+<p>मेघयोनि-पु० धूम । धुं आं। मुलिका-स्त्री० सृद्रा । मट्टी ।</p>
+<p>मेघरवा-स्त्री०पु० सयूर । मोर । मृद्नी-स्ती० सौराष्ट्रीमृत्तिका। सोरठी</p>
+<p>मेघवहि-पु० बजाग्नि । बक् । माही ।</p>
+<p>Cit - Ditter</p>
+<p>मेघागम-पु० वर्षाकाल । वरसात । मृदुच्चद-पु० ककुन्दर (स्त्री) (दा) क्षुद्र- खर्जूर । कुकरें। धा. खज्जी ।</p>
+<p>मेचक-न० प्रत्थकार. नीलाजुन (प्) धूम.</p>
+<p>शोभाजुन । ज्रन्धेरा. स्याह सुरमा. सृद्पुष्पा-स्त्री० शिरीषवृक्ष । सिरसा का प्रेड । अन्यत्व प्रम महत्वका</p>
+<p>धंगां. सोहांजना का पेड़।</p>
+<p>मेट(ढू)-पुः शिम्न. मेष. मेघ। केर. सृदुरेचिनी-स्त्री० मार्क्त रिडका । भूइखे-</p>
+<p>T A TRACT SPACE</p>
+<p>लिंग. मेढा. बादल। खसा ।</p>
+<p>मेद्पुच्छ-पु० दुम्बामेष । दुम्बामेढा । मृदुल-न० जल (त्रि) कामला। पानी सुचायन ।</p>
+<p>मेदा-स्ती० मेदा आवधविशेष।</p>
+<p>मेदिनी-स्त्री० कारमरी । खन्मारि. सृदुला-स्त्री० पिगडलर्जुरिका। सुलेमानी पिर्डखजूर । काल कालकार्यातान</p>
+<p>जमीन ।</p>
+<p>मेदोगला-स्ती० लज्जालूमेद. अलंबुषा। सृद्र-पु० मत्स्य विशेष । खास मच्छली ।</p>
+<p>मेदौष्ठरोग-पु० मेदासंवन्धी आष्ठरोग । मुखी(का)-स्त्री० कामलाङ्गी. ट्राक्षा ।</p>
+<p>मेथि-स्ती० मेथिका बनमेथिका । मेथी. नाजनीन. मुनका।</p>
+<p>बनमेथी । मृष्ट-न० मिरच (त्रि) शोधित। स्याह</p>
+<p>मेथिका-स्त्री० " " । " " । मिरच. मांजा हुन्ना ।</p>
+<p>Real Provider</p>
+<p>मेधाविन्-पु० शुकपक्षी. मदिरा। शुक- मृष्टि-स्ती० विदारीकन्द् । गेरिड ।</p>
+<p>पक्षीः तोताः शराब मेक-पु० जाज. स्तम्भ । बकरा. खम्भ ।</p>
+<p>मेथ्य-पु० खद्रि. यव. छाग (त्रि) पवित्र मेखला-स्त्री० पृष्णिपणीं। पिठवन।</p>
+<p>(स्त्री) (ध्या) केतकी. बचा. रोचना. मेचकफ-पु० करका। ज़ीला।</p>
+<p>शमी। खैरा. जैंा. बकरा. पाक. केवडा. मेघज-त्रि० मेघभवयस्तु. बृहत्सुक्ता ।</p>
+<p>बच. गोलोचन. बीकुरि। बाद्ल से पैदा हुआ बड़ा मीती।</p>
+<p>मेरक-पु० यक्षधूप। राला। मेचनाद-पु० पलाशवृक्ष. तराडुलीय.</p>
+<p>मेरुद्रगड-न० पृष्टमध्यस्थितास्थि । कंग- शाक (स्त्री)(दी) मयूर (न) मेघशब्द ।</p>
+<p>रोड़ ।</p>
+<p>ढांख. चवराई. मोर. बादुल की गरज।</p>
+<p>सेमरा. केला । स्राहीः नीलः दुकानाः</p>
+<p>मोचाट-पु० रुणा गीर. चन्दन । स्याह- मेष-पु० पशुविशेष (स्त्री) (षी)स्त्रीमेष ।</p>
+<p>जीरा. सन्दल। मेढाः मेढी ।</p>
+<p>मोचस्ताव-पु० मोचरम । सिम्बल का मेणवल्ली-स्त्री० मेषण्टंङ्गी । मेटाशिङ्गी ।</p>
+<p>गोंद.७) तिले जनकत सेवलोचन-पुश्चक्रमई । चकवड़का पौधा</p>
+<p>मोठा-स्त्री० नागद्सनी । नागफनी मेषश्रङ्गी-स्त्री० मेषबल्ली । मेढासिंही ।</p>
+<p>का पौधा । मेषिका-स्ती० मेषी । मेढी ।</p>
+<p>मोदक-पु० न० खाद्यविशेष. लड्डुक । मेह-पु० प्रमेहरोग. मेष. मूत्र। जरि-</p>
+<p>लडुमा । अर्थी आज विकितना निर्मेत यान की बीमारी. मेटा. मूत।</p>
+<p>मोदन-न० शिक्यक। मोम। मेहन-न० शिम्ना.मूत्रा.सूत्रोत्सर्ग (पु)मुष्क-</p>
+<p>मोद्नी-स्त्री० अजमोदा. मल्लिका. यू- ब घुझ (स्त्री) (ना) लिङ्गा मृत. पेशाब-</p>
+<p>थिका. कस्तूरी. मदिरा। अजवाइनि. निकलना.नाम एक द्रखत का आरत।</p>
+<p>मालती. जूही. कस्तूरी. शराब । मैरेय-पु० मद्यविशेष । शराब ।</p>
+<p>मोमाचिका-स्त्री० मत्स्यविशेष। मळली। मैलन्द-पु० स्नमर । भौंरा । हिल्ह</p>
+<p>मं रठ-न० विकतदुग्धभवजल। बैठे हुये मोक्ष-पु० मुक्ति. पाटलिवृक्ष. मोचन.</p>
+<p>दूधका पानी। के जीवन ( स्टार्ट) मृत्यु। नजात. एक खास द्रखत प-</p>
+<p>मोरठा-स्त्री० मूर्वालता । मुरहरी । लाश के सदूश होता है. छुड़ाना. मौत।</p>
+<p>मोहिनी-स्त्री० घटपत्री। मोक्षक-पु० मोक्षवृक्ष. काष्ट्रपाटला ।</p>
+<p>मौकुलि-पु॰ काक। कौआ। मोक्ष का पेड़. कठपाडरि।</p>
+<p>मौक्तिक-न० मुक्ता । मंग्ती । मोध-न० पुष्पविशेष । खास फून ।</p>
+<p>मौद्गलि-पुः काक । कोआ । मोघा-स्ती० पाटना । पागडति ।</p>
+<p>मौलि-पु० चूड़ा. किरीष्ट. मस्तक (पु) मोच-न० कदलीफल(पु) शोभाजुनवृक्ष। कले का फल. सहाजुने का पेड़।</p>
+<p>अशोकवृक्ष(स्त्री)(ली) भूमि। चोटी. सोचक-पु॰ मोक्ष. कद्ली, शिग्र. विरागी</p>
+<p>ताज. माथा. अशोक का पेड. जमीन। नजात. केला, सहांजने का पेड़. बै-</p>
+<p>रलेच्छ-न० हिङ्गुल । ईगुरूधातु ।</p>
+<p>रलेच्छकन्द-पु० लशुन. पलागढा । लहस- रागी. नजातदिहन्दा। मोचनिय्यास ] पु० मोचरस। सिमवल</p>
+<p>न. प्याज् ।</p>
+<p>रलेच्छमुख-न० ताम्रधातु । तांबा ।</p>
+<p>का गोंदु । मोचरस</p>
+<p><em>Scan pages 143–156 of the <a href="https://archive.org/details/b30094665">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p149-1">
+<p>महालोह-पु० जयस्कान्त. चुम्बक । महिब-पु० खनामच्यातपशुविशेख(स्त्री) मकनातीस । (षी) औषधविशेष. महिषी । भैंसा. महावरा-स्त्री० दूबो। दूब। द्वाइ का नाम. भेंस। महावरोह-पु० सक्षवृक्ष । पाकड़ का महिषमस्तक-पु० ठंढकालीधानविशेष । महिषास-पु० गुग्गुलु । गूगल । द्रखत । A [Skt.]&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-20.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. भकाराद्यः ॥">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. भकाराद्यः ॥
+</div>
+</div>
+</a>
+<a href="chapter-22.html" class="md-footer__link md-footer__link--next" aria-label="Next: 24. यकाराद्यः ॥">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+24. यकाराद्यः ॥
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

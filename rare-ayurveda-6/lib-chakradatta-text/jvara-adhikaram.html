@@ -1,0 +1,1012 @@
+
+<!doctype html>
+<html lang="te" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-chakradatta-text/jvara-adhikaram.html">
+<link rel="prev" href="chakradatta-2.html">
+<link rel="next" href="atisara-adhikaram.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Jvara Adhikaram - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-jvara-adhikaram" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Jvara Adhikaram
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chakradatta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chakradatta.html" class="md-nav__link">
+<span class="md-ellipsis">
+Chakradatta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chakradatta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Chakradatta (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Jvara Adhikaram
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="jvara-adhikaram.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Jvara Adhikaram
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-jvara-adhikaram" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Jvara Adhikaram
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="atisara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Atisara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atisara-adhikaram-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Atisara Adhikaram (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grahani-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Grahani Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arsas-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Arsas Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agnimandya-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Agnimandya Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krimi-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Krimi Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pandu-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Pandu Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rakta-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rakta Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajayakshma-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Rajayakshma Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasa-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Kasa Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hikka-shvasa-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Hikka Shvasa Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swara-bheda-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Swara Bheda Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arochaka-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Arochaka Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chardi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chardi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trishna-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Trishna Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murccha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Murccha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mada-atyaya-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Mada Atyaya Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dah-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Dah Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unmada-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Unmada Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apastara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Apastara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vata-vyadhi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Vata Vyadhi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vata-rakta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Vata Rakta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amavata-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Amavata Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parinama-shoola-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Parinama Shoola Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udavarta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Udavarta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gulma-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Gulma Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hrid-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Hrid Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutrakrichchra-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Mutrakrichchra Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutraghata-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Mutraghata Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashmari-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Ashmari Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prameha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Prameha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shotha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Shotha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udara-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Udara Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pleeha-rogadhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Pleeha Rogadhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shotha-adhikaram-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Shotha Adhikaram (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vridhi-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Vridhi Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gala-gandha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Gala Gandha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shripada-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Shripada Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viddha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Viddha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vrana-shotha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Vrana Shotha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nadi-vrana-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Nadi Vrana Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagandara-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Bhagandara Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upadamsa-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Upadamsa Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagna-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Bhagna Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kushtha-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Kushtha Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udardaka-sita-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Udardaka Sita Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amla-pitta-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Amla Pitta Adhikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amra-adhikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Amra Adhikaram
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-jvara-adhikaram" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Jvara Adhikaram
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-jvara-adhikaram">Chapter 1: Jvara Adhikaram<a class="headerlink" href="#chapter-1-jvara-adhikaram" title="Permanent link">&para;</a></h1>
+<h2 id="11-jvara-adhikaram">1.1 Jvara Adhikaram<a class="headerlink" href="#11-jvara-adhikaram" title="Permanent link">&para;</a></h2>
+<p>చక్ర త్రాధికారము.</p>
+<p>నవజ్వ రే దివాస్వప్త స్నాన్యాన్యామ్ మైథునమ్,</p>
+<p>కోధప్రవాతవ్యాయామ కషాయాం శృవివర్ణ యేత్.</p>
+<p>హుట మొదలను వైద్యుఁడగువాఁడు గోగమును చక్కుఁπ పరీక్షచేయువలల లు స్రాతా జివ్యా సారోగ మునకు తగినయా షధము నీయ పల చుందు. ్రైత్రా జ్వరము వ చ్చినవాడు వగలునిదురపోవుట, స్నానము జేయుట, తలనం కి కొనుట, భుజించుట, స్ట్రీసంగమమును చేయుట, కోపమునొందుట, వాతము సెక్కువరణేయుప్రసలను చేయు ా.ట, శరీవపరిశ మలను చేయుట, కషాయయూలనుత్రాగుట మున్నగుపనుల వదలి పెట్టవల యును. ఇచ్చట రోగమును పరీశ్ర చేయుట యళమాటకు అర్థ మేమనగా - ఏవ్యా ధియో ఎట్టులు వచ్చినదో మున్న గునినరములను రోగిని అడిగియును, ఏయేనాడి ఏయే విధముగా నున్నదో స్పర్శముచేతం గనుగొనియును, మలమూత్రాదుల చూచియును, ో గము మెటక్లా స్వభావమును గుర్తించవలయు నని యొఱుంగునది.----ఇందుకు ప్రమా ణాయు. ‘దర్శనస్పర్శన ప్రొశ్వై క పరీశేశ్రాథ రోగిణం’ అనుమున్నగు వాక్యాయలు గలఫు.</p>
+<p>🛶 లంఘ నవి ధానము — లంఘనా వశ్యక త. రిశా</p>
+<p>శ్లో. జ్వారే లంఘనమవాదా ఉపదిష్ట మృతే జ్వరాత్, క యా నిలభయ్రోధ కామశోకశ్రమాద్భవాత్. 5. ఆమాశేయస్థా హ త్వాగ్నిం సామో మార్గ్ విధాపయ్≓, విదధాతి ఙ్వరం దోష స్త స్తా ల్లంఘన మాచరేత్. 6. అనవస్థితదోషా గ్నేకి లంఘనం దోష పాచనం, జ్వరఘ్నం దీపనం కాంత్రారుచిలాఘవకారకం.7. బలాధిస్థాన మారోగ్యం యదర్థోయం క్రియాక్రమః.</p>
+<p>జ్వరవిషయమునందు మొటముదట లంఘనయాచేయుటయే మంచిపని యునిల చెప్పు బడినది, కాని క్రయాచేత వచ్చెడిజ్వరమునకును, వాతముచేతవచ్చెడి జ్వరము నకుళు, భయము, పోపము, కామము, దుశిఖము, ఒడలు తెలియక పనిచేయుట మున్న గువాని కారణములవచ్చిన జ్వరములకును లంఘనమును చేయరాదు.</p>
+<p>ఆమముతో కూడినదో షము, ఆమాశయ మునందండి జఠరాగ్ని ని చిల్లార్చి, శరీర మునందలి మార్గముల నన్ని టిని అడ్డగించికొని జ్వామును కలిగించుచున్న ది. కావున రోగి లంఘనమును అవశ్యను చేయవలయును.</p>
+<p>అన పస్థిత దోషుండు గువానికిని, జత రాగ్ని దీపన ము నా నున్న వానికిని అంఘన ము చేయించుట చేత దోషనును పక్యము చేయును. లంఘనను జరరాగ్నిని దీపింపుడే యును. ఆన్న మును తినవలయు ననుకోంకం గలిగించును. గుచి కలిగించును. శరీరముగం దలి భారమును తగ్గించి చులకఁదూమును కలిగించును.</p>
+<p>జ్వరముగలవారికి లంఘనము చాలమంచిది కదాయనియొక్కు చాలంఘనము లను చేయింపరాదు. ప్రాణములకు ముష్టు లేని లంఘనము నే గోగికి పెట్టించుచుండవల యును. ఏలయనఁ గా—లంఘనముంచుట, ఆరోగ్య ముకొఱేకగదా! ఆయారోగ్య ము బలమునుబట్టి యుండును. ఈచికిశ్సలన్నియు నెండుకొ ఆకో అట్టి యారోగ్య మనప భంగమురానీయక గోగిని లాఘనములా జేయింపవలయుళు. 🚤 లంఘనార్హత, తత్వ క్వాపక్వలక్షణం; లంఘనాధిక్యముగర్గినవానిలత్.ణము. లా</p>
+<p>శి్లో. తత్తు మారుతత్నుత్రృష్ణా ముఖశోషభ్రమాన్వి తే. 8. కా ర్యం న ఔ లే వృద్ధేవా నగర్శిణ్యాం నదుర్భలే, వాతమూత్ర ప్రరీషాణాం విస్తర్గాత్రలాభువే. 9. హృదయోద్దారకంఠాస్యశుద్ధాతందాక్ల మే గతే, స్వేదే జా తేరుచౌచాపి శ్రుత్పిపాసాస్ హెూదయే. 10. కృతం లం ఘన మా దేశ్యం నిర్వ్యభే చాంతరాత్తని, పర్వ భేదో 2ంగమర్దశ్చ కాస శ్యోషి ముఖస్యాచు.11. క్రుత్ప్రాణాశో ఓరుచి స్తృష్ణా దార్పల్యం శ్రీత నేత యోక, మనసస్పంభ) మో 2 భీక్ష్ణ మూర్ధ్వవాత స్త్రమోహృది.12. చేహాగ్ని బలహానిశ్చ లంఘనే లిక్రతే భ పేత్.</p>
+<p>కొలదిపాటివాతచలనయు గలవానికి, ఆకలిగొన్న వానికి, దప్పిగొన్న వానికి, ముఖ శోషగలవానికి, భ)మగలవానికిని లంఘనము చేయించుగూడదు. ఇట్టులే పిల్లలనిష యమునను, ముడుసరివారియేడలూ, గర్భిణీ శ్ర్రీలపట్టులను దుర్బలులవిపయములలాను లంఘనమును చేయింపరాదు.</p>
+<p>అపానవాయువును, మూత్రమాను, పురీషమును, చక్కాగా పెడలునంతవఱకు గా, శరీరము ్ తేలికయాగునంతపఱకును, హృదయానునందలి పసరుపొడలి శుద్ధమాగునంతప అవును గొంతుక, ముఖము పరిశుదములై, ఆలస్యయ, గ్లాని లేక, చెమ్రటపట్టి రుచికలు గునంతవఱకును, ఆ కలదప్పులు కలుగునంతవఱకును, అంతరాత లో — ఏవిధ మైన క షము లేకయుండునంతవఱకును లంఘనము చేయాట మంచిది.ల</p>
+<p>లంఘనము శ_కికిమించి చేసినరుడల కిళ్లులాగుట, (ఆనగా కిళ్ల పోటులు ము.) శరీనము నరిగినట్లుండుట, దగ్గం, ముఖమువాండిపోవుట, ఆంక రితగ్గి సోవుట, అరుచి, డ ప్పి, చెవులు సరిగా వి∹ుబ౫కయుండుట, కండ్లు మూసికొనిపోవుట, మనస్సు దిమ</p>
+<p>చక్డత్తైంగి. జ్వరాధికారము. తిఱుగుట, ఎగుఱొప్ప కలుగుట, భ మము, చీకట్టుక ముట, జఠరాగ్ని నశించుట, బల ములేక యుండుట మున్నగు నవగుణయులు కలుగును.</p>
+<p>- వమనమున కర్త తగలవారు; వమనయ చేయించునప్పుడుగమనింపవలసిన కొన్ని ముఖ్యవిషయములు.</p>
+<p>శ్లో. సద్యాభుక్త స్థవాజాతే జ్వరే సంతర్పణోత్రితే. 13 వ మనం వమనార్హాస్య శేస్త్రమిత్యాహ వాగ్భటి, కఫప్రథానానుల్లి, ష్టాక్ దోషానామాశయస్థితాన్. 14. బుద్ధ్యా జ్వరకరాకాకాలే వ స్యూనాం వమనై వైరేత్, అనుపస్థితదో షాణాం వమనం తరుణజ్వరే. 15. హృద్ గం శ్వాసమానాహం మోహం చకురుతే భృశమ్, తృ వ్యతే సరిలం చోష్టం దద్యాద్వాతక ఫజ్వ రే. 16. 1సద్యోత్థే 🔜 తి ేకేచాథ శీతలం తిక్రైక్ శ్యృతిమ్, దీపనం పాచనంచైన జ్రఘ్న ముభయంచ తత్. 17. సోతసాంశోధనంబల్యం రుచిస్వేద ప్రదం శివమ్.</p>
+<p>అప్పడే భోజుముచేసినవానికి, భోజనాధిక్యమువలనను, అతితృప్పివలనను జ్వర మువచ్చినయెడల నటివానికిని, వాంతిచేయ నర్య డైనచో వాంతిచేయించుట నుంచివాడ్డి దని వాగ్భటుఁడు చెప్పెను. కఫేమే ప్రధానయ గాచేసికొని వచ్చునవియాను, పెఱిగిన వియున్త, ఆమాళయనునందున్న వియును జ్వరములను గలుగంజేయునవియు నగు దోష ములను యోగ్య కాలమునందు చక్క గా తెలిసికొని, అవళ్యము వమనము చేయింపతగి నచో వమనముల చేయించుటచేతేనే పోగొటవలయును. దోషములకు, లేక దోష ములని నిశ్చయించినవానికి, తరుణజ్వరమునందు వమననుుచేయించినయొడల, కడుపు నెప్పి, శ్వాసము, కడుఫుబ్బుట, మోహాయ యున్న సవానిని కలిగించును. చాతకఫ జ్వరము వచ్చినప్పుడును, ద ్బి యధికము గా గలుగువానికిని పేఁడిసీటిని ఈయకుల యును. అవ్వడుపుటిన పి తజ్వరయునకు, చేదుపదార్థ మల చేత కాంగినవియును, చల్లా ర్చినవియు నగుక షాయోదక ముల నీయవలయును. ఈ రెండువిధములయిన కషాయము లు ఆ లిని ఫుట్టించును. ఆహారమును పక్వముచేయును. బలమును కలిగించును. రుచిని ఫుట్రించును. చెమ్తటను కలిగించును. మేలు నిచ్చును.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup></p>
+<p>యవాగూపాసీయము, క్రుధితజ్వరునకు పిప్పల్యాది లాజెపేయములు, శిరిో</p>
+<p>ర్ గికి గో క్రూర పేయము, రోష్ఠ బంధమునకు దార్షాదిశృతము, పంచ</p>
+<p>మూలయవాగు, మృదుమధ్యాధ్యాచారము గా యవాగూకల్ప</p>
+<p>నము, మంథ పేయాదికల్పను, యవాగుకల్పము.]</p>
+<p>శ్లో. ముస్తాపర్పటకోశీర చందనోదీచ్యనాగరైం. 18. శృతం శీ తం జలం దద్యాత్ పివాసాజ్వరశాంత యే, 1ముఖ్య భేషజసంబంధో నిషి ద్ధ న్లుణ్ జ్వార్, 19. తోయాపే యాదిసంస్కారే నిర్దోచం తేన భేచజం, యదప్పు శృతశీతాసు చడంగాది ప్రయుజ్య తే. 20. కర్ష మాత్రం తతో 2దల్వా సాధయే త్రాస్థి కే 2ంభసి. అర్ధశృతం ప్రయోక్తవ్యం పానే పే యాదినువిధా. 21. వమతం లంఘితం కాలే యవాగూభిరువాచరేత్, యథా స్వాషధసిద్ధాభిః మండపూర్వాభిరాదితః, 22. లాజి పేయాం సుఖజాాం విష్టరినాగరైశ్భుతాం, విబ్జ్యోరి జ్వరహారాక్ క్రూడ్నా నల్ఫాగ్ని రాదిత్. 23. పేయాం వారక్ష శాలీనాం పార్శ్వవ సిశిరోరుజ్, శ్వదంప్రా)కంటకారభ్యాం సిద్ధాం జ్వరహరాం విబేత్. 24. కోవేష విబ డ్లే సరుజీ వి బే త్వేయాం శృతాం జ్వరీ, మృద్వీ కావిష్పరీమూల చవ్య చిత్రకనాగరైం 25. పంచమూల్యా లఘీయస్యా నార్యా తాఖ్యాం స థాన్యయా, కణయా యూష పేయాది సాధను స్యాద్యాతాక్రమం. 26. వాతప్తే. వాతక ఫే తిదో పే. శ్లేష్ట శ్రీజే, యవాగూ స్యాత్రిదో చమ్నీ వ్యాఘీ) చుస్స్పర్శగేశ్య రేణ 27. కర్షార్థం వా కణాశుంతోకి కల్క- డ్రవ్యస్య వాపలం, విసీయ పాచయే ద్యుక్యా వారిప్ర స్థేన చాపరాం. 28. షడంగపరిఖామైన ప్రాయం పేయాదిసంమతా, యాహానూముచితా దృక్తా చ్చతుర్భాగకృతాం వదేత్. 29.</p>
+<p>(పడంగపానీయము) తుంగము్తాలు, పర్పాటకము, పట్టిపేళ్లు, ఎఱ్ఱచందనము, కురువేరు, శొంతి సినితోటిక సాయయను చేసి దాహాజ్వరము పోవుట కీయవల యును. తరుణజ్వరము వచ్చినయెడల ముఖ్య యాగా నౌషధయు నీయ నాదు. తోయు<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup> చిచల్లార్పు బడిన యుదకమును తీసికొని దానియందు ఒకకన్న మెత్తు పడంగపానీయయు ను క లిపి, సగముమిగులునట్లు గా గాచి, పేయాదివిధమున నుపయోగింపపలయున. వాం లె చేసికొనినవానికిని, లంఘన యు చేసినవానికిని తగిళసమయయున గంజి సీయపలయును. పొందలను మండములను తగినయౌషధులచేసిన లాజిపేయను అనఁగా, సక్తుగంజియు ను, మండము, సిద్ధమండను, లాజమండము అను నుున్న స్థోద నులచేత పెక్కు విధములై శేష, శేషపి తజ్వరములను పోకా్చి రక్రవృద్ధినింగలిగించునని సంప్రదాయజ్ఞులం దురు.] పిప్పళ్లు, కొంతి వేసి కాచిన యుదక యు నిచ్చిన సుఖమగును. జ్వరము హరించును. జ్వరముగలవాఁడు ఆగ్ని మాంద్య మకలవాఁైడ్లయుండిన చో మొదటినుండియును జ్వర హార మగు నీపానీయమును త్రాగవలయును. పార్శ్వపునొప్పి, తలనొస్పి కలవారలం, ఎఱ్జియ్యమను పేయమ చేయించికొని లైగ నలయాను.</p>
+<p>పర్లేరు, వాఁకుడు వీనిచేత సిదయాచేయఁబడినోపయను, చకలాంగా కాచినదాఆ నిని త్రాగిన జ్వరమాహారించాను. ద్రాత్, పిప్పలియూలనుు, చెవ్యాయ, చిత్రమూలను, శొంత్ వీనిచే సిద్ధయుచేయుబడిన చేయను కీళ్లుపట్టుకొనినప్పుడును, నోప్పికలిగినప్ప డును, 2్వరితుఁడు లైగుచుండవలయును. లఘుపంచమూలములు, బృహత్పంచమూలను లు, థనియాలు, పిప్పళ్లు, దశమూలములు పీటిలో క్రమముpiేపయను యూపనును చేసి ఈయవలయును. వారిపిత్రియలు, వాతకఫములచేతను, త్రిదోషములచేతను సి తము చేతను క లిగినజ్వరములను వానుడు తీటక సింద, పల్లేరు పినిలో చేయ బడిన గంజిని ఇయ్య వలయును. వాతపి త్రము, వాతకఫము, త్రిదోషములు, కఫపి త్రము బీట్లవిషయయు నంద, వాళుడు, ఆంతరదామర, పల్లేరు వీట్లతో చేయుబడిన గంజి నీయ కలయును. (దిని సే హిందీలా గుడయాణీ అందురు.) ఇది త్రిదో చములను హరించును. చిప్పళ్లు, శొంకి, అర్ధకర్త మాని, ఒక శలమాని కల్క దవ్యము పీటిని 16 పలములనీళ్ల లో యు కిగా పక్వయు చేసిన నింకొక విధమగు గంజి సిదము అగును. సాధారణముగా పేయా దులయందు క లింగపరిఖాషయే యంగీకరింపుబడినయరి. సామాన్యయాగా భుజింపుదగిన యాహారచులో, అగగా ధాన్యమునకు నాల్లింతలు సీరు చేర్చి తీసినగంజిని స్వీక రింపవల యును, దీనినే యవాగు వనియును చేయ మనియును చెప్పెదరు.</p>
+<p>🚤 యావాగువునావే సెడిరీతియును, దానిని సేవింపవలసిన కొలయు. రికా</p>
+<p>శ్రో. సిక్టరై రహితో మండి పేయా సిక్టసమన్వి లా, యహ న్ ర్బహుసికా స్పా ద్విలేపీ విరళద్ద వా. 30. అన్నం పంచగుణే సా ధ్యం ఫిలేపీ తు చతుర్గణే, మండ శ్చతుర్దశగుణే యనాగూ వ్రక్తుణేం భసి. 81. పాంళుధానే యథావృష్టిః క్లేదయ త్యతీకర్ణమమ్,తథా శ్లేష్తణి సంనృద్ధే యవాగూ శ్ల్పేష్ట వర్దిస్ 32. 1 pi pi చాత్య యే మద్యని త్యే గీ శ్ పిత్రక ఫాధికే, ఊర్ద్వ గే రక్ర పేత్తే చయవాగూర్ కాలా జ్వారే. 83. తత్ తర్పణ మేవా overline{mathcal{T}}్ర దేయం లాజసక్తు భిః.</p>
+<p>ఇట్లు సిద్దముచేయుణడిన యవాగువునందు గల భేదములను ఇటుై నిరూపిం చును. సిక్థకములు మిగులనట్టులుకాచిన గంజి మండయును, సిక్థకములు గలది పేయ యు నగును. చాల సిక్రయులుగలది కాభుడుగంజి. అనంగా య వాగువు అగును. ఇయ్య ది పలచన గానగును. అయిదు రెట్లనీటిలో అనఁగా ఎసరుతోవండిన అన్న మనఁబడును. నాలుగు రెట్ల నీటిలో విలేపియగును. పదునాలుగు రెట్ల యుదకములో చేసిన మండ మ గును. ఆరు సెట్ల సీటిలో యవాగు వగును. దుముగలచోట వర్త ముకురిసిన నెట్లు అంబలి అనగా బుఱద యగ్ధనో, ఆటులే కేషము పెతిఁగినచోట యవాగువుహాడ వాడినచోల నయ్యది శేషామను వృద్ధి నోం నించునదే యాగును. మదాత్యయరోగమునండును, నిత్య మును మద్య మును త్రాగుటయందును, గ్రీషబుతువు అనగా జ్యేషాషాఢమాసములలోను పిత్త, క పాధిక్యతవలన నగుజ్వరయులయ దును, ఊర్ద్వగతమగు రక్తపిత్రమునందును, యవాగువు మేలు నీయదు. అనగా అపథ్య కారి యనిభౌవను. ఆసమయములలో లాజ పేమచేత దప్పి నాళుట మంచిది. శిత్తజ్వర ములలో చేయుడగిన పాచనవిభానము, అభిఘాతాదులయందలి పథ్య విధానము, ముద్దయూ ప ఆమలక యూ సాదులు.</p>
+<p>శ్లో. జ్వరాపై హా ఫలర సై: యు క్రం సమధుశర్కరం. 34. ద్ర ావేణాలోడితా స్టే స్యుణ తర్పణం లాజసక్తవి, శ్రామాపవాసానిల జే హితో నిత్యం న సౌదని. 35. ముద్దయూ మాదన శ్చావి దేయికి క ఫనముద్భవే, సఏవ సితయా యుక్తి శీతపిత్రజ్వ రే హితి: 36. రక్ష శాల్యాదయ శ్శెస్త్రాణాష్ట్రికై స్సహ, యువాగ్వోదనలాజార్ణ్ జ్వరితానాం జ్వరాపహాణ. 37. ముద్దామలకయూవస్తు వాతపిత్రాత్ర కి హిత్య, ప్రాస్త మూలకయూషస్తు కఫవాతాత్రి కే హితః. 38. నింబమూలకయూషస్తు హితః శిత్తకఫాత్షి కే, ముదా ్ మహారాం శృణ కా౯ కులుత్రాం శ్చా 2ఢకానపి. 39. ఆహారకాలే 3యూషార్థం జ్వరితాయ ప్రదాపయేత్,</p>
+<p>1 ‘మదాత్యయే’ అని కొన్ని ప్రతుల పాఠము. 2 ‘ముకష్ట కాన్’ అనికూడ సౌఠ మున్నదియుట. 3యూా షార్ట్</p>
+<p>చ్ర దత్త --- గి. జ్యా రాధి కారముం పటోలపత్రం వార్తాకం కులకం కార వేల్లకం. 40. కర్కోటకం చర్వట కం గోజిహ్వాం వాలయూలకం, పత్రం గుడూచ్యా1శ్యాకార్థం జ్వరితా య, ప, దాబయేత్. 41 జ్వితో హితమశ్నీయా యద్య ఫ్లాస్యాచి రృ వేత్, అన్న కాలేహ్యాభుంజానః తీయ తే 2ప్రియ తే 2.పి. 42.</p>
+<p>జ్వరమును హారించు ఫలరసములలో, తేసెను కంపచెక్కారను కలిపినదియు ను, ద్రవహదార్థములచేత చక్కాడాడి సిలీయం బెట్టుబడినదియం నగు లాజసతువును ఈయువలయును. ఇదియే తగ్పణమని చెప్పుబడును. బసలికను ఉపవాసములు చేయు టను వాత ప్రధాపముపలనను గలుగుజ్వరములయండు జాఠరాగ్నియున్న చో మాంస రసయనక లీపిన అన్న ము హితకరమై యుండును.</p>
+<p>కఫజ్వరములలో పెసరకట్టు (అనగా పలచని పెసరపప్పు పెనీరు) గలిపి బియ్య మును పులగము గా వండి తినుట చాలమంచిది. చెక్కారతో గలిపినచో సీగంజియే శ్ర పితజ్వరములలో మేలు కలుగుజేయును. గంజి, అన్నము, ేటాలు మొదలగు వానిని చేయుటకు, యొఱ్టనిబియ్యము మున్నగునవి ప్రాతవియగు పష్టిక భాన్యమును [ఆనగా నా ార్ధాలలకు పండు ధాన్యాయన్ కొలికి యుపయోగంచినయెడల బక్కిలి శేషారు. హిందీకారి నీ నారు సెలలపంపు భాన్య మును ‘‘సాఠీచాపల్’’ అని యుందురు. ఇవి జ్వానమును హిం<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">3</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">4</a></sup> చస్తువులను తీసికొనకున్నయెడల క్ష్రీణుడై దుర్భలుడగును. ఒక్కొక్కాప్ప డిట్రికార —ణయులచేత చచ్చిపోవుటయును కలదు, కానున రోగి హిత పైనంతవటునకు మెజ్లగా భోజామును చేయుచుండవలయును.</p>
+<p>[ఆన్నము మున్న గువానిని సేవించుట్రీ కలుగు నరుచిని పోంగొట్టు</p>
+<p>లేహాదులు; జ్వరభేదములు; ఆమజ్వరములందు ఔేషధము</p>
+<p>సేకింపరాదచట; పక్వజ్వరలతుణయం]</p>
+<p>శ్లో. అరుచౌ మాతులుంగస్య కేసరం సాజ్య సైంధవమ్, ధాత్రీ ద్రా మౌసి తానాం వా కల్క మాస్యేన ధార్య లామ్. 43. నాత త్యా త్సాస్త్ర ద్వభావాద్వా పథ్యం ద్వేష్యత్వ మాగతమ్, కల్పనావిధిభి సైస్ట్రీ, యత్వం గమయే త్పేని. 44. జ్వరితం జ్వరముక్తం వా దినాన్లే భోజ యే ల్లఘు, శ్రేష్ట్ర యే వివృద్ధో ష్రా బలవా ననల స్త్రదా. 45. గుర్వభి చ్యన్స కాలే చ జ్వరీ నాద్యా లే ఈ చర్ర నిహిత స్నా కాతం భుక్త మాయు ఓ వా సుఖాయ వా. 46. లంఘనం స్వేదనం చాథ యావా గ్వస్తికో రసః, పాచనాన్యవిపక్వానాం దోషానాం తరుణే జ్వి 47. అస్పైరాతం తరుణం జ్వర్మూహు రైసీపి.ణి, మధ్యం ద్వాదశరా తం తు పురాణ మత ఉత్తరమ్. 48. పాచనం శమసీయం వా కషాయం ____పాయయేత్తు తం, జ్వరితం చడ హేండితే లఘ్వన్న ప్రతిభోజితం. 49. స ప్లాహాత్పరతో 2 స్త్రభ్లే సామేస్యాత్పాచనం జ్వరే, నిరామే శమనం స్త్రభ్లి సామే నాషధ మాచరేత్. 50. లాలా ప్రేశా హృల్లా సహృదయా శుద్ధ్యరోచాణి, తందాలస్యావిపాక స్యా వైరస్యం గురుగాత్రతా. 51. శ్రీన్నాశో బహుయాత్రత్వం సబ్దతా బలవా స్ట్వరి, ఆమజ్వరస్య లిం గానిన దద్యా త్రత్ర భేషజం. 52. భేషజం హ్యారుద్ షన్య భూయో జ్వలయతి జ్వరమ్, మృజాజ్వే లఘా దేహ్ ప్రచేతమ్ మలేమం చ. 53. పక్వం దోచం విజానీయా జ్విరే దేయం త చా చడద్మ్.</p>
+<p>ోగికి అన్నమునం దరుచి కలిగినయొడల మాదీఫలఫు కింజల్లములును, ేనయి, ైంధపలవణము పీనినిగాని; ఊసిరిక, ద్రాశ్ర, చెక్కెర పీనినిగాని కల్కముచేసి సూటి లో నుంపవలసినది. ఎప్పుడును ఎడతెగక పథ్యముచేయుటవలన గాని, ఆకలి లేకపోవు చేత పోఁగొట్టవలయున. జ్వరము పచ్చిన వానికి గాని, జ్వరము విడిచిపోయినవానికి గాని సాయం కాలమునందే లఘుభోజనముళు పెటవలయును. శేషము త్రయించుటచేత వేడి యుధిక మగును. దానివలన ఒఠ రాగ్ని ౌపంపొందును. నియ మముళేకుండ జ్వరితుండు గురుపదార్థములను, ప్రవద్ధలు గలుగుజేయు పదార్థ లను భుజింపరాదు. అట్రివానిని భుజించుట ఆయేప్యాయనకునా, సుఖమునకాను, మంచికొఱకును కాదా.</p>
+<p>లంఘనముచేయుట, ఆవిరిపట్టుట, గంజి, చేదగుకపాయములు నివి పక్వమ πాని యెన్ని విధములగు జ్వరములను పక్వము చేయును. పఱుసగా ేనడురాత్రులవఱకు వచ్చెడి జ్వరమును తరుణజ్వరమని పండితు సం చెప్పెదరు. ఇళ్లే పం డ్రెండురాత్రులవ అకు వచ్చెడిదానిని మధ్యమజ్వర మనియెదరు. ఇంతకం కేం నధికముగా శచ్చెడిజ్వర మును పురాణజ్వరమునుగా చెప్పెదరు.</p>
+<p>జ్వరముగలవాడు పాళనమును శమనమును చేయు కషాయమను త్రాగవలయుమ. ఆరురోజులు గడ చిపోయిన పిమ్రింలయువగు నన్న మును భుజింపవలయును. ఏడురోజుల పైన సాధారణములగు నామజ్వరములయందు పాచనయచేయుటయును, ఆమరహితమగు జ్వరములలో శమనముచేయుటయును, తీజ్ఞమగు నామజ్వరములలో ఔషధమునే ఈ యావుండుటయు ను త్రమము. ముఖము ఎఱాులుట, ఉమిన కానాయాపురంగుగావచ్చుట, హృదయాయ నిర్తలమాగానుండకుండుట, రుచిపుట్టకుండుట, కందాలన్యాయులు కలుగుట, పోషములు పక్వములు గాకయుండుట, నోటినుండి ఉమ్ని ఎక్రు వగా నుండుట, దేహము బరువుగా శుండుట, ఆకలిలేకపోవుట, మూత్ర పెుశ్కువాగా స్రవించుట, జ్వరముగల రోగి బలళంతుఁడుగానుండుట ఇయ్యది ఆరుజ్వరలకుణ సులు కావున నిట్రియొడ నౌష ధము సీయారాదు. ఆమజ్వరరోగుల కీయంబడిన యౌషధము మఱల జ్వామును ప్రకా శింపు జేయును. జ్వరము తగ్గుకొందిని, జేహాము చులకనగుకొలడిని, మలము పెడ లుకొలఁదిని దోషము పక్స్ మైనటులు తెలిసికొని అప్పడు ఔషధము నీయవలయును.</p>
+<p>[త్రిదోపజ్వరార్థము పాచనకి సాయమ; శోధన చేయందగనివారు; శ్రీత్రిలు</p>
+<p>పిల్లలు ఔషధమును సేవించుటలో గమనించుడగిళవిధి; ఔషధము</p>
+<p>జీర్ణించినట్లు తెలిసికొనుగుర్తులు; అశ్లే జీర్ణించనిగురులు;</p>
+<p>జీర్తింపకముందు ఆహారాదులు సేవించినయొడల వచ్చు</p>
+<p>ర్రామాదములు; జ్ర్మీ బౌలవృద్ధులు ఔషధమును సేవించురీతి.</p>
+<p>శోల్లా, నాగరం దేవకాష్టం చ ధాన్యాకం బృహతీద్వయమ్, ద ద్యా త్ఫాచనకం పూర్వం జ్వరితాయ జ్వరావహామ్. 54. పీతాంబు</p>
+<p>ఆంధి తాత్పర్య సహితము. రంఘితః &amp; గా ిజీరీ భుక్రశ వివాసితి, న విబేదావధం జంతుంగు సం శోధన మథేకదత్. 55. ఏర్యాధికం భవతి భేవజ మన్నహీనం హన్యా త్తదామయ మాసంశ్య మాశుచైవ, తద్బాలవృద్ధయువతీవు కుభిశ్చ పీతమ్, గ్లానిం పరాం నయతి చాళు బలక్రయం చ. 56. అనులో మానిల స్స్సా స్థ్యం కు తృస్తాసుమనస్కతా, లఘుత్వమింద్రి యోద్దార శుద్ధి జర్ణా పథాశృతిః. 57. క్లామో దాహాంగసదనం భ)మో యూర్చా శిరోరుజా, అరతిర్బలహానిశ్చసావ శేషాషధాకృతిం. 58. ఔషధ శేషే భు క్తం పీతం చతథాషధం సేశేషే 2 నేన, ప్రకరోతి గదోపశము ప్రకోప య త్యన్యరో గాంశ్చ. 59. శీఘం విపాక ముపయాతి బలం నే హిం స్యాదన్నా పుతం నచ ముహం ర్వదనా ని రేశి, ప్రాస్త్ర కేసిపత మథా షధ మేత దేవ దద్యాచ్చ వృద్ధ శిశు భీరు వరాంగనాభ్య 8. 60.</p>
+<p>అన్ని విధములగు జ్వరములకును, శింకి, దేవదారు, ధనియయులు, పెద్దయలక, చిన్న ములక అనుబృహతిలో నల రెండువిధములును తెచ్చి వీనితో కాచిన కషాయ మును పాచనమున కె జ్వరితున రీయవలయును. ఇయ్యది జ్వరను ను పోగొట్టును. సీటినిలైగిన వాడును, లంఘనము చేసినవాడును, దప్పిగొని యున్న వాడును, కృళించిన వాఁడును, అజీస్టర్ గియును, భుజించినవాఁడును, ఔేషధమును గాని, ఇతరవిధమగుశోధనను గాని సేవింపరాడు.</p>
+<p>అన్న యారే, యాషధము పరాక్రమ వంత మానన. ఇట్రియాషధ మామాగును చంపి కై యను. సందేహాను వలదు. కా వున పిల్లాలు, వృద్ధలు, యావనవకు ఆశ్య శ్రీత్రలు, మృడుశరీరులు మున్న సువా రౌషధళును ఆన్న ములేక సేవించిన బడలిక నొందుదురు. శీఘ్ ముగా బలమను నిరియను. ఈ బిషయమున సందేహము బొత్తుగా వలదు.</p>
+<p>అనుకూలము గా వాయువు జెడలుట, స్వస్థు డె యుండుట, ఆ కరి దక్నికం గలిగియుండుట, మనస్సు నిర్ణమానానుండుట్, శరీరము బేలికాగా నుండుట, ఇంద్రియాయలు కలుషితమాలు గాక ప్రసన్నమలైయుఁడుట, ల్రేభులు రాకుండుట మున్న గునవి జీర్యాషధునకు ఆను గా నాషధయ జీర్ణించిన వానికి లక్షుణ ములు. వాడు బా ఱుట, ఆయాసమునొందుట, ద్పన్నియుండుట, కాళ్లు చేతులు మొదలగు నవయములు లాగుచుండుట, భ్రమక ముట, మూర్ఛిలుట, తలనొశ్వి, అసహ్యాము, ఆరుచి మున్న గునవి, మనోవ్యాకులము అనసీయ ఏకలయప్పడు, ఔషధము జీర్ణముకాక శేషించియున్న దని తెలిసికొనవలయును.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">5</a></sup> ము గా సే అన్న ము సంభార్థ ము గా జీర్యింపక ముందు తీసికొనిన యాషధమును, గోగ మును కాంతి నొందింపదు. పైగా నిది ఇంకను ఇతరరోగములను పుట్టించును. అన్నా వృత పైన యాాషధము, అనఁ నా అన్నము చక్క నా జీర్ణ పైనషిమట దానితో ఇమిడిక పొందిన దైన చో అట్టిఔ్షధయ త్వరగా చ్వమై జీర్ణం చును. బలమును నశింపనీయదు నోటినుండి మాటిమాటికి వెళ్లి రాదు. ఈ పైని చెప్పియున్న తెఱఁగున యాషధమును సాధారణముగా పైద్యులు ముదుసలివారికి, పిల్లలకు, భయస్వభావము గలవారికి, సౌందర్యవతు లగు నారీమణులకును ఈయపలయును. శైబాషధమును సేవించునప్పుడు గమనింపవలసిన మాత్రాపరిణామము; క్వాథాది బాషధముల విషయములోగల పరిమాణము, క షాయ విషయమున పైద్యుల పరిభాష. శ్లో. మాత్రాయా నాస్త్రవస్థానం దో చమగ్ని ర్బలం వయి,హ్యాధిం ద్రవ్యం చ కోష్టం చ వీశ్య మాత్రాం ప్రయోజయేత్.61. ఉత్తమస్య పలం మాత్రా త్రిభి శ్చాత్రేశ్చ మధ్యమే, జఘనస్య పలార్దేన స్నేహక్యాథాన ధేషు చ. 62. కర్షా దాతు పలం యావద ద్యాత్ షోడేశికం జలం, తతస్తు కుడపం యావత్ తోయ మష్టాణం పిజేత్. 63. క్వాథ్యదవ్యపలే కుర్యాల్ఫ్రస్థార్థం పాదశేషితమ్.</p>
+<p>రోగులకు ఔషధము నిచ్చునప్పడు సాధారణముగా మాత్ర నింతింతలు గా నిటు ఈయపలయు నను సాధారణముగా నియామము లేదు. కాని పైద్యుడగువాడు, గోగికింగల దోషనును బలమును పయుస్తును వ్యాధిని ఔషధయును జరరకోష్టమును చక్కంగా బరీక్రించి తదనుసారముగా నౌషధమాత్రల నుపయోగింపవలయును. తెల స్తు కిల్కారు మున్న గువాని నుపయోగించు నప్పుడు ఉత్రమమగుమాత్ర (అనరాగాజర రాగ్నికలవానికిచ్చెడి మాత్ర పలప్రమాణ యుండవలయును. మధ్యమము మూడుకర ముల పరిమాణ సున నుండపలయును. అంతకం కెండు దక్కువ పరిమాణ ముగల మా త యున్ని జికంటే నధమము అనెదరు. స్నేహక షాయు ములందయారు చేయుటో ఒకకర్ష ము మొదలు కొని పల్చమాణ యుపఱ సగలవానికి, పదియాఱు రెట్ల నీటిని చేర్పవలయు ను. పలము పొుదలుకొని కుడపమునఱకు గలవానికి సెనిమిదిరెట్లు ఉదకమును చేర్చవ లయును. కల్క-ములు మున్నగం చ్రత్యేక క్వాథాదులయందు ఒక పలము యాషధమునకు ప్రస్థపరిమాణము నీటిలో పక్వముచేసి నాల్లవభాగము నీరు మిగులునట్లు చేయవలయు ను. (దీనిసే పాదావకేష విథి యని యండురు.)</p>
+<p>శ్లో. ద్వాతింశ నాష్కైర్తా షశ్చరక స్యతు తెి పలమ్. 64. అష్టాత్వారింశ లో స్యాత్యుత్తన్న తు మావకి, ద్వాదశభి రా శ్రమాైష శృతుష్ట్యాతు తెః పలమ్. 65. వతచ్చ తులితం పంచర్కి మాషాత్రం పలమ్, చరకార్థపలో నానం చరకే దశరక్రికి కి. 66. మామె చలు చతుష్ట్యా యదృవేత్త థిరిరం, తస్తా తృలం చతుష్ట ష్యా మా షెక్ట్రశరక్రికి 67. చరకానుమతం సైద్యా శ్చికిత్సా సూపయుజ్య తే.</p>
+<p>చరకమహాముళి మలె సుసారియు గా ముప్పది రెండు మాషముల [మినపగింజల] యొతు ఒక మాషనుగును. 48 మాషములయేతు పల మగును. ఇతనిమతమున నొకపల_____ మునకు పదిరత్రికలనియందురు. సుపు తునిమ తానుసారము 12 మాషములయొక్త మాష మును 64 మాషములెయేతు పంచుగును. ఈమతమున పలమనఁగా (అనాగా 5 రతుల_____ ్రత్రకలు యొత్తు గలది) పలమానా. ఇయ్యది ఆను గాసు శ్రుతునియై పరత్రికలు, చరక ముని యా పలమునకు సమానము. పెరితులు దూపమని యందరు. 64 మాషముల చేతథ నగుసలామే ఇచ్చటగ హింపుబశును. పైద్యులు చరకుళి మతానుసారముగోనే చికిత్సల యం సి. పలాదిపరిమాణములను ఉపయోగించుచున్నారు.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">6</a></sup> య స్పగుడో హన్యాత్పవనజం జ్వరమ్. 75. గుడూచీ శారివా దాత్ శతపుష్సా పునర్నవా, సగుజో 2 యంక షాయ స్ప్యాత్ వాతజ్వరవినా ళను. 76. ద్రామా గుమానీ కాశ్తర్యం త్రాయమాణా సృశారి ాం, ని ష్కాళ్ల సగుడం క్వాథం పిబే ద్వాతజ్వరావవామ్. 77. శాలానరీ గు డూ చిఖ్యాం సర్వహాయంత్ర పీడితః, గుడ్ ప్రగాఢ శ్వమ యేణ్ సద్యా ౖనిలకృతం జ్వరమ్. 78.</p>
+<p>బిల్వా సి పంచమూలములు వీటిక పాయమును గాని, వాతజ్వరితుల కీయవలయు ను. లేనిచో పిప్పలీయాలాయ, తిప్పల్ 77 శొంతి లో చేసిన కషాయము సైన నిచ్చినచో వాతజ్వరములు పక్వము లగుళు, ేనల పేళు, తుంగము స్థలు, తిప్పతీ 77, కుఱు పేళు, ౌపెద్ద ములక,చిన్న యులక,ఏళు గుపల్లే స,ను య్యాకుపాన్న, కోలపాన్న, శొంకి కీటిక షాయము (అాంగా వీటిని సమభాగములుగవేసి చేసిగకపాయము) వాతజ్వరములను నాశనము చేయును.</p>
+<p>సన్న రాష్ట్రము, బదనిక, సరళ జేవదార్, ఏలకులు, కూతురుబుడమ వీనిని సమ భాగము ౫π వేసి క షాయ ము πానాచి తే సెతోను, చె కొంరతోను కలిసి పుచ్చుకొనిన వాతజ్వరములు నిర్రూలములగును. కల్క్ మైనయెడల నివి (అనంగా శ్రం, తే నెమొద లగునవి) నాల్లపభాగమును కలుపవలయును, లైలమునందు సమానభాగమును వేయ వలయును. ఈ త్రైశమును చేయుటయందు చె్పినట్లు క్రింద చూపించుచున్నాము. యార్షము, కల్చాము, మాత్రు, గుటికలు చేయునప్పడు పలప్రమాణము మాత్రేమ శర్కర, తేనె సమముగా చేర్పవలెను. ఇళ్లే పాక కె ధిలా చిక్కా గా చేయు నెడల ద్వము నకు రాట్టింపుగను, ఇంక స ద వరూపముగజేయు సెడల నాల్లు రెట్లును సీటిని చేర్చ పలయును.</p>
+<p>తే సె, సేయి మొదలగువానివిషయయాలో మాల్ ప్రమాణ మెట్లను 77: చనురు లో చూర్ణముపలె సమము గా చేర్చుటయు త్రమము. బిల్వము మొదలు గాగల పంచమూ లములు వీనికే గంరుప చామూలా సులని చేరు. తిప్పత్గా, ఊసిరిక, కొత్తిమరలు వీనిని అన్ని టిని సమానభౌగములు πౖ పైచి కా∜నక షాయము వాఠజ్వరమాను సోఁగొటఁ λ లదు. పిప్పళ్లు, సుగంధపాల, ద్రాశ్,సదాప, రేణుకయను గంధిద్దవ్యము, సోపు కిట్ల తోటికాంచుబడిన క షాయమునందు బెల్లముగిలిపి త్రాగన మెడల చాతజ్వరములు నళించి పోవును. కాచినక షాయయునందు బెల్లయనుకలిపి సేవించిన నది వాతజ్వరములను మొదలంటునట్లు అణాచివేయును. దృత్త, తిప్పతీగె, వట్రివేళ్లు, కలుక్రానుగ వీటినివేసి కాచినకషాయ ములో మంచి బెల్ల యును గలిపి త్రాగిన వాతజ్వరయు నశించిపోవును. తిష్పతీ గె పీటిని యంత్రములానుంచి మర్ధించి, పీటినుండితీయంబడిన రసమునందు బె్లయును కలిపి తె గినయెడల తల్ శ్రణమే చాళ ప్రకో చయవలనఁ బుటిన జ్వరమును నశింపు జేయును.</p>
+<p>్ బి త్రజ్వరచికిత్సలు; కళిం గాడిక షాయము; తిక్తాదిచూర్ణము; గూడుచీ</p>
+<p>క్వాథము; పటోలాదిగుటికలు; దూలగొండిస్వరసము; త్రాయ</p>
+<p>మాణాదిక్వాథనుులు, మృద్వీ కాదిక షాయములు,</p>
+<p>వర్పటక క్వాథము; శుంత్యాదికి షాయాము; ద్రాత్రాదికి షాయాము.].</p>
+<p>శ్లో. కలింగం కట్ళలం ము స్తం పాఠాం తి క్రకరోహిణిమ్, పక్వం సశర్కరం పీతం పాచనం పైత్తికే జ్వారే. 80. సక్షౌదం సాచనం పైత్తే తికాబ్ద న్రియవైం కృతమ్, లోద్రోత్పలామృతా పద్రారివాణాం సశర్.రో. 81. క్వాధి పిత్రజ్వరం హన్యాదధవా పర్పటోద్చవః,* ిపటోలింద్ర యవ క్వాధో మధునా మధురికృతి. 82. తీవ్ర ప్రజేక్షరా మర్దీ పానా త్ర్యాదాహనాశనః, దురాలభా పర్పటక ప్రయంగు భూనింబవాసా కటుకోహిణీనామ్, జలం విబే చ్ఛర్రయావగాఢం, తృష్టాస పిత్తజ్వరదాహయు క్ర. 83. త్రాయమానాచ మధుకం పిప్ప లీయూల మేవచ, కిరాతతి క్రం ము సందుధుకం సవిభీతకమ్. 84. సళర్గాగం పీత మేతత్పి త్రజ్వరి నిబర్త్రణం, మృదీక్షికా మధుకం నింబం కటుకా రోహిణీసమా. 85. అవశ్యాయస్థితం పాక్యమేతల్పి త్రజ్వరా వహామ్, ఏకి పర్పట్ శ్యే విజికి త్రజ్వర వినాశనికి. 86. కింపున ర్యది యుజ్యేత చందనోదీచ్యనాగరైః, విశ్వాంబుపర్పటోశీరఘనచందనసా<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">7</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">8</a></sup></p>
+<p>చక్డత్తాం. జ్యారాధికారము. ధితం. 87. దద్యాత్సుశీతలం వారి తృట్ ఛర్దిజ్వరదాహనుత్, పర్పటా మృతధాత్రీణాం క్వాథః పిత్రజ్వరావహి. 88, ద్రాధారగ్వధయాశ్చాపి కాశ్త్రాస్త్రావ్తిధవా పునికి 89. దార్యాభాయా పర్పటకాబ్లికా క్వాథంసనమ్పాక ఫలం విదధ్యాత్, ప్రలాపమూర్చా భిమానాహా శోచ తృష్ణాని, తే ఓ త్రభ వే జ్విరే తు. 90.</p>
+<p>చి తజ్వరము కు చేయవలసిన చికిత్స.—కొడి సెని తనాలు, ేనలగుపుడు, తుంగ ಮು ಸ, चೆದು ಪ್ ಸ್, ಅಗರು ೪°ಂಠ, ಕಟುಕರ್ ಪಿ ಣಿ ಪಿಟಿಸಿ ಸಮ ಮು m ಸಿಟಿ er ವ ವ చక్ ాశాశాచి శర్రారనుపై చి పి త్రజ్వరయుగలవారి కీయ వలయును. ఇది పి త్రజ్వరము నకు చేయుడగిన పాదనము. చేదుపాట, తుంగగడలు, కొడిసెపాలవితులు వీని చేత, చేయుబడిన పాచనమునందు లేనెకలిపి వాడవలయును. లాధుగు, నల్లకలుడ, తిప్పతీగ, కమలయులు, సుగంధిపాల వీట్ల సమభాగములలో జేయంబడిన కషాయము సందు సౌక్రామకలిపి తాగిన పిత్రజ్వరమును నళింపంజేయును. పర్పాటకముతో చేయం బడిన క షాయ పైనను ఓ త్రజ్వరములను పోఁగొట్టగలుగును. చేతిపాట్ల, యవలు విజీతో కాచుండినక షాయమునందు తేనెను కలిపి తీపిగలిగించి త్రాగాయెడల ఆతితీ చ్రూగా పచ్చిన పిత్తజ్వరములైనను శశించిపోవును. ఈకషాయము ల్రైగనంతెనే అతినాహము మున్నగు నవగుణములును నశించిసోవును.</p>
+<p>దూలగొండి, పర్పాటకము, ప్రేకణపు చెక్క, గేల వేము,అడ్డ సరము, కటుకరో హిణి వీటితో నిద్ధము చేసిన స్వరసమ సందు శర్కారను మిళ్ళుము చేసి తొగి యొడల విదాహాము, నౌమట, పిత్తజ్వరమును నిశించిపోఁగలవు. కలు క్రామగ, మధుకాను, మోడి, వాయువిడంగళు, చేడపొట్ల,ము స్త్ర, తుంగము స్త్రలు, విప్పపుత్ర్య, తాడకాయ కినితో సమాభాగముగ పక్వముచేయుంబడిన కషాయుమునందు చెక్కెరను కలిపి లైగా పిత జ్వరములు నిరించి పోరగలుగును.</p>
+<p>దాత్,యష్షిమధుకము, వేపవేళ్లు, లేక వేపచెక్క, కణుకరి హిణి బీనినిసమాన భా గములను తీసికొని మంచునీటిచే పాకమునుచేసి త్రాగించిన సిత్రజ్వరము లణగిపోవును. ఇదియే పిత్రజ్వరములకు పాచనయ్త లేగిచో కేశల మొక్కాపర్పాటకమే పిత్రజ్వరముల నణంచుట•ా ను త్రమము గాఁబిస్ చేయ గలదు. ఇది ఎఱ గంద పుపొడి, కురు ేరు, శొంతి మున్న గువానితో గూడినాచి సికదాని ప్రభావము ఉప్పటకు సంవియ గునా? అనం ాగా నత్యంత ముత్రమ మనట.</p>
+<p>శొంతి, కారు వేరా, పర్పాటకమా, కాట్రీ వేరు, తుంగిగడలు, ఎఱగిందళుపూడి పిని చేత సమభాగముగా సిదము చేయంబడిన చల్లనియుదకము దప్పి, ఛర్ది విదాహముగల పితజ్వరమును పోఁొటును. పర్పాటకము, ఊసిరిక వీటితో చేయుణుడిన క్వాధము_____ మున్ ఫూర్ మా నింపంజేయును. దాళ్, కరక్కాయ, పర్పాటకాను, తుంగము సై లు, కటుకరోహిణి, రేలచెక్క బీటితో సమభాగముగ సిద్ధము చేయంబడిన క్వాథ మును, ప్రలాపను, మూర్ఫహేవుట, భాంతిక మ్హట, అతిదాహాము, సామనిల్లట, దష్పి, ఆరక యుండుట ఈ మొదలగు గుణములుండెడి, పిల్రజాన్రమైన జ్వరము వచ్చినరోగికి యిచ్చినయేడల నెమది కలుగును.</p>
+<p>[పిత్రజ్వరము గలవానికి శీత్రక్రియలు; ధాన్యాకళ్రు తము; అభ్యంజ</p>
+<p>నము; శిరో లేపనము; ఉద్వర్తనాదులు; కాంజిక వయ్ర ధారణము;</p>
+<p>మాతులుంగబంధనము. ]</p>
+<p>శ్లో. ఫ్యుషితం 'ధాన్యకజలం ప్రాతః పీతం సశర్కరం పుంసామ్, అ నర్దాహం శమయత్యచిరాద్దూర ప్రరూఢమపి. 91. పి త్రజ్వ రేణ త ప్ర స్య క్రియాంశీతాం సమాచేర్త్, విదారీదాడిమం లో ధం 2దధిత్తం బీజపూరకమ్. 92. ఏభిక ప్రదిహ్యా న్రూర్థానం తృడ్డాహార్తన్య దే హిని, ఘృతభృష్టామ్లజిష్టాచ్ థాతీ లేవాచ్చ దాహానత్. 93. అమ్ల పిషై స్సుశీతైర్వా పలాశతరుజై శర్లి హెల్, బదరీపల్లవో తేన ఫేనే _____నారిష్టక స్య 4చ. 94. కాలేయ చందనానులా యష్టీబదర కాం జికైః, సఘృతే స్స్యా చృరో లేప స్తృష్ణాదాహా ్తి శాంత యే. 95. ఉ త్రానసు ప్రస్త గభీరతామ కాంస్యాదిపాత్రం ప్రణిధాయ నాభా, తత్రాంబుధారా బహుళా పతంతీ నిహంతి దాహం త్వరితం సుశీతా.96. శీతకాంజిక వస్త్రావగుంఠనం దాహనాశనమ్, జిహ్యాలాలుగళక్లోను శో ేష మూర్ద్నితు దాపయేత్. 97. కేసరం మాతులుంగస్య మధు ైసెంఛవసంయుతమ్.</p>
+<p>పి త్రజ్వరమునకు చేయవలసిన ైశ్లోయపచారచులను చెప్పచున్నా ఁడు — ధనియా లను సీటిలో రాత్రియ ంతయ నను నాన పైచి, ఆసీటిన చెక్కెర గలిపికొని తె∩ినయె డల రోగులకు కలిగిన భయంకరమగు నంతరావాము ముదిరిన దైనను శీఘ ముగా నశిం<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">9</a></sup></p>
+<p>చక్రదత్త____౧. జ్వరాధికారము. -చిపోఁగలదు. పిత్రజ్వరయాచే సంతాపము కలిగినమనుష్యునికి శీతలోపచారము అవశ్య ము గా జేయవలయును.</p>
+<p>ేంలగుముడు, దానిమ్రపండు, లాడుగ, వెలగ, మాదీఫలము వీటిని ఆనఁగా కేస రముల సీటితో పెంత్రాయారి, దాహాము ఎక్కువగా గలిగిన రోగిమొక్క మాడు నశ్ పట్టు వేయవలయును. సేతిలో గాని, నిమ్మపండరసములో గాని, ఊసిరిగపాటును అమ కాంజిక ములో నూరి పటు పేసికయెడల దాహ మణఁగిపోవును. హాదుగచిగుళ్లను ానాని, పూవులనానాని ఊసిరిగాలును నాని ఆమ్రాంజికనుంతో నూరి పూసినను దాహల ము కాంతి నొందఁగలదు. రేఁగుఆకులను పిండగా వచ్చినరసాయతో కుంకుడుకా యల నురుగు చేసి ఫూసినను తగ్గి పోవును. హరిచందనయు, నల్లను గంధిపాల, యుష్టిమ ధుక ము, రేగుపండ్లు పినిని గంజిలో నూరి దానిలో నేతిని కలిపి తలను పటు వేసికొయ డల, తృష, దాహాము క లిగిన జ్వరముల్లైనాను నశింపంజేయును.</p>
+<p>మను మ్యని (అన గారోగిని) పెల్లకలు బరుంపు బెటి, ఆమనుమ్యనిబొడు డిన లో తైనరాగిపాత్రనాని కంచుప్రైగమునునాని పెట్టి, ఆపాత్రయండు సన్న గా చాల ఎత్తునుండి సీటిని ధారకటునటు పోసినయొడల అతిదాహామాను త్వర నా తగ్గం చిపైచును. చల్లనినీటిలోను గాని, గంజిలో గాని గుడను ముంచి, శరీరముపై నుంచినయే డల దాహ ముపళమి చిహావును, నాలుక, దవడలు, గొంతుక, దాహస్థానము ఇవి పెత్యజ్వరాధిక్యముచేత ఎండిపోయిన యప్పడు తల పైని మాదీఫలమును, లేని, సైంధ వలవణము పినినినూరి లేపనము చేయవలయంళ.</p>
+<p>[కఫజ్వరచికిత్య:--- మాతులుంగారిచూర్ణ మ; 🐠క ఫహార ద్రవ్యయులు;</p>
+<p>కటుకొదిక్వాథములు; నింబాదికషాయములు; దీపనపాచన</p>
+<p>యోగములు, త్రిఫలాముస్తాదిక్వాథనులు.] మాతులుంగ శిఫా విశ్వ బాహ్ గ్రంధిక సంభవమ్. 98. క ఫజ్వరేంబు సత్టారం పాచనంవా కణాదికం, పిష్పలీ విష్పలీయూలం చవ్యచి త్రకనాగరమ్. 99. మరీచైలాజమా దేంద్ర పాఠా రేణుకజీరకం, భారీజ మహానింబఫలం హింగురోహిణిసర్పం. 100. విడంగాతివి మూ ర్వా చేత్యయం కీర్తితోగణః, విప్పల్యాదిః కఫహరశి ప్రతిశ్యారో చకా1నిలాన్. 101. నిహన్యా ద్దీపనో గుల్ల శూలఘ్న స్త్వామపాచని,కటుకం చిత్రం నింబం హరిదారిని షే2వచాం. 102. వచ్ద మంద్ర</p>
+<p>1 జ్యరాస్. 2 వచా. ఔష్థం జైష్టికే జ్వారే. 103. నింబవిశ్వామృతా దారు శటేభూ నింబ పౌష్కరం, విష్పల్యౌ బృహతీచేతిక్వాథో హంతి కఫజ్వరం. 104. సింధు వారదల1 క్వాథం శోషణం కఫజే జ్వరే, జంఘయోళ్ళ బలే &amp; శే కర్ణే వా విహితేపి జేత్. 105. ఆమలక్యభయా కృష్ణా చిత్ర క్రేత్యయం గణి, సర్వజ్వరక ఫాతంక భేదీ దీపనపాచని. 106. తి ఫలాపటోలవాసా చ్ఛిన్నరుహ లిక్రోహణీ చడ్రంథాః, మధునా శ్లేష్ సముతే దశ ముాలీవాసక స్థావా క్వాథకి 107. ము స్త్రం వాత్సుక బీజాని త్రిఫలా కటురోహిణీ, పరూచకాణి చ క్వాథః కఫజ్వరవినాశని. 108.</p>
+<p>క ఫజ్వరచికిత్పా:----మాదీఫలము, శొంరి, సరస్వతిఆశు, మోడి,వట్రి వేటిలో చేసిన క్వాథమునందు యవజ్రారమును కలిపి త్రాగినయొడల కఫజ్వరములు నశించును. కణాదిక్వాథము చేతుగూడ నీకఫజ్వరములు పోంగలవు. కణాదిక్వాథ మనంగా పిష్పల్యా దికమును వేసి కాచిన కషాయాము. సబ్బర్లు, మోడి, చవ్యము, చిత్రమూలము, శొంఠి, మిరియాయులు, ఏలవులు, ఓమాము, దాల్చినపట్ట, అగరుశొంఠి, రేణుకలు, జీలకఱ్ణ, గంటు భారంగ, గజనిమపండు, ఇంగువ, కటుకరోహిణి, ఆవాలు, వాయుపిశంగములు, అతి వస, చాగవేళ్లు వీటిని కఫహరమగు కణాదిగణమని చెప్పెదరు. అనఁగా పిప్పల్యాది గణపఠితము లగు శబ్దము లని యర్థము.</p>
+<p>ఈ సిప్పల్యాదిగణము కళమును పోఁగొట్టును. మఱీయును, పీనస లేక పడిసెము. అగో చకము, వాతరో గము అనువానిని ఇళింపుడేయును. జఠ రాగ్నిని దీపింపుడేయును, గుల్రము, శూలరో గము పీటిని మొదలంట నళింపజేయును. ఆమమును పక్వముజేయు ను. కటుకరోహిణి, చిత్రమూలము, వేడు చెక్క, మూనిపసాపు, అతివస, వస, చెంగ ల్వరోష్టు, కొడిసెపాలవిత్తులు, చాగవేళ్లు, చేదుపాళ్ల, (పాట్లఆకులని కొందఱం) పిని తో కషాయయును సమభాగముగచేసి మిరియములచూర్ణమును తే నెను కళిపి తాగిన కఫ జ్వరములు నశించును.</p>
+<p>వేపచెక్క, శొంఠి, లిప్పతీగె, దేవదారుచెక్క, కచ్చూరము, సేలవేయు, ఫుష్కరమూలము రెండువిధయలగు పిప్పళ్లు, అనంగా పిప్పళ్లు, గజపిప్పళ్లు, పెద్దములక వీటిని కషాయమునందు పైచి కాచి కఫజ్వరములు గలవారిచేతి త్రాగించుచుండవల యును. తెల్లవావిలిఆస్లో చేసిన క్యాథము కఫజ్వరమును ఎండింపంజేయును. మతి</p>
+<p>3 క్షాథికి.</p>
+<p>చక్రద త్రాగా. జ్వరాధికారము. యుము, పిక్కలయందు బలములేనియప్పుడును, చెవులు మూసికొని పోయినప్పుడును. ఈ కషాయమును సేవించినయొడల హితము కలుగును. ఉసిరిక, కరక్కాయ, పిప్పళ్లు, చిత్రమూలము, ఈగణము అన్ని విథములైన కఫజ్వరములను పోఁగొట్టును.</p>
+<p>అడ్డానరము, తుంగము సలు, కొడి శెపాలవి తనములు, త్రి ఫలములు, కటుకరో హిణి, చిట్రీత కాయలు వీటితోటి చేయంబడిన క్వాథము క ఫజ్వరమును పోంొటును. 🛥 రాతుర్భదావలేహిక; శ్వాసాడులకు పిప్పలీచూర్ణ చు; ద్వంద్వజ్వి చికిత్స. లా</p>
+<p>శ్లో. కట్ఫలం పౌష్కరం శృంగీకృష్ణాచ మధునాసహ, కాస శ్వాసజ్వరహరః శ్రేషి లేహః క ఫాంతకృత్. 110. కర్ష శూచ్రిర్షాస్య కల్కన్య గుటికానాం చ సర్వశి, ద్రవశుక్రాం, స లేఢవ్యశి వాతవ్యశ్చ చతుద్దినికి. 111. ఊర్గ్యజతుగ రోగఘ్ని సేయం స్యా దవలేహికా, అధోరోగహరీయా తు సా పూర్వం భోజనాన్తా. 112. జౌద్రో పకుల్యా సంయోగి కాసశ్వాసజ్వరాప హా:, స్లీహోనం హంతి హిక్రాంచ బాలానాం చ ప్రశస్తే. 113. సంసృష్టదో షేషు హితం సంసృష్ట మథ పాచనం.</p>
+<p>ఇప్పడు చాతుర్భదావలేహిక ను చెప్పచున్నాడు— నేలగుమ్తడు, పుష్కరమూల ము, కర్కాటకశృంగి, పిప్పళ్లు వీటిని సమభాగముగ చూర్ణమును చేసి తే సెలోకలిపి తినినటులయినచో దగం, శ్వాసాయ, జృరయు, కఫము వీటిని పోంగొటును. ఇట్లు సిద్ధము చేసిన యవలేహికను సాయంకాలమునందు గ్రహించినయొడల జ,తు భునందలి రో గము అను గా గొంతుకకు క్రిందిభాగమును బుల్టడివ్యాధులను కూడ సోగొట్టును. ఈ ఆవలేహిళను భోజనము చేయుటకు ముందు గా సే బుచ్చుకొనవలయును. పిప్పర్లును, తే నెను కలిపినయొడల, దగ్గును, శ్వాసమును, జ్వరమును పోఁగొటగలుగును. మఱియును స్టీహాను పోంగొటును. వెక్కిళ్ల నణంచును. ఇది బాలురను మిక్కిలి తేష మైనదియును కూడ ై యున్నయది. గుంపుగా నొకచోటచేరిన దోషములయందు అనుగా నేనిక రో Χ ములు ఒక్కటి πా సంస్పష్టములై యున్న విషయములలో మిక్కిలి హిత కారి యాగును. పాచనమును అనఁగా జీర్ణమునుగూడ చేయుచుండును.</p>
+<p>🛶ం నవాంగక షాయము. రీతా</p>
+<p>శ్లో. విశ్వామృతాబ్దభూనింబై: పంచమూలీసమన్వి తే:.114కృతకి క షాయా హాత్యాళు వాతపిత్తోద్భనం జ్వరం, తిఫలా శాల్రలిరాస్నా రాజవృత్యాటరూష కై 8.115.శృత ముబు హేరత్తూర్ణం వాతపితో నిష్కార్హాధ్య పిత్తానిలజే క్వాథం తం సగుడం పిబేత్.</p>
+<p>శొంఠి, తిప్పతీ⊼, తుంగము స్తలు, ెనిలవేము, లఘుపంచమూలములు వీటితిో చేసిన క్వాథము వారిపి త్రాయలనలనం బుట్టిన జ్వరమాను పోంగొట్టాను. త్రిఫలములు, బూ రుగు పేరు, సన్న రాస్త్ర, రేలగుజ్జు, అడ్డ సరోయ్ బీటితో డేయంబడిన క్వాథము వాతపి త జ్వగములను హరించును. తిప్పతీగె, ద్రాక్ష, ఉసిరిక, కచ్చూరము బీటి సమభాగకషా యములో బెల్లమునుగలిపి సేవించిన నాతపి తజ్వరములు నశించును. ╼ వా తి త్రజ్వరాలకు నిదిగ్ధి కాదిక షాయాయ; పంచభ ద ము; మధు కాదిశీతము. విరా</p>
+<p>శ్లో. నిదిగ్ధికా బలా రాన్ను త్రాయమాణా 2 మృతాయుతేం. 117. మసూరవిద్ళి: క్వాథ్ నాతకి తైజ్వరం జయేత్, గుడూచీ పర్ప టం ము స్తు కిరాతం విశ్వాభేషజం. 118. వాతపిత్రజ్వరే దేయం పంచ భద్మమం శుభం, మధుకంశారిబాదా కే మధుకం చందనోత్సలం. 119. కాళ్త రీపవ్తకం లో ధం త్రిఫలాం పద్త కేసరం, పరూచకం మృణాళం చన్న సేదు త్రామవారిణి. 120. మధులాజసితాయు క్రం తత్పీత ముషితం నిశి, వాతపి త్తజ్వరం దాహతృష్ణాయూర్చావమిభ్రమాన్. 121. శమయే ్ర కృష్ణం చ జీమూాతానిన మారుతః.</p>
+<p>వాకుఁడు, ముత్తుపపులగము, సన్న రాస్త్ర, కలుక్రానుగ, తిప్పతీ గె, పిల్లి పెసర, నల్ల తెగడ వీటికషాయము వాతపిత్రజ్వరముల నణంచును. తిప్పతీ గె, పర్పాటకము, తుంగ ముస్తలు, విడం౫ాలు, శొంఠ వీటితోఁజేయ బడిన కషాయ మునకు పంచభద చని ేవరు. ఇది వారిపి త్రజ్వరములకు శేషము. యష్టిమధుకము, తిప్పతీ×, సుగంధపాల వేళ్లు; (నల్లవి, లెల్లవి) దాళు, విష్పళ్ళు, ఎఱ్లచందనము, నలుకలువ, గుమ్ముడు, పద కము లు, లాద్దుగ, త్రిఫలములు, కమలముల కింజల్కములు, చిటీతపండ్లు, తామరితూడు బీటిని నిర్తమైన సీటిలో జైచి రాత్రియంతయును నానవైచి దానిలో పర్పాటకము, ేపలపిండి, చెక్కైర కల్టి తాగపలయును. ఇది వాతపిత్రజ్వరముళు, విదాహాము,మూర్చ, పడిపోవుట మొదలగంగో సములను, గాలి మేఘములను వలెరకపి తజ్వరములను గూడ నశింపజేయును.</p>
+<p>- a పిత్రేశ్వములకై పటోలాదిగణము; గుడూ చ్యాదిగణము. ర్రామాశ్లో. పటోలం చందను మూర్వా లిక్రా పాఠా మృతా గణి. 122. పిత్రశేష్తారుచిచ్చది జ్వరకండూ విషాషహ్షి, గుడ్డూ భ</p>
+<p>19757</p>
+<p>చక్రదత్త—ం. జ్వరాధీకారము. నింబధాన్యాకం పద్తకం చందనాని చ. 123. ఏష సర్వజ్వరా౯ా హంతి గుడూచ్యాదిస్తు దీపనః, హృల్లాసారోచకచ్చది వివాసాదా హనాశనః. 124.</p>
+<p>చేదుపొళ్ల, ఎఱ్దగంధము, చాగ, కటుకరోహిణి, విషబొద్ది, తిష్పతీగె, ఈవస్తు వులు పటోలాది గణ మనుడును. ఇయ్యది పిత్రాగు, కఫము, ఆరుచి, ఛర్ది, జ్వరము, దుఱద, విషయ్ మొదలగువానిని పోడ్టిట్టుగు. తిప్ప తీగ. నిమతాయ, ధనియాలు, పద్ర కములు, రక్తచందనము అను బీటిని గుడూచ్యాని గణమళి యనియొదరు. ఇశి అన్ని విధ ములగు జ్వరములను పో గొటుగు. ఆకలిని ఫుట్రించుగు. ఎస్పడును అతి నా ఉమి చే యుట, పదార్థములైపైని యసహ్యాత, ఛర్ది, నీటియం దిచ్చ, విదాహము పీటిని బోం గొట్టును.</p>
+<p>శ్లో. కిరాతం నాగరం ముస్తం గుడూచించ కఫాధికే,</p>
+<p>పారోదీచ్యవృశాలెస్తు సహ పిత్రాధికే పిబేత్.</p>
+<p>125</p>
+<p>ానేల వేము, శొంఠి, తుంగము స్థలు, తిప్పతీ ౫ె, పీటిని కఫెమక్కు వా౫ా నుండిన జ్వరమునందుపయోగి పవలయుడు. విషబొద్ది, కురు పేరు, తామర అను చానిని విత్రాధ క్యమువలన సంభవించెడు జ్వగములయం దుపయోగింపవలయును. 🚤 కంట కార్యాదివర్గము; వాసాక షాయము; పటోలాదిక షాయము. 🔊 🗨</p>
+<p>శిల్లా. కంటకార్యమృతా భార్జీ నాగరేంద్రయవాసకం, భూసింబం చందనం ము స్త్రం పటోలం కటురోహిణి. 126. కషాయం పాయయే దేత ల్పిత్రశ్లేష జ్వరాపహం, దాహతృష్ణా రుచిచ్చరి కాసహృత్పా ర్శ్వాళూల నుత్. 127. సపత్రభుమ్మవాసాయాంరసః క్రౌదరిసితా యుతి, కఫపిత్రజ్వరం హంత్ స్కాస్తిత్రం సకామలం, 128. పటో లం పిచుమరశ్చు లైఫలా మధుకం బలా, సాధితో ఒయం కషా య స్స్యా త్పిత్రశ్లేష్ దృవే జ్వారే. 129.</p>
+<p>వాకుడు, తిప్పతీగె, గంటుభారంగ, శొంకి, కొడిసెపాలవిత్తులు, దూలగొండి, ేనల పేము, రక్తచందనము, తుంగము స్తలు, చేడపొళ్ల, కటుకరోహిణి పినిని సమభాగ ము నా క షాయము గా గాచి త్రాగించినయొడల పైత్యాధిక్యయవలన గాని, ్లేషమువలన గాని వచ్చిన జ్వరములను వెంటనే యణంచి వేయుళు. దాహారు, నీటినిత్రాశనీచ్చ, దప్పి, అరుచ్చి, వాంతి, కాసము, రొమ్తనొప్పి, పార్శ్వపునొప్పి ఈ మొదలగువానినిగూడ నశింపంజేయంగలదు. ఇదియే కంటకార్యాది వర్గము అనంబడు.</p>
+<p>ఆకులు, పూవులులో యడ్డసరపు తీగౌతెచ్చి దంచి దానిరనచునందు తేనెను శర్కరను కలిపికొని తాగినయెడల కఫపిత్రములను, రక్రపిత్రమును, కాపురలను జశింపంజేయును. చేదుపాళ్ల, వేపవేళ్లు, త్రిఫలములు, యష్ట్రిమధుకము, ముత్రకాపులగము పినితి : జేయుంబడిన క షాయమును సేవించినయొడల పి త్రమువలనను, శ్రేషమువలనను______ ఉద్భవించిన జ్వరము లణంగిపోవును.</p>
+<p>శ్లో. గుడూచీంద్రయవారిష్ట పటోలం కటునోహిణి, నాగరం చందను ముస్తా విష్పలీచూర్ణ సంయుతం. 130. అమృతాష్ట్రక త్యేచ పిత్రేశ్ష్ణవరాపహః, హృల్లాసారోచకచ్చరి తృస్థాదాహనివారణః. 131. పటోలయవధాన్యాకం ముద్దామలకచందనం, పైత్తికే శ్లేషవి త్తో తే జ్విర్తృట్ ఛర్దాహనుత్. 132. శ్రుదామృతాభ్యాం సహ నాగోరేణ సహామైరం చైవ కిరాతలిక్తం, విబోత్లే షాయం త్విహ పంచతిక్తం జ్వరం నిహం త్యష్టవిధం సమగ్రమ్. 133.</p>
+<p>ఈ సృతాష్ట్రమును జెప్పచున్నాడు — లిప్పతీ 🗷, కొడి సెపాలవిత్రులు, వేస, చేదు పాళ్ల, కటుక గో హిణి, శొంకి, గక్రాందనాయ, తుంగాయు స్థలు, పిప్పళ్లు పినినిక్షాయ ముగా గాఁచి తాగవుయుళు. దీనినే అమృతాష్టక మనియందురు. ఈ అమృతాష కము, పితజ్వరముజను పోగొటును. మఱియును నోటివెంట నమ్పిఊరుచుఁడుట, అరో చకము, ఛర్ధి, దాహాము, దష్పి మొదలగువానిని దూరముగాం బాఱదోలును.</p>
+<p>చేదుపాళ్ల, యవులు, కొల్తిమెర, పెసులు, ఉనిరిక, రక్తచిందనము పీటితో సమభాగయుగ కషాయమును పెట్టి పుచ్చుకొనిన పిత్రజ్వరకఫజ్వరములయం దుండెడి దప్పి, ఛర్తి, గొం రెండిసో వుట అనునివి మొదలంట నణానిపోవును. వాకుడు, తిష్పతీ గె, శొంకి, పుష్కరమూలము, శేలవేము ఈ అయిదును పంచలికము లనఁబడును. ఈ పం చతిక్రములలో చేసిన క షాయమును సేవించినయొడల, ఎనిమిదివిధములయిన జ్వరము లును సంఫూర్ణము నా నశించిపోగలవు.</p>
+<p>[కఫపిత్తజ్వరచులైకై కటుకాదియోగములు; ధాన్యకాదియోగములు;</p>
+<p>వాత శ్లేషజ్వర చికిత్స; వాలు కాస్వేదనము; ముస్తాది క్యాథము.]</p>
+<p>సశర్కరా మక్రమాత్రాం కటుకా ముష్ణవారిణా, పీత్వా జ్వారే జయే జ్యంతుంకి కఫపిత్త సముద్భవం. 134. దీపనం కఫవిచ్చేది వాతపిత్తా నులో మనం, జ్వర ఘ్నం పాచనం భేది శృతం ధాన్య పటోలయోకి. 135.</p>
+<p>చ్రదత్త — ం. జ్వరాధికారము. కఫవాతజ్వ రే స్వేణా కారయే ద్రూశ్రు నిర్తి తాన్, స్రోతసాం మార్ధవం కృత్వా సీత్వా పావకమాశయం. 136. హీత్వా వాతక ఫైస్రంభం స్పే దే జ్వర మహాహాతి. ఖర్పరభృష్ట పటస్థిత కాంజీక సిక్తో హించాలుకా స్టేడి, శమయత్ వాతకఫామయ మ సకళూలాంగభంగాదీన్. 137. ముస్తానాగర భూనింబం త్రయ మేతత్రికార్షికం, కఫవాతా 22 మ శేమనం పాచనం జ&lt;టరనాశనమ్. 138.</p>
+<p>చెక్కరతో కలిసిన కటుకరోహిణిని 2,8్కిక అర్ధకర యగా చేకొని వేడిసీళ్ల తోళూడ త్రాగినయొసల కఫజ్వరములుగు, పిత్రజ్వరములును, వాతిసిత్రజ్వరములును నశించి పోవును.</p>
+<p>ధనియుములు, చేదుపొళ్ల వీటిక షాయము జరరాగ్నిని దీపింపజేయును. కఫము ను, బోంగొట్టును. వాతపి త్రములకు సమానత్వమును కలుగచేయును. జ్వరమును పోంగొ టును. ఆహారాదులను పక్వసుచేయును. భేదిని కలిగించును.</p>
+<p>క ఫము వాతము మున్న గువానిచే వచ్చిన జ్వరములయందు రూడ్ పదాగ్ధ ములవలన చెమ్ల కలుగునట్లు రకనాడులను శుభ్రపఱచి, నుృడువు గాచేసి జీర్ణ కోశమునందలి యుగ్ని వృద్ధిపొందించునట్లు చేయవలయును. వాఠము కఫము అను బీటి యవరోధము లను గూలద్రోసి జ్వరమును పోగ్ టగలదు. పెనము పైనరగాని మూరకడులో గాని ఇసు క ను పేయించి కాంచి తఱువాత దానిని ఒక గుడ్డయుందు కట్టి గంజిలో ముంచి దాని చేత యొడలిని తడపవలయును. దీనిపేరే వాలు కాస్పేదము. ఈవాలు కాస్పేదము వాతగో గములను, కఫరో గములను, తలనొప్పిని, కాళ్లు చేతులు లాగుటను ఈ మొదలగు బాధ లను అణఁచివేసి సౌఖ్యము నీయఁగలదు.</p>
+<p>తుంగము స్త్రాలు, శొంఠి, సేలవేము ఈమూడువస్తువులను పలముచొప్పన తీసి కొని కాచి ఆక షాయాయ సిచ్చినచో కఫరును, వాతమును, ఆమమును తగ్ది చెచును. పాచనముగూడ నగును. జ్వరము నణంచి వేయును.</p>
+<p>క ఫవా తజ్వర ముల కై పం చికోలక షాయమ; పిష్పలీశృతము; ఆరగ్య ధాడి క్యాథము. శ్లో పిష్పలీ విష్పలీయూల చవ్యచిత్రకనాగరం, దీపసీయంస్ప్రతో వర్గం కఫానిలగదాపహం. 189. విష్పలీభి శృతం తోయం అనభివ్యంది దీపనం, వాత్రేష్టరికారళ్ళుం ప్రీహాజ్వర వినా శ నం .140. ఆరగ్వథగ్రంథిక ము స్థతిక్రా హరీతకీభింక్ ర్వథితంక పాయం, నశ్చ . 141</p>
+<p>పిప్పళ్లు, పిప్పలీమూలము, (విప్పలి, మోడి,) చవ్యము, చిత్రమూలము, శొంరి ఇవి పంచమూల మని చెప్పుబడును. ఈపంచమూళిముల కషాయము జరరాగ్నిని వృద్ధిని బొందించును. కఫసంబంధములయిన వాతసంబంధములయిన రోగములను నిశ్యేష ము గా బో ొట్టును. సిప్పళ్ల క షాయము క ఫమును బుట్రింపడు. జర రాగ్ని ని వృద్ధి నొందిం చును. వాతకఫరు.చలనను శేష వికారమువలనను కలిగింగో గములను నళించ జేయును. రేలచెక్కా, పిప్పలిదుంప, మోడి, తుంగము స్థలు, కటుకరోహిణి, కరకాగ్రాయలు వీటిలో సమభాగములుπా చేయుఁబడిన కషాయము, ఆమశూలముచేతను కఫవాతముల లోను కూడిన జ్వరములను పోఁగొట్టటయందు శ్రేష్ఠమైనది.</p>
+<p>-೧ ಹುದ್ದಿಗಣನು. ೧</p>
+<p>శ్లో, శ్రుద్రామృతా నాగర పుష్కరాహ్వయైం</p>
+<p>కృతః కషాయఃకఫమారుతోదృవే,</p>
+<p>సశ్వాస కాసారుట పార్శ్వరుక్కరే</p>
+<p>జ్వారే త్రిదోష ప్రభావే చౌ శస్యాతే.</p>
+<p>142</p>
+<p>తె. ములక, తిప్పతీగ, శొంఠి, పుష్కరమూలము వీనిని కషాయము గాంగా చి పుచ్చుకొనినయొడల క ఫవాతములవలనం బుట్టిన జ్వరములంను, శ్వాస, దగ్గం, అరుచి, పార్శ్వాళునొప్పి మొదలగు లక్షణములు గల త్రిదోషములవలన బుట్టిన జ్వరమును నశించిసో వును.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">10</a></sup></p>
+<p>చక్రదత్ర—ం. జ్వరాధికారము. వత్, మాషికం హింగుసింధూత్రం జరణాద్యాస్తు శాణికాః. 147. మా తులంగఫల కేసరో ధృతః సింధుజీన్త మరిచాన్పితోముఖే, హంతివాతకఫ రోగ మాస్యగం శోష మాళు జడతా మరోచకం. 148.</p>
+<p>క ఫవాతజ్వరము, ఆజీవ్రము, అతినిద్ద , పార్శ్వాపుతలనొప్పి, అధికము గా శ్వాస ము పెడలుట, దగ్గ సీనియందు అనాగా నివి సంభవించినయపుడు దశమూలమును కషా యాము పెట్టి ఆ క షాయమునందు పిప్పళ్లను పొడిచేసి పైచి త్రాగింపనలయును. తుంగము · సలు, పర్పాటకము, శొంతి, తిప్పతీ 77, చిన్న దూలగొండి సీనినిక షాయము చేసి ఇచ్చి నయొడలకఫమును, వాతమును, అరుచిని, చెరిని, దాహమును, గొంతు ఎండిపోద ఫుటను, ఇట్రి గుణములుగల జ్వరమును ఆణంచిపై చును. దేవదారువు, పర్పాటకము, గంటుభారంగి, తుంగము:నలు, వస, ధనియములు, గుముడు, కరకా), యులు, శొంకి, ానల పేయు పీటిలోం జేయుంబడిన కషాయు ములోం దే నెను ఇంగువను కలిపి త్రైగిన కఫ వాతజ్వరములు నళించును.</p>
+<p>ఈక షాయము పెక్కి శ్చున, శ్వాస మెక్కు వాగా వెడలుట, గొంశుక పట్టుకొను ట, దర్గం, గొం కొండి సోవుట, ప్ర సేక ము అనునీ పోషములను పోంగొట్టును, పిడుగం వృత్త ములను కూల్చునట్లు పెళ్గాగుల నీక షాయయు మొదలంట నళింపజేయును. తేనె, నె య్యి మొదలగువాని మాల్రైప్రమాణములను తెలమునంపు కషాయమునందు చూర్లము లలాగునోనే ఎఱుంగ వలయును. మఱియును ఇం సవ, సైంథవలవణ మును, ఒకొ్కైక డై మా ష ప్ర మాణమును, జీలక జ్రై పిప్పళ్లు మొదలయినవి నాలుగుమాప ముల ఎత్రును కలపవ లయున్. మాదీఫలము, కింజల్లములు, సైంధాలవణమా,మిరియములు వీటినికలిపి నోట ను థరించుకొనినయె కల వాతకఫమువలన బుటుచుండెడి గొంతుకయెండిపోవుట, మొల ద్దపారుట, ఆసహ్యాము మున్న గునవి ఆతిశీఘ యు నా నశించిపో గలవు. ఇచ్చట కలిసి న దోషయులవలన కలుగుచుండెడి జ్వరమానకు చేయందగిన చికిత్స మగిసినది.</p>
+<p>[సన్ని పాతజ్వరచికిత్స; త్రిదోషజ్వరచికిత్సారంభ క్రమమ;</p>
+<p>సన్ని పాతమునందు లంఘ నరీతి; సన్ని పాతమునందు నిష్ఠీ వనయు;</p>
+<p>సన్ని పాతమున నస్యవిధి.]</p>
+<p>శ్లో. లంఘనం వాలుకా స్వేదో నస్యం సిప్టీవనం తథా, అవలే హెూ 2ంజనం చైవ పాక్ప)యోజ్యం త్రిదో చజే. 149. సన్ని పాతజ్వరే పూర్వం కుర్యా దామక ఫాపహం, పళ్ళా చ్రేష్ణి సంతీణే శమయే</p>
+<p>అంధ తాత్పర్య సహితము. ్ల్పిత్తమారుతె. 150. త్రిరాతం పంచరాత్రంవాదశరాత్ర మథా వివా, లంఘనం సన్నిపాతేషం కుర్యా దారోగ్యదర్శనాత్. 151. దోషాణామేవ సా శ క్రింఘ నే యా సహిష్ణులా, నహి దో చక్రేయ కశ్చి త్సహతే లంఘనాచికం. 152. ఆర్ద్రక స్వరస్ పేతం సైంధవం సక టుత్రికం, ఆకంఠం ధారయే దాస్సే నిఫ్టీ పేచ్చ పునిపునిం 153 తేనా స్య పొందయా స్ట్రేష్ణా మన్యా పార్శ కిరోగలాన్, లీనో ప్యాకృష్యతే ళుష్కో లాఘవం చాస్య జాయతే. 154 పర్వభేదో 2ంగమర్దశ్చ యూర్ఛాకాసగలామయాః, ముఖాక్షి గారవంజాడ్య ముత్లే,_శ్ శ్చోప శామ్యతి. 165. సకృద్ధి త్రి చెతుం కుర్యా దృష్టాన్ దో చబలాబ లం, వతద్ధి పరమం పా)హా ర్భేషజం సన్ని పాతినాం. 156. మాతులుం గార్ప)కరసం కోష్ణం త్రిలబణాన్వీతం, అన్య ద్వా సిద్ధివిహితం తీక్ష్ణం నస్యం ప్రయోజయేత్. 157. తేన ప్రభిద్యతే శ్లేషా ప్రభిన్నశ్చే ప్రసి చ్యతే, శిరోహృదయకంఠాస్యవార్శ్వరు క్చోపశామ్యతి. 158.</p>
+<p>లంఘనము, వాలు కాస్వేదము, నస్యము, ఉమ్మి వేయుట,అవలేహము, అంజనము ఇవి యన్నియాను లి,దోషముల వంనపుట్రిగ జ్వరములవిషయాములో మొదట నుపయోగా గింపవలసినది. సన్ని పాఠజ్వరయన పైద్యుడు మొదట ఆమము, కఫము హరించునటిబ చికిత్సను ఆరంభింపవలయును. అటుతరువాత కఫము తగ్గిపోయినయొడల పిత్తమునకును వాతమునకు చికిత్స చేయవలయును. సన్ని పాతజ్వరములలో, ఆయాజ్వరమురీతుల నను నరించి మూఁడురాత్రులు, లేక అయిదురాత్రులు, లేక పదిరాత్రులు ఇఁతయేం? ఆరిో గ్యాము అగువఱకును లంఘనములను చేయింపవలయును.</p>
+<p>ఇన్ని లంఘనములను ్'గి సహింపఁగలుగునా? యని సందేహము వలదు. లంభునములను సహించుట, దోషనుల శ క్షివలనేనే గలుగుచున్నడి. కాని దోషనులు నశించినపిమైట ఎంత పుష్టి గలవాండైగను లంఘనాదులను సహింపంజూలక యుండును.</p>
+<p>అల్ల పురసములో సైంధవలవణము, శొంఠి, మిరియములు, పిప్పళ్లు పీటినికరిపి నూరి కంఠమున ధారణచేసి మాటిమాటికి ఈమ్రి వేయుచుం≯వలయును. ఇట్లు చేసిన యెడల సన్ని పాతరోగికి హృదయము పొడ్టుక్ర భాగము, తల, గొంతు వీటిలా చులుకనగును. మఱియును క్రిళ్లుపోటు, కాళ్లులాగుట, మూర్చ, దగ్గ, గొంతుక సటుకొని బోవుట, ముఖమును కండ్లు బరువెక్కుట, మొదుబారుట, వాడిపోవుటద సెముదలగు నవగుణములను నాళనము నొందించును. ఈ చికిత్సను పైద్యుండు దోష మునందలి బలాబలములను చక్కడారా బరికించి నిర్ణయించికొని తగినయటులుఆ ఒక లేప రెండుమాఱులు నాలుగుమాఱులు హడ చేయవలయును. ఇట్లు చేయుట సోగులగువారికి చరమాషధ మని తెలియవలయును. మాదీఫలరసమును అల్లఫు రస ములో 8ొంచెము వెచ్చంగా గాచియందు లవణత్రయము వేసి వెచ్చంజేసి యిచ్చి నను, సిద్ధ పురుషులు విధించిననన్యాము నిచ్చినను చాలును. ఈ న్యామువలన కళుము తగ్గ ను. శిరస్సు కంఠము హృదయాయి ముఖయు వీనియందుపు టైబడు బాధుల నుపళమించును. 🛶 సన్ని పాతమున మధూక సారనస్యము; ైసంధవాదినస్యము; అంజన కియ. రా</p>
+<p>శ్లో. మధూకసార సింధూత్థ వచోచణ కణా స్పమాః, శ్లక్షం విష్ట్యాంభ సా నస్యం కుర్యా త్సంజ్ఞాపబోధనం. 159. సైంధవం శ్యేత మరిచం సర్ష పం కుష్ణ మేవచ్, బ స్థమూ తేణ విష్ణాని సిస్యం తం దీనివా రణం. 160. శిరీషబీజగోమూత్ర కృష్ణామరాచ్ సెంధ వై కి, అంజనం స్వా త్ప్రబాధాయ సరహానశిలావచై:. 161.</p>
+<p>ఇప్పపండురసమునందు ై సెంధవలవణయ, వస, మిరియములు, పిష్పళ్లు బినినిసమా నభాగములను తీసికొని పీటితోనూరి ఆరసమును నస్యవిధిని చేయించినచో సృతి క లిగించును. ైసెంధవలవణము, తెల్ల ఆవాలు, మునగవిత్తులు, చెంగల్వరో పూ వీనిని మేక యుచ్చతిోనూరి నస్యముచేయించిన సన్ని పాతమునందలి మాంగన్ను పోంగొట్టును. ఇచ్చ ట కొన్ని ప్రతులలో వత్సమూత్రేణ అనిపాఠము నంగీకరించి, గోవత్సమూత్రముతో నూరి నస్యాము చేయందగుననిరి. దీరి సెనింజులు, పిప్పళ్లు, మిరియములు, సైంధవలవణము వీనిని గోయా త్రమతోనూరి గాని, లేక ఉల్లిగడ, మణిశిల, వస వీటిలో శిద్ధముంజేయం బడిన యంజనమును గాని ప్రయోగించిన సన్ని పాతరోగికి చేతనము కలుగును.</p>
+<p>🛶 అష్టాంగావలేహనము. లితా</p>
+<p>శ్లో. కట్ళలం పౌష్కరం శృంగీ వ్యోషం యాస శ్చేకారప్. శ్ల ఈ చూస్ణీ కృతం చెత న్రధునానహ లేహ యేత్. 162. ఏషా ఒవ లే హికా హంతి సన్న పాతం సుదారుణం, హిక్రాం శ్వాసం చ కాసం చ విరోధ్యుప్లేష్ మధు త్యక్వా కార్పైనార్ద్రిశజై ర సెం 164.</p>
+<p>గుస్తుడు, కర్కాటకశృంగి, పుష్కరమూలము, శొంతి, దాల్చైనచెక్కా, నల్ల జీల క జ్ఞ వీటిని మేత గా పొడిచేసి బ్రే సెలిో కలిపి సేవించవలయును. ఈయనలేహిక దారుణము లగు సన్ని పాతములను పోఁగొట్టును. మఱియును వెక్కిళ్లు, దగ్గ, గొంతుక పట్టికొనిపోవుట యొదలగువానిని జశింపంజేయును. శరీరపు ైపైభాగయలయందుo డెడికఫ మాను పో గొట్టుటయందును వెచ్చ గా చెనుటను పుట్రించుట మొదలగు కార్య సులందును, సరిపడళియంత వేడిమియందును ఈయపలేహిక్ ను లే నెనుపదలి వై చి ఆల్లపుర సముతో సేవింపవలయును.</p>
+<p>🛹 సందముష్టికక పాయము; స ప్రముష్టికయూ చేయు. రితా</p>
+<p>శ్లో. యవకోలపళుత్రానాం ముద్దమూలకఖండయోం, ఏకైక ముష్టి మాహృశ్య పచే దష్టగుణే జలే. 165. పంచముష్టిక ఇత్యేచ వాంపత్రకావావహా, శస్యతే గుల్తారాలే చె శ్యాసే కాసే క్రేమ ಜ੍ ਰੋ. 166.</p>
+<p>యవా, సిప్పర్ణ, ఉలవాలు, చెనలు, యుల్లంగిదుంపలు పీనిని ఒక్కొక్కడాని నొ కొడ్రాక్క్రిడికిలిని తీసికొని "మొత్తమునకు ఎనిమిని రెట్ల నీటిలోపోసి పక్వమును చేయవ లయుశు. దీని వేరు పంచముష్టికము. ఆశుయూషము అనఁబడును. ఈప్రచయష్టికము వాతము, పి తము,కఫమును నశింపం జేయును. మఱియును గుల్త యులను, నూల బాధలను, శ్వాసమును, దగ్గును, తేయను, జ్వరమునుళూడ మొదలంట నళించంజేయును. ఈ రెండవ దానికి సపయుషికయూా పమనిేపరు.____ ల</p>
+<p>---- సన్ని పాత్యులకై చాతుర్భద్ర పంచయూల్య. లితా</p>
+<p>శ్లో. పంచమూలీ కిరాతాది ర్గణో యోజ్య (ట్రిదోషజే,</p>
+<p>పిత్త్లేకు చ మధునా కణయాచ కఫోత్లేకు.</p>
+<p>167</p>
+<p>ఇప్పడుచాతుర్భద క పంచమూలయను చెప్పుచున్నాడు.....గురుపంచమూలములు, వాయు విడంగములు, శొంఠి, తుంగము స్తలు, తిచ్పతీ గో పీనిక షాయయనును పిత్రాధక్యతను గ లిగించుదానియందును త్రినోషసులవలన నుల్ప త్రియయ్యెడి దానియందును లే నెతోటి యును కఫముచెప్పాచుత్రిదోషమునంచు సప్పళ్లచూర్త ముతోను కషాయచును గాచి ఈయావలయును.</p>
+<p>🚤 దశమూలక షాయము. రితా</p>
+<p>శ్లో. బిల్వహ్యానాక గాంభారీ పాటలా గణకారికాః, దీపనం క పవాతఘ్నం పంచమూల మిదం మహత్. 168. శాలపర్ణీ పృక్నిపర్ణీ బృహతీద్వయ గో క్రస్తరం, వాతపి త్రహరం వృద్యం కనీయం పంచయూ లకం. 169. ఉభయం దశమూలం తు సన్ని పాతజ్యరాపహా, కాసే శ్వాసే చ తంద్రాయాం పార్శ్వశూలే చ శస్యతే. 170. విష్పలీచూర్ణ సంయుక్తం కంఠహృద్ధ)హనాశనం.</p>
+<p>బిల్వమా (అనంగా మారేడు) (దుండిగాయు గంభారి) ఆనంగాగుముడు, కలిగొట్టు, త కె సి.డ ఈ వర్గమును బృహత్పంచమూల మదురు. ఇయ్యది జతరాగ్ని వృద్ధి సొందిం చును. క ఫమును వాతమును అణఁచి వేయును. మురూగ్యకుపాన్న కోలపొన్న వాకుడు పెద్ద ములక పల్లేరు ఇది లఘుపంచమూలము. ఇయ్య సి వాతపి త్రములను హరించును. వీగ్యవృద్ధిని కలుగంజేయును.</p>
+<p>ైపెరెండునుకలిసిన దశమూ లము లగును. ఈ దశమూలము సన్ని పాతజ్వరములను పోఁగొట్టును. దగ్ద అలత ఆలస్యము పార్శ్వపునొప్పి వీనినిపోఁగొట్టుట కిదియు తమమై నది. పిప్పళ్ల చూర్హ ముతో కలిపి దళమూలక షాయమును సేబించినయొడల గొంతుక నుగుం డెలను పట్టు87 నెడి క ఫము సిను (ఆనఁ నా గళ గ్రహములను హృద్రిహములను)పోఁగొట్టును</p>
+<p>🛥 తుర్దశాంగక షాయమా. రితా శ్లో. చిరజ్వరే వాతశ ఫోల్బణే వా తి,దో చజేవా దశమూలమిశ్,</p>
+<p>కీరాతరిక్తాదిగణః ప్రయోజ్యం శుధ్యర్థినే వా త్రివృతా విమేశ్ర.</p>
+<p>పురాణజ్వరచులయుందు ౫ాని, వాతకఫము లధికము౫ాగల జీర జ్వరమునందుణ ాని, త్రిదోషయలబు ట్రిజి జ్వరములందుగాని దశమూలముతో కిరాతల్ కాదిగణమను చ్చ యోగింపవలయును. మజియును గుణాగుణమలను శోధించుటవు తెల్ల తెగడ నందు చేర్పవలయును. కిరాత తిక్రాదిగణమనఁగా, వాయు విడంగములు, ళొంఠిము సలు, తిప్ప తీగే అనునివి యుని తెలియవలయునా,</p>
+<p>🚤 ఆషాదశాంగక సాయము. లా</p>
+<p>శ్లో. దళయూలీ శరీ శృంగీ పౌష్కరం సదురాలభం, భార్జీ కుట జబీజం చ పటాలం కటురోహిణి. 172. అప్రాదశాంగ ఇత్యేష స్పన్ని పాతజ్వరాపహః, కాసహృద్ధ)హ పార్శా క్రా శ్వాసహిక్రా నిమా ధనికేభ కణాకషాయి, తంద్రీ ప్రలాపక సనారుచి దాహ హెహ శ్వా సాదియు క్త మఖలం జ్వర మాశ్ హాంతి. 174.</p>
+<p>దశమూలమును, క చూరమును, క ర్కాటకశృంగి, పుష్కరమూలము, సన్నదూల గొండి, గంటుభారంగి, కొడి సె పాలవిత్రులు చేదు గాట్ల, కటుకరో హిణి అనునివి కలిసి అ షాదళాంగాయ లనాబడును. వీజి సమభాగక షాయము సన్ని పాతజ్వరమును దగ్గును గుం డెపట్టుటను పార్శ ్వాపున్నాలును శ్వాసములను ఎక్కి-ళ్లును వమనమును వీనిని నశింపం జేయును. ేనల పేయు, దేవవారు, దశమూలములు, శొంఠి, తుంగము స్త్రించి, చాగనారమ టలు, కొడి సెపాలవిత్రు, కొతి మెరలు, ఏమగుపిప్పళ్లు. వీటితో సమభాగము నాచేయంల బడిన కషాయము, అలినిదను, ప్రాాపనను, దగ్గు, ఆరుచి, దాహాము, మాహాము. శ్వాసాము, ఇట్రి వికారయులలో గూడిన వివిధములగు జ్వరసులను శీభు)యగా పోం గొటును.ల<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">11</a></sup> ద్యాంచ శస్య తే.</p>
+<p>కచోరచు, లు, పుష్కరమూలము, వాకుడు, కర్కాటకశృంగి, దూలగొండి, తిప్పతీగ, శొంఠి, వాయ విడంగము ేనల వేము, కటుకరో హిణి, ఇది శర్యారిగణ మ నంబడును. ఈశార్యాదిగణము సన్ని పాతజ్వరములను పోంగొటును. మఱియు గతిగాను ప్పదవమును గలిగించెడి దస్గమొదలగు వానియందుగూడ దీనిని వాడుట యుత్రమము.</p>
+<p>🚤 జృహత్యానిగణము. రితా శ్లో. బృహత్యో పుష్కరం భార్జీ శరీ శృంగీ దురాలభా.</p>
+<p>180</p>
+<p>వత్సకస్య చ బీజాని పటోలం కటురోహి ణీ,</p>
+<p>బృహత్యాది ర్లణి బ్రోక్రి సన్ని పాతజ్వరాజహి.</p>
+<p>181</p>
+<p>కాసాదిషుచ సర్వేషు దేయ స్పోపద్రేషు చ,</p>
+<p>చిన్నములక, పెద్దములక, పుష్క్ సమూలము, గంటుభారంగి, కచ్చూరము, కర్కాటకశృంగి, దూల్గెండి, కొడిసెపాలవితులు, చేదుపాళ్ల, కటుకరోహిణి, ఇవ బృహాత్యాదివర్గ మనంబడును. ఇయ్యుది కాస్తు కు కితము లగు సన్ని పాతజ్యి దములను హారించును. ఊపద వకరములగు నన్ని విధములయిన కాసరోగములను అణచును.</p>
+<p>భార్జీగణము; చశుర్దశాంగము; అభిన్యాసజ్వరచికిత్స; తల్లత్రణయు; - 20 { దానియందు కారవ్యాదిరసుకు; శూలచికిత్స; మాతులుంగరసాయన } లికాము; త్రికటుకాది క్వాధాకులు.</p>
+<p>శ్లో. భార్జీ పుష్కరమూలు చ రాస్నాం బిల్వం యవాని . కాం. 182. నాగరం దశమూలం చ పిష్టరీం చాళ్ళు సాధయేత్, సన్ని పాతజ్వరే దేయం హృత్పా ర్శ్వానాహ శూలినాం. 183. కాస శ్యా సాగ్ని మందత్వం తంద్రం చ వినివర్త యేత్, ద్విపంచయూలీ చడ్రంథా విశ్వగృధ నఖద్వయాత్. 184. కఫవాతహరణ క్వాథః సన్ని పాతిహరణ వరః. కారఏపుష్కరై రండ త్రాయంతీ నాగాన్నాతా?.185. దశమూలీ</p>
+<p>శృంగీయాసభార్జ్ పుస్నవాః, తుల్యా యూ తేణ నిష్క్వాధ్య పి లా: స్రతోవిశోధనా:.186. అభిన్యాసజ్వరం ఘోర మాశు హంతి క్వాథోలవణమాత్రాఢ్యోభన్యాసానాహళూలనుత్, నిద్రే పేతమభిన్యా సం ఊణం విద్యా దైతెజనమ్. 188. కంఠరోధ కఫర్వాస హిక్కాస న్యాసపీడితః, మాతులుంగార్ప్రకరసం దశమూలాంభసా పి బేత్. 189. వ్యాషాబ్ర తిళలాతిక్రపటోలారిప్రవాస్తోం, సభూనింబామృతాయా ైస్ ట్రైదో షజ్వరను జ్ఞలం. 190.</p>
+<p>గంటుభారంగి, పుష్టరామాలయ, సన్నరాస్త్ర, మారేశు వేరు, ఓమము, శొం రి, దళమూలయులు, పిప్పళ్లు సినిసమభాగక షాయము సేవింపవలయును. దీనిని టొమ్తు, ప్రక్రాలు, పిక్రాలు మొవలగుచోట్ల నోప్పగలిగిన రోగులకు సన్ని పాతజ్వరయులంచు -ఇయ్యావలయునా. మఱియును దగ్గు, శ్వాసము, మందాగ్ని, ఆసల్యము పీటిని నశింప చేయును.</p>
+<p>దశమూలయులు, వస, నల్లఊస్పి, తెల్లఊస్పి వీటిసమాభాగ కషాయాము, కఫవాత నుులను, సన్ని పాతములను పోఁగొట్టును. నల్ల జీలక ఱౣ, పుష్కగమూలము, కలుక్రానుగ, ఆముదళు వేళ్లు, శొంతి, తిప్పతీ గె, దశమూలనుు, క చ్చూరము, వృషభకమనుగంధద వ్యము, దూలగొండి, గంటుభారంగి, గాజ్జేరు వీటిని సమానభాగములను తీసికొని ఆవు పంచితనులో నూరక షాయాగును గాచి లైగినయెడల రక్ష ప్రకాలుపలను పరిశుద్ధము చేయును. మాదీఫలము పాషాణభేద మారేడు ములక అగరుళొంతి తేందుపండు పీటిని క షాయముచేసి ైంధ వలవణమును గోమూ త్రమును కలీపి ఇచ్చినయొడల, అభిన్యా సజ్వారము ఆనాహాము శూల బీటిని పోగొట్టును. నిద్రితుండగు సభిన్యాసజ్వరము గల రోగిని హాతోజునిగాను జ్రీణించినవానిఁగాను తెలియవలయును. కంఠము ఎండుట,కఫ మం శ్వాసము వెక్కిళ్లు పినిచే పీడింపు బడుట, ఈబాధలు గల మనుష్యుఁడు మాదీఫలము ఆల్ల ఫురసమును కలిపికొని దశమూలక షాయమును శొంఠి మిరియములు పిప్పళ్లు త్రిఫలము లం కటుకరో హిణి చేదుసాళ్ల ేపచెక్క అడసరము నేల వేము లిప్పలీ 7 దూలగొండి పిటిక షాయమును సేవించిన త్రిదోష ప్రకోపజనితములగు క్వరములను పోరగొటును.</p>
+<p>🛥 సన్ని పాఠములకు తివృదాదులగు కోషాయములు. 🔊</p>
+<p>శ్లో. త్రివృద్విశాలా త్రిఫలా కటుకారగ్వడైం కృతి, సమౌ రో భేదని క్వాథి పేయి సర్వజ్వరాపహి. 191. స్పేదోద్దమే జ్వౌరే దేయ శ్పూర్ణో భృష్టకులుత్రజి, ఘరేజిహ్వా జడాం సింధుత్యూ వడై స్సామ్ల వేత సై:. 192. ఉచ్చుష్కాం స్ఫుటితాం జిహ్వాం ద్రాడయా 193. కాకజంఘా జటా నిదాం జనయే చ్ఛింసి స్థితా, సన్నిహేతే ప్రకంపంతు ప్రలపంతం న బృంహాయేత్ . 194. తృష్ణాదాహాభిభూ తే = పి న దద్యా చ్ఛీతలంజలమ్, సన్ని పాతజ్వరస్యాంతో కర్ణమూలే సుదా రుణి. 195. శోధ సృంజాయతే తేన కశ్చిదేవ ప్రముచ్యతే, రక్రావనే చనై: పూర్పం సర్పీ: వానైళ్ళ తం జయేత్. 196. ప్రదేహే: కఫ విత్ర మై వమ్ నే క బళ గ్రాం, గెరికం పాంశుజం శుంతీ నచాకటుక కాంజికే: 197. శర్ణశోధుంరో లేప స్పన్ని పాతజ్వ రే భృశమ్, కులుత్త కట్ఫలే శుంఠీ కారపీచ సమాంశెకైం. 198. సుఖోడ్లై ర్లేపనం కార్యం క ర్ణమూలే ముహుర్తుహుః.</p>
+<p>సన్ని పాతమునం డపయోగింపండగిన త్రివృదాదికి సాయయులు: -- తెల్ల తెగడ పా పరబుడమ త్రఫలములు కిటుకరోహిణి రేలచెక్క వినితో సిద్దమంజేయంబడిన కషా యమునందు యవణార్యను కలిపి త్రాగినయొడల నన్ని విధము లగు జ్వర కులు నశించును. తలనొప్పి తగ్రిస్తోవును. త్రిదోషముల ప్రకోపముచేత్ల బుట్టిన జ్వరమునందు మిగుల చెమ ట ఫట్టాచున్న ట్లాయిన జేయించిన ఉలవలను చూర్ణ యుచేసి రుద్దవలయును. నాలుక మొ దువలే ముద్ద టుకొనిపోయినట్ల యిన ైసంధ వావణము శొంతి మీరియములు ఫుల్ల చబ్బలి వివీటింసను చేలేపనము చేయవలయును. మిక్కిలి ఎండిపోయినను అతిగా పగిలి యున్న స్టట్టే నాలుక కు తే నెలో దాడ్ సునూరి నే తిలా (గటి సన్ని పాతజ్వర మన్న ప్పుడు లేపనయు చేయువలయును. కాకజంఘు పేరు దంచి దానిని తలైపైని పేసి కటిన యొడల నిదను పుట్రించన. సన్న పాతజ్వరముచేత పడకుచున్న వానిని నూటికివచ్చు చున్నట్టలు ప్రేలువానిని పలుకరింపాగాడదు. ఆతిదాహారు, పానేచ్ఛ వీటిలో దవిం చుచున్నప్పటికి నిటిగ్ గికి చల్లని నీటి నీయరాడు. సన్నిపాతజ్వరము వచ్చి చివఱ దశలోనున్న ప్వడు చెపిదగ్గఱ నొంవిధనుగు శోధ పుట్టును. ఆట్రిశోధ పుట్టిన వారిలో సెక్కడనో యొక్కడే నూటికి కోటికి బైదకను.</p>
+<p>ర కమును పెడి ఓంచుట చేతను, విప్పల్యాదిమృతము పుచ్చుకొనుట చేతను గాని కఫ పి త్రముల నణచి పేయగల చ్ర లేపనల చేతను, వాంతుల చేతను, ఆట్రిపదార్థ ములను భుజిం చుటచేతను అటిఫోధను జయంపవల మున. కావరాయి, శొంఠి, అన్న భేది, వస, క టుకరోహిణి పేటిని కశ్నీళ్లతో నూరి లేపన చేసినయెడల సన్ని పాతజ్వరములలో వచ్చు కర్ణ శోధన మతిత్వర గా పోంగాటును. ఉంలవలు, నేలగుముడు, నల్లజీలకఱ బీటిని సమానభాగములను తీసికొని నీటిలో నూరి కొద్దిగా పెచ్చజేసి చెవిగూబదగణ మాటి మాటికి పటు వేయుచుండ నలయును. ఇంతటితో సన్ని పాతజ్వర యులకు చేయదలసిన చికి త్సలు ముగిసినవి.</p>
+<p>🛹ం జీర్ణజ్వరచికిత్స; నిదిగ్గి కా క్వాథయ. 🔊</p>
+<p>శ్లో • నిదిస్ధికా నాగరకామృతానాం క్వాథం పిబే నృశ్చితవిప్ప లీకమ్, జీర్లజ్వరారో చక కాసళూల శ్వాసాగ్నిమాంద్యార్ధిత పీనసేషం. 199. హస్ట్యూర్గ్వగామియం ప్రాయం సాయం తేనో చయిజ్య తే, కిష్పలీ చూర్ణ సంయుక్త్ క్యాథ శ్చిన్నరు హూద్భవి. 200. జీర్ణజ్వరక ఫధ్వంస్త్రీ పంచయూలీకృతో உధవా, కానాజీర్ణారు చిశ్వాస హృత్పాడు కృమి రో గనుత్. 201. జీర్ణజ్వ రేష్ని సాదేచ్ శస్యతే గుడపిష్టరీ, కళింగకాం పటోలస్వ చృత్తం కటుకరోహిణి. 202. పటోలం శారివా ముస్తం పాఠా ల –కటుకరోహణి, నింబ ఇటోలం త్రఫలా మృద్వికా ముస్తవత్సకా. 203. కిరాతతి క్ర మమృతా చందనం పిశ్వ భేషజమ్, గుమాచ్యా మలకం ముస్త మర్దశ్లో క సమాపనాః. 204. క షాయా శృమయంత్యాళు పంచ పంచవిధా e జ్వరాన్, సంతతం సతతాన్యేద్యు స్త్రీయ క్ చతుర్ధకౌ. 205. గండ ప్రాధాం త్రిఫలాం పి బేద్వా విషనూర్షితి, దీర్ఘ పత్రి కర్ణాఖ్యం నేతం ఖదిరసంముతమ్. 206. తాంబూ లై సదదినే భుక్తం పాత ర్విషవినాశనమ్, గుడూచీ ముస్త ధాత్రీణాం కషాయం వా సమాత్షికం. 207.</p>
+<p>వాకుడు పేళ్ళు, శొంఠి, తిప్పతీగే పినినిక షాయనులో పిప్పళ్లనుదూర్త ముకలిపి తైగిన పురాణజ్వరయు, అగోచక ము, దగ్గు, శూల, శ్వాసము, అగ్ని మాంద్యయు, పీడ, సీన సరోగము మొడలగు: వి నశించిపోనును. మఱీయును తఱుచు౫ా నీక షాయము ఊర్ద్వా పయములైపై వ్యాపించినగో గమును పోఁగొట్టును. కావున దీనిని సాయం కాలమునందు ఫుచ్చుకొనుచుండవలయును.</p>
+<p>లిష్ట లీగౌక షాయామానందు పిప్పళ్లో సౌడిని కలిపి గాని, లేక పంచమూలనులలో చే సినక షాయమున పి పృళ్ల చూర్త మును కలిపి గాని సేవించినయొడల జీర్ణ జ్వరములను, కఫము ను మొదలంట నశింపుడేయాగలదు. మఱీయును దగ్గు, అజీరము, ఆన్నమానం దరుచి, శ్వాసము, ్ ల్లైబారుట ( పాండుగో గము), కృమిరో గము (ఆనంగా నులిపురుగులు) ఈ మొదలగువానిని గూడను తప్పక నశింపు జేయంగలుగును. జీర్ణజ్వరము ఆనాగా పురాణ</p>
+<p>చక్రదత్తే— ౧. జ్వరాధీకారము. జ్విరములయందును, అగ్నిమాంద్య మునందును బెల్ల ముతోం గలిపినపిచ్చలిచూర్ణ ముశు సేజా వించుట చాల యు తమము.</p>
+<p>(1) కొడి సె పాల బక్తులు చేదుపాట్ల ఆశు పినిని గాని, సుగంధ పాల కటుళరోహి ణి. binom{2}{d} చేదుపొట్ల, శారివ, తంగ మ్డాలు, విషబొద్ది, కటుకరోహిణి పినినిpiని. binom{3}{2} వేప, చేదుసాళ్ల, త్రిఫలయులు, ద్రాత, తుంగము స్త్రు, చెంగల్పకోష్టు పినినిగాని, (4) సేల వేము, లిస్పతీ గె, రక్షందనము, శొంతి. (స) లిచ్పతీ గె, ఉసిరిక,తుంగగడ్డలు ఇట్లు సగముసగము శ్లో కములలో చెప్పఁబడిన అయిదురకముల వస్తువులను కాపాయము ెంట్రి సేవించిన అయిదువిధములగు జ్వరములను అతిశిఘ్రమాగా శాంతింపజేయఁగలవు.</p>
+<p>binom{1}{5} ప్రతిదిన మ వచ్చెడిజ్వరము (ర్.ని దే ఆహ్నిక మనియొదురు.) (2) విడువక నచ్చుచుండెడి జ్వరము. (3) దినముమార్చి దినమువచ్చుచుం డెడి జ్వరము. (4) మూడు రోజులకొకసారి నచ్చు మండేడి జ్వరము, చాతుర్థికజ్వరము, (5) అయిదేసి రోజులకొక మారు పచ్చుచుండెడి జ్వరము అని విషమజ్వరము లయిదువిధములు గా నున్న వి. ఇటిలు విషమజ్వరములచే వీడింపఁబడుచున్న మనుష్యుఁడు బెల్లముఁగలిపిన త్రిఫలగులక షా యామును తాగవలాయ్ను.</p>
+<p>ముల్లంగ, లవంగపుపట, కాచు వీనిని తాంబూలములో మాటు పెటికొని పాత్క కొలమలయందు భట్రించుచున్న యెడల ఇయ్యాది విషమజ్వరములను పోంగొటును. లేక పోలు యనచో తిప్పతీ π, తుంగము స్థా, ఉనిరిక పప్ప బీటితో సిద్ధము చేయంబడిన క షాయ ములోం దేశెను కలిపికొని త్రాగవయెడల విషమజ్వరము తోలగిపోవుగు.</p>
+<p>[విపమజ్వరమున ముస్తాదిక షాయము, అజాజీకల్పము, రసోనా తైలము, ఘృత</p>
+<p>పాకములు, ేపయాయాలు, విషమజ్వరారంభచికీల్స, నీల్యాదిక షాయ స్,</p>
+<p>మాంసాద్యాహారములు, చాతురిక గుల కామాటజము, అంజనథ</p>
+<p>్రి యలు, ధూ బము ని, నస్య ములు మున్న గునవి.]</p>
+<p>శ్లో. ముస్తామలక నూడూచీ విశ్వాషథ కంటకారికాక్వాథః, పీత స్సకణాచూర్ణ: సమధు ర్విషమజ్వరం హంతి. 208. మహాషధా మృ తాముస్త చందనోశీరధాన్య కె:, క్వాథ స్ప్రతీయకం హంతి శర్రం రామథుయోజితః.209.వాసాధా తీఫ్థిరాదారుపథ్యానాగరసాధితః,సితా మధుయుతః క్వాథః చాతుర్థిక నివారణః. 210. మధునా సర్వజ్వరనుత్ శేఫాలీదలజోరసం, అజాజీగుడనంయుక్తా విషమజ్వరనాళిసి. 211. అగ్ని సాదం జయే త్సమ్యక్ వాతరోగాంశ్చ నాశ యేత్. రసోసకల్కం తిల తైలమిశ్రం యో 2 శ్నాతి నిత్యంవిషమజ్వరార్తి. 212. విముచ్య తేనా 2 వ్య చిరాజ్వరేణ వాతామయై శ్చాపి సుఘోరరూ పెం, పా)తిపా)త స్పసర్పి క్యారభానముపయోజియేత్.213. పిష్పలీంవర్ధమానాంవాని బేత్ ర్టీ రరసాశ్లో, చట్నలం వా కి బేత్సర్పి: పథ్యాం నా మధునా కి బేత్. 214. పయాస్తైలం ఘృతంచైవ విదారీక్షురసం మధు, సంచూర్ణ్య పా య యే దేత ద్విష మజ్వరనాశనమ్. 215. పయసా నృషదంశస్య శకృ ద్వే గాగ మే పి బేత్, [ పిక్ను లీశర్క రా జౌదం ఘుకంటీ ×ం యథాబలం, ఖాజేన మధితం పేయం విషమజ్వర నాశనం.] వృషస్య దధిమండేన సురయావా సైసంధవం. 216. సీలిసీ యాజగంథాంచ త్రివృతాం కటురోహిణిం, పిబే జ్ఞ్వనస్యాగమనే స్నేహాస్వదోపపాదితిం. 217. సురాం సమండాం పానార్థే భ క్యూర్థే నరణాయుధాన్, తిత్తిరింశ్చ మయూరాంశ్చ ప్రయుజ్య ద్విషనుజ్వరే. 218. అమ్లోటజ సహాసేణ ధ వేణ సుకృతాం పిబేత్, పేయాం ఘృతప్లతాం జంతుః చాతుళ్ళిక హరాం త్ర్య హం. 219. సైంధవం పిష్టలీనాంచే తండులాన్న మనశ్శిలాం, నేత్రాంజనం తెలపిష్టం విషమజ్వరనాశనం. 220. వ్యాఘీ రసా హింగుస్ నస్యం తద్వత్స్ సెంధవా, కృష్ణాంబరదృథా బద్దం గుగ్గులూలూక పు చ్ఛజి. 221. భూపశ్చాతుర్థికం హాన్తి తమస్సూర్య ఇప్ దితిం, శిరీషాపుచ్చారినా రజినిద్వయాసంయుతిం. 222. నాస్యం సర్పి స్త మాయోగా చ్ఛాతుర్థికజ్వరం జయేత్, నస్యం చాతుర్థికం హంతి రస్తా వాగ_స్వ్యషత్రజు. 223.</p>
+<p>ము సకాదిగణమును చెప్పచున్నాడు, ---తుంగయు స్థలు, ఉశిరికపాటు, తిప్పతీ గె, శొంతి, వాణుడు బీటిలో సిద్ధయాచేయంబడిన కషాయమును, పిప్పళ్ల దూర్ణ మును, తే సెను కలిపి ఫుచ్చుకొని నయోడల విషమజ్వరము నళించిపోఁగలదు.</p>
+<p>శొంతి, తిష్ట తీగె, తుంగాయా సలు, రక్తచందనాయు, చట్రి జేళ్లు, ధనియాములు వీటి తో సిదము చేయాబడిన కషాయ సునందు చెక్కెరను, తేనెను కలిపి త్రాగాయెడల మూండుగోజుల 8ొకతూరి వచ్చు విషమజ్వరము సశించిపోవును. అడసరేయ, ఉనిరికడ హాటు, నటివేళ్లు, దేవ హరుచెక్క, కరక కాయలు, ళొంరి, వీటితోటి సిద్దము చేయంల</p>
+<p>[] ఈ కుండల్ కరణములోని శ్లోకము నె తైరాహుల ర తిలో నానరాదు. మొందలంట గశించిపోవును.</p>
+<p>నల్లవావిలియూళు రసమును తీసి దానిలో తేనెళు కలిషి త్రాగనను కాని, లేక బెల్లమ నందు జీలకఱను పొడిగా నూరి కలిపి తినన గాని విషమజ్వరము ⊀శించి పోఁగఅ లదు. ఇయ్యాది అగ్ని మాంద్యమును మొదలంట నశించు జేయును. మఱియును వాతగోగ ములను కూడ శీభ్రు మానే పోగొటగాలుగును.</p>
+<p>విషమజ్వరముచేత బాధపడుచుండెడివాడు లెల్లురికల్కారు, నూ నెనుకలిపి చతి ధినమును తినుచున్న యొడల విషమజ్వరములును, అతిభయంకరములగు వాతరోగి నుులును తొలఁగి దూరముగా పోవును. ఉదయుమునందు ప్రతిదినము తెల్లుల్లికల్కమును 'నేతితో అదుకొని తినుచుండినయెడల కాని, పాలులై గెడి యభ్యా సమానల, లేక, మాంసమును భుజించు నలవాటుగలిగిన విషమాజ్వరరో ? ె వెద్దపిప్పళ్ల కాపాయమును గాని, ఆముదమును ాగాని, నారుపలములేనేతిని తైగింగాని, అనియును లేకయున్నచో కరకాకి..యలను లే నెలో కూడా నూరిగా ని, పాలు, నూనె, నెయ్యి, నేలగ్రముడిరసాయ, చెఱకురసము, లేనె, పీటిని నూరికొని నాని లైగినయెడల విషమజ్వరములు నశించున.</p>
+<p>సిప్పళ్లుచ్లూ హాము, కలకండ, తేనె, నేయి, పాలు వీటిని మంటిపాత్రలో పోసి బలయ్లో లంది చిలికి త్రాగవయెడల విషమజ్వరములను పోంగొట్టును. విషమజ్వర మతితీ వ్రమాగా వచ్చుచున్న దేవడం ఎద్ద పేడ పాలలో కలిస్టోని త్రాగవలయానం. లేకపోయి≍యొడల ఎద్దు పేడను సెంధవ్వణముతో కలిపి పెరుగునీటి తోంగాని, కల్లు తో గాని కలిపి తా వలయును. సిలి పేళ్లు, వా నుంటఆళు, తెల్ల తెగడ, కటుకరో హిణి వీసితో చేయణజీవ క షాయమును, చెమ్రటగలవానికి జ్వరిమువచ్చినయొడల నీయ_____ వలయును,</p>
+<p>లాగుటకు మజిగకలిపిన కల్లును, లినుటకు కోడిమాంసయను ఇయ్యవలయాను. తితిరపడి, నెమల్ వీట్లయొక్క మాంసయను విషమజ్వరములలో</p>
+<p>నుపయోగింపవల యును. వేముచింతానులర సముతో పానకమును సిద్దముచేసి సేతిని కలిపి మూండురో జాలు పుచ్చుకొనినయెడల చాతుర్థికజ్వరములు నళించిపోవును.</p>
+<p>ైసెంధవలవణము, పిప్పరిగింజలు, మణిళిల వీటిని నూ సెతో</p>
+<p>నూరి క న్ను లకు కాటుకాగా నుపయోగించిన పిషమజ్వరములు మొదలంట శశించును.</p>
+<p>వాంకుడు, వాస, ఇంగవ, సైంధవలవణము బీటిని తైలములో నూరి నాస్యమునుగా</p>
+<p>నుపయో గించిన యెడల విషమజ్వరములు హరించిపోవును. బడినధూపము సూర్యుఁడు చీకటిని పాఱదోలినటు చాతుంక జ్వరమును పోంగొటును. దిరిసిన ఫూవులయొక్క రసమునందు పసుపురు, ్ర్యానుపసుపురు కలిపి ేనితిలో చేర్చి నస్యమానా నుపయోగించినయెడల చాతున్ది కజ్వరముల నణఁచి వేయఁగలదు. తేకపో యినయోవల, అవిసౌఆకులను రసమును పిండి నస్యమును నా నుపయోగించినను చాతుర్థ క జ్వరములను నశింపఁజేయున.</p>
+<p>[జ్వర నులకు అష్టాద శాంగధూపము; అపరాజితాధూపము తృతీయజ్వర</p>
+<p>ఏకాహిక సర్వజ్వరములకు చిటుకాలు; ఆగంతుజ్వరమునకు</p>
+<p>తింత ను మొదలగుంది.]</p>
+<p>పలంకి షా నింబపత్రం వచా కుష్టం హరీతెకీ, సర్వ పా స్పయవా స్సర్ప్ గ్లూపనం జ్వర నాళ శామ్. 224. పురథ్యామవచా (?) సర్జ నింబార్తా గురుదారుభిః, సర్వజ్వరహరో ధూషికార్యి 2యమపరాజితిః. 225. బె డాలంవా శశృద్యోజ్యం వేశమానస్య ధూపనే, అపామార్గజటాకట్యాం లోహై తై స్పతం తుభి. 226. బడ్హానా రేరవే సూర్ణం జ్వరం హంతి లృతీయక మ్, కాక జంఘా బలా శ్యామా బహ్హదండీ కృతాంజరిం 227. పృశ్న పర్ణీ త్విపామార్గి తథా భృంగరజో ప్రమి, ఏషా మన్యతమం మూలం పు మ్యేద్ధ త్యత్తికి. 228. ర్క్రమా తేణ సంవేష్ట్ర బద్ధ పాకాహికం జయేత్, మూలం జయంత్యా శ్విరసా ధృతు సర్వజ్వరా పహ మ్. 229. కర్త సాధారణం జహ్యత్ తృతీయం చతుర్దకౌ, ఆగంతు రనుబంధీ హి ప్రాయాశో విషమే జ్వార్, 230.</p>
+<p>గగ్గిలము, వేపఆవులు, పస, చెంగల్పకోష్టు, కరకాగ్రాయ బెరడు, ఆవాలు, రొడి సెపాలవిత్తులు, సేయి పిటిలో పేయాంజడిన ధూపయు జ్వరమాను నళింపంజేయును. దీని సే అస్టాంగధూప మని చెప్పెదరు. గ్రీలమ, కామంచిగడి, (లేక, దవగము) వస, సజకంకాలు, పేవఆళు, జిల్లేడుఆకులు, అగురు, దేవదారుచెక్క ఏటిలో వేయంబడిన ధూపము, అన్ని విధములగు జ్వరములను సశింపజేయును. దీనిని అపరాజితాధూప మని య సెదరు.</p>
+<p>జ్వగముచే వేశుచున్న చునుష్యూకి పిల్లి పెంటికలను తెచ్చి భూపయునుగా వే యవలయాను. ఉత్రోణు వేరును ఎఱనినూలుపోగులతో గటి ఆదివారమునాఁడు తాయే__________ తులాగున పెబలలో సిటిన యొడల మూడుమూఁడు గోజులకు వచ్చు జ్వరములు శిచ్రుముల రేణు, గుంటగలరావు పీటిని పైరీతిగా నే పినిలో నేదైన ని కేవరును పుష్యనత త్రమున ాాాానూఁడౌబెరికి ఎఱనిదారముతో చుట్రికటికొనినయోకల ఒళ్కికి రోజున వచ్చిడిల జ్వరములను ఆగు గా ై కాహికజ్వరములను ఆణుచిపేయును.</p>
+<p>తక్కిలియొక్క పేరును తలమింద ధరించినయొడల నన్ని విధము లగు జ్వరములను పోగొట్టును. శృతీయకజ్వరములయందును, చాతుర్ధికజ్వరముల యందును సాధారణము గా పని చేయుటను వదలి పెట్టవలయును. విశేషముగా హఠాతుగా చచ్చినజ్వరము గూడను విషమజ్వరములలోనే చేరికయాగు నని లెక్క పెట్టుబడును.</p>
+<p>🛶ం ఏకాహికజ్వరనాశనమంత్రాదులు. 🔊</p>
+<p>శ్లో. గంగాయా ఉశ్రే కూలే అపుత్ర స్తాపహా మృతః, తెస్త్రి తిలో దకం దద్యా స్తుచ్య త్యే కాహికో జ్వరి. 231. పతన్నం తేణ చా శ్వత్త పత్రహాస్థి స్థిత్య యేత్, సోమం సానుచరం దేవం సమాతృగణ బాశ్వరం. 232. పూజయ్ ప్రయత శ్నీఘం ముచ్య తే విషమజ్వ రాత్, విష్ణుం సహస్ మూర్ధానం చరాచరపతిం విభుం. 238. స్తువ న్నామస హ స్త్రణ జ్వరా న్సర్వా న్వ్యహాహాతి, [కృతాసురాసు రైజపూర్వంధన్యం తరిస్టర్సనా. 234. కల్ఫ్లోకి విధానేన సావిధేయాసభ క్రికం, సర్వ జ్వర విముక్త్వర్థం సదారో గ్యాభికాంక్షిభిః. 235.]</p>
+<p>ఏ కాహి కొదిజ్వరములు నశించిపోవుటకు మంత్రాడులను చెప్పుచున్నాడు — గంగా నదిమొక్క_ యు త్రరఫుగట్టున సొకమహార్షి ఫుత్రుల్ లేక చిరకాలను తపస్సును చేసి చనిపోరు యుండౌను. ఆఋషికి లిలాదకముల నిచ్చినయొడలను ఏకాహికజ్వర ్రమునుండి మనుజుండు విశుదలయగును.</p>
+<p>ఇది మంత్రమ:—ఈమంత్రముచేత రాగిఆకులను చేతిలో నుంచికొని తర్పణము చేయువలయాను. పార్పతీసహితుడ్దాన, అనాచి సహితుడును, మాకృగణవరాజితుడు నగు ఈశ్వరుని ప్రాతశికాలమున పూజించిన యొడల విషమజ్వరము లన్నియం నశించి పో గలవు. వేయితలలుగలవాడుగు, చరాచరములక ధ్రపితియు గు సమర్థుడైన విషు<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">12</a></sup></p>
+<p>ఆంధ్ర తాత్పర్యసహితము. శ్లో. జ్వరాః కషాయై ర్వమనై ర్లంఘనై ర్లఘుభోజనైః,</p>
+<p>రూశ్ర న్లో శామ్యంతి సర్పి స్తేషాం భిషజ్జితమ్.</p>
+<p>236</p>
+<p>నిర్దశాహామపి జ్ఞాత్వా కఫో త్తర మలంఘితమ్,</p>
+<p>నసర్పి: పాయయే త్ఫ్రాజ్ఞి శమనై స్త్రముపాచరేత్.</p>
+<p>237</p>
+<p>రూత్.గల మనుష్యునికి జ్వరమువచ్చిన కపాయములచేతను, వమనౌషధయలచేత ను, లంఘనములచేతను, లఘుభోజనములచేతను ఉపశాంతిని పొందనియొడల నేతిని తా గింపవలయోను. కఫ మెక్కువగా గలవారికిని, లంఘనయాలేని జ్విరిపీడితులకును పదిదిన ములు గడచినతరువాత చక్రగా బాకించి వెద్యుఁడగువాఁడు ేనేలిని త్రాగింపఁగూడదు. మఱియు అప్పుడు చేయవలసినది శమనములచేతను, ఔషథములచేతను, నాజ్వరములను ఉపశాంతి బొందించుటయే యే యున్నది.</p>
+<p>- ఆర్టరితునకు ఆహారనియమయ; పిప్పలాద్యఘృతము;- శృతపాకమున సస్తుపరిమాణము.</p>
+<p>శ్లో. యావల్ల ఘుత్వాదశనం దద్యా న్యాంసరేసన తు, మాం సార్థ మేణలావాదీ న్యుక్త్యా దద్యా ద్విచక్షణి. 238. కుక్కుటాంశ్చ మ యూ రాంశ్ తిత్రిం క్రాంచ మేన చ, గంరూష్ణత్వాన శంసంతి జ్వరే కేచి చ్చికిత్సకాః. 239. లంఘనే నానిలబలం జ్వరేయద్యధికం భవేత్, భిషజ్యాతా విక్పజ్లో దద్యా త్రా నపి కాలవిత్. 240. పిక్సల్య శ్చందనం ము స్ముశీరం కటురోహిణీ, కలింగ కాస్తామలకీ శారివాతివి పే స్థిరా. 241. దార్మామలకబిల్వాని తాయమాణా నిదిద్ధికా, సిద్ధ మేతే ర్పృతం సద్యో జ్వరం జీర్ణ్ మహిహతి. 242. క్రయం కాసం శీరశ్యూలం పార్శ వ్రశాలం హీలీమకమ్, అంగాభితాషమగ్నించ విష ను సన్నియచ్ఛతి. 243. విష్పల్యాదమిదం క్వాపి తనే టీరేణ పచ్యతే,యతాధికరణే నోక్తి ర్లణేస్యా త్స్నేహసంవిధా. 244. తత్రివ కల్కనిర్యూసా విష్యేతే నే హావేదినా, వతద్వాక్యబలేనై వ కల్పసాధ్యం షరం ఘృతమ్. 245.</p>
+<p>ఎంత లఘువు గానున్న ఆహారమైనను మాంసరసముతోటి గూడ కలిపి ఈయవల యును. లేడి, లావుక శిట్ట మొదలగు జంతువుల మాంసములను మాంసముతినుటకు కొం</p>
+<p>చక్ర త్రాంగి జ్వరాధికారము. క పడినయొడల యు కి గానీయ పలయంను. కోడి, నెమలి, తీతువ, క్రాంచపిట్ట పిటిమాంసము చాల గురుపదార్థము. కావునం గొండరు వైద్యులు వీనిమాంసమునిచ్చుటకు సమ్హతింపరు.</p>
+<p>లంఘనము చేయుటచేత జ్వరమునందు వాయువునకు అధికబలము కలిగినయొడల మా శ్ర వికల్పబౌవములను సరిగా నెఱిఁగినవాఁడును, సమయాసమయముల నెఱిఁగి నవాడు సై వైద్యాడు కోడి మొదలానానియొక్క గురువగు మాంసమును గూడ నీయ వచ్చును. పిప్పళ్లు, రక్త చందనము, తుంగము స్త్రులు, నటి పేళ్లు, కటుకరో హిణి, కొడి సెపాల విత్తులు, నేలఉనిరిక, సుగంధపాల, అతివస, కోలరాన్న, ద్రాథ, ఉనిరిక, ప్రబ్బరి, మా రేడు, క బాక్రానుగ, వాకు డు పీటిలో సిద్ధము చేయు బడిన నేయి జీర్ణ జ్వరములను శీఘముగా హణాయను. మఱియును తయ, దగ్గ, తలనాప్పి, పార్శ్వపునొప్పి, హాలీసుకమా, అవ యములమంటలు, విషమాగ్ని ఈరోగములను పోఁగొట్టును.</p>
+<p>ఇయ్యది పిప్పల్యా దిగణామ. --- ఈ బిప్పల్యా దిగణాము కొన్ని గంథములలో కొంద జీచేత పాలలో పక్వముఁ జేయుబడు నని చెప్పుబడియున్నది. దాని శే పిప్పల్యాది క్షీర మందురు. తైలాదులను చెప్పనపుడు గణవిషయియు అధికరణములో చెప్పంబడకపో యినయొడల నచ్చట స్నేహిదివిధుల ెనె తింగిన పై ద్యాఁడు కల్కమును, నిర్యూహమును తీసికొనవలయారు. ఈవాక్యబలయాచేతోనే కల్కాసాధ్యము ఘృత మగుచున్నది. శ్లో. జలస్మేహాషధానాంతు ప్రమాణం యత్ర నేరితమ్,తత్రస్యా నాషధా త్న్నేహిక్ స్నేహాత్లోయం చతుర్గుణమ్. 246. అనుక్తే దవకార్యేతు సర్వత సలీలం మతమ్, భృతతెలగుడాదీం శృ నె కాహా దవ తార యేత్ 247. వ్యవితా సు స వవర్ంతి విశేషణ గుణాన్యతః, స్నేహకల్, యదాంగుల్యా వర్తో వర్తివ దృవేత్. 248. వహ్నా కి సే శాస్త్రి తదా సిద్ధం వినిద్దేశ్, శాబ్ద్ ప్యవరమం పా) ప్లే సేనస్యా సరామే తెథా. 249. గంధవర్ణరసాదీనాం సంపత్తో సిద్ధి మాది శేళ్.</p>
+<p>సీరుమున్న గువానికి 💦 ల్రలు చెప్పనన్నుడు చేయవలసినపనులు జెప్పు దున్నా с డు.---నీళ్ల కు, చాయరునకు, ఔషధమునకు బ్రమాణములను చెప్పనిస్థలములయందు ఔష ధమునకంటే చమురు నాలుగురెట్లధికముగాను, చమురుకంటే నీటినినాలుగురెట్లు ఆధిక ము గాను తీసికొన వలయును. ద్రవ జాన్యులను చెప్పక్ యుండిన చోటుల నన్ని స్థలము లలోను సీటి సే తీసికొనవలయును. నెయ్యి, నూ నె, బెల్లను మొదలగువాని నొ కేదినములో సిద్ధను ఛేయఁగూడద్, మును గుణము నిచ్చుచుండును. స్నేహకల్కము అకుగా చయరుతో చేసెడికల్క మును ప్రేలితో తిప్పినప్పుడు వత్రిపలె అయిహాయినయొడలను, నిప్పలో చేసినయొ డల చప్పడు నాక యుండినను సిద్ధి యయ్యే నని చెప్పపలయును. చప్ప డణంగిపోయి, భగ్గుమనుట తగ్గిపోయి, వాసన, కాంతి, రుచి ఈ మొదరాసనవి పుట్టినట్లయిన సిగ్ధిఅయిన దగి చెప్పవలయును. శ్లో. పంచకోలై స్పసింధ్యూతా పలికైం పయసా సమమ్.</p>
+<p>250</p>
+<p>సర్పి ప్రస్థం శృతం స్లీ ఈ విషమజ్వర గుల్తనుత్,</p>
+<p>అత్రవాంతరాను కేః &amp; రమేవ చతుర్దంమ్.</p>
+<p>251</p>
+<p>ద్ర వాంతరేణ యో గేహి జీరం స్నేహసమం భ వేత్.</p>
+<p>శొంది, పిప్పరీ, పిప్పరీమూలము, చెవ్యము, చిత్రమూలము ఈయైదిటీని పం చకోలము లని యనియొదరు. ఈపంచకోలములను, సైంధపలపణమును ప్రత్యేకము గా నొర్కొక్కాపలయును గ్రహించి ఒక ప్రస్థయానేతిని పాలనొక ట్రస్థ గును పోసి భృ తమును చేసి సేవింపవలయును. ఇయ్యది తిల్లీరోగమును అన గానర్పిని, విషమజ్వరమను, గుల ములను పోఁగొట్టును. ఇచ్చట మతి ఇతరమైన ద్రవహదార్థ మేదియును చెప్పకపోయినయొడల పాలేనే నాలుగు కెట్టధికయుగా తీసికొనవలయును. ద్రపబదార్థము నితరమును దేనిసైనను చెప్పినయొడల చనురుతో సమానముగానే పాలను గ్రహం పవలయును,</p>
+<p>🚤 దశమూలషట్ఫ్రభ్భుతేము; కషాయిశ్రీ రాదుల పరిమితి. 🔊</p>
+<p>శ్లో. దశమూలీరనే సర్పిం సతీ రే పంచకోల కెం. 252. సమారే ర్హంతి తత్సర్వం జ్వర కాసాగ్ని మండ లాం, చాతపి త్రక ఫన్యాధీన్ ప్లీహానం చాపి పాండుతాం. 253. క్వాఢ్యా చృతుర్ధణం వారి పాదస్థం స్యా చతుర్దు కాం, స్నేహా త్సేహాసమం కీరం కల్కను స్నేహాపాదికి. 254. చతు ర్గణం త్వష్టాగుణం ద్రవద్ద్యాగుణ్య తా భేపేత్, పంచ ప్రభృతి యుత్ర స్యు ర్ధ)వాణి స్నేహసంవిధా, తత్ స్నేహసమా న్యాహం రావ్క్ స్యా చ్చతుర్గణం. 255.</p>
+<p>దళమూలముయొక్కరసామ, పాలు, పిస్పళ్లు, మోడి, చెవ్యము, చిత్రమూలము, శొంరి, యవశ్షారము వీటియందు సిద్ధము చేయుబడిన నేయి జ్వరమును, జాగ్గను, అగ్నిమాంద్యమును, వాతపితకఫరోగములను, ప్లీహానాహము బడును. కషాయాయనకుండగనట్టులు నాలుగురెట్లు నీటిని తెచ్చి చయురు, పాలు పీటిని సమానయుగా తీసికొనవలయును. మఱియును చమురులో కూడ నాల్లవభాగము కల్క- మును తీసికొనవలయుళు. ద్రవపదార్థమాయొక్క రెండవభాగములో నెనిమిదిరెట్లు గ హింపవలయును. ద్రవమును విధించుటయందు అయిదు మొదలుకొని అయినపుడు చము రుతో సమానముగా సే యని చెప్పియున్నారు. ముందుమాత్రము నాలుగురెట్లు మాత్రమే.</p>
+<p>🚤 రాసాదిఘృతము. రి</p>
+<p>శ్లో. వాసాం గుడూచీం త్రిఫలాం త్రాయమాణాం ఈ వాసకమ్,</p>
+<p>256</p>
+<p>పక్త్వా తేన కషాయేణ పయసా ద్విగుణేన చ.</p>
+<p>విప్పల్యమలమృద్వీకా చందనోత్పలనాగైరి,</p>
+<p>కర్కీ కృ తెశ్చ విపచే ద్వృతం జీర్ణ జ్వరాపహమ్.</p>
+<p>257</p>
+<p>పీటిలో</p>
+<p>ఆడ్డ సరము, తిప్పతీ గె, త్రి ఫలములు, కలుక్రానుగ వేరు, తీటక సింద కషాయయు గాగాచి ఆక షాయమునకు కెండు రెట్లను పాలను చేర్పవలయును.</p>
+<p>పిప్పళ్లు, ఈ సిరిక, దార్త, రకచందనాయ, కలుపగడ, శొంతి వీటిని కల్కముచేసి ేనలియందు వక్వముచేయవలయును. ఈఘృతమునే వాసాద్యఘృతమని యనియొదరు. ఇయ్యది పుఠాణజ్వరముల నన్ని టిని బోంగొట్టును. [గుడూచ్యాదివంచళ్ళు) తములు; ఔషధదాన కాలము; శ్రీనిషయయునందు విధినిషే</p>
+<p>ధములు; పంచమూలీశ్రీను; పాకవిధి; మలబద్ధమునకై త్రికటుకాదిశ్రీను;</p>
+<p>పునర్న వాది శ్రీను; శ్రీరీవర్య ఇద ము; శోధన క్రియ;</p>
+<p>మదనాదియోగములు; విరేచనౌషధులు; శిరో</p>
+<p>ఓరో చనము; అభ్యంగ నాదివిధులు.]</p>
+<p>శ్లో. గుడూచ్యాం క్వాథకల్కా భ్యాం త్రిఫలాయా వృషస్య చ, మృద్వీకాయా బలాయా శ్చ సిద్ధా స్నేహాజ్యరచ్చిడు. 258. జనే ్ స్పై భారాశ్చి సర్పి జీరం విరేచనమ్, చడేవా మడేవా దే యుం కాలం ఏ మ్యామయస్య చ. 259. జీర్ణే జ్వరే కేఫ్ జ్రీణే జీరంస్యాదమృతో పమష్, తేదేవ తరుణే పీతం విషవ దంతి మానవమ్. 260. కాసాచ్ఛా వాచ్ఛిరశ్నూలాత్ వార్శ్వశూలాత్సకీశ సాకా, ముచ్య తే జ్వరితః పీత్వా పంచమూలీశృతం పయః. 261. ద్రవ్యా దష్టగుణం టీ రం ఊరా లోయం చతుర్గణం, ఊరావశేషః కర్తవ్యే ఉరవాకే త్వ యం విధికి. 262. త్రికంటకబలా బిల్వ గుడనాగరసాధితం, వర్చోమూత్ర విబంధమ్నం శోధజ్వరహరం పయః 263.వృశ్చీర విశ్వవర్షాభూ పయ శ్చోదక మేవచ, పచేత్ &amp; రావశిష్టం తు తద్ధి సర్వజ్వరావహం. 264. శీతం కోష్ణం జ్వారే తీరం యథాస్పైరాషర్లో ద్యతం, ఏరండమూల సిద్ధం వా జ్వరే సపరిక ర్తి బే. 265.జ్వరిభ్యా బహలదో పే.భ్య ఊర్గ్యం చాధశ్చ బుద్ధిమాన్, దద్యా తృంశోధనం కాలే కల్పేయ దుపదేశ్య ెతే. 266. మదనం పిష్పలీభి ర్వా కలింగై ర్హధు కేన వా, యుక్తముష్ణాయినా పీతం వమసం జ్వరశాంతయే. 287. ఆర గ్వధంవా సమా మృద్వీ కానాం రెసేన వా, త్రివృతాం త్రాయమా ణాంచా పయసా జ్వరితః పిబేత్ .268.జ్వర కి.ణస్య న హిత్వమనం న విరేచనం, కామంతు పయసా తస్య నిరూహై ర్వా హారేన్తలాన్.269. స్తరాజయే జ్యారహరా న్నిరూహా న్నాసువాసనాక్, పక్వాశ యగతేదో షే వక్ర్యంతే యేచ సిద్ధిషు. 270. గారవే శిరసం ళూలీ ఏబ డ్దేష్కింద్రి యేషు చ, జీర్ణజ్వ రేరు చికరం దద్యా చ్ఛీర్ష వి రేచనం. 271. అభ్యంగాం శృ ప్రదేహాం శృ సన్నేహాక్ సానువాసనాక్, విభజ్య శీతోష్టితాన్ దద్యాజీర్ల జ్వారీ భిషక్. 272. 5 రాశు పశ మం యాతి బహిర్తారగతో జ్వరి, లభంతే సుఖ మంగాని బలం వర్ణశ్చ వర్ణ లే. 273.</p>
+<p>గ్గడూచ్యాదిఘృతమున చెప్పచున్నా డు. — లిప్పతీ గెమొక్క గాని, లి ఫలముల యొక్డాగని, దాత్రామాయముయొక్డ కలు.మునాని, ముత్తపపులగమొయొక్డ గాని, కషాయముతో సేనియు, కల్కముతో సేనియం సిద్దము చేయంబడిన తెలము జ్వరము లను మొదలంట హరింపంజేయును. దీనిని గుడూచ్యాదిళ్ళుత మని యనెదరు.</p>
+<p>జ్వరమువచ్చినప్పుడు రోగమును, కాలమును చక్కంగా పరికించి పానకముల ను గాని, క షాయములను గాని, తెలములను, పాలను, విరేచనౌషధములను వీటిని ఆరా రుదినముల కొక్కొక్కోలేప నీయావలయును. జీర్ల జ్వరము ఆనఁ 🚈 పురాణజ్వరము వచ్చినప్పుడు కఫముబో త్రిగా &amp; జించిపోయినమాడ్ ఓ పాలని చ్చనయొడల అమృతము లో సమాన మగును. కాని తరుణజ్వరమునందు పాలను ల్రైగించినయొడల మనుష్యుని విషముచంపిన రీతి 🕂 అది చంపి వేయును.</p>
+<p>పంచమూలములయందు పక్వము చేయంబడిన పాలను జ్వరితుండు త్రాగినయొడ ల దగ్గం, శ్వాసామం, శిరో వేదన, పార్శ్వపునొప్పి, పీనస ఈ గోగములనుండి విడుదల చేయు బడును. ఇచ్చట మూరికకం టె (ద్రవ్యముకం టె) ఎనిమిది రెట్లు పాలును, పాల కం లే నాలుగు రెట్లు నీరును కలిపి పాలుమాత్ర చు మిగిలియుండున ట్లుడుక (బేటి దింపి సేవింపవలయును. పాలలో పాకసుచేయవల్సినప్పడు చేయదగినరీతి యిది.</p>
+<p>్రీ కటుకములు, చుత్తువపులగము, ముళ్రగ, బెల్లము, సొంకి కినిచే సిద్ధము చే యుబడినక షాయను మలమూత్రారులు బాధి చిపోవుటను పోంగాటును. శోఫక రిగిన జ్వరములను గూ స్వశింపంజేయు సు. తెల్లగరిజేరు, మా కేడు పేరు, ఎట్లగరిజేరు పేరు, పాలు, సీరు వీటినన్ని ఁటిగి కి ఓపి వండి పాలుమా త్రము మిగి లియుండు సమయమున దించి తీసికొనవలయును. ఇయ్యది అన్ని విధమలగు జ్వగములను పోంగొట్టును. తగుమాత్రము 🖚 ఔషధముంగలిసి: వియును కొంచెము వేడిగా నున్న పాలు జ్వరము వచ్చిన సమయుములలో మిక్కిలి హితకరను లసను. లేకపోయిన యొడలను పరిక రికతోకలసివచ్చినజ్వరములకు అనంగాజ్వామునందం గుదస్థానముక త్రిరించినట్లుడువా____ నిలో ఆముదళు వేళ్లలో కాచి సిద్దముం జేయుంబడిన భృశము హితకరము అగును. అేనకవిథయలగు దోషములతో కలిసికొనివచ్చిన జ్వరయుగలవారలకు బుద్ధియంతుండగు వైద్యాడు సమయమునుగు క్రించిక ్వుయలో చెప్పుబడిన ప్రకారము వమనములకు గాని, విరేచనములకు గాని యాషధ నుును ఇప్పించవలయుళు. మంగ కాయర సమును పిప్పళ్ల క షాయముతో నాని, కొడి సె పాలను యష్టమధుక ములతో టిగాని, కాంచబడిన పేడి సీటితో నాని తీసికొనినయెడల వాంతులును, జ్వరయను ఉపశమించి పోవును.</p>
+<p>లేకున్న చో — రేలచెక్రాను పాలతో గాని, దాత్రారసయుతో గాని, తెల్లెగడ రసముతో ాని, కలుక్రామగ చెక్కతో గాని చేర్చి కాచి జ్వరముగలవాడు తాగవల యును. జ్వరమ చేశ్రిశంచిన మనుష్యునికివమనములు గాని, వి రేచనయలు గానిహితములు కావు. ఎచరికైనను బారేచనములకు తీసికొంచలయు నని పోరిక [అన గా నిర్బంథ ము] ఉండినియెడల ఆరోగికి పాలనిచ్చిగాని, నిరూహములచేతంగాని మలమును పోం గొట్టవలయును. మఱియును జ్వరమునుపో గొట్టనట్టివియు అనువాసనలతో గూడినవియు నగు నిరూహామలను ప్రయోగింపనలయును. పీనిని మలదో ఒయ జీర్ణ కోళమునం దున్నప్పడే యుపయోగింపవలయును. ఇట్టినిరూహముల నన్నింటిని ముస్తరదు చెప్పం గలము.</p>
+<p>శరీరము బరువెమ్కడు, తలయందు శూలనొప్పి గలుగుట, ఇంద్రియములన్ని యును విశేషనుగా మూసికొనిపోవుట, ఇట్రి లత్రణయలుగల జీర్ధ జ్వరము వచ్చినవానికి రుచినిక రిగించు శిరో విరేచనమును ఈయవలయునా . పురాణజ్వ్వరములయందు వైద్యుండు ట్లను, లేపనయలను వేగు పేరుగా విభాగించి చల్ల గాను వేడిగాను చేసి ఇచ్చుచుండవల యును. ఈయుపచార సులవలన చెన్నడుపటినటి జ్వరములుకూడ యణఁగిపోవును. అంగ ములయందు సుఖము కలుగును. బలము, కాంతియును మోచ్చును. శ్లో.. సువర్చి కానాగరకుష్ఠమూర్వాలా మొని శాలో హితయష్టి కాభిః</p>
+<p>తెలంజ్వ రేషడ్దుణత క్ర సిద్ధమభ్యంజనాత్ శీతవిదాహనుత్స్యాత్.</p>
+<p>దధ్వ: ససారకస్యాత్ర తక్రం కట్వర మిష్య తే,</p>
+<p>ఘృతవ తెలపా కే 2 ఫి తె లే ఫిసోధికం పరం.</p>
+<p>274</p>
+<p>సన్వచ్చారము, శొంఠి, కోష్టు, చాగమట్ట, లక్క, పసపు, మంజిషము,య షిమధుకము వీజికల్కా మును గాని, క షాయమును గాని ఆరు రెట్లు మజిగతో కాది తెల మును రుద్దినయోడల జ్వరమునందలి శ్రేత్యాయ, దాహామును హారించిపోవును. శేయి కలి సిన పెగుగు మజ్జిగకు కట్వరమనిఈశా.న్ర్రాజాలని భాషగలదు. తెలయనందువలోనే నేయి యంద్రమాడ పక్వముఁ శేయవచ్చుగు. తెలయు అనఁ గా నూ సెలో పక్వముచేసిన ఎక్కువ యుద్దీపకముశు, ేనతిలో పక్వముచేసిన ఆయంద్రీపకను శాంతమును బొందును.</p>
+<p>🛥 ఆభ్యంగాదుల కంగారక తెలాగు. రికా శ్లో. మూర్పా లాతూ హరిదేదే వుంజిఫా సేంద్రవారుణి,</p>
+<p>బృహతీ ైనంధవం కుష్టం రాస్నా మాంసీ శతావరీ.</p>
+<p>275</p>
+<p>ఆరనాలాఢ కేనైవ తైల ప్రస్థు విపాచయేత్,</p>
+<p>ైలమంగారుం నామ సర్వజ్వరవి మోక్షణమ్.</p>
+<p>276</p>
+<p>అంగారక తెలమును చెప్పుచున్నాడు.—చాగమట్ట.లక్క,పసుపు, భ్రానిపసపు, మంజిష, పాపర, వావుడు, సైంధవ్యవణను, చెంగల్వరోష్టు, సన్నరాస్త, పిల్లి పీచర వీటిమొక్కు క్రూమునందును ఒక ఆఢకముగంజియందు ప్రస్థలు నూణను నూ నెను బోసి వండి సేవింపవలయును. దీని సే అంగారక్రత్ల మని చెప్పెదరు. ఈ తైలము ఆన్ని విధములగు జ్వరములను పోఁగొట్టి మనుష్యునికి మేలుచేయును. ాతం శీతజ్వరములకు లాత్షాదితెలము; యవాదితెలము; సర్జాదితెలము;చందనాదితెలము; ఆగంతుజ్వరచికిత్స; అభిచారజ్వరచికిత్స; కామాదిజనితజ్వరచికిత్స; భూతజ్వరచికిత్స; జ్వరమోత్షణ లత్షణములు.</p>
+<p>శ్లో. లాతూహరిద్రా మంజిష్ఠా కల్రై ైలం విపాచయేత్, షడ్దంణే నారనాళేన దాహశీతజ్వరాపహం. 277. యవచూర్ణార్థకుడపం మంజిస్థారపలేన తు, తెలప్రం శతగుణే కాంజికే సాధితంజయేత్. 278. జ్వరందాహం మహావేగ మంగానాం చ ప్రహర్ష నుత్, సర్జ కాం జిక సంసిద్ధం లైలం శీతాంబునుర్ధితమ్. 279. జ్వరదాహాపహం లేపాత్స ద్యోవాతాస్తదాహానుత్, చందనాద్య మగుర్వాద్యం తైలం చరకక్రి తం. 280. తథా నారాయణం ైతెలం జీర్ణ జ్వర హరం పరం, అభిఘాతో జ్వరో నస్యా త్ఫానాభ్యం ేాన సర్ఫిషః. 281. ఈ తానాం వణితానాం చ క.త వణచికిత్సయా, ఔషధీగంధవిచజౌ విషపీత ప్రభాధ నై 8. 282. జయే త్రషాయై ర్షళీమాన్ సర్వగంధకృతే స్త్రణా, అభిచారాభిశా పోత్థ జ్వరౌ పెళానూదినా జయేత్. 288. దానస్వ స్థయనాతి థైన్ల రుత్పాత గ్రహపీడజౌ, క్రోధజే పిత్రజాత్కామ్యా అర్థా స్పద్వాక్య మేవ చ. 284. ఆశ్వాసే సేషలాభిన వాయాంకి ప్రశమనేన చ, హర్జైశ్చ శమం యాంతి కామకోధభయజ్వరాః. 285. కామా తో రిధజ్వరో నాశం కోధా త్రామసముద్భవి, యాలితాభ్యా ముబాభ్యాంచ భయ శోక సముద్భవః. 286. భూతవిద్యా సముద్దిపై ర్బంధా వేశ నతాడ నై ి, జయేద్భుతాభిషంగోత్థం మనస్సాల్వేశ్చ మానసం. 287. వ్యాయా మంచవ్యవాయంచన్న సంచంక్రమణానిచ, జ్వరయుక్తో నేనే త యావన్నో బలవా౯ భేవేత్. 288. దే పెళాలఘున్వ్య పగతక్లమ మాహలాపః పాకోముఖే కరణసౌష్థన మవ్యథత్వం, స్పేదః క్రవః ప్ర కృతిగామిమనోస్నలిప్సా కండూళ్ళ మూర్గిఎిగతజ్వరలథ. ఇ. 289. లక్క, పసపు, మంజిష్ట వీటిలో చేయంబడిన కల్కములలో తెలమునుకాచవలయును. చక్కండా కాడుచున్న సమయమునందు ఆరురెట్లు గంజిని అందులో, చేర్పవలయును. ఈ తైలము దాహమును, చరిజ్వరమును పోంగొట్టును. ఇయ్యాదియే లాజ్రాద్ తెలము. యవలచూర్ణు అరవడప్రమును, మంజిష అరపలమును నూ సె ఒక ప్రస్థమును, గంజి నూరు రెట్లు సు చేర్చి ఈరీతిగా సిద్దము చేయుబడిన, తెల్లు అత్యంతము వేగము కలిగిన జ్వరమును, విదాహమును అణచి వైచును. అవయవము ఆదరుటనుకూడ మాన్పును. సర్థరసమునందుళ, గింజియందును కలుపుబడిజర్ధముచేయుబడిన తెలమును చల్లనిసీటితిో చే్చి చిరికి పూతపూసినట్లయిన జ్వరము, విదాహాము, పాతరక భర్ పముషలన గరిగిన దాహాము వీనిని పోంగొటును.ల</p>
+<p>చందనాదితైలమును, ఆగుర్వాదితైలమును చరుపుడు సెప్పినరీతినా— నారా యణ తెలమును, ఈ మూఁడు తెలములును పురాణజ్వరములను హరించును. నేలిని పీబ్సుట చేతను, త్రాగుట జలనను, రుద్దికొనుట జలనను, అభిఘాత జ్వరము దూరముగా తోలంగిపోవును. గాయము తగిలినవారలకుగాని, వ్రణములు కలుగుటవలనగాని, జ్వరమువచ్చినయెడల గాయములకును వ్రణమనకును చికిత్సచేయుటచేత జ్వరము తొలఁగిసోవఁగలదు.</p>
+<p>ఔేషధుల వాసనవలను నాని విషముపలన గాని కలిగిన జ్వరములను విషభక్త ణము నళిందుట కిచ్చెడు క షాయమాచేతగాని మఱియు నన్నివిధములను గంధమలతోం గరిసిన కషాయములచేతంగాని పైద్యండగువాడు తొలంగునట్లు చేయవలయును. అభిచారము, అనఁగా చిల్లంగి (దీనిగి ప్రయోగ మని చాతపొడి యని వాడుచుందురు.) శాపమిచ్చుటవలనం బు టడు జృరములను హోమము మున్నగువానివలనం జయింసం దగును.</p>
+<p>ఉత్పాతములచేతను గ్రహీడలచేతను పుట్టినజ్వరములను, దానము, పుణ్యా హవాచనము, అతిథిపూజ, బౌహణసంతర్పణము మొదలగువానివలన పోఁగొటుకొన వచ్చును. కోపాధక్యమువలన బుట్టుచుండడి జ్వరములకు పితజ్వరములను పోగాటు ్రియలేనే చేయవలయును.</p>
+<p>కామ్యములు, వాంఛితలాభము, ప్రయోజనసిద్ధి, ఊరడింపుమాటలు, వాయు వుసుతగ్గించుట, సంతోషము, దీనిచేత కామకోధభయజనితములగు జ్వరములు నశించును. కామమువలన భృౖటైడిజ్వరమును, లోధమువలన క లి⊼డి జ్వరములును ఈ రెండువిధములు గాక భయద శిఖాదులవలన ఫుట్టిన జ్వరములు హార్షణ క్రియల చేత శాంతిసొందగలుగును.</p>
+<p>మంత్రశాడ్ర్రాయ (అనుగా భూత జైద్యము)లో జెప్పుబడియున్న, గహ బంధములు, ఉచ్చాటనలు, ఆ వేశనములు, తాడనములు, మారణములు మున్న గునీచికి త్సలను చేసినయొడల భూతిభయుమువలన వచ్చిన జ్వరములు నశించిపోఁగలవు. ఇజ్లే తునస్సును సమాధాన సు చేసికొని మానసజ్వరచులను పోంగొట్టుకొనవలయును.</p>
+<p>దండేములనుతీయుట, క సరతుచేయుట, ఇంకను శరీరమున కలతనిచ్చు వ్యాయా మము ేనదానినైనను చేయంట, స్ర్రీపాంగత్యము, స్నాగముచేయుట, దిమ్రతిరుగుట ఈ మొదలగువానిని జ్వరపడిలే చిన వాడు మఱల తనకు యథాప్రారముగా బలము వచ్చునంత శఱ సను విధి 🔭 మాన వలయారు.</p>
+<p>శరీరము చులకనగానుండుట, ‘‘గ్లాని(అనఁగావాడిపోవుట) మాహాయ ఓడలు పెచ్చు బడుట” అనునిని లేకయుండు సు, ముఖమున రోగచిహ్న ములు లేక పక్వయ గా నుండుట, ఇం ది యాములు స్వాధీనములై యుండుట, బాధ లేక యుండుట, చెమటయూ రుచుండుట, తుమ్మలు వచ్చుచుండుట, పూర్వపురీలి 🛪 మనస్సుండుట, ఆన్న ముతిను టకు కోర్కి గలిగియుండుట, తల్బెని దురద యొక్తుట ఈ మొదలగునవి యున్ని యును జ్వరము బొలిగా నశించిపోయినవాని కుండెడి లక్షణములుగా సెఱుంగ వలయుగు.</p>
+<p>ఇ ట్లని చక్రడత్రంహాశయందు జ్వరాధికారము ముగిసినది.</p>
+<p><em>Scan pages 23–71 of the <a href="https://archive.org/details/Chakradatta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>‘మదో స్ తే పెతికేవాసి’ ఆని పాతాంతరము గలదు.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>ఈశ్లో కము తెలుగువాంత ప్రతులలో కానరాడు. 2 ‘ద్రవ్యం’ అని కొందఱి పాఠ ము&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>చేసినకట్టు వాతపిత్రజ్వరములలో మిక్కి-లి హితమను గలుగంజేయును. దీనినే మద్దా మలక యూ షమనియు నండరు.</p>
+<p>లఘుపంచమూలములతో చేసిన యూపము కఫవాఠజ్వరములయందు మిక్కిలి హితమును గలుగంజేయును, పేపవేళ్లలో చేసిన యూపము ్రతజ్వరములలా హిత్ర మగును. జ్వరపడినవానికి, పెళరపప్పు, పిల్లి పెన్రపప్పు, సెనగపప్పు, ఉలవపప్పు, కంపె ఫప్ప మున్న గువానిచేతను యూషమాను సిద్ధముచేసి ఆహారముళు శ్రీసికొనుసమయ ముల నిచ్చుచుండవలయును. ఇవి జ్వరనువచ్చినవారికి ముఖ్యమానా ఆహారకాలమల లో యూషళులైక్ల యుపయోగించుచుండపలయుశ.</p>
+<p>పొట్ట ఆశాలు, జేతవంకాయ, కాకరకాయలు, ఆగానాకరకాయలు, పొట్టకా య పర్పాటకను, ఎద్దనాలుక చెట్ట్, చిన్నముల్లు గి, తిష్పతీ గొఆశులు మొదలగువానిని జ్వరపీడితునకు శాకపదార ములు గా ను జయోగింపవ లెను. జ్వరమ జచ్చిన వానికి ఆహార సేవన కాలమందు ఏవస్తువులును హితములు 🗥 నుండవు. అయిన్పటికిని హిత్రైనపదా&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>శ్యాకార్థే. 2 మ్రియ లేథవా.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>‘జీర్లో’ అనికూడ పాఠమన్నది.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>శ్లో. బిల్వాదికంచమూలస్య క్వాధస్స్యాద్వాలికే జ్వారే. 68. పాచనం పిప్పలీమూలంగుడూచి విశ్వజోధనా, కిరాతానామృతోదిచ్చ బృహతీద్వయ గో క్రస్టర్లే 8. 69. సస్థిరాకలశీవి శ్లో క్యాధో వాతజ్వరాప హః, రాస్నా వృత్రాదసీ దారు సరళం శైలనాలుకమ్. 70. కషాయశ్శ ర్కరాశ్రాద్రయుకో వాతజ్వరాపహాణ, ప) కేషపణ పాదికకి క్యాథాత్ స్నేహే కల్, సమా మరోం. 71. పరిభాషామిమామన్యే ప్రేశేహిం ప్యూచిరే యంసా, కర్షమార్ణ స్య కల్క-స్యగుటికానాంచ సర్వశి. 72, ద్రవ్యశుక్యా, సలేఢవ్యః పాతవ్యశ్చచతుర్ద్రివి, మాత్రాక్షోద్రఘృతా దీనాం స్నేహా క్వా శేషు చూర్ణ వత్. 73. బిల్వాదిపంచయూలీచ గు డూచ్యామలకే తథా, కుస్తుంబురుసమోహ్యేష కషాయో బాలికే జ్య&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>[గండూచీపద్త లో ఛాణాం శారిబోత్పలయో స్తా, శర్క రామధురిక క్వాథక శీతః పిత్తజ్వరాపహః.] ఈశ్లోకము కొన్ని ప్రతులో నున్నది. తిప్పతీ 🛪 కమలములు, లొదుగచెక్క పిరితో గాని, సుగంధిపాలకలువలు పినితో గాని సమభాగయుగ క షా య ము ా చి చెక్క-ర పై చిచల్లార్చి త్రాగన పిత్త ఇ్వరములు హరించునని దీని భావము. ఇద సుశ్రుతములో నున్నది.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>'చటోల యవనిష్కాథ'. 2 ‘వినాశకష్టి అని పాశాంతరయులు,&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>ధాన్యకజలం. 2 కపిత్రం. 3 రైహేత్. 4 వా.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>శ్లో. దశమూలీరసు పేయం కణాయుకు కఫానిలే, అవివా ేకేతినిద్రాయాం పార్శ్వరుక్ఛ్యాసకాసoverline{s}. 143. ముస్తం పర్పటక శ్యుంతీ గుడూచీ సుదురాలభా, కఫవాతారుచి చృద్ది దాహ శోష జ్వరాపహా:. 144. దారుపర్పటఖార్డ్యద్ద వచాధాన్యాకకట్ళలై:, సాభ యా విశ్వభూతి కై: క్వాథోహింగుమధూత్కటి: 145. కఫవాతజ్వరే పీతో హిక్లా శ్వాసగళ గ్రహాణ, కాసశోష్ట్రనేకాంశ్చ హానాంక్రైత్తరు మవాళని. 146. మాలాశ్రాద భృతాదీనాం స్నేహే క్యాథేషం చూర్ణ&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>శ్లో. ముస్తా పర్పటకోశీర దేవదారు మహౌషధం, త్రిఫలా ధన్వ యాస శ్చ సీలీ కంపిల్లకం త్రివృత్. 175. కిరాతతిక్రకం పాఠా బలా కటుకరోహిణీ, మధుకం విష్టరీయూలం ముస్తాద్యో గణ ఉచ్య తే. 176. అప్టాద శాంగ ముదిత మేసద్వా సన్ని పాతనుత్, పిత్రోత్రే సన్ని పాతే హితం చో క్రామసీష్భిః. 177. మన్యా స్తంభే హ్యూరోమా తే ఉరఃపార్శ్వ శిరో గ హే.</p>
+<p>తుంగస్తు స్థులు, పర్పాటకము, పట్టి వేళ్లు, దేవదారు, శొంతి, త్రిఫలములు, చిన్నదూలగొండి, సీలి, కంస్లికము, తెల్ల తెగడ, నేల వేము, విషబొద్ది, ముత్తువచ్చల గము, కటుకరో హిణి, తిప్పతీగ, పిప్పలిమూలను, యష్టమధుకము ఇది ముస్తాదిగిణము. అనుబడును. ైన్ జెప్పు బడినట్టి అష్టాద శాంగముగాని, మస్తాదిగణము నాని సన్ని పా తములను పోంగొట్టును. పిల్రాధికృతంగల సన్ని పారమనందును, మన్యా సంభమునం దును, ఉరోభూ కాయు, ఉరోగ్రహాయు, పార్భ్వరాయు, శిరోగ్రహాయు ఆను పిని యందును, హితమని పండితులు సెన్ఫిరి.</p>
+<p>🚤 శాగ్యదిగణము. రితా</p>
+<p>శ్లో. శరీ పుష్కరమూలం చవ్యాఘీ) శృంగీ దురాలభా. గుడూ చి నాగరం పాఠా కిరాతం కటురోహిణీ, 178. ఏష శత్యాదికోవర్గం.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>దేవుని సహాస్త్రనామయలచే గ్రంచితి మేని అన్నివిథము లగు జ్వరములను శాంతి నాందును. ఇందులో కుండలీకరణనులోనిశోక ము ప్రత్తీ ప్రయు. గనుకి టీకి నాయం బడ లేదు,&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chakradatta-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chakradatta (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Chakradatta (2)
+</div>
+</div>
+</a>
+<a href="atisara-adhikaram.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Atisara Adhikaram">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Atisara Adhikaram
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

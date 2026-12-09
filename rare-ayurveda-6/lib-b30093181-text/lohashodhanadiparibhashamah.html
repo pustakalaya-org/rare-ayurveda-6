@@ -1,0 +1,872 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30093181-text/lohashodhanadiparibhashamah.html">
+<link rel="prev" href="tritiya-khandah.html">
+<link rel="next" href="panchakam.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=401574ce57"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Lohashodhanadiparibhashamah - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lohashodhanadiparibhashamah" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Lohashodhanadiparibhashamah
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Amaruśatakam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaidyakaparibhashapradipa.html" class="md-nav__link">
+<span class="md-ellipsis">
+Vaidyakaparibhashapradipa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prastavana.html" class="md-nav__link">
+<span class="md-ellipsis">
+Prastavana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaidyakaparibhashapradipaka-suchipatra.html" class="md-nav__link">
+<span class="md-ellipsis">
+Vaidyakaparibhashapradipaka Suchipatra
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaidyakaparibhashapradipa-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Vaidyakaparibhashapradipa (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ditiya-khandah.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Ditiya Khandah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tritiya-khandah.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Tritiya Khandah
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Lohashodhanadiparibhashamah
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lohashodhanadiparibhashamah.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Lohashodhanadiparibhashamah
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lohashodhanadiparibhashamah" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Lohashodhanadiparibhashamah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="panchakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Panchakam
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lohashodhanadiparibhashamah" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Lohashodhanadiparibhashamah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lohashodhanadiparibhashamah">Chapter 4: Lohashodhanadiparibhashamah<a class="headerlink" href="#chapter-4-lohashodhanadiparibhashamah" title="Permanent link">&para;</a></h1>
+<h2 id="41-lohashodhanadiparibhashamah">4.1 Lohashodhanadiparibhashamah<a class="headerlink" href="#41-lohashodhanadiparibhashamah" title="Permanent link">&para;</a></h2>
+<p>अर्थ-जब हतेसे चिपट जाय और सूतकी समान तार निकले ( अर्थात् हतेके दारा ऊपरको उठानेंपर सूतकी समान तार निकले ) और जलः भरे बर्त्तनमें डालनेंपर निश्चल रहै, फैल न जाय, तब गुडादिके पाकको सिद्ध हुआ जानै ॥ ५३ ॥ ५४ ॥</p>
+<p>सुखमर्दुःसुखरूपर्शोगन्धवर्णरसान्वितः ।</p>
+<p>पीडितोभजतेमुद्रांगुडपाकमुपागतः ॥ ५५ ॥</p>
+<p>अर्थ--मलनें और धूनेंसे चिकना मालूम हो और भली- भांति, गंध, वर्ण और रस गुड़में जाना जाय, हाथसे मलने- पर जब मुदाकी समान हो जाय तब गुडका पाक सम्पन्न दुआ जाने॥ ५५॥</p>
+<p>गुडवद्भग्गुलोःपाकोरसगन्धविशेषतः ॥५६॥</p>
+<p>अर्थ-गूगलका पाकभी गुडके पाककी समान है, गुड और गूगलमें रस व गन्धकी अलगताके सिवाय और कुछभी भेद नहीं है ॥ ५६ ॥</p>
+<p>श्रेष्ठमध्यमहीनेषुद्वादर्शांगचतुष्टयैः।</p>
+<p>माषकैर्गुग्गुलोर्मात्रांव्याधिवीक्ष्यप्रयोजयेत् ॥५७॥</p>
+<p>अर्थ-प्रबल अमिवालेके लिये गुगलकी मात्रा १२ माषा (१॥ तोला) मध्यम अमिवालेके लिये ८ माषा (१ तो०) हीन अमिवालोंके लिये ४ माषेकी मात्रा गूगलकी बला- बल विचारके प्रयोग करे ॥ ५७ ॥</p>
+<p>अथलोहशोधनादिपरिभाषामाह।</p>
+<p>( यदाहुस्त्रिविकमपादालौहप्रदीपे )</p>
+<p>शुद्धचर्थंत्रिफललोहात्कर्तव्याद्रिगुणासदा ।</p>
+<p>चतुर्गुणंफलात्तोयमर्द्धभागावशोषितम् ॥</p>
+<p>एषएवविधिर्नित्यंक्षालनेऽपिप्रज्ञारूयते ॥ ५८ ॥</p>
+<p>अर्थ-लोहेको शुद्ध करनेंके लिये लोहेके वजनसे दूना त्रिफला ग्रहण करके चौगुने जलमें पकावे, आधा रहनेपर उतारले, तिस्से रोज लोहेको धोवै ॥ ५८ ॥</p>
+<p>वधार्थंत्रिफलायाह्यालोहान्नित्यंचतुर्गुणा।</p>
+<p>तोयमष्टगुणंतत्रचतुर्भागावरोषितम् ॥ ५९ ॥</p>
+<p>अर्थ-लोहेको मारना हो तो लोहेसे चौगुना त्रिफला यहण करके आठ गुणे जलमें पकावे, जब चौथाई रह जाय तब उतार ले ॥ ५९ ॥</p>
+<p>भानुपाकार्थमिच्छन्तित्रिफलामयसासमाम्।</p>
+<p>सलिलंद्रिगुणंतत्रचतुर्भागावशोषितम् ॥ ६० ॥</p>
+<p>अर्थ-भानुपाकके लिये लोहेकी बराबर त्रिफला ग्रहण करके तिसको दूने जलमें पकावै जब चौथाई रह जाय तब उतार ले॥ ६०॥</p>
+<p>पाच्यद्रव्यात्तुपाकार्थंत्रिफछात्रिगुणेरिता ।</p>
+<p>स्यात्षोडरागुणंतोयमष्टभागावर्शोषितम् ॥ ६९॥</p>
+<p>अर्थ-लोहपाक करना हो तो लोहेसे तिग्रना त्रिफला लेकर १६ गुण जलके साथ पकावे, जब आठवां अंश रह- जाय तब उतार ले॥ ६१॥</p>
+<p>अन्यानियानिवस्तूनियोक्तव्यानिपुटादिषु।</p>
+<p>तानिलोहसमान्याहुर्जलंप्रागवेकीत्तितम् ॥ ६२ ॥</p>
+<p>अर्थ-लोहेके पुटादिमें और वस्तुऐं जो दीजाती हैं तिनको लोहेके वजनकी बराबर ग्रहण करे; जलका परिमाण पहले कहा गया ॥ ६२ ॥</p>
+<p>लभ्यतेस्वरसोयेषांतेषांकाथोऽत्रनेष्यते।</p>
+<p>त्रिफलाव्यतिरेकेणमतमेतत्पत अलेः ॥ ६३ ॥</p>
+<p>अर्थ-पतंजलिका मत-जिन द्रव्योंका स्वरस मिलता है जिनका काथ ग्रहण नहीं करे; परन्तु त्रिफलाका स्वरस ग्रहण करना ठीक नहीं, इसका काथही ग्रहण करे ॥ ६३ ॥</p>
+<p>एषएवविधिर्नित्यंक्षालनेऽपिप्रज्ञस्यते ॥ ६४ ॥</p>
+<p>अर्थ-लोहेके घोनेमें प्रतिदिन ऐसा नियमहीं श्रेष्ठ है ॥६४॥</p>
+<p>लोहवत्रिफलाव्योमित्रिफलावत्पयोमतम् ।</p>
+<p>प्राक्वीत्तितंजलञ्चात्रमृदुमध्यादिभेदतः ॥ ६५ ॥</p>
+<p>अर्थ-लोहेके वजनके अनुसार त्रिफला और त्रिफलाके वजनके अनुसार जल डाले। मृदु, मध्य और कठिनके भेदसे जलका परिमाण पहलेही कहागया है ॥ ६५ ॥</p>
+<p>मृदुमध्यकठोरत्वात्काथ्यद्रव्यांत्रिधामतम् ।</p>
+<p>काथ्यद्रव्यानुसारेणदेयंस्थाप्यंजलंत्रिधा॥ ६६॥</p>
+<p>अर्थ-मृदु, मध्य और कठिन भेदसे काथके द्रव्य तीन प्रकारके हैं। वस काथ्यद्रव्यके अनुसार जलका परिमाण भी तीनप्रकारका है ॥ ६६ ॥</p>
+<p>पतआलिश्चाह ।</p>
+<p>( सामान्यपरिभाषाणां छौहपारमार्थ्यम् )।</p>
+<p>द्रिगुणांत्रिफलांलोहात्पचेत्षोड्राज्ञिकेजले ॥</p>
+<p>अष्टभागावशिष्टन्तुमारणेजलमिष्यते ॥ ६७ ॥</p>
+<p>अर्थ-लोहेके वजनसे दूना त्रिफला ग्रहण करके १६ गुण जलमें त्रिफलाको पकावै, जब आठवां हिस्सा बचजाय तब उतारकर लोहा मारनेके लिये उसका प्रयोगकरे ॥ ६७ ॥</p>
+<p>समाचत्रिफलायाह्याजलंचाष्टगुणंतथा।</p>
+<p>वधार्थेंस्थापयेत्तोयंतस्यार्द्धवस्त्र शोधितम् ॥ ६८ ॥</p>
+<p>अर्थ-लोहेको मारनेके लिये लोहेके वजनकी बराबर त्रि- फला ग्रहण करके आठगुणे जलमें पाक करे जब आधा रहे तब उतारकर कपडेसे छानले ॥ ६८ ॥</p>
+<p>वधार्थंनसमंत्राह्यंपाकार्थञ्चसमंफलम् ।</p>
+<p>अष्टभागावाज्ञिष्टंचपाकार्थंजलमिष्यते ॥</p>
+<p>एवंजलंफलंप्रोक्तंयथासंख्येनयोजयेत् ॥ ६९ ॥</p>
+<p>अर्थ-लोहेको मारनेके लिये और लोहपाकके लिये लोहे- की बराबर त्रिफला ले। पाककेलिये काथ हो तो जब आठवां भागरहे तब उतारले । इस प्रकारके विधानसे जल और त्रि- फलाका कमानुसार प्रयोग करे ॥ ६९ ॥</p>
+<p>अथ लोहपाकलक्षणमाह।</p>
+<p>तदुक्तं पतंजलिना</p>
+<p>तावछौहंपचेद्वैद्योयावद्रस्त्रेणगालितम्।</p>
+<p>समुद्रंजायतेव्यक्तंननिः सरतिसन्धिभिः ॥ ७० ॥</p>
+<p>अर्थ-कपडेसे छाननेपर जो लोहा समस्त वस्त्रको ढककर कपडेमें लगा रहै। नीचे (वस्त्रके बाहरे) न गिरे तो जाने कि पाक सिद्ध नहीं हुआ अर्थात् जबतक यह समस्त लक्षण दूर नहो जाँय तबतक लोहपाक करे।</p>
+<p>अन्यच्च।</p>
+<p>अंगुलिभ्यांदृढंघृष्टंयदाचूर्णत्वमागतम्।</p>
+<p>तदासिद्धंविजानीयाछोहंछोहविदांवरः ॥ ७९ ॥</p>
+<p>अर्थ-जब अंगुलिकरके जोरसे मसलनेपर चूर्ण होजाय, तब चतुरवैद्य लोहेके पाकको सिद्ध हुआ जानें ॥ ७१ ॥</p>
+<p>अन्यच्च।</p>
+<p>अंजनाभंघनंस्निग्धंश्वक्षणभूतमलेपनम्।</p>
+<p>अक्विन्नमम्भसिक्षितंसम्यक्पकस्यलक्षणम् ॥ ७२॥</p>
+<p>अर्थ-अंजनकी समान कान्तिवाला, गाड़ा, चिकना, श्रक्षण ( महीनचूर्ण ) और उंगलीमें कुछेक लगजाय, जलमें डाल- नेंसे तत्काल कीचडकी समान न होवै, तो लोहेके पाकको सिद्धहुआ जानें ॥ ७२ ॥</p>
+<p>मन्दमाहुरथोलोहमलब्धाखिललक्षणम् ॥ ७३ ॥</p>
+<p>अर्थ-पहले कहे हुए सबलक्षण लोहेमें न हीं तो उसकी हीनपाक जानें ॥ ७३ ॥</p>
+<p>अतिपाकेनतज्ज्ञेयंखरमुज्झितऌक्षणम् ॥ ७४ ॥</p>
+<p>अर्थ-अत्यन्तपाक होनेपर पहलेकहे हुए समस्त लक्षणों- को लांघकर लोहा खरभावको प्राप्त होजाता है।</p>
+<p>अमोघतन्त्रेचोक्तम् ।</p>
+<p>पाकस्तुत्रिविधःप्रोक्तोमृदुमध्यमतीक्ष्णकः ।</p>
+<p>त्रैविध्यात्सर्वधातूनांपित्तानिलकफात्मनाम् ॥७५॥</p>
+<p>अर्थ-अमोघतंत्रमें कहांहै कि पित्त, वायु और कफात्मक भेद्से सबप्रकारकी धातुओंका पाक तीनप्रकारका है। यथाः- मृदुपाक, मध्यपाक और खरपाक ॥ ७५ ॥</p>
+<p>दर्वीमाश्चिष्यतेयत्तत्स्वैरंस्खलतिवानवा ।</p>
+<p>मृदुपाकंविजानीयात्पित्तेतद्वीक्ष्ययोजयेत् ॥७६॥</p>
+<p>अर्थ-जो लोहा हतेमें लगजाय, कभी खसके कभी नहीं खसके;तिसको मृदुपाक कहते हैं। बुद्धिमान वैद्य विचारके साथ इसको पित्तके कोपमें प्रयोगकरे ॥ ७६ ॥</p>
+<p>सिक्ताप्रंजोपमंयत्तुमुषिकेनसमन्वितम् ।</p>
+<p>तद्यःखरपाकःस्याच्छ्रेष्मण्येवप्रकीर्त्तितः ॥</p>
+<p>एकैकगुणयोगित्वान्नतदिच्छन्तितद्भिदुः ॥ ७७ ॥</p>
+<p>सर्वप्रकृतिसेव्यत्वान्मध्यमंबहुपूर्जितम् ।</p>
+<p>गुडादिप्रविशेद्यत्रतत्रपाकोऽस्यमुद्रया॥ ७८॥</p>
+<p>अर्थ-पाकके वर्त्तनमें चिपटकर लोहा रेतीली भूमिकी समान कठिनभाव धारणकरे तो इसको खरपाक कहतेहैं, श्ठेष्माके कोपमें इसका प्रयोग किया जा सकताहै। एक २ प्रकारके पाकमें एक २ गुणके दिखाई देनेसे चतुर वैद्यगण तिसको प्रशंसाके योग्य नहीं समझते। मध्य पाकके लोहे- को सब स्वभाववाले सेवन करसकते हैं, और यह अत्यन्त उपकारीहै । गुडके साथ जिस लोहेका पाक किया जाय और वह मलनेंसे मुदाकी समान हो तो पाकको तैयार हुआ जानें॥ ७७॥ ७८॥</p>
+<p>अथ भावनाविधिर्छिख्यते।</p>
+<p>द्रवेणयावताद्रव्यमंकीभूयाद्रेतांव्रजेत् ।</p>
+<p>तावत्प्रमाणंकर्त्तव्यांभिषग्भिभावनाविधौं॥ ७९॥</p>
+<p>अर्थ-चिन्तनीय द्रव्य जबतक द्वद्रव्य (भावित द्व्य) के साथ एक (मिश्रित) नहों, और गीले नहों तबतकही भावित द्रव्यसे मर्दनकरें ॥ ७९ ॥</p>
+<p>दिवादिवातपेशुष्कंरात्रौरात्रौचवासयत् ।</p>
+<p>श्वरूणंचूर्णींकृतंद्रव्यंसप्ताहंभावनाविधिः ॥ ८०॥</p>
+<p>अर्थ-चिन्तनीय द्रव्य भावना देकर दिनको धूपमें सुखावै, रात्रिमं वासीकरे, और तिसके दूसरे दिन सूक्ष्मचूर्ण करके फिर भावना दे।इस प्रकारसे एक सप्ताहतक भावनादेना उचित है॥ ८०॥<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">1</a></sup></p>
+<p>भावद्रव्यसमंकाथ्यंकाथ्यादृष्टगुणंजलम् ।</p>
+<p>अष्टां शरीषितः काथोभाव्यानांतेनभावना॥ ८१॥</p>
+<p>अर्थ-दूसरे ग्रंथमें कहाहै कि भावना देनेयोग्य द्रव्य- की समान काथ्य द्रब्य यहण करके, तिस्से आठ गुणे जलमें पकावै; आठवां अंश रहजाय तब उतार कर तिस्से भावनादे ॥ ८१ ॥</p>
+<p>क्षारोद्कमाह।</p>
+<p>पानीयोयस्तुगुल्मादौतद्वारानेकविंशतिम्।</p>
+<p>स्रावयत्षड्गुणेतोयेकेचिदाहुश्चतुर्गुणे' ॥ ८२ ॥</p>
+<p>अर्थ-गुल्मादि रोगमें जो क्षार-जल दियाजाता है, इसको बनानाहो तो ६ गुणे जलसे २१ वार चुआले॥ ८२॥</p>
+<p>दिहक्तद्रव्यग्रहणम् ।</p>
+<p>घृततैलादियोगेचयद्रव्यंपुनरुच्यते ।</p>
+<p>ज्ञातव्यंतदिहाचायेंभागतोद्रिगुणेनहि॥ ‘आदिशब्देनचूर्णवटिकादिलेहप्रभृतिषुज्ञेयमिति। ”८३</p>
+<p>अर्थ-घी, तेल, वटिका और चूर्णादिके योगमें जो द्वय<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">2</a></sup></p>
+<p>आसन्नपाकेप्रक्षेपःस्वल्पस्यपाकमागते'॥८४॥</p>
+<p>अर्थ-चूर्णका पाक करना कर्त्तव्य नहींहै लडू आदि बनाने हों तो चीनी अथवा गुडका रसकरके पात्र अमिपरसे उतारे, उसको चूर्ण प्रक्षेप देकर भलभांतिसे घोलकर लडू बनावै । चूर्ण अधिक होतो चीनी या गुडका रसपाक तैयार होनेंके कुछ काल पहले देवे, चूर्ण अल्प ( थोडा ) हो तो उतार कर कुछेक गरम रहते हुए प्रक्षेपदेवें ॥ २४ ॥</p>
+<p>चूर्णंचूर्णसमोज्ञेयोमोदकेद्रिगुणोगुडः ॥ ८५ ॥</p>
+<p>अर्थ-औषधिके चूर्णमें, चूर्णकी बराबर गुड, और मोद- कमें औषधिसे दूना गुड डालै ॥ ८५ ॥</p>
+<p>संख्यापलानां ज्ञतज्ञः पलंप्रश्रूयतेयतः ।</p>
+<p>तदाचाकृतिमानेनतेषान्तुग्रहणंविदुः ॥ ८६ ॥</p>
+<p>अर्थ-जहांपर एक शतपल और पल संख्या कही है, वहां पर जिस द्रव्यकी जैसी संख्या है, उस द्रव्यको उतनाही ग्रहण करे ॥ ८६ ॥</p>
+<p>अथानुपानविधिमाह।</p>
+<p>स्थिरतांगतमक्तिन्नमन्नमद्रव्यपायिनः ।<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">3</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">4</a></sup></p>
+<p>भवेत्तुबाधाजनकमनुपानमतःपिबेत्॥ ८७॥</p>
+<p>अर्थ-“ आबाध्यमिति आसम्यक् प्रकारेण बाधक्यं पीडा जनकमित्यर्थः ” आहारके संग द्वद्वव्य ( जलादि ) को न पान करनेंसे पेटमेंका खायाहुआ द्रव्य सूखकर विविध प्रका- रके दोषवाला हो पीडादायक होता है। इस कारण अनुपानके साथ आहारादि करना चाहिये ॥ ८७ ॥</p>
+<p>यथाजलागतंतैलंक्षणेनैवप्रसर्पति।</p>
+<p>तथाभेषज्यमङ्गेषुप्रसर्पत्यनुपानतः ॥ ८८ ॥</p>
+<p>अर्थ-जिस प्रकार जलमें तेल डालनेंसे, एक क्षणभरमें ही तेल जलमें फैल जाता है, तैसेही औषध सेवन करनेके पीछे अनुपानका सेवन करनेसे अति थोडे कालमेंही औषधिका गुण सारे शरीरमें फैल जाताहै ॥ ८८ ॥</p>
+<p>रोचनंबृंहणंवृष्यंदोषघ्नंवातभेदनम् ।</p>
+<p>तप्पैणंमाईवकरंश्रमकुमहरंपरम् ॥ ८९॥</p>
+<p>दीपनंदोषज्ञमनंपिपासाच्छेदनंपरम् ।</p>
+<p>रसवर्णकरञ्चापिअनुपानंसदोच्यते ॥ ९०॥</p>
+<p>अर्थ-जो अनुष्ठान औषधिके योग्यहो वह रुचिदायक, स्थूलता करनेवाला, शुक्रका बढानेंवाला, दोषका नाशक- रनेवाला, वायुका अनुलोमन करनेवाला, तृप्तिकारी, दे- हको कमनीय करनेवाला, श्रांति और क्वान्तिका नाशक, वातादिदोषनाशकारी, श्वासका नाश करनेवाला, रसव- र्द्धक और वर्णप्रसादकहै ॥ ९० ॥</p>
+<p>वातापिर्भक्षितोयेनअगरूत्येनद्विजोत्तम ।</p>
+<p>अनुपानंकृतंतेनकाकथासर्वदेहिनाम् ॥ ९१ ॥</p>
+<p>अर्थ-बाह्मणोंमें श्रेष्ठ अगस्त्यजी सुनिनें जिसप्रकार वा- तापि राक्षसको भक्षण करके पचा डाला था, वैसेही आहार अनुपानके साथ खानेंसे जीर्ण हो जाताहै ॥ ९१ ॥</p>
+<p>अनुपानंकरोत्यूजीतृतिंव्याप्तिहढांगताम्।</p>
+<p>अन्नसंघात जोथिल्य बिक्कित्ती जोरणानिच ॥ ९२ ॥</p>
+<p>अर्थ-“व्याप्ति ” शरीरव्यापिनीम् । “ विक्कित्तिः ” विक्कि- न्नता. इत्यर्थः । अनुपान-तेजकारी, तृत्तिकारी, सर्वशरीर- व्यापक, शरीरको दृढ करनेवाला और भक्ष्यद्रव्यको शिथिल व क्विन्न करके पचा देता है ॥ ९२ ॥</p>
+<p>स्निग्धोष्णंम। रुते शस्तां पेत्ते मधुर शीतलम् ।</p>
+<p>कफेनुपानंरूक्षोष्णंक्षयेमांसरसंपयः ॥ ९३॥</p>
+<p>अर्थ-वायुके कोपमें चिकने और गरमद्रव्य, पित्तके कोपमें मधुर और शीतलद्रव्य और कफके कोपमें रूखे व गरम द्रव्यका अनुपान देना ठीक है । क्षयरोगमें मांसरस वा दूधका अनुपान दे॥ ९३॥</p>
+<p>उष्णोदकानुपानञ्चरनेहानामथ इारुयते ।</p>
+<p>ऋतेभछातकरूनेहात्तत्रतोयंसुर्ज्ञातलम् ॥९४॥</p>
+<p>अर्थ-सब प्रकारके स्नेह ( घृतादि ) पीनेकी पछि गरम जलका अनुपान देना ठीकहै, परन्तु भिलावेका स्नेह पीनेके पछि शीतल जलका अनुपानकरे ॥ ९४ ॥</p>
+<p>अन्यच</p>
+<p>भछाततौवरेस्नेहेज्ञीतमेवजलापवेत्।</p>
+<p>जलमुष्णंघृतेपेयंयूषंलेहेनु इास्यते ॥</p>
+<p>वसामजाऽन्नमण्डःस्यात्सवेंषूष्णमथांबुवा॥९५</p>
+<p>अर्थ-भिलावे और तौवरको स्नेह सेवनकरके शी-<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">5</a></sup> तल जलपान करे, घीसेवनके पीछे गरम जलका पान और तेलपान करके जूषको पियै। चरबी, मजा और अन्नमांड भक्षण करनेके पछि गरम जलपान करे, सब द्रव्य भक्षण करनेके अन्तमेंही गरमजल पीना ठीकहै ॥ ९५ ॥</p>
+<p>अन्यच्च।</p>
+<p>शीतोष्णतोयासवमद्यमुद्र-</p>
+<p>फलाम्बुधान्याम्लपयोरसानाम् ।।</p>
+<p>यस्यानुपानन्तुभवदितंयत् ।</p>
+<p>तस्मैप्रदेयंत्विहमात्रयातत् ॥ ९६ ॥</p>
+<p>अर्थ-शीतलजल, गरमजल, आसव ( मद्यविशेष ) मद्य और मूंगादिका जूस नींबू आदि, अम्लरस, कांजी, दूध और मांसरस, इनमेंसे जो अनुपान जिसके लिये हि- तकारीहो,तैसाही अनुपान योग्य मात्रांसे तिसे पीनेको दे९६॥</p>
+<p>युषोमांसरसोवापिज्ञालिमुद्धादिभोजनम् ।</p>
+<p>मांसादीनांचानुपानंधान्याम्लंदधिमस्तुवा॥ ९७॥</p>
+<p>अर्थ-सट्टीके चावल और मूंगादि खानेंवालेंकि लिये जूस और मांसरस हितकारी है। मांसादि भोजन करनेके पछि कांजी और दहींके माथको पीना हितकारी है ॥ ९७ ॥</p>
+<p>अथानुपानमात्रामाह।</p>
+<p>अनुपानंप्रयोक्तव्यंव्याधौश्चेष्मभवेपलम् ।</p>
+<p>पलद्वयन्त्वनिलजेपित्तजेतुपलत्रयम् ॥</p>
+<p>गुडक्षौद्रसितादीनांपछाईचाविशेषतः ॥<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">6</a></sup> के रोगमें २ पल और पित्तसे उत्पन्न हुए रोगमें तीन पल अनु- पान देना चाहिये, परन्तु गुड, शहद और चीनी इनका अनु- पान देनाहो, तो पहले कहेकी अपेक्षा आधी मात्रादे ॥ ९८ ॥</p>
+<p>दीप्ताग्नयोमहाकायाः स्नेहसात्म्यंमहाबलाः ।</p>
+<p>विसर्पोन्मादगुल्मात्तांःसर्पद्रंष्ट्रविषार्दिताः ॥</p>
+<p>ज्येष्ठांमात्रांपिवेयुस्तेपऌान्यष्टौविशेषतः॥ ९९॥</p>
+<p>अर्थ-जिसकी आमि दीन्न है बडे शरीरवाला स्नेहसेभी और अत्यन्त बलवान पुरुष और विसर्प (पाण्डुरोग) उन्माद गुल्मरोगवाला, सांपसे काटा हुआ, विष खानेंसे अर्दित हुआ पूर्णमात्रा ( ८ पल) का अनुपान सेवनकरे ॥ ९९ ॥</p>
+<p>अथ लौहानुपानमाह।</p>
+<p>माहिषंगव्यमाजञ्चपयोग्राह्यंत्रिधायसि ।</p>
+<p>माहिषंभस्मकेदेयमाजंक्षीरंपुनर्मतम्॥ १००॥</p>
+<p>कोष्ठदोषेकफेश्वासेकासेचापिनवज्वरे।</p>
+<p>गव्यमन्यत्रसर्वत्रसमवारिप्रसाधितम् ॥ १०१॥</p>
+<p>अर्थ-भेंसका दूध, गायका दूध और छागदूध यह तीन प्रकारके दूध लोहेके अनुपानमें प्रयोग करनें चाहिये। ति- समें भस्मकरोग ( यह ऐसा रोग है कि चाहें जितना खावो मगर भूंख बनी रहे ) में लोहेका प्रयोग करनाहो तो भैं- सके दूधका अनुपानदे । कोष्ठदोष, कफकोप, श्वास और खांसीके रोगमें और नवज्वरमें छाग (बकरी) दूधका अनु- पानदे । इसके सिवाय सब रोगोंमें गायके दूधका अनुपानदे । यह तीनों प्रकारके दूध बराबर जलके साथ औटावै। जब केवल दूध रह जावे तो उतारके अनुपानमें प्रयोग करे १०० ॥ १०१ ॥</p>
+<p>सर्वत्रगव्यमेवेतिमतमाहपतंजलिः ।</p>
+<p>अनुपानंप्रयोक्तव्यं छौहात्पाष्टिगुणंपयः ॥१०२॥</p>
+<p>यदातुवर्द्धितंक्षीरंतदार्द्धभोजनोपिबेत् ।</p>
+<p>द्द्यात्सं शमनेतस्ययोऽत्यर्थक्षीणपावकः १०३॥</p>
+<p>अर्थ-पतञ्चलि कहते हैं कि सबही कहीं गायका दूध प्रयोग करे। लोहेके वजनसे ६० गुण दूधका अनुपान करे जब दूधकी मात्रा अधिक ( लोहेकी मात्रा के अनुसार) होवे, तो पहले जितना दूधका वजन कहाहे, तिसके सिवाय औरभी दूध मोजनके साथ सेवन करे । क्षीणामिवाला मोज- नकी बराबर व्यवहार करे ॥ १०३ ॥</p>
+<p>अथानुपानविशेषमाह ।</p>
+<p>अनुपानंहिमंवारियवगोधूमयोहिंतम्।</p>
+<p>दधिमन्तेविषेक्षौद्रेऽनुष्णपित्तामयेपिच॥ १०४॥</p>
+<p>ऊर्ध्वजञ्जगदेश्वासकासोरःक्षतपीनसे ।</p>
+<p>गीतभाष्यप्रसाहेषुस्वरभेदेनतद्धितम् ॥१०५॥</p>
+<p>नपिबेच्छ्वासकासातौँरोगेचाप्यूर्ध्वजत्रुगे ।</p>
+<p>क्षतोरस्कः प्रसेकीचयस्य चोपहतः स्वरः ॥ १०६ ॥</p>
+<p>अर्थ--जो और गेऊं भोजन करनेके अन्तमें, विषदोषमें, शहद पीनेके पीछे और पित्तरोगमें शीतलजलका पीना हितकारी है; परन्तु हंसलीके ऊपरके रोगमें, श्वास व खां- सीके रोगमें, पेटघावके रोगमें, पीनसरोगमें, गीत और वाक्य कहकर थकेहुओंके लिये, स्वरभंगरोगमें शीतल जल हितकारी नहीं है। अतएव ऐसोंको शीतलजलका अनु- पान न दे॥ १०४। १०५। १०६॥</p>
+<p>अथशिशोभेंषजपारमाणमाद । प्रथमेमासिजातस्यशिशोर्भेषजरत्तिका । अवलेह्यातुकर्त्तव्यामधुक्षीरसिताघृतैः॥ एकैकांवर्द्धयेत्तावद्यावत्सम्वत्सरोभवेते ॥ १०७॥ अर्थ-एक मासके बालकको एक रती औषध मधु, दूध, चीनी और घृत इनमेंसे चाहें जिसका अवलेह बनाकर सेवन करावै । फिर एक वर्षकी उमरतक प्रतिमासमें एक २ रती करके औषधिकी मात्रा बढावै । एक वर्ष पूर्ण हो- जानेंपर बारह रती औषाधिकी मात्राका प्रयोग करना चाहिये॥ १०७॥ तदूर्द्धमाषवृद्धिःस्याद्यावदाषोडज्ञाब्दिकः । ततस्तुसप्ततियावत्कर्षमात्रांप्रयोजयेत् ॥ एवमेवविभागोयंतदूर्द्धवालवत्कियां ॥ १०८॥ अर्थ-एक वर्षसे छेकर १६ वर्षतक प्रत्येक वत्सरमें एक २ माषा करके औषधिकी मात्रा बढावै। फिर सोऌह व- र्षके पीछे सत्तरवर्षतक एक कर्ष अर्थात् २ तो०मात्रासे औषधिका प्रयोग करे। इसप्रकार विधिके अनुसार मा- त्राका विभाग करले । फिर सत्तरवर्षके उपर सारी जिन्द- गीतक बालककी समान औषधिकी मात्राका प्रयोग करे। १०८।<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">7</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">8</a></sup></p>
+<p>अन्येप्याहुः।</p>
+<p>रक्तिमारभ्यकर्षन्तुमानंबालगदेमतम् ।</p>
+<p>कर्षादौतुजल्शुत्याकाध्यस्यकार्षिकोमतः ॥१०९</p>
+<p>“कर्षांदावितिप्रागुक्तंपरिभाषया।</p>
+<p>कर्षांदोतुपलंयावद्यात्षोडा शिकम्</p>
+<p>जलमित्याख्यायोतिशेषः ”</p>
+<p>अर्थ-बालकको जो औषधि दीजाती है उसकी मात्रा एक रतींसे लेकर एककर्ष (२ तो०) तकहै। काथका प्र- योग करनाहो तो काध्य द्रव्य एककर्ष ग्रहण करके पहले कहे हुए वचनके अनुसार १६ गुण जलडाले और काथ बना- कर प्रयोगकरे ॥ १०९ ॥</p>
+<p>यस्तुस्यात्शीरपोबालःकषायंपातुमक्षमः।</p>
+<p>तदाभिषक्कुमारस्यतस्यधात्रीञ्चपाययेत् ॥ ५ १ ०॥</p>
+<p>अर्थ-जो दूधका पीनेंवाला बालक काथको न पीसके तो जिसका दूध यह बालक पीताहो, उसकी यह काथ पान करांचे ॥ ११० ॥</p>
+<p>येगदानांचयेयोगाः प्रोक्ताः स्वेस्वेचिकित्सिते ।</p>
+<p>तेषांकल्केनसंछिप्तौकुमारंपाययेत्स्तनौ ॥ १ १ १॥</p>
+<p>अर्थ-चिकित्सास्थानमें जिस २ रोगका जो जो योग क- हाहै, बालकको रोगहो तो उसी २ योगका कल्क छाई (बालक जिसका दूध पीताहै) के दोनों स्तनोंमें लेपकरके बालकको स्तन पिलावै ॥ १११ ॥ त्रिविधाःकथिताबालाःक्षीरान्नोभयवर्त्तिनः । स्वास्थ्यंताभ्यामदुष्टाभ्यांदुष्टाभ्यांव्याधिसम्भवः ११२</p>
+<p>“बालास्तु त्रिंविधा भवन्ति, क्षीरवर्त्तां, अन्नवर्त्तां, उ- भयवर्तीं च । उभयवत्तींति क्षीरान्नाभ्यां द्वाभ्यां वर्त्तनं ये- षामिति॥ ”</p>
+<p>अर्थ-तीनप्रकारके बालकहैं, दूधपीनेंवाला, अन्नखानेंवाला, दूध और अन्न दोनोंका खानेंवाला। शुद्ध दूध और अन्नसे बालक निरोग रहताहै, दूषित दूध व अन्नसे व्याधियस्त होजाताहै ११२</p>
+<p>अथभेषज्यभक्षणकालमाह।</p>
+<p>भेषज्यकाल्लोभक्तादौमध्येपश्चान्मुहुर्मुहुः।</p>
+<p>सामुद्रंभक्तसंयुक्तंत्रासेयासान्तरेऽष्टधा ॥ ११३ ॥</p>
+<p>अर्थ-औषधि भक्षण करनेंके काल आठ प्रकारकेहैं-भो- जनके पहिले, मध्यमें, अन्तमें और बारम्बार, सामुद्र (भो- जनसे पहिले और पींछे ), भक्तसंयुक्त, यासमें और दूसरे यासमें यह आठ बिधिहैं ॥ ११३ ॥</p>
+<p>अपानेविगुणेपूर्वसमानेमध्यभोजने ।</p>
+<p>व्यानेतुप्रातरज्ञनमुदानेभोजनोत्तरम् ॥ ११४॥</p>
+<p>वायौप्राणेप्रदुष्टेतुयासेयासान्तइष्यते ।</p>
+<p>श्वासकासपिपासासुतत्तुकार्यमुहुर्मुहुः ॥ ११५ ॥</p>
+<p>सामुद्रंहिकिनेदेयंलघुनान्नेनसंयुतम्।</p>
+<p>संभुज्यंत्वौषधंभक्षेर्विचित्रैररुचौहितम् ॥ ११६ ॥</p>
+<p>“ सामुद्रमिति ” सामुद्रंभेषजं</p>
+<p>विद्यादन्नस्याद्यवसानयोरिति॥</p>
+<p>अर्थ-अपानवायु कुपितहो तो भोजनसे पहले, समान- वायु कुपितहो तो भोजनके मध्यमें, व्यानवायुं कुपितहो तो प्रातःकालमें, उदानवायु कुपितहो तो भोजनके पीछे, प्राण- वायु कुपितहे। तो यासमें और दूसरे यासमें औषधिका प्रयोग करे। दमा, खांसी और तृष्णारोगमें बारम्बार हिचकीरोगमें लघुद्वयके साथ भोजनसे पहले और पीछे और अरुचिरोगमें विविधप्रकारके श्रेष्ठ खाद्यद्रव्योंके साथ औषधिका प्रयोग करे ॥ ११४ ॥ ११५ ॥ ११६ ॥</p>
+<p>अन्येत्वाहुः ।</p>
+<p>अभक्तंपूर्वभक्तंचमध्यभक्तंसभक्तकम् ।</p>
+<p>भक्तोपरिष्टात्सामुद्रंभक्तस्यैवान्तरेऽपिच ॥ ११७॥</p>
+<p>यासेयासान्तरेचैवमुहुर्मुहुरितिस्मृतः ।</p>
+<p>काळादु शैतेधीमद्भि रोषधस्यसमासतः ॥ ११८॥</p>
+<p>अर्थ-अभक्त, पूर्वभक्त, मध्यभक्त, सभक्तक, पश्चाद्रक, सामुद्र, भक्तान्तर, यासमें, यासान्तरमें और वारंवार- संक्षेपसे औषधिं भक्षण करनेके यह दश काल बुद्धिमान, लोगोंने कहेंहें ॥ ११७ ॥ ११८ ॥</p>
+<p>बलिनोमहतोव्याधेरभुक्तेभेषजंहितम्।</p>
+<p>सर्वव्याधिहरंपथ्यंपूर्वभक्तंमहौषधम् ॥ १९९ ॥</p>
+<p>मध्यकायगतात्रोगान्मध्येभक्तंनिहान्तिच।</p>
+<p>सभक्तंसुकुमाराणांबालानामौषधंद्रिषाम् ॥ १२०॥</p>
+<p>भक्तोपरिष्टात्सुस्थञ्चऊर्द्धजञ्जविकारिणाम् ।</p>
+<p>सम्बन्धोवर्चसांमुद्धंदीप्ताग्निबलिनांहितम् ॥२१॥</p>
+<p>भक्तयोरन्तरेज्ञेयंभोजनद्वयमध्यतः ।</p>
+<p>तचनित्यंप्रयुआंतमध्यदेहविकारिणाम् ॥ २२ ॥</p>
+<p>यासेयासेकृतामीनांरव्याज्ञाकिधियामपि।</p>
+<p>यासान्तरोहितंविद्यात्कुष्ठमेहविकारिणाम्॥</p>
+<p>श्वासकासापिपासानांतत्तुकार्यमुहुर्मुहुः॥ २३ ॥</p>
+<p>अर्थ-बलवान और अत्यन्त बडी व्याधिमें अभक्त औषधि हितकारी है पूर्वभक्त औषधि सर्व व्याधिनाशक, मध्यभक्त औषधि शरीरके भीतरे घुसेहुए रोगका नाश करनेवाली सुकुमार बालक और दवासे विरोधकारियोंके लिये समस्त औषधि सुस्थ शरीरवाले और ऊर्द्ध जत्रुगत रोगियोंके लिये पश्चाद्रक ओषधि हितकारी है। कब्जवाले रोगकि, दीसअग्निवाले और बलवान पुरुषोंके लिये सामुद्ग (भोजनके आदि और अन्तमें) सेवित औषधि हितकारी है। भोजनके मध्यमें दोबार जो औषधि सेवनकी जाती है तिसको भक्तान्तर औषधि कहते हैं। शरीरमें घुसेहुए रोगकेलिये यह सदा प्रयोग करे । हीन अप्रिवालेके लिये यास २ में औषधिका सेवन करना उप- कारी है। कोढ व प्रमेहके रोगियोंको आसान्तरमें दमा, खांसी और तृष्णारोगमें वारम्वार औषधिका सेवन करना हितकारि है ॥ १९ ॥ १२० ॥ २१ ॥ २२ ॥ २३ ॥</p>
+<p>अन्यचा</p>
+<p>भेषज्यमभ्यवहरेत्प्रभातेप्रायज्ञोबुधः।</p>
+<p>कषायास्तुविशेषेणतत्रभेदस्तुदर्शितंः ॥२४॥</p>
+<p>अर्थ-बहुधा प्रातःकालमें पंडितगण औषधिका प्रयोग करे, परन्तु व्याधिविशेषमें, धातुविशेषमें, स्वभावाविशेषमें दूध और कषायादि औषधि विचारकें प्रातःकालमें मध्याह्नकालमें अथवा सायंकाल और रात्रिमें प्रयोग करे ॥ २४ ॥<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">9</a></sup></p>
+<p>ज्ञेयःपंचविधःकालोभेषज्यग्रहणेनृणाम् ।</p>
+<p>किंचित्सूर्योदयेजातेतथादिवसभोजने ॥२५॥</p>
+<p>सायन्तनेभोजनेचमुहुश्चापितथानिशि ।</p>
+<p>प्रायःपित्तकफोद्रेकेविरेकवमनार्थयोः ॥ २६ ॥</p>
+<p>लेखनार्थंचभैषज्यंप्रभातेऽनन्नमाहरेत् ।</p>
+<p>एवंस्यात्प्रथमःकालोभेषज्यग्रहणेनृणाम्॥२७॥</p>
+<p>इति प्रथमःकालः ।</p>
+<p>अर्थ-ओषाधि भक्षण करनेके पांच काल हैं यथा-सूर्योदय- कालमें, दिनके समय भोजन करनेके वख्त, सन्ध्यासमयके भोजनमें, वारम्वार और रात्रिकालमें, तिनमें पित्त और कफ- के रोगमें और विरेचन, वमन व कर्षणके निमित्त अन्नके आते- रिक्त औषधि प्रातःकालमें प्रयोग करे । औषधि ग्रहण करनेका यह प्रथम काल है ॥ २५ ॥ २६ ॥ २७ ॥</p>
+<p>भेषज्यंविगुणेऽपानेभोजनाम्रेप्रज्ञस्यते ।</p>
+<p>अरुचौचित्रभोज्यैश्वमिश्रं रुचिरमाहरेत् ॥२८॥</p>
+<p>समानवातेविगुणेमन्देयावपिदीपनम् ।</p>
+<p>दद्याद्रोजनमध्येतुभेषज्यंकुज्ञलोभिषक् ॥२९॥</p>
+<p>व्यानकोपेचभेषज्यंभोजनान्तेसमाहरेत् ।</p>
+<p>हिकाक्षेपककंम्पेषुपूर्वमन्तेचभोजनात् ॥</p>
+<p>एवंद्रितीयकालश्चप्रोक्तोभेषज्यकर्मणि ॥१३०॥</p>
+<p>इति द्वितीयःकालः।</p>
+<p>अर्थ-अपानवायुके कोपमें भोजनके पहले औषधिका प्रयोग करे। अरुचिरोगमें विविधसुखाद्य और रुचिकारक भक्ष्य- द्रव्योंके साथ औषाधिका प्रयोग करे। समानवायुके कोपमें और मन्दाप्रिमें, चतुर वैद्य भोजनके बीचमें अप्रिको उकसानेवाली औषधिका प्रयोग करे । व्यानवायुके कोपमें भोजनके बाद और हिचकी, आक्षेप और कंपादिरोगमें भोजनके पहले और पछि औषधिका प्रयोग करना चाहिये। औषधिप्रयोगका यह दूसरा काल है ॥ २८ ॥ २९ ॥ १३० ॥</p>
+<p>उदानेकुपितवातेस्वरभङ्गादिकारिणि ।</p>
+<p>यासेयासान्तरेदेयंभैषज्यंसात्म्यभोजने ॥ ३१॥</p>
+<p>प्राणेप्रदुष्टेसात्म्यस्यभक्तस्यान्तेचदीयते।</p>
+<p>ओषधंप्रायशोधीरैःकालोऽयंस्यानृतीयकः ॥३२॥</p>
+<p>इति तृतीयःकालुः ।</p>
+<p>अर्थ-स्वरभंगादिरोगका करनेवाला उदानवायु कुपितहो तो रोगदूरकारी भक्ष्यद्वव्यके साथ यासमें और यासान्तरमें औषधिका प्रयोगकरे, प्राणवायुके कोपमें हितकारी भक्ष्य- द्रव्यकेसाथ और भोजनके अन्तमें औषधिका प्रयोग करे। बद्धा पंडितोंका यही मत है। औषधि प्रयोगका यह तीसरा काल है ॥ ३१ ॥ ३२ ॥</p>
+<p>मुहुर्मुहुश्चतृट्छदिँहिकाश्वासगरेषुच ।</p>
+<p>सात्र अभेष जंदद्यादितिकाल श्वतुर्थकः ॥ ३३ ॥</p>
+<p>इति चतुर्थंःकालुः ।</p>
+<p>अर्थ-प्यास, वमन, हिचकी, श्वास और गर (विष) दोषमें अन्नके साथ वारम्वार औषधिका प्रयोगकरे । औषधिप्र- योगका यह चौथाकाल है ॥ ३३ ॥</p>
+<p>ऊर्द्धजत्रुविकारेषुलेखनेबृंहणेतथा ।</p>
+<p>पाचनेज्ञमनेदेयमनत्रंभेषजांनिजि ॥</p>
+<p>इत्ययंपंचमःकालःप्रोक्तोभेषज्यहेतवे ॥ ३४ ॥</p>
+<p>हति पंचमःकालुः ।</p>
+<p>अर्थ-उर्द्धजञ्चगतरोगमें, लेखनमें (निरूह बस्ति) बृंह- णमें,पाचनमें और श्रेमनमें रात्रिके समय अन्नरहित औषधिका प्रयोग करे। औषधिप्रयोगके पांचमें कालका यह</p>
+<p>वर्णन हुआ॥ ३४॥</p>
+<p>अथ कियाकालव्यवस्थामाइ।</p>
+<p>यात्रदीर्णंशमयतिनान्यंव्याधिंकरोतिच ।</p>
+<p>साकियानतुयाव्याधिंहरत्यन्यमुदीरयेत् ॥ ३५ ॥</p>
+<p>अर्थ-जिस कियाकरके उत्पन्नहुआ रोग नाशको प्राप्त होंवे और दूसरे रोगोंकी उत्पत्तिका कारण नाश होजाय, तिस- को चिकित्सा कहाजाता है; परन्तु जिस कियासे एक रोगका निवारण होकर दूसरे रोगकी उत्पत्ति हो तिसको चिकित्सा नहीं कहते ॥ ३५ ॥</p>
+<p>तथाच चरकचिकित्साप्राकृतीयाध्याये।</p>
+<p>याभिःकियाभिर्जायन्ते इरिधातवःसमाः॥</p>
+<p>साहिकियाविकाराणांकर्मतद्रिषजांमतम् ॥ ३६ ॥</p>
+<p>“भिषजां” चिकित्सकानामित्यर्थः ।</p>
+<p>अर्थ-जिस कियाकरके शरीरकी सब धातुएँ बराबर रहें, तिसको चिकित्सा कहतेहैं; ऐसी किया कोही चिकित्सकोंकी सम्मातिके अनुसार है ॥ ३६ ॥<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">10</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">11</a></sup></p>
+<p>अल्पेगदेमहत्कर्म्मकियालघ्वीमहागदे।</p>
+<p>द्रयमेतदकोशल्यंकोशल्यंयुक्तिकर्मता ॥ ३७॥</p>
+<p>अर्थ-साधारण रोगमें महान् चिकित्सा और महारोगमें अ- ल्प चिकित्सा यह दोनोंही अहितकारी हैं इस कारण यथायोग्य चिकित्साही हितकारी है ॥ ३७ ॥</p>
+<p>कियायास्तुगुणालाभेकियामन्यांसमाचरेत्।</p>
+<p>पूर्वस्यांज्ञांतवेगायांनकियासंकरोमतः ॥ ३८ ॥ अर्थ-एक कियासे रोगकी शान्ति न हो तो दूसरी किया करे। परन्तु जबतक पहली कियाका (पहली औषधिकी कियाका) वेग शान्त नहां तबतक दूसरी किया नहीं करनी चाहिये। क्योंकि मिश्र औषधिका प्रयोग परस्पर गुणविरोधी होकर अनेक प्रकारके रोग उत्पन्न करसकता है ॥ ३८ ॥</p>
+<p>तथापिसाङ्कर्यमाद।</p>
+<p>कियाभिस्तुं ल्यरूपाभिः कियासाङ्कर्य्यमिष्यते।</p>
+<p>भिन्नरूपतयातास्तुतन्नकुर्वन्तिदूषणम् ॥ ३९ ॥</p>
+<p>अर्थ-एकप्रकारकी दो किया साङ्कर्य (व्यामिश्र) दोषजनकहें परन्तु दूसरी प्रकारकी कियासाङ्कर्य और दोषावह नहीं हैं॥ ३९॥<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">12</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">13</a></sup></p>
+<p>षड्भिःकेचिद्होरात्रैःकेचित्सप्तभिरेवच।</p>
+<p>इच्छन्तिमुनयःप्रायोरसस्यपरिवर्त्तनम् ।</p>
+<p>कृत्वाकुर्यातिकयांप्राप्तांकियाकालंनहापयेत्१४०</p>
+<p>अर्थ-किसीके मतसे इसका बदल छयदिन छयरातमें होताहै और कोई कहतेहैं कि सातदिन सातरातमें भली भांतिसे रस- का बदल होजाता है यथा समयमें अर्थात् रोगके आरम्भमें चिकित्सा करना डचित है। चिकित्साका समय लंघन करना कर्त्तव्य नहींहै ॥ १४० ॥</p>
+<p>सर्वञ्चरोगेप्रज्ञमायकम्म ।</p>
+<p>हीनातिरिक्तंविपरीतकालम् ॥</p>
+<p>मिथ्योपचारान्नहितद्विकारम्।</p>
+<p>ज्ञान्तिनयेत्पथ्यमपिप्रयुक्तम् ॥ ४१ ॥</p>
+<p>अर्थ-रोगकी शान्तिके लिये अल्पचिकित्सा करन अधिक किया करना, या यथायोग्य कालको लांघ जाकर चिकित्सा करना, मिथ्या उपचार ( वृथा औषधिका प्रयोग करना ) यह सबही न करने चाहियें । क्यों कि उपरोक्त रीतिसे सुपथ्यभी दिया जाय तोभी उस्से रोगका नाश नहीं होता ॥ ४१ ॥</p>
+<p>अथ पारिभाषिकों संज्ञामाद ।</p>
+<p>वृक्षाम्लमातुलुङ्गाम्लौबद्राम्लाम्लवेतसौ ।</p>
+<p>चतुरम्छमिदंतद्विपंचाम्छञ्चसदाडिमम्॥ ४२॥</p>
+<p>अर्थ-वृक्षाम्ल, विजौरानींबू, बदरी, ( बडा आमला) और अमलवेंत इन चारके संयोगको चतुरम्ल और चतुरम्लके साथ दाडिमका संयोग करनेसे तिसको पंचाम्ल कहते हैं ॥ १४२ ॥</p>
+<p>सौवर्चलंसैन्धवंचविडमौद्रिदमेवच ।</p>
+<p>सामुद्रेणसहैतानिपञ्चस्युर्छवणानिच ॥</p>
+<p>एकद्वित्रिचतुःपञ्चलवणानिक्रमाद्विदुः ॥ ४३ ॥</p>
+<p>अर्थ-विरियासंचर, संधा, विड, उद्भिद और समन्दर- नोन, इनपांचके मेलको पंचलवण कहतेहैं । कमानुसार इनमेंसे एकको एकलवण, दोको दिलवण, तीनको त्रिलवण इत्यादि कहा जाता है ॥ ४३ ॥</p>
+<p>अविमूत्रमजामूत्रंगोमूत्रंमाहिषञ्चयत् ।</p>
+<p>हस्तिमूत्रमथोष्ट्रस्यहयस्यचखरस्यच॥</p>
+<p>इतिप्रोक्तानिमूत्राणियथासामर्थ्ययोगतः ॥ ४४ ॥</p>
+<p>अर्थ-मेषमूत्र, छागमूत्र, गोमूत्र, महिषमूत्र, हस्तिमूत्र, उष्ट्रमूत्र, अश्वमूत्र, और गर्दभमूत्र, इन आठको मूत्रवर्ग कह- तेहैं. इनमें जिसका मूत्र संग्रह कियाजाय, तिसकोही प्रयोगकरे ॥ ४४ ॥</p>
+<p>सर्पिस्तेलंवसामजास्नेहोप्युक्तश्चतुर्विधः।</p>
+<p>पानाभ्यंजनबस्त्यर्थनस्यार्थञ्चैवयोगतः॥ ४५ ॥</p>
+<p>अर्थ-ची, तेल, वसा और मजा यह चार प्रकारके स्ने- ह हैं, यह पान अभ्यङ्ग (मर्दन) पिचकारी और नस्यकर्ममें प्रयोगकरे ॥ १४५ ॥</p>
+<p>अविक्षीरमजाक्षीरंगोक्षीरंमाहिषञ्चयत्।</p>
+<p>उष्ट्रीणांहस्तिनीनाञ्चवडवायाःस्त्रियस्तथा ॥ ४६॥</p>
+<p>अर्थ-मेषदुग्ध, छागदुग्ध, गोदुग्ध, माहिषदुग्ध, उष्ट्रीदुग्ध, हस्तिनीदुग्ध और गधयाका दूध, इन सबको दुग्धवर्ग कहतेहैं ॥ १४६ ॥</p>
+<p>चातुर्जातंसमाख्यातंत्वगेलापत्रकेशरैः ॥ ४७ ॥</p>
+<p>अर्थ-दालचीनी, इलायची, तेजपात और नागकेशर इन चारको चातुर्जात कहतेहैं ॥ १४७ ॥</p>
+<p>तदेवत्रिसुगन्धिस्यात्रिजातकमकेशरम् ॥ १४८ ॥</p>
+<p>अर्थ-नागकेशरके सिवाय और तीन अर्थात् दालची- नी, इलायची और तेजपात इनके संयोगको त्रिजातक कहतेहैं ॥ १४८ ॥</p>
+<p>चातुर्जातककपूरककोलागुरुसिहकम्।</p>
+<p>लवङ्गसहितञ्चेवसर्वगन्धांवीनिर्दिश्चेत् ॥ १४९ ॥</p>
+<p>अर्थ-चातुर्जातक, कपूर, काकोली, अगुरु, शिलारस (लोवान) और लोंग इनके मेलको सर्वगन्ध कहते हैं ॥ १४९ ॥ पथ्याविभीतकंधात्रीमहतीत्रिफलामता।</p>
+<p>स्वल्पाकाइमर्यखर्ज्त्रःपरूपकफलैभवेत ॥१५०॥</p>
+<p>अर्थ-हरड, आमला और बहेडा इनको महती त्रिफला कह- तेहैं और गाम्भारीफल, खजूर, फालसा इनतीनकी स्वल्प त्रिफला कहतेहैं ॥ १५० ॥</p>
+<p>पिष्पलीशृङ्गवेरञ्चमरिचंत्र्यूषणंविदुः ।</p>
+<p>विडङ्गमुस्तचित्रैश्वत्रिमदुःसमुदाहृतः ॥ १५१॥</p>
+<p>अर्थ-पीपल, सोंठ और मिर्च इनतीनको ज्यूषण और वायविडङ्ग मोथा और चीता इन तीनको त्रिमद् कहतेहैं ॥ १५१ ॥</p>
+<p>उदुम्बरोवटोऽश्वत्थोवेतसंः प्रक्षएवच ॥</p>
+<p>पंचैते शीरिणोवृक्षाः संज्ञयासमुदाहताः ॥ १५२ ॥<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">14</a></sup></p>
+<p>अर्थ-गूलर, वट, पीपल, वेतस और पिलखन इन पांचको क्षीरिवृक्ष कहतेहैं ॥ १५२ ॥</p>
+<p>आम्रजम्बूकपित्थानांबीजपूरकबिल्वयाः ॥</p>
+<p>गन्धकर्मणिसर्वत्रपत्राणिपंचपछवम् ॥ १५३॥</p>
+<p>अर्थ-आम, जामुन, कैथ, विजौरानींचू और बेल, इन पांचोंको पंचपछव कहतेहैं। इनका प्रयोग सर्वत्र गन्धकर्ममें होताहै ॥ १५३ ॥</p>
+<p>पिष्पलीपिष्पलीमूलंचव्यचित्रकनागरम् ॥</p>
+<p>पंचकोलमिदंप्राहुःपंचोषणमथापरे ॥ १५४ ॥</p>
+<p>अर्थ-पीपल, पीपलामूल, चव्य, चीतामूल और सोंठ इन पांच को पंचकोल या पंचोषण कहते हैं ॥ १५४ ॥</p>
+<p>पंचकोलंसमरिचंषडूषणमुदाहृतम् ॥ १५५ ॥</p>
+<p>अर्थ-पंचकोलके साथ मिर्चका संयोग करनेसे तिसको षडूषण कहते हैं ॥ १५५ ॥</p>
+<p>विल्वइयोनाकगाम्भारीपाटलागणिकारिका।</p>
+<p>एतन्महत्पंचमूलंसंज्ञयासमुदाहृतम् ॥ १५६॥</p>
+<p>अर्थ-बेल, रयोनाक, गाम्भारी, पाढ़ल, अरणी, इन पां चको महत् पंचमूल कहते हैं ॥ १५६ ॥</p>
+<p>ज्ञालपणींपुश्निपणींबृहतीद्वयगोक्षुरम्।</p>
+<p>कनीयःपंचमूलंस्यादुभयंद्रामूलकम् ॥ १५७॥</p>
+<p>अर्थ-शालपणी ( शरिवन ) पिठवन, बृहती, कटेरी, और गोखरू, इन पांचको स्वल्प पंचमूल कहते हैं; इन दोनों पंच- मुलको इकट्ठा करनेंसे दशमूल कहा जाताहै ॥ १५७ ॥</p>
+<p>कुशःकाशःशरोदर्भइक्षुश्चैवतृणोद्भवम्।</p>
+<p>पंचतृणमिदंख्यातंतृणजंपंचमूलकम् ॥ १५८॥</p>
+<p>अर्थ-कुश, कांस, शर, दर्भ और गन्ना, इन पांचको पंचतृण अथवा पंचमूल कहते हैं ॥ १५८ ॥</p>
+<p>विदारीचाजशृङ्गीचरजनीसारिवामृतम् ।</p>
+<p>वछीजंपंचमूलंचकथितंमुनिंपुंगवैः ॥१५९॥</p>
+<p>अर्थ-विदारीकंद मेढाश्रङ्गी, हलदी, अनन्तमूल और गिलोय इन पांचको मुनियोंनें वल्लीज पंचमूल कहाहै ॥१५९॥</p>
+<p>केरमईः श्वदंष्ट्राचहिंस्राझिटी ज्ञतावरी ।</p>
+<p>कण्टकाख्यंपंचमूलंनिर्दिष्टंसूक्ष्मबुद्धिभिः ॥१६०॥</p>
+<p>अर्थ-करंज, गोखरू, तालमखाना, पियावासा, शतावरी इन पांचको कण्टकाख्यमूल पंडितलोगोंनें कहा है ॥ १६० ॥</p>
+<p>ऋदिर्वृद्धिश्वमदेद्रेतथार्षभकजीवकौ ।</p>
+<p>काकोलीक्षीरकाकोलीत्यप्टवर्गःप्रकीर्त्तितः ॥ १६१॥</p>
+<p>अर्थ-ऋदि, वृद्धि, भेद, महामेद, ऋषभक, जीवक,काकोली और क्षीरकाकोली इन आठके मेलको अष्टवर्ग कहते हैं॥ १६१॥</p>
+<p>अष्टवर्गश्चपर्णिन्योजीवन्तीमधुकंतथा।</p>
+<p>जीवनीयगणः प्रोक्तोजीवनश्चपुनस्ततः ॥ १६२॥</p>
+<p>अर्थ-अष्टवर्गके साथ मसवन, मुगवन, जीवन्ती और मुलह. ठीका संयोग किया जाय तो इसको जीवनी यगण कहते हैं ॥ १६२ ॥<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">15</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">16</a></sup></p>
+<p>शोभांजनस्ययद्वीजंतच्छ्वेतमरिचंस्मृतम् ॥१६३॥</p>
+<p>अर्थ-सैंजनेके बीजको श्वेतमरिच कहते हैं ॥ १६३ ॥ ज्येष्ठाम्बुतण्डुलाम्बुस्यादुष्णाम्बुचसुखोदकम् १६४</p>
+<p>अर्थ-चावलंके पानीको ज्येष्ठाम्बु और गरमजलको सुखोदक कहते हैं॥ १६४॥</p>
+<p>गुडयोगाद्भडाम्बुस्याद्भडवर्णरसान्वितम् ॥ १६५॥ अर्थ-गुड्की समान रस, गन्ध और रंगवाले गुड्युक्त जलको गुडाम्बु कहते हैं ॥ १६५॥</p>
+<p>निरस्थिपिशितंपिष्टंस्वित्रंगुडसमन्वितम् ।</p>
+<p>कृष्णामरिचसंयुक्तंवेसवारइतिस्मृतः ॥ १९६ ॥</p>
+<p>अर्थ-अस्थिहीन मांसको पीसकर गुड़, घी, पीपल और मिर्चके संयोगसे पाक किया जाय, तो इसे वेशवार कहते हें ॥ १६६ ॥</p>
+<p>काञ्जिकंव्युपितंपकंमूलकंत्वम्लमूलकम् ॥१६७॥</p>
+<p>अर्थ-मूली, कांजीमें भिजोरखकर बासी करके पकाली जायतो इसको अम्लमूलक कहते हैं ॥ १६७॥</p>
+<p>द्रध्नःससारकस्यात्रतकंकद्वरमिष्यते ॥१६८॥</p>
+<p>अर्थ-मक्खनयुक्त दहीके तकको कट्वर कहते हैं ॥ १६८ ॥</p>
+<p>तकंह्यदश्विन्मथितंपादाम्ब्वर्द्धाम्बुनिर्जलम् १६९॥</p>
+<p>अर्थ-दहमिं चौथाई जल मिलाकर तिसको मथै, इसका नाम तक है आधे, भाग जल मिले दहीको मथनेंसे तिसको उद- श्वित् कहते हैं और निर्जल दही मथाजाय तो तिसको मथित कहते हैं ॥ १६९ ॥</p>
+<p>द्धासहपयःपकंसाभवेदधिकूचिका।</p>
+<p>तकेणयत्पयःपकंसाभवेत्तककूचिका ॥१७०॥</p>
+<p>अर्थ-दहीके साथ दुग्धपाक करनेंसे तिसको दाधिकूर्चिका और तक ( महा ) के साथ दुग्ध पाक करनेसे तिसको तक- कूचिंका कहते हैं ॥ १७० ॥</p>
+<p>कन्दमूलफलादानिसस्नेहलवणानिच।</p>
+<p>यत्रद्रव्येऽभियुज्यन्तेतच्छुक्तमभिर्धायते॥१७१</p>
+<p>अर्थ-तरलद्रव्यमें कन्द, मूल, फल, तेल और लवणादि भिजोरक्खे तौ उस तरल द्व्यको शुक्त कहतें हैं ॥ १७१ ॥</p>
+<p>सीधुरिक्षुरसैःपकैरपकैरासवोभवेत् ॥ १७२ ॥</p>
+<p>अर्थ-गन्नेका रस पकाकर जो मद्य तैयार किया जाता है तिसको सीधु और कचे रससे जो मद्य तैयार होताहै, तिसको आसव कहते हैं ॥ १७२ ॥</p>
+<p>मेरेयंधातकीपुष्पगुडधान्याम्लसंहितम्॥ १७३॥</p>
+<p>अर्थ-धायफूल, गुड और धान्याम्लके मेलसे जो मद्य तैयार होतांहै तिसका मेरेय कहतेहैं ॥ १७३ ॥</p>
+<p>आरनालन्तुगोधूमैरामैःस्यान्निस्तुषीकृतैः ॥</p>
+<p>पक्वैर्वासन्धितैरुतत्तुसौवीरसदृशांगुणैः ॥१७४॥</p>
+<p>अर्थ-पके या कचे अुस्सीरहित गेहूंका सन्धान करके जो पदार्थ तैयार होताहै, तिसको आरनाल कहते हैं, इस- का गुण सौवीरकी समानहै ॥ १७४ ॥</p>
+<p>मन्थनीनूतनाधार्याकटुतैलेनलेपिता ॥</p>
+<p>निर्मलेनाम्बुनापूर्यातस्यांचूर्णविनिक्षिपेत् १७५॥</p>
+<p>राजिकाजीरलवणहिंगुरुुण्ठीनिज्ञाकृतम् ॥</p>
+<p>निक्षिपेद्वटकांस्तत्रभाण्डस्यास्यंचमुद्रयेत् ॥</p>
+<p>ततोदिनत्रयादूर्द्धमम्लाःस्युर्वटकाधुवम् ॥१७६॥</p>
+<p>अर्थ-मथनेंके नये पात्रमें कडवे तेलका लेप करकें उ- समें निर्मल जलभरे, खेतसरसों, जीरा, संधा, हांग, सेंठ और कची हलदीका चूर्ण यह सब एकसाथ डालकर गोलियें बनाय इसपात्रमें धरे; फिर पात्रका मुख बन्दकरदे । वादको दूसरे दिन रस खट्टा होतेही जानलेकि वटक तैयार हागये ॥ १७५ ॥ १७६ ॥</p>
+<p>तिलतण्डुलमाषेश्वकुशरात्रिशरेतिसा ॥ १७७ ॥</p>
+<p>अर्थ-तिल, चावल और उर्इसे तैयार हुए यवागूको कृशरा ( खिचडी ) वा त्रिशरा कहते हैं ॥ १७७ ॥</p>
+<p>यन्मस्त्वादिशुचौभाण्डेसगुडक्षौद्रकांजिकम् ।</p>
+<p>धान्यराशांत्रिरात्रस्थंशुक्तंचुकंतदुच्यते ॥ १७८ ॥</p>
+<p>अर्थ-निर्मल पात्रमें गुड, शहद और कांजीके मेलसे मस्तु- आदि धान्यराशिमें तीन रात धरके प्रहण किया जाय तिसको गुक्त चुक कहते हैं ॥ १७८ ॥</p>
+<p>यदपकोषधाम्बुभ्यांसिद्धंमद्यंसआसवः ॥ १७९ ॥</p>
+<p>अर्थ-कच्ची औषधि और जलसे तैयार हुए मद्यको आसव कहते हैं ॥ १७९ ॥</p>
+<p>अरिष्टःकाथसिद्धःस्यात्सम्पकोमधुरद्रवैः ॥ १८०॥</p>
+<p>अर्थ-पके हुए काथ और मधुररसयुक्त द्रव्य (तरल) पदार्थ- से सिद्रहुए मद्यको अरिष्ट कहते हैं ॥ १८० ॥</p>
+<p>आश्रितश्चापिसीधुःस्यादित्याहुस्तद्विदोजनाः १८१</p>
+<p>“ आश्रितइतिसम्यक्पकः ”</p>
+<p>अर्थ-भलीभांतिसे पकेहुए मद्यको सीधु कहते हैं ॥ १८१ ॥</p>
+<p>सुरामण्डः प्रसन्नास्यात्तत्रकादुम्बरीघना ॥</p>
+<p>तद्धोजगलोज्ञेयोभेदकोऽजगलोघनः ॥ १८२॥</p>
+<p>अर्थ-सुराके ऊपरवाले स्वच्छ भागको प्रसन्ना कहतेहैं। प्रसन्नाकी वनिस्वत कादम्बरीनामक मद्य वना होताहै, कादंबरीके निचले मद्यको जगल कहतेहैं । भेदकमद्य जगलमद्यकी वनिसवत गाढाहै ॥ १८२ ॥</p>
+<p>पकासाहृतसाराचसुराबीजंचकिछकम् ॥ १८३॥</p>
+<p>अर्थ-सारहीन सुराकी वक्कस और सुरावीजको कि- छक कहतेहैं ॥ १८३ ॥</p>
+<p>यत्तालखर्जुररसैरावृतासैववारुणी ॥ १८४॥</p>
+<p>अर्थ-ताल और खनूरके रस करके अलग २ सन्धान करके जो मद्य तैयार होताहै तिसको वारुणी मद्य (ताडी ( कहते हैं ॥ १८४॥</p>
+<p>गुडाम्बुनासतैलेनकन्द्र्शाकफलेस्तथा॥</p>
+<p>आसुतंचाम्छतांयातंगुडशुक्तंतदुच्यते॥१८५॥</p>
+<p>अर्थ-गुडका जल, तेल और विविध कन्द्शाक और फल यह सब इकड़े संधान करके जब अम्लरसयुक्तहो जांब तब इसको गुडगुक्त कहा जाताँहै ॥ १८५ ॥</p>
+<p>एवमेवेक्षुग्रुक्तंस्यान्मृद्वीकासम्भवंतथा॥१८६॥</p>
+<p>अर्थ-ऊपर कही रातिसे गन्नेके रस और दाखका सन्धा- न होतो उसे गुक्त कहतेहैं ॥ १८६ ॥</p>
+<p>तुषाम्बुचासुतंज्ञेयंमाषेर्विदछितैर्यवैः ।</p>
+<p>सुनिस्तुषेश्वपकैश्वसौवीरंचासुतंभवेत् ॥ १८७॥ अर्थ-उर्द और जौको दलकर संधान करनेंसे तिसको तुषाम्बु कहते हैं; और भुस्सीहीन पके जौके सन्धानसे कियाजाय, तिसको सौवीर कहते हैं ॥ १८७ ॥</p>
+<p>कुल्माषोधान्यमण्डेनचासुतंकांजिकंभवेत्॥ १८८॥</p>
+<p>अर्थ-धान्यमांडके साथ अर्द्धसिद्ध गोधुमादिका संधान होनेसे कांजी तैयार होती है ॥ १८८ ॥</p>
+<p>अन्यत्यदाहचर :।</p>
+<p>भृष्टान्माषतुषान्सिद्धान्यवचूर्णसमन्वितान् ॥</p>
+<p>आश्रितानम्भसातद्वजातंतचतुषोद्कम् ॥१८९॥</p>
+<p>अर्थ-चरकमुनिनें कहाहै-उर्दकी भुस्सी भुनाकर पकावे। फिर उसमें जौका आटा मिलाकर कांजी तैयार करनेंकी वि- धिके अनुसार जल डालकर भिगोरक्खे । जब खट्टा होजाय तब तुषोदकको तैयार हुआ जानें ॥ १८९ ॥</p>
+<p>आशुधान्यंक्षोदितञ्चवालमूलन्तुखण्डशः ।</p>
+<p>कृतंप्रस्थमितंपात्रेज छंतत्राढकंक्षिपेत् ॥ १९० ॥</p>
+<p>तावत्सन्धीयसंरक्षेद्यावदुम्छत्वमागतम् ।</p>
+<p>काञिकंतत्तुविज्ञेयमेतत्सर्वत्रपूजितम्॥ १९१॥</p>
+<p>अर्थ-कूटेहुए आशुधान्य ८ सेर, कच्चीमूलीके टुकडे २ सेर और जल १६ सेर, इन सबको इकट्ठा साफ बर्त्तनमें सन्धान करके रक्खे, फिर खट्टा होतेही कांजीको तैयार हुआ जानें और सब कामोंमें उसका व्यवहार करे १९०।१९१</p>
+<p>शिण्डाकीचासुताज्ञेयामूलकैःसर्षपादिभिः ॥१९२</p>
+<p>अर्थ-मूली और सरसों आदिक सन्धानसे बनेहुए म- द्यको शिण्डाकी कहतेहैं ॥ १९२</p>
+<p>जम्बीरस्वरसप्रस्थंमधुनःकुडवन्तथा।</p>
+<p>तावचपिष्पलीमूलादेकीकृत्यघटेक्षिपेत्॥</p>
+<p>धान्यराज्ञौस्थितंमासंमधुगुक्तंतदुच्यते ॥ १९३॥</p>
+<p>अर्थ-जंबीरीनींचूका रस एक प्रस्थ (२ सेर) शहद ऽ॥ सेर पीपला मूलऽ॥ यह सब एक घडेमें रखके एक मा- सतक नाजके ढेरमें रक्खे, तो मधुगुक तैयार होताहे १९२ १९३</p>
+<p>तकंकपित्थचांगेरीमरिचाजाजिचित्रकैः।</p>
+<p>सुपक्तंपडयूषोऽयमयंकाम्बलिकोऽपरः ॥ १९४ ॥</p>
+<p>दध्यम्ललवणस्नेहतिलमाषसमन्वितः ।</p>
+<p>संज्ञाप्रमध्याविहितायोगेदीपनपाचने ॥ १९५॥</p>
+<p>अर्थ-महा, कैथ, आमडा, मिर्च, जीरा और चीता यह सब इकट्ठे पकाकर जूष बनावै, इसको षडयूष कहतेहैं और इन सब चीजोंके साथ दही, खट्टे पदार्थ, संधा घृतादि स्नेह, तिल और उर्दका संजोग करके पाक करनेसे तिसको का- म्बलिक जूष कहते हैं। इसका दूसरा नाम प्रमध्याहै। अ- मिके उकसाने और हाजमेके योगमें यह विशेष फ- लदायी है ॥ १९४ ॥ १९५ ॥</p>
+<p>द्रवेणातोभृतास्तेषुस्तपेणंढाजसक्तवः ॥ १९६ ॥ अर्थ-खीलोंके सत्तू दव (तरल) द्रव्यसे मिला लियेजाँय तो इनका यह मल तर्पण कहा जाताहै ॥ १९६ ॥</p>
+<p>सक्तवःसपिंषायुक्ताः शीतवारिपरिप्छताः ।</p>
+<p>अनत्यच्छातिसान्द्राश्चमन्थइत्यभिधीयते ॥ १९७॥</p>
+<p>अर्थ-घीमें मलेहुए सत्तू, शीतल जलमें डुवाकर अ- धिक स्वच्छ या अधिक धने नहों इसप्रकारसे मिलजाने- पर मन्थ कहे जाते हैं ॥ १९७ ॥</p>
+<p><em>Scan pages 88–120 of the <a href="https://archive.org/details/b30093181">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p93-1">
+<p>अत्र जलं पाकार्थमष्टगुणं देयं ग्रन्थान्तरद्र्शनात् । “भाव्यद्रव्यसमं काथ्यं काथ्याद्ष्यगुणं जलम्” इति पश्चाल्लिखितमेव। केचितु अनुक्त- जलपरिमाणे चतुर्गुणं जलं दत्वा द्रव्यत्वादिविदस्त्वष्टांशशेषगृहान्ते । दोवार कहाहै, उस द्रव्यके दो भागदेनें चाहियें ॥ ८३ ॥ चूर्णस्य पाकनिषेधमाह । प्रायोनपाकचूर्णानांभूरिचूर्णस्यतेनहि ।&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>क्षारात्षइगुणं जलं दत्व। बस्त्रेण दोलायंत्रं विधाय तदधः पात्रं पातयित्वा क्षारोद्कं ग्राह्यम् एवमेकविंशतिवारं पुनः २ स्नावयित्वा ग्राह्यम्।अथवा केचिदाहुः क्षाराचतुर्गुणं जलं दृत्वा चतुर्थावशिष्टे स्नाव- यित्वा तज्जलं ग्राह्यम् ।</p>
+<p>क्षारजलके तैयार करनेके नियम । क्षार (खार) और जल ( ऊपर कहेहुए परिमाणके अनुसार ) दोनोंको इकठाकर दोलायंत्रमें रखके नीचेके पात्रमें चुआवे, ऐसेहीर१ बार चुआकर उस जलको ग्रह णकरे। कोई २ कहते हैं कि क्षारको चौगुने जलसे पाककरे चौथाई जलरहनेपर उतार कर चुआले फिर उस जलको ग्रहण करे॥&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>प्रायः इति प्रचुर्येण प्राचुरार्थ इति आसन्नपाक इति उपस्थित- पाके नतु पाकमापन्ने तथा सति प्रचुरचूर्णानां प्रवेशो न स्यादित्यर्थः । स्वल्पस्य चूर्णस्य पाकान्ते कटुण्णद्शायां प्रक्षेप इति शेषः ।&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>आकृतिमानेनेति यद्वरूपसंख्या येषां तथा तेषां द्रव्याणां ग्रहणं विदुः । एतेन मृद्वादीनां द्वैगुण्यं नानुष्ठेयम् । “पछोल्लेखागते माने न दैगुण्यमिद्देष्यते। ” इति वचनात् । अर्थात् मृदु आदि कोई द्रव्य- ही दूना ग्रहण न करे । यथा,-“ पछोछेखागते माने ” इत्यादि वचनसे पहले भी कहा गया है पल बताकर जहां मान कहां गया है उस स्थानमें दूना ग्रहण न करे ॥&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>पत्रैस्तु केशराकारेः कछायसदृशैः फलैः। वृक्षस्तुवरको नाम पश्चिमार्णवतीरजः ॥ राजनि० भरहरका अर्थ करता है।&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>पलमत्रसौश्चतम् ”॥ ९८ ॥ अर्थ-श्लेष्मासे उत्पन्न हुए रोगमें एक पल ( ८ तो॰ ) वायु-&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>जातस्य शिशोर्बाळकस्य प्रथमे मासि भेषजस्य रक्तिकामात्रा म- ध्वादिभिर्छेंदुं दातव्या, प्रथममासादारभ्य द्वाद्शमासपर्यंतं मासं मासं प्रति रक्तिकेका वृद्धिः कार्या नात्र दुशरतिकपरिमाणमाषकं वि- भागम् । किन्तु सम्वत्सरपूर्णार्थं द्वाद्रशरक्तिका मात्रा देयेति भावः ।&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>तदूईमिति द्वाद्शमाषादूई तेन दितीयवर्षेप्रथममाखादा- रभ्य षोडगवर्षपर्यन्तम् माषकवृद्धचा कर्षपूरणं कार्यम् । ततः षोडशवर्षात् सप्तति यावत् तावदेव कर्षेणेव व्यवहारः ॥ तदूर्ध्वं सप्त- तेः परं यावज्जीवनपर्यंतं बाळवत् मात्रा कार्येति रोषः ॥&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>भेदः पुनः कषायपानेन वा पयस्तु प्रातः सायं मध्याहे रात्रौ च व्याधिविशेषधातुविशेषप्रकृतिविशेषतारतम्यतया देयामत्यर्थः ।&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>उत्पन्नहुए विषमदोषोंका निवारण करना या बराबर करना।&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>अन्यमिति-ज्वरादीनामन्यमतं न उदीरयेदिति न वर्द्धयेत् न जनयोदित्यर्थः ।&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>संकरो व्यामिश्रता । अतो मुख्यप्रयोगानां मिश्रणमेकस्मिन्नेव रोगिणि न कर्त्तव्यं परस्परगुणविरोधात् भैषज्यगुणवैकल्याद्गिमान्ध- जननत्वाच ॥&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>तुल्यरूपाभिः कियाभिःकियासाङ्कर्यमिष्यते, तु पुनस्ताः किया चेद्भिन्नरूपा न भवन्ति तदा न खांकर्घ्यमिति तुशब्देनैतदुच्यते । अतो भिन्नरूपतया अतुल्वरूपाभिः क्रियाभिर्न क्रियासाङ्कर्यं भवतीत्वर्थः। एतेनैव बोधयति पाचनघृतयोर्द्रयोर्गुड्वटकलेहगुडिकादीनाश्च पाचनयुक्तानामेकास्मित्रेव रोगिण्येकदिने प्रयोगः कर्त्तव्यो यथा व्याधे- रनुपानं यद्यत् पाचनविहितमिति, किन्तु भिन्नरूपेणौषधद्वयेन देाप- प्रसद्भः स्यादेव, अतः परस्पराविरोधित्वेन औषधद्वयकल्पना कार्या। यथा गुडिकाइये लेहद्रयमधिकमिति दिकू॥&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>वेतसोऽत्र गन्धिनः इति ख्यातः । गन्धमुस्त इत्युत्तरदेशे यस्य प्रसिद्धिः सक्ष इति वटः अथवा पर्कटीत्यश्वत्थभेदुः ॥&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>“करमर्द” करंजा। “ श्वदंष्ट्रा ” गोक्षुरकः ।&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>हिंसा ” कुडवकाली-तालमखाना । स्पष्टमन्यत् ।&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tritiya-khandah.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Tritiya Khandah">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Tritiya Khandah
+</div>
+</div>
+</a>
+<a href="panchakam.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Panchakam">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Panchakam
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

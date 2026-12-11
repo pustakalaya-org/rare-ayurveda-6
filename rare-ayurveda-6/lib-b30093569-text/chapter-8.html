@@ -1,0 +1,901 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30093569-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. द्वितीय अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yogamahodadhi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+रोगि-परीक्षा-विधि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+समर्पणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+चित्र-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+तालिका-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: द्वितीय अध्याय<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 द्वितीय अध्याय<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>द्वितीय अध्याय</p>
+<p>पञ्चेन्द्रिय-परीक्षा</p>
+<p>(Physical Examination)</p>
+<p>दर्शन, स्पर्शन आदि पाँचों ज्ञानेन्द्रियों से जो परीक्षा की जाती है उसे 'पच न्द्रिय-परीक्षा' कहते हैं। इसके दो मुख्य विभाग हैं-अष्टस्थान-परीक्षा तथा क्षंग-प्रत्यंगपरीक्षा । अष्टस्थान-परीक्षा से रोगी की सामान्य दशा ( general condition ) का ज्ञान होता है तथा अंगप्रत्यंग-परीक्षा से विकार के अधिष्ठान का ज्ञान होता है।</p>
+<p>(क) अष्टस्थान-परीक्षा ( General condition )</p>
+<p>. प्राचीन संहिताओं में अष्टस्यान-परीक्षा का उल्लेख नहीं मिलता । सर्वप्रथम वाग्मट ने इसका वर्णन इस प्रकार किया है :--</p>
+<p>‘रोगाकान्तरारीरस्य स्थानान्यष्टौ परीचयेत् ।</p>
+<p>नाहीं मूत्रं मलं जिह्नां शब्दं स्पर्शं हगाकृती ॥' (वा.) अर्थात् -- ‘रोगो के आठ स्थानों ( अवयवों ) को परीक्षा करनी चाहिये । ये बवयव हैं-नाड़ी, मुन्न, मल, जिह्वा, शब्द, स्पर्श, नेत्र और आकृति । इनमें मल और मूत्र की परीक्षा अन्य अंगों की परीक्षा से भिन्न है अतः पुथक् होते-होते आबकल उसका एक स्वतन्त्र अंग बन गया है। मेरे विचार से, उनका विवरण आगे मलों के प्रकरण में होना चाहिए । यदि इस प्रकार परिवर्तन करके 'मलं' और 'मूत्रं' के स्थान पर 'गन्धं' और 'रसं' शब्द रख दिये जायँ तो अष्टस्थान की संगति उत्तम रीति से हो जाती है पथा -</p>
+<p>‘रोगाक्रान्तवारीरस्य स्थानान्यष्टौ परीचयेत्।</p>
+<p>नादीं गम्धं रसं जिह्नां शब्दं स्पर्शं दगाफ़ती ॥' इस पाठान्तर से पचे क्रिय के विषयों का पूर्ण समावेश हो जाता है सौर पच न्द्रियपरीक्षा इस प्रकार पूर्णरूप से साथंक होती है। इन्द्रिय</p>
+<p>परीक्ष्य भाव</p>
+<p>१. आकृति-मुसाकृति, वणं, सार, संहनन, प्रमाण, देह, १. दर्शन-</p>
+<p>स्थिति, शोथ, श्वासगति ।</p>
+<p>२. जिह्वा---वर्णं. स्पर्शं।</p>
+<p>३. नेत्र-वर्ण. शोय आदि ।</p>
+<p>४. नाडी-दोषगति, क्रम, नियम, गक्ति, पूर्णता, रक्तभार ' R. स्पर्शन-</p>
+<p>४. स्पर्श - शीतोष्ण, स्निग्धरूक्ष आदि, तापक्रम ।</p>
+<p>६. शब्द - स्वर तथा शरे रावयवों की व्यक्त घ्वनि । हे. अवण-</p>
+<p>७. गन्व--- मरीर की प्राकृत या वैकृत गन्व । 8. ज्ञाण---</p>
+<p>रस — शरीर तथा शरीरज सावों का प्राकृत या वैकृत रस । १. रसना- इस प्रकार पांच ज्ञानेन्द्रियों से आठ परीक्ष्य भावों की परीक्षा की जाती 💏 ।</p>
+<p>१. आकृति रोगों को ऊपर से नीचे तक देखने से आकृति की परीक्षा होती है। 'आकृति' ब्द बड़ा व्यापक है और सामान्यतः दर्शनेन्द्रिय से ज्ञातव्य सभी स्यूल मावो ग इसमें समावेश होता है। इससे मुख्यतः निम्नांकित भावों का अवलोकन कया जाता है :-- (क) मुखाकृति ( Physiognomy or Expression ) -- विशिष्ट ोगों में रोगो के मुखमंडल पर एक विशिष्ट प्रभाव पड़ता है जिसके कारण उसकी शकृति अरेर मुद्रा में परिवर्त्तन मिलता है। सामान्यतः स्वस्य व्यक्ति में खमंडल उपचित और प्रसन्न होता है किन्तु रोगी पुरुषों में मुखमंडल क्रुश, गैर विषादयुक्त हो जाता है। तरुण और गंभीर व्याधियों यथा तीव्रज्वर, न्निपात आदि में मुखाकृत्ति रक्तवर्णं, त्वचा तप्त और शुष्क, नासा प्रसारित तथा वासगति तीव्र होती है। मुखमण्डल पर स्पष्टतः व्यथा के भाव अङ्कित होते हैं। से 'व्यथित मुखाकृति' (Anxious Expression) कहते हैं।' रसक्षयजन्य १. 'नारयुष्णभीतोऽदपसंज्ञो आन्तपेची हतप्रभः । खरजिहः शुष्ककण्ठः स्वेद्विण्मूत्रवर्जितः॥' साश्चनिर्भुप्तनयनो भक्तद्वेषी हतस्वरः। श्वसन्निपतितः शेते प्रलापोपद्रवाम्वितः ॥'</p>
+<p>( स. इ. ३९ ) रोगों की अन्तिम अवस्था में मुखाकृति एक विशिष्ट प्रकार की हो जाती है । इसे 'वावसन्न मुसाकृति' ( Facies Hippocratica ) कहते हैं। इसमें शंखदेश मंगीर, नेत्र अन्तःप्रविष्ट, पलक कुछ अलग-अलग, आंखें कुछ पथरीली तथा अघोहनु नीचे की ओर भुका होता है। यह विसूचिका, अतिसार आदि रोगों में देखी जाती है।' धनुस्तम्भ आदि आक्षेपयुक्त रोगों में गरीर कठिन एवं आक्षेपयुक्त होता है तथा मुखकोण कुछ ऊपर की ओर खिंचे हुए होते हैं। दूर से ऐसा प्रसीत होता है कि रोगी हँस रहा हो या जँभाई ले रहा हो । इसे हसित या जूम्भित मुखाकृति ( Risus Sardonicus ) कहते हैं 13</p>
+<p>संक्षेप में, मुखाकृति दो प्रकार की होती है - सुषम और विषम । 3 सुषम मुखाकृति स्वस्थ व्यक्तियों में तथा विषम मुधाकृति रोगों में होती है । मुखाकृति में यह मी देखना चाहिए कि मुखमंडल पर व्याङ्ग, तिल, पिड़का आदि तो उत्पन्न महीं हुये हैं।*</p>
+<p>(स) वर्ण (Complexion) - कृष्ण, श्याम, श्यामावदात और अवदात (गोर) ये चार शरीर के प्राकृतिक वर्ण होते हैं। इनके अतिरिक्त, नील, श्याम, हरित, हारिद्र, ताम्र, गुक्ल, आदि वर्ण वैकारिक होते हैं। "ये वर्ण-विकार निम्ना- कित रोगों में देखे जा सकते हैं : यथा -</p>
+<p>नील--ग्वासावरोघ</p>
+<p>म्पाम - क्षय, ( ज्वर, अतिसार आदि से उत्पन्न दौबंल्य )</p>
+<p>हरित-हलीमक</p>
+<p>१. 'यः श्यावदन्तीष्ठनखोऽस्पसंज्ञो बम्यदितोऽभ्यन्तरयातनेत्रः ।</p>
+<p>ज्ञामस्वरः सर्वविमुक्तसन्धिर्यायान्नारः सोऽपुनरागमाय ॥’ (मा.</p>
+<p>२. 'चापवन्नाम्यमानस्य पृष्ठतो नीयते शिरः।</p>
+<p>उर उल्दिप्यते मन्या स्तब्धा ग्रीवावस्यते ॥</p>
+<p>दन्तानां दशनं जुम्भा छालासावश्च वाग्प्रहः ।’</p>
+<p>( च. चि. २८</p>
+<p>३. 'संस्थानमाकृतिर्ज्ञेया सुषमा विषमा च या।' 8. पिप्छण्यक्वतिलकालकपिष्ठकानामन्यसमस्यानने जन्मातुरस्यैवमेवाप्रशस्तं विचार</p>
+<p>( च. इ. १ %. 'कुष्णः श्यामः श्यामावदातोऽवदातश्चेति प्रकृतिवर्णाः शरीरस्य'-नीळश्याव सामहरितहारित्रावकाम वर्णाः शरीरस्य वैकारिकाः ।’ हारित्र-कामला साम्र- शंखविष शुक्ल-वृषक रोग पीत-यक्षमा. फिरंग पाण्डूर-पाण्डु ये वर्णं विशेषतः मुख, नख, नेत्र, हाय, पर, ओष्ठ, आदि में अभिव्यक्त होते अतः इनकी परीक्षा उन्हीं स्थानों में करनी चाहिए ।' ं (ग) छाया-- वर्ण में जो कान्ति (चमक) होती है उसे ‘छाया’ कहते हैं। ह निकट से देखने पर प्रतीत होती है तया इससे मरीर की रूसता, स्निग्घता दि का भी ज्ञान होता है। अभिव्यक्त और तीव्र छाया को ‘प्रभा’ कहते हैं। यह ही से देखी जा सकती है। 3 जल, आइने आदि में जो छाया पड़ती है उसे तिच्छाया' ( प्रतिबिम्ब )- कहते हैं। अवभासिनी नामक त्वचा में सब वर्णों और छायाओं की स्थिति मानी गई । त्वचा में स्थित आजक पित्त छाया और प्रमा का कारण होता है।" खाया पाखभौतिक दृष्टि से पाँच प्रकार को होती है: १. नामसी---यह निमंल, निलवर्ण, स्निग्ध और प्रमासहित होती है । २. वायवो-यह रूस, म्याव-अरुण तथा हतप्रभ होती है। ३. आग्नेयी -- रक्तवणं, प्रियदर्शन तथा प्रभायुक्त छाया आग्नेयी होती है। ' ४. आभासी--वैद्यें मणि के समान श्वेत और स्निग्व छाता जलीय होती है। ४. पार्षिवी-श्वेत, श्याम, स्थिर, स्निग्व, घन और श्लक्षण छाया पार्षिव नखनयनवदनमूत्रपुरीषहस्तपाद्यौष्ठादिष्वपि च वैकारिकोक्तानां</p>
+<p>वर्णानासम्प- मस्य प्रादुर्भावः।’ छाया वर्णप्रभाश्रया।”</p>
+<p>३. 'वर्णमाक्रामतिच्छाया प्रमा वर्णप्रकाशिनी।</p>
+<p>आसमा रुपयते छाया विक्रुश भाः प्रकाशते ॥' तासां प्रथमाञ्चभासिनी नाम या सर्ववर्णानवमासयति, पंचविधां च खायां काशयति ।' म वाभि पिर्य तस्मित् आधकोऽग्रिरिति संचान सोअयंगपरिपेकास्माहजेपता- लि जिमात्रव्यार्था एका, जायानास प्रकाशकः होती है। इनमें वायवी विकारसूचक और शेष आरोग्यसूचक होती हैं।</p>
+<p>प्रमा तैजस होती है और सात प्रकार की मानी गई है--रक्त, पीत, क्याव, भोत, हरित, पाण्डुर और कृष्ण ! इनमें स्निग्ध और शुद्ध प्रभा शुभ तथा अशुद्ध, रूक्ष और मिश्रित प्रभा अशुभ होती है।</p>
+<p>( घ ) सार-जिस प्रकार पुरुष के किसी एक या अनेक दोषों के आधिक्य से प्रकृति का निर्माण होता है उसी प्रकार उसमें किसी एक या अनेक धातूओं की प्रघानता देखी जाती है । इसे 'सार' कहते हैं ।</p>
+<p>शरीर को कृशता या स्थूलता से पुरुष के बल का पूर्ण ज्ञान नहीं होता। फमी-फमी स्थूल व्यक्ति भी दुर्वल और कृश व्यक्ति भी बलतान दृष्टिगोचर होते हैं कीर केवल स्थोल्यकार्थ्य से अम उत्पन्न हो जाता है। अतः सार की परीक्षा रोगी के आग्तरिक बल के परिज्ञान के लिए आवश्यक है।</p>
+<p>सार आठ प्रकार का बताया गया है'---</p>
+<p>१. रससार - रस धातु की प्रधानता जिस पुरुष में होती है उसे ‘रससार</p>
+<p>१. 'खायीनां पञ्च पद्धानां छाया विविधछंत्रणाः।</p>
+<p>नाभसी निर्मंका नीळा सरनेहा सप्रमेव</p>
+<p>रूचा श्यावाऽसमा था तु वायबी सा इतप्रमा।</p>
+<p>विश्वदुरका त्वाग्नेयी दीप्ताभां दुर्शनप्रिया॥</p>
+<p>श्रद्वैदूर्यविमला सुस्निग्धा चाम्मसी मता।</p>
+<p>हियरा हिनग्धा घना श्ळचणा श्यामा खेता च पार्थिवी ॥</p>
+<p>वायवी गर्हिता त्वासां चतस्नः स्युः शुभोव्याः।</p>
+<p>वायबी तु विनाशाय क्लेशाय महतेऽपि वा॥'</p>
+<p>२. 'स्यात्तैजसी प्रभा सर्वा सा तु सप्तविधा स्मृता ।</p>
+<p>रका पीता सिता श्यावा इरिता पाण्डुराऽसिता ॥</p>
+<p>तासां याः स्युविकासिन्यः स्निग्धाश्च विमलाश्च याः।</p>
+<p>ताः शुभा रूचमलिनाः संश्ठिष्ठाश्चाशुभोद्याः॥ ३. ‘कथं नु शरीरमात्रद्र्शनादेव भिषङ्मुहोदयमुपचितत्वाद् बलवान् , अधमल्पवलः</p>
+<p>कृत्रात्वात् , महाबलोऽयं सहाशरीरखात् , अयमस्परारीरखादलपवल इतिः<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">1</a></sup> या त्वक्सार' कहते है। इसकी त्वचा और रोम स्निग्घ तथा मृदु होते हैं।</p>
+<p>२. रक्तसार-रक्तसार पूरुष के नख, नेत्र, तालु, जिह्वा, ओष्ठ, करतल छोर पादतल स्निग्घ और ताम्रवर्ण होते हैं।</p>
+<p>३. मांससार-जिसके शरीर में मांस पूर्ण उपचित हो तथा मांस के आधिक्य से अस्थि और संधियां बिलकूल ढँकी हों उसे 'मांससार' कहते हैं।</p>
+<p>४. मेदःसार -- जिसके मूत्र और स्वेद स्निग्ध हों, जिसका शरीर विशाल हो तथा जो आयास (व्यायाम) आदि लंघन कर्म सह सके उसे मदःसार कहते हैं। ४. अस्थिसार-जिसके शिर अर स्वकन्ध देश बड़े तथा दन्त, हुन्वस्थि बीर नख कठिन और दृढ़ हों वह अस्थिसार कहलाता है।</p>
+<p>६. मजासार-कृशतारहित, उत्तम बलशाली, स्निग्ध-गंभीर-स्वरयुक्त तथा विशाल नेत्रवाला पूर्ष मज्जसार होता है।</p>
+<p>७. शुक्रसार---जिनकी त्वचा स्निग्ध हो, अस्थि, दन्त और नख हडू और श्वेत हों तथा जिसमें कामशक्ति की अधिकता और सन्तान अधिक हों 🐺 णुक्रसार कहलाता है।</p>
+<p>८. सत्त्वसार-स्मृति, भक्ति, ज्ञान, शौर्य, परोपकार आदि गुणों से युक्त पुरुष सत्त्वसार होता है।</p>
+<p>इनमें क्रमशः आयु ओर सोभाग्य की अधिकता होती है।</p>
+<p>कुछ व्यक्ति सभी सारों से युक्त होते हैं। वे अति बलवान्, परमसुखी, क्लेमा- सहिष्ण, दीर्घाय, प्रजावान तथा नीरोग होते हैं, उनकी संतान भी चिरजीवी, हीती हैं। इसके विपरीत, कुछ पूरुष सब सारों से रहित होते हैं, वे दुर्बल, प्राधी, वसहिष्णु, अल्पाय, अल्पप्रज तथा चिररोगी होते हैं। ' उनकी संतान भी अल्पायु बीर रोगी होती हैं। 1. 'स्मृतिभक्तिप्रज्ञाशौर्यशौचोपेतं कल्याणाभिनिवेशं सत्त्वसारं विद्यात्, स्निग्धं</p>
+<p>संहतश्वेतास्थिदन्तनखं बहुलंकामप्रजं शुक्रेण। अकृशमुत्तममलं सिग्धगंभीरस्य रं</p>
+<p>सौभाग्योपपन्नं महानेत्रं च मज्ज्ञा । महाशिरःस्कन्धहढदन्तहन्वस्थितसम-</p>
+<p>स्थिभिः । स्निग्धमूत्रस्वेदस्वरं बृह्ण्ख्रीरमायाससहिष्णं मेदसा । अच्छिष्रगात्रं</p>
+<p>गुहारिथसन्धि मांसोपचितं-च मांसेन । स्निग्धताज्रनखनयनतालुजिहौष्ठपाणि-</p>
+<p>पाइतलं रक्तेन । सुप्रसङ्गमुद्रखग्रोमाणं खक्सारं विद्यादित्येषां पूर्वं पूर्वं प्रधान-</p>
+<p>असुः सोआग्ययोरिति ।'</p>
+<p>( 8, 8, 89) २. 'सर्वैः सारेवपेताः पुरुषा भवन्त्यतियलाः परमञ्जसयुक्ताः प्रकेशतहाः सर्वारम्हे संघटन ( Constitution ) को कहते हैं। यह तीन प्रकार का होता है। जिन व्यक्तियों का शरीर सूसंघटित होता है वे प्रवरसंहनन, जिनका शरीर असंघटित होता है वे अवरसंहनन तथा जिनका संघटन मव्यम होता है वे मध्यसंहनन कहलाते हैं।</p>
+<p>संहनन से पुरुष के बल का ज्ञान होता है। प्रवरसंघटन पुरुष बलवान तया अवरसंहनन व्यक्ति दुबंछ होते हैं।'</p>
+<p>(छ) प्रमाण (Measurement &amp; Weight)-प्रमाण शब्द से देश्यमान ( Measurement ) सीर गुरुखमान ( Weight ) दोनों अभिप्रेत हैं। दैर्घ्यमान के प्रसंग में शारीर के प्रकरण में समस्त मानव-शरीर तथा उसके अंग-प्रत्यंगों का प्राकृत प्रमाण ( Meascrement ) दिया गया है। पुरुष के पूरे शरीर का नाप चरक ने ५४ अंगूलिपर्वं तथा सुश्रुत ने १२० अंगुस दिया है। इसी प्रकार वस, कटि, हृदय आदि जंग-प्रत्यंगों का भी नाप बतलाया 🛿 जिसे चरक विमानस्थान अध्याय द और सुश्रुत सूत्रस्थान अध्याय ३१ में देखना पाहिये।</p>
+<p>गुरुत्वमान के लिए शरीर का मार मारमापक यन्त्र ( Weighing machine ) द्वारा लेना चाहिए । व्यक्ति को वय और ऊँचाई के अनुसार शरीर भार का विचार करना होता है। सामान्यतः शरीरभार= ऊँवाई × वक्ष की परिषि (इंचों में ), इस सूत्र ( Vicrordt formula ) के मार पौंड में निकलता है।</p>
+<p>राजयक्मा, प्रमेह और कैन्सर में भार विशेष रूप से घट जाता है। पोषणंफ ग्रंथि एवं अवटुगंथि की झावाल्पता में तथा स्त्रियों में रजोनिवृत्तिकाल में भार प्रायः बढ जाता है।</p>
+<p>ष्वारमनि जातप्ररययाः कल्याणाभिनिवेशिनः स्थिरसमाहितशरीराः सुसमाहित-</p>
+<p>गतयः सानुनादा रिनग्धगंभीरमहास्वराः सुखैश्वर्यवित्तोपभोगसंमानभाजो मन्द-</p>
+<p>जरसो मन्द्विकाराः प्रायस्तुल्यगुणविस्तीर्णापथ्याश्चिरजीविनश्च। अतो विप्रीता-</p>
+<p>(च. वि. ८)</p>
+<p>स्वसाराः !? १. 'संहननं, संघातः, संयोजनमिरयेकोर्थाः । तत्र समसुविभक्तास्थि सुबद्धसन्धि</p>
+<p>मुनिविष्टमांसफोणितं सुसंहतं शरीरमित्युण्वते । तम्र सुसंहतशरीराः पुक्या</p>
+<p>वर्कषण्तः, विपर्यवेणास्पवलाः, प्रवरावरम्ण्यस्वात् संहननस्य मध्यपछा अपन्ति।’</p>
+<p>( 9. 14. 6)</p>
+<p>भंग-प्रत्यंत</p>
+<p>चीषाई</p>
+<p>परि. या घेरा</p>
+<p>छ. या अन्त. पुरुष की लम्बाई या ऊँ वाई</p>
+<p>१२० अं० पादांगुष्ठ तथा प्रदेशिनी अंगुली</p>
+<p>२ अं० मध्यमा, अनामिका, कनिष्ठिका</p>
+<p>द, द, दे क्रम से प्रपाद ( अंग्रुलियों के नीचे का</p>
+<p>४ अं०</p>
+<p>५ मंगुल पांव का अग्रमाग )</p>
+<p>४ मं०</p>
+<p>४ अं० पादतल पाण्णि ( एडी )</p>
+<p>४ अं०</p>
+<p>४ वं० पार्षिण से अंग्रष्ठपर्यन्त पर</p>
+<p>१४ सं० पादमच्य, गूल्फमच्य, जंघामच्य,</p>
+<p>१४ अंगुल तया जानुमध्य जंषा</p>
+<p>१५ अं० कटिसंधि से जानुसंधि तक अन्तर</p>
+<p>३२ अं० कटिसंघि से जंघापर्यन्त</p>
+<p>४० मं० वृषण, हनु, दंत, बाह्यनासापूट, कर्णमूल।</p>
+<p>२ अं० तया दोनों नेत्रों के बीच का अन्तर उच्चायरहित शिश्न, खुला हुआ मुख,) नासावंश, कर्ण, ललाट, ग्रीवा तथा</p>
+<p>४ अं० दोनों दृष्ट्रिमंडलों के बीच का अंतर योनि का विस्तार, शिश्न और नामि का अंतर, नाभि और हृदय का अंतर हृदय और ग्रीवामूल का अन्तर, दोनों</p>
+<p>१२ अं० स्तनों का बीच, चिनुक से ललाट- पर्यन्त कम्बाई</p>
+<p>अंग-प्रश्यंग</p>
+<p>छ. या अन्तः चौराई</p>
+<p>परि या घेरा मणिवंध तथा प्रकोष<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">2</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">3</a></sup><sup id="fnref:p112-3"><a class="footnote-ref" href="#fn:p112-3">4</a></sup><sup id="fnref:p112-4"><a class="footnote-ref" href="#fn:p112-4">5</a></sup><sup id="fnref:p112-5"><a class="footnote-ref" href="#fn:p112-5">6</a></sup><sup id="fnref:p112-6"><a class="footnote-ref" href="#fn:p112-6">7</a></sup><sup id="fnref:p112-7"><a class="footnote-ref" href="#fn:p112-7">8</a></sup><sup id="fnref:p112-8"><a class="footnote-ref" href="#fn:p112-8">9</a></sup><sup id="fnref:p112-9"><a class="footnote-ref" href="#fn:p112-9">10</a></sup><sup id="fnref:p112-10"><a class="footnote-ref" href="#fn:p112-10">11</a></sup><sup id="fnref:p112-11"><a class="footnote-ref" href="#fn:p112-11">12</a></sup><sup id="fnref:p112-12"><a class="footnote-ref" href="#fn:p112-12">13</a></sup><sup id="fnref:p112-13"><a class="footnote-ref" href="#fn:p112-13">14</a></sup><sup id="fnref:p112-14"><a class="footnote-ref" href="#fn:p112-14">15</a></sup><sup id="fnref:p112-15"><a class="footnote-ref" href="#fn:p112-15">16</a></sup><sup id="fnref:p112-16"><a class="footnote-ref" href="#fn:p112-16">17</a></sup><sup id="fnref:p112-17"><a class="footnote-ref" href="#fn:p112-17">18</a></sup> बाल्यावस्था में आयु एवं ऊँचाई आदि का अनुपात</p>
+<p>ऊँ चाई</p>
+<p>शिर भायु</p>
+<p>भार.</p>
+<p>वच्च जन्म के समय</p>
+<p>६-७ पौ०</p>
+<p>२०इख</p>
+<p>१३-१४ इच</p>
+<p>१४ इच</p>
+<p>न पो० २ सप्ताह ४ सप्ताह</p>
+<p>१ पो॰ २ मास</p>
+<p>११-१२ पो० '६ मास</p>
+<p>85-80"</p>
+<p>१४-१७ पो०</p>
+<p>28-20" १ वर्ष.</p>
+<p>२०-२२ पो०</p>
+<p>३२३"</p>
+<p>२६-२७ पी०</p>
+<p>३०-३६ पौ०</p>
+<p>20-28"</p>
+<p>३४-३१ पो०</p>
+<p>205-38</p>
+<p>38-82"</p>
+<p>पो०</p>
+<p>28-22"</p>
+<p>&#36;6-39</p>
+<p>४४-४५ पो०</p>
+<p>23-28"</p>
+<p>४८-४० पोे</p>
+<p>23-28"</p>
+<p>20-28"</p>
+<p>१४-११ पो०</p>
+<p>22-22</p>
+<p>६० पो०</p>
+<p>६६-६न पो०</p>
+<p>७०-७२ पो०</p>
+<p>28-22</p>
+<p>७८-८४ पौ०</p>
+<p>28-30</p>
+<p>80-83</p>
+<p>(1) たい たい たい たい たい たい たい たい たい たい たい たい たい धुवावस्था ( २०-३० वर्ष ) में शरीर की ऊँचाई, अंग-प्रत्यंगों का परिणाह पर्व भार का अनुपात</p>
+<p>&lt;math display="block"&gt;begin{array}{cccccccccccccccccccccccccccccccccccc</p>
+<p>जंवा server and a server and a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server a server</p>
+<p>मणिबन्ध</p>
+<p>&lt;math display="block"&gt;begin{array}{cccccccccccccccccccccccccccccccccccc and a con an an an an an an an an an an an an an alg</p>
+<p>The set of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a control of a c</p>
+<p>Al al</p>
+<p>, t 3 x - t n t</p>
+<p>38-3838-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-3638-36</p>
+<p>39-22</p>
+<p>१६ पो०१२०१२०१२६१२६१२९१२९१२९१२९१२९१२९१२९१२९१२९१२९</p>
+<p>भार</p>
+<p>5-3118-31</p>
+<p>2000 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1</p>
+<p>घार रिभार<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">19</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">20</a></sup><sup id="fnref:p115-3"><a class="footnote-ref" href="#fn:p115-3">21</a></sup> 3. 1 0 1 0 1 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 א --- א איים う ち の な よ り つ つ の ち の く と り つ つ ち の ち う と て と と と と と よ か の の の の の の と と と と と と と う う う う う う う में शरीरभार 81-811 8-80" 8-28" 41-011 41-811 21-211 21-311 21-81 21-81<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">22</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">23</a></sup><sup id="fnref:p116-3"><a class="footnote-ref" href="#fn:p116-3">24</a></sup><sup id="fnref:p116-4"><a class="footnote-ref" href="#fn:p116-4">25</a></sup><sup id="fnref:p116-5"><a class="footnote-ref" href="#fn:p116-5">26</a></sup><sup id="fnref:p116-6"><a class="footnote-ref" href="#fn:p116-6">27</a></sup> सुखेश्वर्यं का ज्ञान होता है । यथोक्त प्रमाणयुक्त पुरुष दीर्घायु, वलवान, स्वस्य कोर सुखी होता है। इसके विपरीत, अल्प या अधिक प्रमाण होने से अल्पाय, निर्वल, रोगी तथा दुखी होता है। मघ्य प्रमाण होने से मघ्यमायु तथा मध्यम बल, स्वास्थ्य जोर सुख से संपन्न होता है। अतिदीघं एवं अतिहस्व पुरुष निन्दित माने गये हैं। गरीर के समुचित विकास में निःस्रोत ग्रन्थियों का अत्यघिक महत्व होता है। इनका कार्य ठीक होने पर शरीर का प्रमाण प्राकृत होता है। यदि इनमें न्यूनता या अधिकता होती है तो शरीर प्रमाण में भी न्यूनाधिक्य हो जाता है। विशेषतः अवटु और पोपणक प्रथियों से शरीर प्रमाण नियन्त्रिण होता है। अवटु ग़न्थि तथा पोषणक ग्रन्थि की वृद्धि से शरीर के अंग-प्रत्यंगों का प्रमाण बहुत बढ़ जाता हे ओर मानव दानव के सहश दिखने लगता है। ( Gigantism ) में ये लक्षण प्रकट होते हैं। इनके विपरीत, इन ग्रन्थियों का लास होने से शरीर का विकास नहीं हो पाता खोर अंग-प्रत्यंगों का प्रमाण हुस्व रह जाता है जिससे वामनत्व ( Dwarfism ), अस्यिक्षय ( Cretinism ) आदि विकार होते हैं। सारांश यह कि शरीरप्रमाण के समुचित होने से निःस्रोत ग्रंथियों की स्वस्थता का पता चलता है तथा इसके द्वारा पुरुष के वर्त्तमान स्वास्थ्य-सुख और भावी मुख-समृद्धि का बोध होता है क्योंकि मानव का सुख-दुख, प्रेरणायें, कार्यप्रणाली बहुत-कुछ इन ग्रन्थियों के द्वारा नियंत्रित होती हैं। इस प्रकार समष्टि रूप से मनुष्य की आयु का भी ज्ञान हो जाता है। इसके अतिरिक्त, शरीर के अँग-प्रत्यंगों का प्रमाण उनमें होने वाले विकारों के ज्ञान में सहायक होता है। उदाहरणार्थ, वक्ष का समुचित प्रमाण न होने से वक्ष, १. 'तन्नायुर्बछमोषाः सुसमेश्वर्षं वित्तमिष्टाश्चापरे भावाः भवन्त्यायत्ताः प्रमाणवति शरीरे, विपर्णयस्त्वतां हीनेऽधिके वा।</p>
+<p>(च.वि.८)</p>
+<p>'युक्तप्रमाणेनानेन पुमान् वा यदि वाङ्मना।</p>
+<p>दीर्घामायुरपाप्नोति वित्तं च महरफ्छति॥</p>
+<p>मध्यमं मध्यमेरायुवित्तं हीनैस्तथावरम् ।'</p>
+<p>( स. स. ३५ )</p>
+<p>२. 'सामान्पतोऽङ्गप्रस्यङ्गप्रमाणाद्थ सारतः ।</p>
+<p>परीच्यायुः सुनिपुणो भिषकु सिध्यति कर्मसु॥'</p>
+<p>( स. स. ३५ ) होने (Contracted pelvis) से प्रसव में कष्ट होता है तया उसकी पूर्व व्यवस्था करने का संकेत मिलता है। इसी प्रकार बालक के मस्तक का प्रमाण शिरस्तोय ( Hydrocephalus ) नामक रोग में बढ़ जाता है।</p>
+<p>(ज) देह (General conformation)—'देह' शब्द से शरीर के सामान्य उपचय-अपनय ( स्थील्य-काश्य ) का बोघ होता है। इस दृष्टि छे. शरीर तीन प्रकार का माना गया है-१. अतिस्यूल, २. अतिक्रुश और ३. मध्यम ।' जिस व्यक्ति के शरीर में मेद और मांस अधिक बढ़ने से चलते समय नितम्ब, उदर और स्तन हिलते हों, अन्य धातुओं का निर्माण समूचित न हो तथा शरीर और मन में शैथिल्य हो उसे अतिस्थल ( Plethoric type ) कहते हैं। जिस व्यक्ति के नितम्ब, उदर, ग्रीवा आदि प्रदेश सुसे हों, त्वचा पर सिरायें स्पष्ट उमरी हों, अंगुलियों और अस्थियों के पर्व बड़े और स्पष्ट हों तथा शरीर में त्वचा और अस्यिमात्र दीखता हो उसे अतिकृश (Asthemic type) कहते हैं। मध्यम स्थौल्य (जो न अतिक्रश हो, न अतिस्थूल हो) के पुरुष मघ्यदेह कहलाते हैं।</p>
+<p>इनमें समदेह व्यक्ति स्वस्थ और बलिष्ठ होता है और शेष दोनों सदा व्याधित रहते हैं अतएव अतिनिन्दित माने गये हैं। अतिस्यूल व्यक्ति में सामान्यतः आठ दोष होते हैं :- आयु की कमी, गौषिल्य, मैचन में कष्ट, दीबल्य, दुर्गंम्घ, अतिस्वेद, अतिक्षुधा तथा अतितृष्णा । सामान्य रोगक्षमता कम होने के कारण अतिस्थूल पुरुष में सभी रोगों से आक्रान्त होने की अधिक संभावना</p>
+<p>१. 'देहः स्थूलः कृशो मध्य इति प्रागुपदिष्टः ।'</p>
+<p>(स.स.३५)</p>
+<p>२. सममांसप्रमाणस्तु समसंहननो नरः ।</p>
+<p>ष्टढेन्द्रियखाद् ष्याधीनां न बलेनाभिभूयते ॥'</p>
+<p>चुरिपपासातपसहः शीतच्यायामसंसहः।</p>
+<p>समपकाः समजरः सममांसचयो मतः॥'</p>
+<p>(च. सु. २१)</p>
+<p>'सततं म्याधितावेतावतिस्थूछकृशौ नरौ।'</p>
+<p>(च.स.२१)</p>
+<p>‘इह खलु शरीरमधिकृत्याष्टी पुरुपा निन्दिता भवन्ति तण्या अतिदीर्घश्चाति- हरवश्चातिलोमा चालोमा चातिकृष्णश्चातिगौरश्चातिस्यूलश्चातिकृराश्चेति ।</p>
+<p>( च. स. २१) आमवात, क्लेव्य, शोथ, तन्द्रा, संन्यास आदि सन्तपंणज विकार अधिक होते हैं। अतः इनकी चिन्तित्सा अपतपंण और कर्शन से होनी चाहिए । इसके विपरीत, कृश व्यक्ति क्षय, ज्वर, पार्श्वंशूल, श्रोत्रदौर्बल्य, उन्माद, हृदयशूल, विबन्ध, उदरशूल, वातव्याधि आदि से पीड़ित होते हैं। ऐसे पूर्व्यों की चिकित्सा संतर्पण तथा ब्ंहण से करनी चाहिए। इस प्रकार शरीरोपचय ( स्थील्यकार्थ्य ) का विचार रोगविज्ञान तथा चिकित्सा की दृष्टि से महत्त्वपूर्ण है। स्थूल पुरुषों का कर्शन गुरु और अपतपँण बौषम से करना चाहिए तथा क्रम पुरुषों का व हण लघु और सन्तपंण बीषम से करना चाहिए ।' मध्यदेह पुरुषों का उपचार ऐसा करना चाहिए जिससे उनका स्वास्थ्य बना रहे।3 (झ) शरीर की स्थिति ( Decubitus or attitude )- रोगी के शरीर की विशिष्ट स्थिति, आसन, गति आदि को देख कर भी रोग के सम्बन्ध में अनेक बातों का पता चलता है तथा रोग-विनिश्चय में सहायता मिलती है। उदाहरणार्थ- १. आसीन स्थिति (Orthopnoca)-यह स्थिति हटीर्बल्य, फूफ्फूस रोग तथा तमकश्वास में होती है। इसमें रोगी लेट नहीं सकता क्योंकि लेटे रहने से खास लेने में कष्ट होता है। अतः वह बैठ जाता है और थोड़ा आगे भूक कर सामने तकिये के सहारे सांल लेता रहता है। ह इस स्थिति में ग्वसन की सहायक पेशियाँ पूर्ण रूप से कार्यं करती हैं तथा उदरस्य अंगों के नीचे की ओर हट जाने के कारण हृदय और फ़ुफ्फ़ुस पर दबाव मी कम हा जाता है।</p>
+<p>१. 'स्यौख्यकाश्यें वरं काश्यं समोपकरणी हि तौ ।</p>
+<p>यद्भौ ग्याधिरागच्छेत् स्थूलमेवाति पीढयेत्॥'</p>
+<p>( च. सू. २१)</p>
+<p>२. 'सततं व्याधितावेतावतिस्थूलकृशौ</p>
+<p>नरी।</p>
+<p>सततं खोपचयौं हि कर्दानैवृ हणेरपि ॥'</p>
+<p>'गुरु चातर्पणं चेष्टं स्थूलानां कर्शनं प्रति।</p>
+<p>क्रशानां वृंहणार्थं तु रुघु संतर्पणं च यस्॥'</p>
+<p>(च. सू. २१)</p>
+<p>३. 'कर्शयेद् बृ'हयेखापि सदा स्थूछछुशौ नरौ।</p>
+<p>रचणं खैव मध्यस्य कुर्वीत सततं भिषक॥'</p>
+<p>(च. सु. १५)</p>
+<p>४. 'आसीनो लमते सौख्यमुण्णं चैवामिनन्दति ।'</p>
+<p>(मा. नि.) ७ रो० प० चि० में रोगी वेदनायुक्त पार्श्वं की ओर लेटे रहना पसन्द करता है क्योंकि दबाव से वेदना का कूछ उपशम होता है तथा उस स्थिति में उस पार्श्व के फूफ्फूस की गति भी सीमित हो जाती है जिससे पार्श्व में संक्षोभ नहीं हो पाता ।' यह स्थिति विशेषतः गले के द्वारा संक्रमण होने से होती है। इसलिए आचार्यों ने गलरोगों में इसका वर्णन किया है।</p>
+<p>3. शयान स्थिति ( Dorsal decubitus )---जीर्ण और कृष्माच्य रोगों में रोगी दुर्बल होकर शय्या में चुपचाप पड़ा रहता है और क्रमशः नीचे की ओर खिसकता जाता है। सन्निपातज्वर में ऐसा देखा जाता है। उदरावरण- शोथ में रोगी दोनों पैर ऊपर की ओर मोड़े रहता है या एकांगी शोथ होने से उसी ओर का पैर मोड़े रहता है। इससे उदर की पेशियों पर तनाव कम होता है ओर पीड़ा कम होती है।3</p>
+<p>8. धनुस्तम्भ8--आक्षेपक रोग में बहिरायाम ( Opisthotonus ), अन्तरायाम ( Emprosthotonus ), दण्डापतानक ( Plenosthotonus ) आदि अनेक अवस्थायें होती हैं जिनका परिज्ञान रोगी की शारीरिक स्थिति</p>
+<p>1. 'तुद्यते दुद्धिणं पार्श्वमुरः शीर्पगलग्रहाः ।</p>
+<p>निष्ठीवेत् कफपित्तं च तृष्णा कण्डश्च जायते॥</p>
+<p>विहमेदश्वासहिकाश्च वाधन्ते सप्रमीलकाः।</p>
+<p>विभुफल्ग च तो नाग्ना सन्निपाताबुदाहतो ॥'</p>
+<p>( भालुकि तंत्र )</p>
+<p>‘सदाहतोदं श्वयधुं सरक्तमन्तर्गले पूतिविशीर्णमांसम्।</p>
+<p>पित्तेन विद्याद वदने विदारीं पार्श्वे विशेषात् स तु येन शेते ॥'</p>
+<p>( सु. नि. १६ )</p>
+<p>२. 'श्वसन्निपतितः शेते प्रछापोपद्ववान्वितः ।</p>
+<p>अभिन्यासं तु तं प्रादुईतौजसमथापरे ॥'</p>
+<p>( सु. उ. ३९ )</p>
+<p>३. 'उत्तानः सर्वदा शेते पादौ विकुरुते च यः।</p>
+<p>विप्रसारणशीलो वा न स जीवति मानवः॥’</p>
+<p>(सु. सु. ३१)</p>
+<p>४. 'धजुस्तुल्यं जसेशस्तु स धनुःस्तम्भसंशकः ।</p>
+<p>(मा. नि.)</p>
+<p>५. 'दण्डवत् स्तम्भयेद्वेहं स तु वण्डापतानकः ।'</p>
+<p>(मा. नि.) देख कर किया जाता है। अपतंत्रक', अदित' आदि की विशिष्ठ चेष्टा से भी रोगज्ञान होता है। ५. मन्यास्तन्भ ' ( Retraction of head ) - शिरोरोगों में विशेषतः अनन्तवात, शंखक तथा मस्तिष्कावरणशोध में शिर पीछे की ओर सिच जाता है तथा ग्रीवा जकड़ जाती है। शिर में भयानक पीड़ा भी होती है। ६. अरति या व्यय्रता (Restlessnes) - तीव्र रोगों में विशेष कर सन्नि- पात, विषर आदि में रोगो अत्यन्त व्यग्र होता है तथा प्रलाप आदि मी होते हैं। (ट) शरीर की गति (Gait) - १. कम्प -- नाडी संस्थान के अनेक रोगों में विश्राम या चलने के समय शरीर में कम्पन होता है। जराशोष, कम्पवात े में बैठे-बैठे भी शिर. हाथ आदि हिलते रहते हैं। कलायखंज में रोगी जब चलता है तब कांपता है और लगड़ा कर बलता है। ( ठ ) शोथ ( Swelling ) - रोगी के शरीर में यदि कहों शोध हो तो उसे ध्यान से देखना चाहिए । शोथ का स्थान, वृद्धि का काल, दवाने पर स्वरूग ाया अन्य आनुषंगिक लक्षणों की परीक्षा करनी चाहिए । १. शोध का स्थान - शोथ शरीर के किस अंग में है इससे विक्रति का हुत कुछ संकेत मिलता है। विशेषतः शोध हृदय, यक्वत् तथा वुक्क इन तीन गों के विकार से होता है। हुज्जन्यशोथ सर्वप्रथम पर से प्रारंभ होता है और ज्मशः ऊपर की ओर बढ़ता है। यक्वज्जन्यशोथ उदर से प्रारंभ होता है।</p>
+<p>१. 'धनुर्वन्नमयेद्गात्राण्याचिपेन्मोहयेत्तदा</p>
+<p>कपोत इव कूजेच निःसंज्ञः सोऽपतंत्रकः ॥'</p>
+<p>(मा. नि.)</p>
+<p>२. 'वक्रीभवति वकार्धं ग्रीवा चाप्य पवर्त्तते।</p>
+<p>शिरश्वलति वाक्संगो नेत्रादीनां च वैकृतम् ॥'</p>
+<p>(मा. नि.) ‘दोपास्तु दुष्टास्तत एव मन्यां संपीडव घाटासु रुजां सुतीवाम् ।’</p>
+<p>(मा.नि.) 'शिरसो लोठनं तृप्णा निद्रानाशो हदि व्यथा।'</p>
+<p>(मा. नि.) 'आसने शयने स्थाने शानिंत वृश्चिकविद्यवत्।' न गच्छेत्</p>
+<p>(मा. नि.) ५. 'जराशोषी कृशो मन्द्वीर्यंबुद्धिवलेन्द्रियः।</p>
+<p>कम्पनोऽरुचिमान् मिन्नकांस्यपाम्रहतस्वरः॥'</p>
+<p>(मा.नि.)</p>
+<p>६. 'प्रकामन् वेपते यस्तु खझस्निव च गच्छति ।</p>
+<p>कलायखंजं तं विधान्मुक्तसंधिप्रबन्धनम् ॥'</p>
+<p>(मा. नि.) 'पादशोय' हुद्दीबेल्य का सूचक होने से अनेक जीणं रोगों में असाध्यता का द्योतक होता है। लोक में यह उक्ति प्रचलित है कि रोगी का पादशोय होने पर वह नहीं बचता।'</p>
+<p>२. शोथ की वृद्धि का काल- गोथ कब अधिक होता है इससे कारण भूत दोषों का ज्ञान होता है। दिन में बढ़नेवाला शोथ वातप्रधान तथा रात में बढनेवाला शोथ कफप्रधान होता है।</p>
+<p>३. द्वाने पर शोध का स्वरूप- जो शोथ दबने पर पुनः उठ जाय वह वातिक तथा जो दबा रह जाय वह श्लैष्मिक होता है।</p>
+<p>8. शोध के आनुषंगिक लक्षण - शोध के साध यदि ज्वर और पीड़ा भी हो तो पैत्तिक शोथ श्लीपद या व्रणशोथ का अनुमान होता है।</p>
+<p>(ड) श्वास की गति रोगी सामान्य रूप से आस प्रश्वास कर रहा है या अधिक या मन्द गति से कर रहा है इसे देखकर अनेक विकारों का ज्ञान होता है। श्वास रोग, हुद्दीबंत्य तथा फुस्फुस के रोगों में रोगी जोर-जोर से साँस</p>
+<p>१. 'अनन्योपद्रवकृतः शोथः पादसमुस्थितः ।</p>
+<p>युरुषं हन्ति नारीं च मुखजो गुग्रजो द्वयम् ॥'</p>
+<p>(मा. नि.</p>
+<p>'श्वयथुर्यस्य पादस्थस्तथा सस्ते च पिण्डिके।</p>
+<p>सीद्तश्राप्युभे जंघे तं भिषक् परिवर्जयेत्॥'</p>
+<p>(石. 夏 年)</p>
+<p>२. 'प्रशाम्यति प्रोन्नमति प्रपीडितो दिवाबली च श्वयथुः समीरणात् ।</p>
+<p>स कृच्छूजन्मप्रशमो निपीडितो न चोन्नमेद्रात्रिवली कफारमकः ॥' (मा. नि.)</p>
+<p>३. ‘सुद्रुः सगन्धोऽसितपीतरागवान् अमज्वरस्वेवृतृषामदान्वितः ।</p>
+<p>य उच्यते स्पष्टरगचिरागकृत् स पित्तकाेथो मृशदाहपाकवान् ॥' (मा. नि.)</p>
+<p>'यः सज्वरो वंचणजो मुत्रात्तिः शोथो नूणां पादगतः क्रमेण।</p>
+<p>तच्छ्लीपदं स्यात्</p>
+<p>‘शोथो भवेदाध्मातवस्तिवत् ।</p>
+<p>ज्वरस्तृष्णाद्तिश्चेव पच्यमानस्य छद्यणम् ॥'</p>
+<p>(मा. नि.)</p>
+<p>४. 'करोति पीनसं तेन रुद्धो युर्घुरकं तथा।</p>
+<p>अतीव तीव्रवेगं च श्वासं प्राणप्रपीरकम् ॥’</p>
+<p>५, 'उच्चैः श्वसिति संख्दो मत्तर्षम ह्वानिशम् ।</p>
+<p>.....महाश्वासोपस्टस्तु चिप्रमेव विप्रवते ॥'</p>
+<p>(मा. नि. लेता रहता है। फुफ्फुसशोय में श्वास की गति बहुत बढ़ जाती है। अवसाद कीं अवस्था में श्वास की गति मन्द हो जाती है और छिन्न श्वास में बीच-बीच में उक्त जाती है।'</p>
+<p>२. जिह्या दर्शन-परोक्षा से जातव्य विषयों में जिह्वा प्रमुख है। जिह्वा का वर्ण एवं उसके प्रक्षभाग की श्लक्षणता-कार्कश्य देखकर रोगों के विषय में अनेक बात स्पष्ट होती हैं। पाण्डुरोग में जिह्वा का वर्ण पाण्डुर तथा कामला में हारिद्र होता है। वातिक रोगों में जिह्वा श्यामवर्ण, पैत्तिक रोगों में पीत तथा: रक्त एवं स्लेष्मिक रोगों में श्वेताम होती है। अंकूशक्रिमि में जीम पर काले घटवे पड़ जाते हैं। उदर- विकार, अन्त्ररोघ तथा आन्त्रिक ज्वर में जिह्वा के ऊपर मल का श्वेत स्तर जमा होता है तथा जिह्वा कंटकित होती है।' वातिक विकारों में जिह्वा रूस और कर्कश होती है तथा उसमें विदार भी होते हैं। फिरंग रोग की द्वितीयावस्था में जिहा में क्षत होते हैं। जिह्वास्तम्भ में रोगी जीभ बाहर नहीं निकाल सकता। अदित रोग में जीभ टेढी निकलती है। बहिनेंत्रिक गलगंड में जिह्वा में कम्पन होता है।</p>
+<p>3. नेत्र प्रथम सामान्य रूप से नेत्र की स्थिति देखते हैं। वातिक रोगों में नेत्र रूस और चंचल; पैत्तिक रोगों में संतापयुक्त और पीत तथा क्लैष्मिक रोगों में आई और स्निग्ध होते हैं।*</p>
+<p>१. 'न वा श्वसिति दुःखात्तीं मर्मच्छेद्रुगदिंतः।</p>
+<p>छिन्नश्वासेन विच्छिन्नः स शीघ्रं विजहात्यसन् ॥’</p>
+<p>(मा. नि.)</p>
+<p>२. 'जिह्वा शीता खरस्पर्शा स्फूटिता माहतेऽधिके ।</p>
+<p>रक्ता श्यामा भवेत् पित्ते कफे ग्रम्रातिपिच्छिला ॥</p>
+<p>कृप्णा सकंटका शुरुका संनिपाताधिके त सा ।'</p>
+<p>१. 'वाग्वाहिनीसिरासंस्थो जिह्वां स्तम्भयतेऽनिलः।</p>
+<p>जिह्वास्तम्भः स तेनान्नपानचाक्येप्वनीशता ॥'</p>
+<p>(मा. नि.)</p>
+<p>'स्तब्धा निरचेतना गुवीं कण्टकोपचिता भृशम् ।</p>
+<p>श्यावा शुष्काध्यवा शूना प्रेतजिहा विसर्पिणी ॥'</p>
+<p>४. 'रूचा भूमा तथा रोदा चछा चान्तर्ज्वछत्वपि।</p>
+<p>रिर्यवा तवा वातरोवं रोगविद्ये जगुः॥</p>
+<p>9्र नेत्र का निचला पलक खोल कर उसका वर्ण देखते हैं। उसमें केशिकायें स्पष्ट होने से वहाँ रक्त की स्थिति साफ मालूम होती है। पाण्डु रोग में रक्ताल्पता होने के कारण उसका वर्ण भी पाण्डुर हो जाता है। कामला में नेत्र गोलक में हारिद्रवर्णं आ जाता है और देखते ही समूची आँख पीली मालुम होती है। बहिनेंत्रिक गलगण्ड से आँखें वाहर की ओर निकली होती है तथा अवसाद या रससय की अवस्था में आँखें भीतर की ओर धँस जाती हैं। नेत्रपलकों पर शोध की भी परीक्षा करते हैं। वुक्कविकारजन्य शोध में नेत्रपलक विशेषतः निचला पलक सूज जाता है और यह शोथ प्रातःकाल जब रोगी उठता है तब अधिक होता है और दिन में क्रमशः धीर-घीरे कम हो जाता है। अदित रोग में मांख पूरी बन्द नहीं हो पाती। नेत्राभिष्यन्द में आँखें लाल हो जाती हैं और जनमें पीड़ा होती है।</p>
+<p>४. स्पर्श</p>
+<p>दर्शनपरीक्षा के अनन्तर स्पर्शनपरीक्षा में सर्वं प्रथम रोगी की त्वचा को छुकर उसकी स्निग्वता-रूक्षता तथा शैत्य उप्णता का पता लगाते हैं। वातिक विकारों में त्वचा रूक्ष, विदीणं और शीत होती है। पैत्तिक विकारों में त्वचा उष्ण होती है, उष्णताधिक्य से विस्फोट भी हो सकते हैं। कफज विकारों में त्वचा बाईं और स्निग्ध-शीत होती है।'</p>
+<p>सामान्य उष्णता की स्पर्शन से प्रतीति करने पर पूनः तापमापक यंत्र द्वारा उसके संताप का निश्चय करते हैं। विशेषतः ज्वर में संताप के निर्णय के लिए इसका व्यवहार होता है । स्वभावतः शरीर का तापक्रम ६७-६८ होता है । ज्वर में यह बढ़ जाता है । इसके निम्नांकित विभाग किए गये हैं :---</p>
+<p>१०० डिग्री तक-मन्द ज्वर ( Mild fever )</p>
+<p>१०० से १०२,, मध्यम,, ( Moderate fever )</p>
+<p>१०२ से १०५, तीन, ( High fever )</p>
+<p>१०५ से ऊपर-अतितीन्न ( Hyperpyrexia )</p>
+<p>दीपहोषि च संतप्तं पीतं पित्तेन छोचनम्।</p>
+<p>जलाई ज्योतिषा हीनं स्निग्धं मन्दं कफेन तत् ॥'</p>
+<p>१. पित्तरोगी मधेयुष्णो बातरोगी च शीतलः।</p>
+<p>रलेप्सरुः स अवेषाईः स्पर्धातरचैव छत्त्रयेत् ॥' अववि के अनुसार इसके तीन विभाग हैं :--- १. निरन्तर ( Continuous ) २. सन्तत ( Remittent ) ३. सान्तर (Intermittent) सामान्यतः प्रातःकाल का तापक्रम सायंकाल से कम रहता है। मलेरिया में जाड़ा देकर अतितीव ज्वर होता है और थोड़ी देर बाद पसीना देकर उतर जाता है। कालज्वर में ज्वर सान्तर या निरन्तर प्रकार का होता है। यक्ष्मा में प्रायः सायंकाल कुछ बढ़ता है और रात्रि में पसीना देकर प्रातः उत्तरता है। आन्त्रिक ज्वर में तापक्रम प्रथम सप्ताह में सोपान क्रम से बढ़ता है और दूसरे तीसरे सप्ताह में स्थिर हो जाता है, पून: क्रमशः उतरता है। प्रथम दिन में ज्वर जाड़ा देकर काफी बढता है।</p>
+<p>अन्येदाक</p>
+<p>चतुर्थक</p>
+<p>स्तीय 105 104" 108. 103 102 208 100 25250 HAN</p>
+<p>चित्र २---विषमज्वर 208 104 208 103 802 205 2007 चित्र ३--तीत्रं राजयक्मा</p>
+<p>3. 2</p>
+<p>ক মা মা</p>
+<p>The</p>
+<p>200°F</p>
+<p>906</p>
+<p>804</p>
+<p>108.</p>
+<p>803E</p>
+<p>202</p>
+<p>101</p>
+<p>100</p>
+<p>ATT ST.</p>
+<p>200</p>
+<p>ولي</p>
+<p>चित्र ४--तीव पुतिमयता ज्वर का मोक दो प्रकार से होता है-- क्रमिक या अवारण ( Lysis ) २. सहसा या दाख्ल ( Crisis )। अधिक ज्वर में बदाख्ल मोस तया फुफ्टुस शीय में दाख्य मोस लेका जाता है !</p>
+<p>४. नाडी ( Puise )</p>
+<p>नाडीपरीक्षा भी स्पर्शन-परीक्षा का एक अंग है। चरक ने अनेक स्थलों में स्पर्श द्वारा अंगों के स्पन्दन की परीक्षा का विधान किया है। अरिष्टविज्ञान में यह प्रसंग आता है कि यदि मन्या में स्पन्दन न हो तो रोगी को मृत समझना चाहिए।' तथापि नाडीपरीक्षा का विस्तृत विधान संहिताओं में नहीं मिलता। तांत्रिकों ने इस परीक्षा का महत्व विशेष बढ़ाया और रोगज्ञान में इसका चमत्कारपूर्ण उपयोग किया । इधर आकर भी वैद्यगण केवल नाडी देखकर रोग के विषय में सारी बातें बतला सकें, यह उनकी निपूणता की कसौटी माना जाने लगा। अष्टांगहृदय में सर्वप्रथम 'अष्टस्थान-परीक्षा' के प्रकरण में नाडीपरीक्षा का उल्लेख किया गया । शार्ङ्कघर, योगरत्नाकर आदि ग्रंन्थों में इसका विस्तृत वर्णन है तथा इस पर अनेक स्वतंत्र ग्रंथ भी लिखे गए । इतना सब होने पर भी नाडीपरीक्षा का विषय पूर्णतः अभ्यासगम्य है; केवल नियमों के जानने से कुछ प्राप्त होने का नहीं। जिस प्रकार जौहरी अभ्यास से रत्नों की परीक्षा का ज्ञान प्राप्त करता है उसी प्रकार वैद्य को अभ्यास से नाडीज्ञान आता है।</p>
+<p>नाडीपरीक्षा से दोषों की गति का ज्ञान होता है। हृदय से संबद्ध होने के कारण नाडी के द्वारा हृदय की स्थिति का भी पूर्ण ज्ञान होता है। * इसके अतिरिक्त, रक्त के स्वरूप तथा धमनीभित्तियों की स्थिति से शारीरिक स्थिति का संकेत मिलता है।</p>
+<p>नाडो परोक्षा विधिः--</p>
+<p>प्रातःकाल नित्यकर्म से निवृत्त होने पर रोगी जब थोड़ा विश्राम कर ले तब नाडी देखनी चाहिए । नाडीपरीक्षा के समय वैद्य और रोमी दोनों निश्चिन्त और सुखासीन हों, इसका अवश्य ध्यान रखना चाहिए क्योंकि वैद्य यदि एकाग्रमन</p>
+<p>१. 'तस्य चेन्मन्ये पश्मिश्यमाने न स्पन्देयातां परास्रिति विद्यात् ।' (च. इ. ३)</p>
+<p>२. 'शास्त्रेण संप्रदायेन तथा स्वानुभवेन चै।</p>
+<p>परीचा रानवचास्यास्तवभ्यासादेव जायते ॥'</p>
+<p>३. 'करस्यांग्रछमूले या धमनी जीवसाचिणी।</p>
+<p>तण्चेष्टया सुखं दुःखं ज्ञेयं कायस्य पंडितैः ॥' न होगा तो नाडी का सम्यक् ज्ञान उसे न होगा और यदि रोगी की स्थिति में किंचित् भी वैषम्य हुआ तो नाडी की स्वाभाविक दशा में परिवर्त्तन हो सकता है। वैद्य रोगी के दाहिने हाथ को कूपर संधि के पास मोड कर अपने बांये हाथ के सहारे पकड़े रहे और दाहिने हाथ की तर्जनी, मध्यमा और अनामिका इन तीन अंगुष्ठमूल को अंगुष्ठमूल से एक अंगुल छोड़ कर नीचे मणिबन्ध पर रक्खे । स्पर्श द्वारा नाडी की प्रतीति होने पर प्रत्येक अंगूलि से मुद्र एवं गम्भीर स्पर्श द्वारा तथा दबा कर परीक्षा करनी चाहिए । इस प्रकार तर्जनी स्थान पर बात, मध्यमा स्थान पर पित्त एवं अनामिका स्थान पर कफ का ज्ञान है। सामान्यतः पूरुषों के दाहिने हाथ तथा खियों के बांधे हाथ की नाडी देखते हैं किन्तु विशिष्ट ज्ञान के लिए दोनों हाथ की नाडियों की तूलनात्मक परीक्षा को जाती है। नाडी की सहज विकृति या अर्बुद आदि के दबाव पड़ने के कारण दोनों हाय की नाड़ियों में अन्तर आ जाता है। नाड़ी-परीक्षा में निम्नांकित भावों का विचार किया जाता है</p>
+<p>(क) दोषगति सामान्यतः यदि नाड़ी तीक्ष्ण हो तो पित्त, मन्द हो तो कफ तथा विषम हो ती वात की प्रधानता समऋनी चाहिए। दृष्टांत के सहारे सममाने के लिए विभिन्न पक्षियों और प्राणियों की गति से नाडी की गति की तूलना की गई है। वातिक विकारों में नाड़ी जलीका और सर्प के समान ( वक्र और विषम ), पैत्तिक विकारों में गौरैया, काक और मण्ड्रक के सट्दश ( तीव्र ), श्लेष्म विकारों में हंस और कवूतर के सहश ( मन्द ) चलती है । सन्निपातज विकारों में लाव, तित्तिर और बटेर के समान अति चंचल । द्विदोषज विकारों में कभी मन्द और कभी तीव तथा स्थानअष्ट होकर नाड़ी की गति होती है।'</p>
+<p>१. 'नाडी धत्तेमरुकोपे जलौकासर्पयोर्गतिम ।</p>
+<p>कुलिंगकाकमण्डुकगतिं पित्तस्य कोपतः॥</p>
+<p>हंसपारावतगतिं धत्ते रलेष्मप्रकोपत्तः।</p>
+<p>छावतित्तिरवर्त्तीनां गमनं सन्निपाततः॥</p>
+<p>कदाचिन्मन्दगमना कदाचिद्रेगवाहिनी।</p>
+<p>द्विवोषकोपतो झेया हन्ति च स्थानविच्यता ॥'</p>
+<p>(ख) काम (Rate or freency)</p>
+<p>नाड़ी की गति संख्या प्रतिमिनट गिननी चाहिए । स्वभावतः युवा व्यक्तियौं में नाड़ी की गति प्रतिमिनट ७२ बार होती है। बच्चों में वह अधिक लगभग ८०-१४० तक तथा वृद्धों में कम लगभग ४४-६४ तक होती है। दिन में अधिकतम और निद्राकाल में न्यूनतम नाडी की गति होती है। आन्त्रिक ज्वर में नाड़ी अपेक्षाकृत मन्द चलती है। श्वास की गति और नाड़ी का अनुपात भी देखना चाहिए। यह स्वभावतः १ : ४ होता है किन्तु फुस्फुस शोय में यह विक्रत होकर १ :३ या १ :२ हो जाता है। ज्वर में नाडी अतितीव तथा मन्दाग्नि और घातूक्षय में अतिमन्द हो जाती है।' ज्वर में एक अंश ताप की वृद्धि से नाडी की गति ५-१० प्रतिमिनट बढ जाती है। किसी भी स्थिति में ५० से कम या १५० से अधिक गति गंभीरता का सुचक है।</p>
+<p>(ग) नियम (Rbythm)</p>
+<p>नाड़ी नियमित क्रम से चलती है या अनियमित क्रम से ? जब नाडी समरूप से एक गति से जलती रहती है तो उसे नियमित और जब नाडी की गति में वैषम्य होता है तब उसे अनियमित कहते हैं। वैषम्य वायु का लक्षण है। तीव सान्निपातिक रोगों में जब वायु अत्यधिक कूपित होती है तब नाड़ी कमी चलती है और कभी रुक जाती है। यह नाडी गंभीरावस्था का द्योतक है। जीर्ण हुद्रोग में भी जब धातूक्षय से वातप्रकोप होता है तब नाडी अनियमित हो जाती है।</p>
+<p>( घ ) शक्ति ( Force )</p>
+<p>नाडी देखते समय अंगुलियों पर नाडी के वेग से जो आघात होता है उससे नाडी की शक्ति का पता चलता है। ज्वर, काम, क्रोघ तथा अन्य पैत्तिक विकारों में नाडी प्रबल और रक्ताल्पता, चिन्ता, भय आदि में नाडी क्षीण होती है।3 विसूचिका आदि में भी रक्तक्षय के कारण नाडी क्षीण हो जाती है।</p>
+<p>(च) पूर्णता ( Volume )</p>
+<p>नाडी में रक्तप्रवाह के अनुसार उसका आयतन होता है। नाडी में जब रक्त</p>
+<p>१. 'उवरकोपे तु धमनी सोव्णा वेगवती भवेत्।</p>
+<p>मन्दाग्नेः जीणघातोश्च नाढी मन्दतरा भवेत्॥'</p>
+<p>( হাা. )</p>
+<p>२. 'स्थिरवा स्थिरवा चछति या सा स्मृता प्राणविनाशिनी ।'</p>
+<p>३. 'कामकोधांद्वेगवहा चीणा चिन्ताभयप्छता ।' रक्त कम आता है तब वह 'अपूर्ण' या 'लघु' कहलाती है।' लोक में भी कहते हैं कि अमुक रोग में नाडी भारी चलती है और अमुक रोग में नाडी हलकी चलती है। आमदोष के कारण भी नाडी गुरु होती है। वातदोष के कारण नाडी लघु और कफ की प्रधानता से गुरु चलती है।</p>
+<p>(छ) नाडी का स्पर्श</p>
+<p>नाडी मृदु है या कठिन इसकी परीक्षा भी करनी चाहिए । मृदु नाडी थोड़े दवाव से ही बन्द हो जाती है और कठिन नाडी को दवाने के लिए अधिक जोर की जरूरत पड़ती है। वृद्धावस्था, रक्तभाराधिक्य में कठिन नाडी तथा बाल्यावस्था एवं रक्तमाराल्पता में मृदु नाडी चलती है। सामान्यतः कफाधिक्य में मृदु नाडी बौर वाताधिक्य में कठिन नाडी चलती है !3</p>
+<p>(ज) रक्तभार (Tension)</p>
+<p>रक्तवह स्रोतों की दीवालों पर व्यान वायु से प्रेरित रक्त का जो दबाव पडता है उसे रक्तमार कहते हैं। इसे एक यंत्रविशेष से देखते हैं जिसे रक्तमारमापक यंत्र (स्फिग्मोमेनोमोटर-Sphygmomanomecer) कहते हैं। सामान्यतः आयु + १० संकोचकालिक रक्तमार तथा इसका ई और वृद्धावस्था में इसका है प्रसार- कालिक रक्तभार होता है। दोनों के अन्तर को नाडीभार कहते हैं। सामान्यतः नाडीभार, प्रसारकालिक रक्तमार तथा संकोचकालिक रक्तमार में १ : २ : ३ का अनुपात होता है। किसी भी अवस्था में १६० से अधिक रक्तमार विकृति का सचक है।</p>
+<p>रक्तभारमापन की दो विघियाँ हैं :- एक स्पर्शन विघि और दूसरी श्रवण- विधि । स्पर्शन विधि में केवल नाड़ी के स्पर्श से रक्तमार का ज्ञान किया जाता है तया अवण विधि में अवणयन्त्र की सहायता लेनी पड़ती है। रक्तभारमापक यन्त्र में एक पम्प लगा होता है जिससे नलिका लगी रहती है। एक नलिका का संबन्ध वहवन्चन से तथा दूसरी नलिका का संबन्ध पारदीय मापयंत्र से रहता है। वाहवन्वन समरूप से बाह पर कस कर बांध दिया जाता है और पम्प से हवा</p>
+<p>1. 'रिक्तः सर्वो भवति हि लघुः पूर्णता गौरवाय ।'</p>
+<p>(मेघदत)</p>
+<p>२. 'असूकपूर्णा भवेत् कोष्णा गुर्वी, सामागरीयसी। छघ्वी बहुति दीप्ताग्नेः ।'(शा.)</p>
+<p>४. 'मन्दा च सुस्थिरा शीता पिच्छिला रलेष्मतो भवेत्।</p>
+<p>वका च ईषचपछा कठिना धातपित्रआ॥' दबाव धमनीगत रक्तभार से अधिक हो जाता है तब धमनी दब जाती है और उसका स्पन्द बन्द हो जाता है, फलस्वरूप पारदयन्त्र में भी कम्पन नहीं होता। अब पम्प के स्क्र को ढीला कर बाहुबन्घन से धीरे-घीरे वायु बाहर निकाली जाती है। वायु के निकलने से थोड़ी देर में नाडी पुनः चलने लगती है। इसी समय पारदयन्त्र को देखने से जो अंक प्राप्त होगा वही संकोचकालिक रक्तभार है। पुनः वायु के अधिक निकालते जाने से नाडी अधिक स्पष्ट होती जायगी । इस प्रकार जब नाडी बिलकुल स्पष्ट हो जाय तथा पारदयंत्र में कम्पन भी अधिकतम हो तब पारदयंत्र में जो अंक होगा वह प्रसारकालिक रक्तभार का सूचक होगा। यह रक्तभारमापक की स्पर्शनविधि का वर्णन हुआ, किन्तु अब इसका प्रयोग प्रायः नहीं होता है क्योंकि इससे रक्तमार का ठीक-ठीक पता नहीं चलता ।</p>
+<p>चित्र ४ -- विविध नाडीतरंग १. प्राकृत्नाहीस्पन्द ।</p>
+<p>.२. निम्नतरंगीय नाही।</p>
+<p>३. उज्जतरंगीय नाही। ४. उपत्यका नाही ।<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">28</a></sup></p>
+<p>चित्र ६ --- रक्तभारमापन व्यवहार में श्रवणविधि अधिक प्रचलित है। इसमें नाडीस्पर्श के बदले कफोणिखात में बाहवी धमनी के ऊपर श्रवणयन्त्र रख कर प्रत्येक स्पन्द के समय घ्वनि सूनी जाती है। बाहुबन्धन में वायुभार अधिक हो जाने से धमनी दब जाती है और घ्वनि सुनाई नहीं पड़ती । अब घीरे-घीरे वायु निकाली जाती है और जैसे ही घ्वनि सुनाई देती है वैसे ही पारदयन्त्र में अंक को देख लेते हैं । यही संकोचकालिक रक्तभार है। और अधिक वायु निकालने से ध्वनि तीव्रतर होती जाती है, फिर अस्पष्ट और अन्त में वन्द हो जाती है। बिलकुल बन्द होने से पूर्व अस्पष्ट घ्वनि के समय पारदयंत्र के अंकों को देख लेते हैं। यह प्रसारकालिक रक्तमार है। रखना चाहिए।</p>
+<p>संप्रति नाडी-स्पन्दमापक यन्त्र (Sphygmograph) के द्वारा नाडी को स्थिति तरंगों द्वारा देखी जाती है। तरंग की दृष्टि से निम्नांकित विकृत माडियाँ विभिन्न विकारों में मिलती हैं :--</p>
+<p>१. उच्चतरंगीय नाडी (Anaccrotic pulse)-यह नाडीस्पन्दमाप की ऊर्घ्व रेखा में एक अतिरिक्त संकोच के कारण होती है और महाधमनीद्वार- संकोच, रक्तभाराधिक्य आदि में मिलती है।</p>
+<p>२. निम्नतरंगीय नाडी ( Dicrotic pulse )-इसमें नाडीस्पन्द की निम्नरेखा में एक अतिरिक्त संकोच होता है। यह नाडी आन्त्रिक ज्वर तथा तीव्र सौपसगिक विकारों में मिलती है।</p>
+<p>३, जलमुदगर नाडी (Water-hammer pulse)-- यह निम्नरेखा में संयुक्त गौणतरंगों के कारण होती है और महाधमनी-रक्तप्रत्यावर्त्तन में मिलती है।</p>
+<p>४. उपत्यका-नाडी ( Plateau pulse )-इसमें नाडी का चरम उत्कर्ष- काल वढ़ जाता है और यह उच्च प्रान्तीय प्रतिरोध, महाधमनीद्वारसंकोच में मिलती है।</p>
+<p>४. पर्यायित नाडी ( Pulsus alternance ) - इससे एक उच्च नाडीस्पन्द के बाद दूसरा स्पन्द पर्यायक्रम से निम्न होता है । यह हृत्पेशी के अपकर्ष का सूचक है।</p>
+<p>६. द्विगूणित नाडी (Pulsus bigeminus)-इसमें प्राकृत स्पन्द के बाद एक और स्पन्द होता है जिसको स्पर्श द्वारा प्रतीत किया जा सकता है।</p>
+<p>७. त्रिगुणित नाडी ( Pulsus trigeminus )- इसमें तीन स्पन्द एक साथ होने के बाद विराम होता है।</p>
+<p>द. लुप्त नाडी ( Pusus Paradoxus )-इसमें गंभीर श्वसन के समय नाडी लुप्त हो जाती है। ऐसा हृदयावरणशोध में देखा जाता है। रोगी के समीप जाने पर बिना यंत्र की सहायता के जो शब्द ( Fxtra-auscultatory sounds) सुनाई देते हैं उनकी परीक्षा श्रवण से की जाती है। यथा उदर विकारों में अन्त कूजन, आटोप आदि; वातरक्त में सन्धियों और पर्वों का स्फुटन आदि; कास में घुघुर शब्द, श्वास में मस्त्राघ्मानवत् घ्वनि; सन्निपातज ज्वर में कण्ठकूजन; अपतन्त्रक में कपोतकूजन आदि । शल्यतन्त्र में भी प्रणों तथा शस्त्रकमं में श्रवणपरीक्षा का उपयोग होता है। सामान्यतः कफाधिक्य से स्वर. भारी, पित्ताधिक्य से स्पष्ट तथा वाताधिक्य से अन्य विकार होते हैं।'</p>
+<p>७. सन्ध घाणेन्द्रिय से गन्द की परीक्षा की जाती है। अनेक विकारों के परिज्ञान में गन्ध परीक्षा का उपयोग होता है। मूत्र-विषमयता ( Uraemia ) में शरीर दे मूत्र की गन्ध आती है। मूत्र में एसिटोन आने पर फल के सहश गन्ध आती है। - रक्तपित्त में निश्वास में लोह की गन्व आती है। अरिष्ट लक्षणों में भी अनेक गन्म विकार होते हैं जिनसे रोगी की मृत्यु की सूचना मिलती है। के बणों में की गन्ध की परीक्षा की जाती है।"</p>
+<p>८. रस रसनेदिय का विषय होने पर भी रस का ज्ञान अनुमान से ही किया जाता है। रोगी के मुख का रख ( कषाय, माधुर्य, वैरस्य आदि ) प्रश्न से ज्ञात किया जाता है। वातिक विकारों में मुख का रस कपाय, कफज विकारों में मधुर-लवज</p>
+<p>१. 'गुरुस्वरो सवेच्छलेप्मा स्फुटबक्का च पित्तलः ।</p>
+<p>उभाभ्यां रहितो बातः स्वरतरचेंच छख्येत् ॥'</p>
+<p>२. 'आप्लुतानाप्लुते काये यस्य गन्धाः ग्रुभाशुमाः ।</p>
+<p>व्यस्यासेनानिमित्ताः स्युः स च पुष्पित उष्यते ॥'</p>
+<p>तखाया जन्दनं कुष्ठं तगरागुरूणी सधु।</p>
+<p>माच्यं मून्नपुरीषे वा सृतानि कुणपानि च॥</p>
+<p>३. 'कोहगन्धिव निःश्वासो भवत्यस्मिन् अविव्यति ।'</p>
+<p>(मा. सि.)</p>
+<p>४. ये चान्ये विविधासनो गन्धा विविधवोनथः।</p>
+<p>तेऽप्यनेनाजुकाकेन विशेषा बिक्रति गताः ॥' भ. 'जाणेन्द्रियचिन्तेया अस्टितिमान्दि जणानामङ्गानां च गण्डलिसेवाः । (ज. सू. ९) द रो० प० सि० सबा पैतिक विकारों में करुतिक्त होता है। ज्वर आदि में मुख का स्वाद विकृत हो .जाता है।' प्रमेह में शरीर पर मन्दियां अधिक लगने से माधुर्य का ज्ञान होता हैं। कुछ में यूका बादि पारीर छोड़ कर भागने लगते हैं। इससे शरीर के वैरस्य का पता चलता है। रक्तवित्त में भी इसी प्रकार रस की परीक्षा होती है। कुते, कीए जादि यदि रक्त को खालें तब जोवरक्त, अन्यया रक्तपित समझना चाहिए ।3 अहूत्र में चीनी जाने पर उसका ज्ञान मूत्र में चींटी लगने पर या रासायनिक परोक्षा खारा किया जाता है।"</p>
+<p>१. वाले च अगुरास्वत्वं पित्ते च कटुकं तथा।</p>
+<p>जधुराग्छं कड़े चैव सर्वछिंगं त्रिदोषजे ॥</p>
+<p>अजीजे पुतपूर्ण स्वाद् कवार्य चासिमांचके ।'</p>
+<p>२. 'बो रतः प्रकृतिस्थानां नराणां देहसंभवः ।</p>
+<p>स एवां चरमे काले विकारं अजते द्वयम् ॥</p>
+<p>वश्चिदेवास्यवेश्रव्यअस्यर्थम्पपय ते</p>
+<p>रसाबुस्वमरपरकापि विपुर्छ अजते रसः ॥</p>
+<p>तसनेनानुज्ञानेन विद्याद्विकृतिमागतम् ।</p>
+<p>जनुष्यो हि गनुष्यस्य कथं रसमवाण्नुयात् ॥</p>
+<p>मचिकारचेव दुकाश दंशाझ मशकेः सह।</p>
+<p>विरलाद्यसर्पन्तिं जन्तोः कायान्मुमूर्पत-॥</p>
+<p>अस्यर्थरसिकं कार्च काछपन्वस्य मस्किाः।</p>
+<p>अपि रजातजुलित्स्य मृशमायान्ति सर्वताः॥'</p>
+<p>१. रसं तु खर्बातुरशरीरगतमिन्द्रियवैषयिकमण्यनुसानाउ्वगच्छेत्। न झस्य जलहेज जहणजुपपखते, तस्नात् आतुरपरिप्रश्नेनैवातुरमुखरसं विद्यात् ; यूकाप- स्वर्गनेन स्वरब शरीरवेरस्व, मखिकोपलर्दणेन शरीरमाधुर्य, ठोहितवित्तसन्देहे तु किं जारिकोहितं डोहितपितं बेति वकाकयचगादारिलीहितमधत्रणाह्योहितपित्तमित्व- लुमातम्बन् । एतनन्यानन्त्रातुरवारीत्मसाम् रसानचुसिमीत ।</p>
+<p>(च. नि. ४)</p>
+<p>७. ‘बद्वद्विंधीडिकाभिड सरीवयूत्राविसरणम् ।’</p>
+<p>( च. चि. ४ )</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="541" height="882">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0126.jpg" alt="Page 126 of the scan: a picture, a plate or a page with little text." loading="lazy" width="541" height="882">
+<figcaption><strong>Scan page 126.</strong> Page 126 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 104–136 of the <a href="https://archive.org/details/b30093569">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p108-1">
+<p>ष्ठरयते द्वाल्पश्वारीराः कृशाश्चैके बलवन्तः, तत्र पिपीलिकाभारहरणवत् सिद्धिः।</p>
+<p>(च.वि.८)</p>
+<p>अतवा सारतः परीचेतेस्युक्तम् ।’ ७. 'साराण्यप्रे पुरुषाणां बल्सावविशेषज्ञानार्थमुपविश्यन्ते, राषाया स्वप्रक्रमांस</p>
+<p>मेचोऽस्थिमजयुक्तसत्त्वानीति ।'&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>अंद&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>अं० जधा&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-3">
+<p>अं० स्कंध से कूपरसंधि तथा कूर्पर से&#160;<a class="footnote-backref" href="#fnref:p112-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-4">
+<p>अं० मणिषंघ का अन्तर&#160;<a class="footnote-backref" href="#fnref:p112-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-5">
+<p>अं० कूपर से मध्यमांगूलिपर्यन्त&#160;<a class="footnote-backref" href="#fnref:p112-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-6">
+<p>अं० कक्षा से मच्यमांगुलि तक भूजा&#160;<a class="footnote-backref" href="#fnref:p112-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-7">
+<p>अं०&#160;<a class="footnote-backref" href="#fnref:p112-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-8">
+<p>अंग हस्ततल अंग्रष्ठमुल से तर्जनी का अन्तर,&#160;<a class="footnote-backref" href="#fnref:p112-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-9">
+<p>अं । मध्यमांगूलि की लंबाई, नेत्र के बाह्य कोण से कान तक का अन्तर&#160;<a class="footnote-backref" href="#fnref:p112-9" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-10">
+<p>अं० प्रदेशिनी तथा अनामिका&#160;<a class="footnote-backref" href="#fnref:p112-10" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-11">
+<p>अंग अंग्रष्ट तथा कनिष्ठिका&#160;<a class="footnote-backref" href="#fnref:p112-11" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-12">
+<p>अंक ग्रीवापरिधि&#160;<a class="footnote-backref" href="#fnref:p112-12" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-13">
+<p>दे अं० नासापूट का विस्तार</p>
+<p>नेत्र का } भाग कृष्णमण्डल</p>
+<p>कुष्णमण्ल दृष्टिमण्डल -</p>
+<p>का हे माग केशान्त ( शंखप्रदेश में केशों की&#160;<a class="footnote-backref" href="#fnref:p112-13" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-14">
+<p>छं० अंतिम सीमा ) से मध्यसिर ग्रीवा के पश्चिम केशान्त से मध्यशिर&#160;<a class="footnote-backref" href="#fnref:p112-14" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-15">
+<p>अं० पीटे से दोनों कानों के बीच का अंतर&#160;<a class="footnote-backref" href="#fnref:p112-15" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-16">
+<p>अं० पूरुषों का वक्ष तथा स्त्रियों की श्रोणि&#160;<a class="footnote-backref" href="#fnref:p112-16" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-17">
+<p>अं० खियों का बस तथा पुरुषों की श्रोणि</p>
+<p>१द अं०&#160;<a class="footnote-backref" href="#fnref:p112-17" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>1 1 1 1 1 1 1 1 1 1&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>6 6 6 6 6 6 6 1 4 4 6 0 1 4 4 6 0 1 4 4 6 0 1 4 6 6 6 6 6 6 6 7 4 4 6 0 1 4 6 6 6 7 4 6 6 7 7 4 6 6 7 7 7 7 7 7 7 א -און אי-גיין אישיוע אישיין אישיאן אישייצי के अनुपात ऊँचाई ※ の ※ 受 は の ※ な ま よ よ か め め え き ま ま ま れ よ み み め き き き き き き き き き き き き き き き き き पुव うううてんをきまり。 3月30 のちょう 4 きょう 4 きききょう 4 きょう 1 うちょう 1 ちょう 4 ま 1 ちょう 4 久 久 久 久 久 久 久 久 久 久 久 久 久 久 久 久 久 久 का अवस्था と と と な る の B の B ま の A ま な e ( a を ) と B と B と B と B と B と B と B と B と B と&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-3">
+<p>11 11 6 m K &amp; W M &amp; O W 11 6 K W 11 [Skt.] &amp; K &amp; K &amp; K &amp; K &amp; M M M M M M M M M M पुरुवो 《《《注 と 0 0 7 1 6 7 7 4 2 1 0 0 1 2 0 0 0 1 0 0 0 0 0 0 0 0 0 0 स्वस्थ 18,18- 。 31 37 4 4 4 9 9 21 26 4 20 9 11 26 4 20 9 11 20 11 20 11 20 11 20 11 20 11 20 11 20 11 20 11 20 11 20 11 20 11 20 10 20 20 20 20 20 20 20 20 20 20 20 20 20&#160;<a class="footnote-backref" href="#fnref:p115-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>6 3 3 5 4 5 4 5 4 5 1 4 5 4 5 4 5 6 5 8 1&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>5 5 ऊ वाहे के अनुपात •••• Wo ha the hard of the hard of the hard of the hard hard hard hard of the hard hard hard hard hard hard hard hard&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-3">
+<p>6 5 7 5 4 5 6 7 5 7 5 7 5 6 6 6 6 6 6 6 6 6 6 6 6 स्वस्थ स्तियों का अवस्था एवं&#160;<a class="footnote-backref" href="#fnref:p116-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-4">
+<p>11 6 30 x 20 40 0 0 0 0 1 1 x x 20 40 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0&#160;<a class="footnote-backref" href="#fnref:p116-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-5">
+<p>5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 उँचाई भायु</p>
+<p>No N&#160;<a class="footnote-backref" href="#fnref:p116-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-6">
+<p>20</p>
+<p>v v v&#160;<a class="footnote-backref" href="#fnref:p116-6" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>५. बलमुद्रर नाही।</p>
+<p>६. पर्यायित नाही।&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. प्रथम अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. प्रथम अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. तृतीय अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. तृतीय अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

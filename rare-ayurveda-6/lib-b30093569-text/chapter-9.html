@@ -1,0 +1,1186 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30093569-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. तृतीय अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yogamahodadhi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+रोगि-परीक्षा-विधि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+समर्पणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+चित्र-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+तालिका-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: तृतीय अध्याय<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 तृतीय अध्याय<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>तृतीय अध्याय</p>
+<p>अङ्गप्रत्यङ्ग-परीक्षा</p>
+<p>(Systematic Examination)</p>
+<p>अष्टस्थान-परीक्षा के द्वारा रोगी की सामान्य दशा का अच्ययन करने के अनन्तर उसके अंग-प्रत्यंगों की परीक्षा करनी चाहिए। यह परीक्षा कोष्ठ, याखा, शिरोग्रीव इस क्रम से होना उत्तम है। कोष्ठ की भी परीक्षा संस्थानिक क्रम हे होनी चाहिए।</p>
+<p>कोष्र</p>
+<p>१. पाचनसंस्थान</p>
+<p>दर्शन - दर्शन परीक्षा से निम्नांकित अङ्गों का विवेचन करना चाहिए :---</p>
+<p>(क) ओष्ठ - सर्वं प्रथम रोगी के ओष्ठ की परीक्षा करनी चाहिए । बोष्ठ का वर्ण स्निग्धता-रूक्षता, विदार, शोथ आदि देखना चाहिए । पाण्डु में ओह का वर्ण पाण्डुर एवं कामला में हारिद्र हो जाता है। अवसाद, हृदयावरोष, फूफ्फूसशोथ आदि में ओष्ठ श्याम या नीलवर्ण हो जाते हैं।' वाताधिक्य में ओष्ठ रूक्ष और विदीण होते हैं। कफाधिक्य में उनमें स्निग्धता होती है। पित्ताधिक्य, वणशोथ आदि में ओष्ठ रक्तवर्ण और शोथयुक्त होते हैं। फिरंग में कोष्ठ में तारकाकृति विदार ( Stellate fissures ) होते हैं।</p>
+<p>१. 'यः श्यावद्वन्तौष्ठनखोऽस्पसंज्ञो वस्यद्वितोऽस्यन्तरयातनेज्ञः ।</p>
+<p>जामस्वरः सर्वविमुक्तसंधियांवाचरः सोऽपुनरागमाय ॥ ( मा. नि. )</p>
+<p>'यस्य नीळावुभावोही पक्तजाम्बवसन्निभी ।</p>
+<p>मुमूर्षुरिति तं विद्यानरं धीरो गतायुषम् ॥'</p>
+<p>चित्र ७-फिरंगीय ओष्ठगत विदार</p>
+<p>ल्प्रराजन्थियाँ — मुखमण्डल के आस-पास स्थित लालाग्रंथियों की परीक्षा करनी चाहिए । कणमुलशोथ आदि में यह प्रन्थियां बढ़ जाती हैं ।</p>
+<p>(ज्ञ) उत्ताखाच-लाला का साव अधिक है या कम यह देखना चाहिए। जान होन तथा म्हीध्मक विकारों में लालाप्रसेक' (Pryalism) तथा वातपैत्तिक स्कारों में लाला की कमी ( zerosioma ) के कारण मुलमोष होता है। सामान्यतः बालाप्रसेक मुखपाक, दन्तोद्भेद, जीर्ण आमाशम शोथ, अत्याहार विशेषतः मघुराम्ल-मोजन, गर्भावस्था, जलसंत्रास, पारद, आयोडाइड, तिक्त द्रव्य ख्या कार और अम्ल, अदित में चवाने में कष्ट होने से तथा गलशोथ में हीता है। भूखचोष ज्वर, अमेह, अतिसार, जीर्ण वृक्कशोय तथा वतूर सूची आदि के प्रयोग</p>
+<p>3. 'स्रोतीरोषचलभ्रंशगीरवानिलम्हताः</p>
+<p>खाळस्यापक्तिनिष्ठीवमख्येताहचिक्लमाः ॥</p>
+<p>(वा.स. ११)</p>
+<p>डिंज जडानां सामानाम-" के बाद और भय-चिन्ता आदि से लालाग्रन्थियों के अर्कुंद बौर करा से होता है। इसमें तृष्णा भी होती है। (ग) तालु - तालु में फिरंग की दितीय अवस्था में विदार होते हैं। कोमड तालु में रोहिणी ( Diphtheria ) की कला का स्थान होता है। कठिन तालु में नासा के विकारों से उपद्रव होते हैं। ' रोमान्तिका में कपोल के मीखर चर्वमा दांत के सामने सफेद दाने निकलते हैं इन्हें 'कपोलिकविन्दु' (Koplik's spets) कहते हैं।</p>
+<p>( घ ) दन्त-दांतों की मलि-</p>
+<p>नता, दन्तकोटर तथा दन्तपूर की</p>
+<p>परीक्षा करनी चाहिए । पाचन</p>
+<p>संस्थान के विकारों से इनका घनिष्ठ</p>
+<p>संबंध होता है। दतिों में विकार</p>
+<p>होने से उदर में जाने पर वे उदरगत</p>
+<p>विकार भी उत्पन्न करते हैं। दन्त-</p>
+<p>मांस के वर्ण तथा काठिव्य को मी</p>
+<p>देखना चाहिए । अनेक रोगों तथा</p>
+<p>सीस, विस्मय वादि विषों में मसूसें</p>
+<p>में नीलिसा होती है।3 पाण्टु में</p>
+<p>मसूड़े पीतवर्ण हो जाते हैं।</p>
+<p>दन्तमांस शिथिल बीर मुद्र होने</p>
+<p>चित्र म - अर्धचन्द्र दन्त</p>
+<p>से जरा से मटके से उनसे रक्त</p>
+<p>१. 'भवति खलु . योपसगांत्तप्णा सा शोषिणी कटा।</p>
+<p>ज्वर मेह खयशोधश्वा साधुपसृ छदेहानाम्</p>
+<p>नागिन विना हि तर्षः पवनाद्वा तौ हि शोषणे छेत् ।</p>
+<p>अब्धातोरतिवृद्धावपां चये तृष्यते हि नरः ।' ( प. चि. २२ ) २. शोषोऽत्यर्थं दीर्यंते चापि तालुः श्वासश्चोग्रस्तालुकोषोऽनिछादा। पित्तं कुर्यात् पाकमस्यर्थवोरं तालुन्येनं तालुपाकं वदन्ति ॥' (मा. नि.)</p>
+<p>१. दुग्ताः कर्दमदिग्धामा मुखं चूर्णकसंनिमञ्ड।</p>
+<p>सिप्रायन्ते च गात्राणि छिंगं खबो सरिण्यक ( 4 4 19 ) तथा सहज रक्तपित्त में भी होता है। दन्तमांस में अर्बुदों की भी परीक्षा करनी चाहिए । दन्तवेष्ट रोग में उसमें पूय ही जाता है । फिरंग रोग में बालक के सामने से दांत नीचे की ओर नुकीले तथा अग्रभाग पर अर्धचन्द्र होते हैं। इन्हें 'अर्घचन्द्र दन्त' (Hutchison's teeth ) कहते हैं। इसके अतिरिक्त, दांतों के बीच का अवकाश कम होता है और खटिक की कमी ते उनमें कोटर भी श्रीघ्र होते हैं।</p>
+<p>(च) गल-पूर्ण प्रकाश में रोगी के गले की परीक्षा करनी चाहिए। इसमें विशेष कर शोथ, पाक, अंकूर, अर्बुद आदि पर घ्यान देना चाहिए । इससे गल- शोय, रोहिणी, मांसतान, कण्ठशालूक आदि रोगों का निश्चय होता है।</p>
+<p>चित्र १--- गल-परीक्षा</p>
+<p>(छ) अन्ननलिका---- निगलने में कष्ट होने पर अन्ननलिका की परीक्षा विशेष ७प से होनी चाहिए । कमी-कमी- में कष्ट होता है। अपतन्त्रक में भी अन्ननलिका में संकीर्णता का अनुभव होता है अोर रोगी यह प्रतीत करता है कि एक गोला सा (Globus) लामायशिक प्रदेश से ऊपर की ओर उठकर अन्ननलिका में अवरोध उत्पन्न करता है। रोहीणी या अदित में भी निगलने में कट्ट हो सकता है। अन्ननलिका में विद्रधि, वर्तुद या अन्नमल्य होने से भी कठिनाई होती है। (२) निगलने में कष्ट होता हो और भोजन आमाशय में न जाकर पूनः मुख में लीट आता हो तो अबुंद, केंसर, संकीणंता, स्तम्भ, शल्य, जणशोध, जण तया पक्षाचात का सन्देह करना चाहि। ऐसी स्थिति में क्ष-किरणों द्वारा अग्र- नलिका की परीक्षा कर रोग निर्णय करना आवश्यक है। ( ३ ) अन्ननलिकादशंक ( Oesar hagoscope ) से वन्ननलिका की आभ्यन्तरिक स्थिति का परिज्ञान होता है। इससे अन्ननलिकागत विकारों की चिकित्सा भी होती है। (४) श्रवण द्वारा भी अन्ननलिका-संकोच का पता लगाया जाता है। अवण पंत्र के अग्र भाव को वक्षोऽस्थि के अन्तिम भाग और वामपर्श्नकातोरण के मच्छ में रक्खो । रोगी को थोड़ा पानी पिलाओ । पानी निगलने पर दो शब्द सनाई देंगे। पानी जब कण्ठ से अन्ननलिका में आवेगा तव प्रयम शब्द सुनाई देगा जीर दूसरा शब्द तब सुनाई देगा जब पानी अन्ननलिका से आमाशय में आयगा । दोनों के बीच में लगभग ६ सेकण्ड का अन्तर होता है। यदि अन्ननलिका में कोई संकोच होगा तो यह अन्तर बढ़ जायगा । इसके अतिरिक्त, अवणयंत्र को खीवा के वामपार्थ्व में रखने पर सामान्यतः एक शब्द निगलने के समय सुनाई देता है। इस शब्द का प्रसार पृष्ठ में नीचे की ओर कशेरुका-कण्ठकों के वामभाग में दशम वक्ष कशेरका तक होता है। यदि अन्ननलिका में कोई संकीच हो तो इसके प्रसार में विलम्ब या बांधा उपस्थित होती है और संकोच स्थान से नीछे शब्द की प्रतीति नहीं होती ।</p>
+<p>१. 'नोपेति कण्ठमाहारो जिह्ना कण्ठमुपैति च।</p>
+<p>आयुप्यन्तं गते जन्तोर्बलं च परिहीयते ॥'</p>
+<p>'पेयं पातुं न शाननोति कण्ठस्य च मुलस्य च।</p>
+<p>उरसम विशुष्कत्वाको परो. ग स जीवति॥'</p>
+<p>६. उदर ( Abdomen )</p>
+<p>उदर के विभाग</p>
+<p>उदर की परीक्षा को सुवोधगम्य बनाने के लिए एक बार पुनः उसके शरीर विभाग को स्मरण कर लेना अच्छा होगा।</p>
+<p>नीचे वंक्षणीस्नायु के मव्य भाग से उत्पर पर्शुकातरुगास्थि के संधिस्यज तक दोनों ओर एक-एक रेखा खींची जाती है। इसी प्रकार चौड़ाई में एक रेखा दोनों ओर की वक्र पर्शुकातरुणास्थि को मिलाती हुई तथा दूसरी रेखा श्रोणिफलकं के दोनों पूर्वोर्घ्वकूटों को मिलाती हुई खोची जाती हैं। इस प्रकार समस्त उदर १ प्रदेशों में विभक्त हो जाता है जिनमें अंग-प्रत्यगों को स्थिति निम्नांकित रूग में होती है :--</p>
+<p>चित्र १०--- उदर-विभाग २. पन्चमपर्श्वास्तर</p>
+<p>२. आमादाय ३. नवीं पर्द्ततातरुणास्थि</p>
+<p>४. प्रीहा ५. वपा</p>
+<p>७. वस्तिकृण्डलिका</p>
+<p>८. बस्तिशीर्ष</p>
+<p>६. जपनधारा ९. वंधनी स्नायु का मध्व मग</p>
+<p>१०. स्वाय ११. यकृत्</p>
+<p>१२. पित्तकोष रंश, जारोबी बहदन्त्र</p>
+<p>१४. विद्युण्य अभिवरितमा १५. उण्ड्रक</p>
+<p>१६. बस्ति १.दक्षिण अनुपार्भिवक</p>
+<p>२. हृदयाघरिक</p>
+<p>३. वाम अनुपार्श्विक यक्तत् का दक्षिण</p>
+<p>आमाचय का मञ्च</p>
+<p>आमाशय का प्लैहिक विड, पित्तामयः बहणी,</p>
+<p>बोर मुद्रिका माग, यकृत्</p>
+<p>माग, प्लोहा, आमाग्रय जग्न्याशय बहदन्त्र</p>
+<p>का वामपिंड और पिंडिका</p>
+<p>का अन्तिम नाग, वृहदन्त्र का याजत कोण,दक्षिण</p>
+<p>तवा अञ्चाशय ।</p>
+<p>का प्लैहिक कोग, वाम- वुक्क का ऊव्वं माग</p>
+<p>वक्क का जब्बीधींश तया तचा दक्षिण अधिवक्क</p>
+<p>वाम अधिवृक्त कोष। कोष । ४. दक्षिण कटि</p>
+<p>४. नामि</p>
+<p>६. वाम कटि</p>
+<p>आरोही बहदन्त्र,</p>
+<p>बावरोही बहुदंत्र,</p>
+<p>अनुप्रस्थ बहुदन्त्र,</p>
+<p>वपा तया मच्यान्त्र का दक्षिण वुक्क का निम्न</p>
+<p>वपा का कूछ अंश, वृक्क भाग, क्षुद्रान्त्र की कुंड-</p>
+<p>अधिकांश, ग्रहणी का</p>
+<p>का निम्न भाग, क्षद्रांत्र •</p>
+<p>अनुप्रस्य माग, सुद्रान्त के লিকা কা কুল जंग।</p>
+<p>का कुछ अंश।</p>
+<p>मव्य और अन्त्य माग</p>
+<p>की कुंडलिका का कुछ अंग। ७. दक्षिण कुक्षि</p>
+<p>८. बस्ति</p>
+<p>९. वाम कुझि</p>
+<p>उण्डुक, अंत्रपूच्छ,</p>
+<p>अन्त्रकृण्डलिका,</p>
+<p>वृहदन्त्रकुण्डलिका, वीजकोश</p>
+<p>बस्ति (वच्चों में), प्रसा-</p>
+<p>तथा</p>
+<p>गवीनी तया बीजकोष । गवीनी ।</p>
+<p>रित बस्ति ( युवा में ),</p>
+<p>गर्माशय (गर्मकालीन)।</p>
+<p>शय्या के पायताने की लोर से नीचे मुक कर उदर की दर्जन परीझा करनी चाहिए । इसमें निम्नांकित बातों पर व्यान देना चाहिए ।</p>
+<p>१. उदर की आकृति-- उदर की लाकृति सामान्य है या उदर वड़ा हुआ है तथा उदर बड़ा है तो यह वृद्धि सर्वागीण है या एकदेझीय तदा सम है या विषम इत्रे देखना चाहिए । उदर-वृद्धि सामान्यतः निम्नांकित कारगों से होती है-</p>
+<p>१. जल ( Fluid ), २. मेद ( Fat ), ३. वायु ( Elatus ), ४. अर्वुद ( Tumour ), ५. पुरोप ( Facces ), ६. नवं ( Foctus ) । में अचानक परिवर्तन होता रहता है। ' उदर में जल भरने पर ( जलोदर में ) उदर मण्डलाकार सामने की ओर चपटा तथा पार्श्वभाग में फुला होता है। ? बहुदन्त्र में अवरोध होने पर उदर का पार्श्वभाग बढ़ जाता है तथा क्षुद्रान्त में अवरोध होये पर उदर का मध्यभाग बढ़ता है। " छिद्रोदर में नाभि के नीचे वृद्धि होती है।' अन्त्रवृद्धि में वंक्षणप्रदेश में आँतों के उतरने के समय शोय होता है।" नाभिस्थ अन्त्रवृद्धि में नाभिप्रदेश फूल जाता है। कोई अर्बुद होने पर स्यानिक उभार होता है। यक्नद्वाल्युदर में दक्षिण कृक्षि तथा प्लीहोदर में वाम कुक्षि में विशेष उभार होता है।</p>
+<p>२. नाभि को स्थिति-नाभि की स्थिति देखनी चाहिए । नाभि केन्द्रमाग में है या नहीं ? तथ। 'नाभि स्वाभाविक गम्भीर है या उलटी हई है' यह भी देखना चाहिए । उदरवृद्धि में नाभि उलट जाती है । अन्त्रवृद्धि में नाभि बाहर की भीर निकल आती है और दबाने पर फिर भीतर की भोर चली जाती है। यह विकार विशेषतः बालकों में सहजरूप में देसा जाता है।</p>
+<p>३. उदर का पृष्ठभाग-उदर के पृष्ट वर नीली रेखायें या क्षेत रेखायें यदि उभरी हों तो देखना चाहिए । सामान्यतः वातोदर, यक्तद्दाल्युदर ( Liver cirrhosis ), उदरगत कैन्सर तथा अधरा महासिरा में अवरोध के कारग उदर पर नीली सिरायें उभर आती हैं। श्लेष्मोदर, गर्भावस्था में या अबूंद के कारण उदरवृद्धि में उदर पर झ्वेत रेखायें ( Lineae albicantes ) उभर आती हैं।<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">1</a></sup> की सिरायें स्पष्ट होती है।' स्निग्धता-रूक्षता का भी ज्ञान करना चाहिए। श्लेष्मो- दर में उदर स्निग्ध और वातोदर में रूक्ष होता है। उदरवलियों को भी देखना चाहिए । उदर रोग के पूर्वरूप में वलीनाश मूख्य लक्षण है ।? ४. हदयाधरिकप्रदेश में स्पन्दन - ( Epigastric pulsation )- सामान्यतः यह स्पन्दन थोड़ा बहुत प्रतीत होता है किन्तु हृदयावरोव के कारण यकुद्विकार होने पर यह स्पन्दन विशेष मिलता है। वातप्रकृति के व्यक्तियों में भी यह स्पष्ट होता है। ४. टइय परिसरणगति ( Visible peristalsis )-- अन्त्र की परिसरणगति यदि हश्य हो तो यह दुर्बलता का सूचक है। अन्त्रान षरोव में भी ऐसा होता है। ६. श्वासकालीन गति ( Movement during respiration )- श्वास लेते समय उदर की गति का अवलोकन करना चाहिए । उदरावरण- मोथ ( Peritonitis ) में यह गति कम या अनुपस्थित हो जाती है। स्थानिक शोथ होने पर वहां की गति नष्ट हो जाती है जबकि शेष प्रदेशों में गति होती है। श्वासकाल में उदरस्थ अंगों की गति पर भी घ्यान देना चाहिए । इस दृष्टि से इन अंगों का निम्नांकित विभाजन किया गया है :--- (क) प्रभूतगतिशीलः--- १. यक्तत् २. आमाशय ३. अनुप्रस्य बृहदन्त्र ४. प्लीहा ५. पित्ताशय (ख) अल्पगतिशील :-- १. वुक्क । १. 'उदर तन्वसितराजीसिरासन्ततम्'''प्तद्वातोद्र विद्यात् ।' ‘उदरं नीलपीतहारिद्रहरितताम्रराजीसिरावनदं ... एतत्पित्तोदरं विद्यात् ।’ ‘उदरं ग्रुक्लराजीसिरासन्ततं ... एतच्छलेष्मोदरं विद्यात ।’ ( च. चि. १३ ) २. 'उद्दं स्तिमित स्निग्ध शुक्लराजीततं महत्' ।</p>
+<p>(मा. नि.) ३. 'राजीजन्म वलीनाश इति लिंगं भविष्यताम् ।'</p>
+<p>(च चि. १३) ४. 'उदरं मुख्यातं नाभ्यपरि गोपुच्छवदभिनिर्वर्त्तते इति-प्तत् बद्धगुद्दोदरं षिचात ।'</p>
+<p>(च.चि. १३)</p>
+<p>(ग) गतिरहित :--</p>
+<p>१. अग्न्याशय २. बस्ति</p>
+<p>३. गर्भाशय</p>
+<p>स्पर्शन - उदर की स्पर्शन-परीक्षा के लिए रोगी को लिटा कर पर उपर की ओर मोड़ देना चाहिए जिससे उदर को पेशियाँ शिथित हो जाँय । फिर हाथ को उदर पर सामानान्तर रख कर अंगुलियों के अग्निम मांसल भाग से हलके बवाबे इससे निम्नांकित वातों का परिज्ञान होता है : --</p>
+<p>१. दबाने पर यदि पीड़ा प्रतीत हो तो इससे तंत्स्थानीय व्रणशोध को अनुमान होता है। मार्दव-काठिन्य का पता भी चलता है। वातपित्तोदर में उदर मृदु एवं कफोदर में कठिन होता है । शैत्य-उष्णता का भी ज्ञान होता है । पित्तोदर में उदर उष्णस्पर्श तथा कफोदर में शीतस्पर्श होता है। स्निग्धता-रूक्षता का भी पता लगाना चाहिए । कफोदर में उदर स्निग्ध और वातोदर में रूक्ष होता है ।</p>
+<p>२. गुल्म, अर्बुद आदि वृद्धियों का पता चलता है।</p>
+<p>३. आघ्मान२ का परिज्ञान होता है। उदावर्त और वातोबर में विशेष लक्षित होता है।</p>
+<p>४. उदरस्थ जल का ज्ञान तरंग-परीक्षा ( Fluctuation test ) से होता है। एक पार्श्व में दबाने पर जल की तरंगे दूसरे पार्श्व तक जाती हुई प्रतीत होती हैं। इससे जलोदर का निर्णय होता है।</p>
+<p>५. बृहदन्त्र या उण्डुक में स्थित मलग्रंथियों का पता लगता है।</p>
+<p>६ यकृत-प्लीहा बादि अंगों की सीमा का निर्धारण होने से उनकी स्थिति का ज्ञान होता है। यक्तद्दाल्युदर या प्लीहोदर के निर्णय में यह सहायक होता है।</p>
+<p>७. अन्त्र वृद्धि के लिए नाभि, वंक्षण आदि प्रदेशों की परीक्षा करनी चाहिए ।</p>
+<p>१. 'पीतताम्रसिरानज्ञं सस्वेदं सोष्म द्यते ।</p>
+<p>धूमायते मृदुस्पर्शं चिप्रपाकं प्रद्यते॥</p>
+<p>उद्दं स्तिमितं स्निग्धं शुक्लराजीततं महत्।</p>
+<p>चिराभिवृद्धं कठिनं शीतस्पर्शं गुरुस्थिरम् ॥'</p>
+<p>(मा. नि.)</p>
+<p>२. 'आध्मानं ध्मातमिव वातेनोदरपूरणम् ।'</p>
+<p>दे. 'कुचेरतिवाजवृद्धिः सिरान्तर्धावमसनसदकपूर्णहतिसंचोभस्पर्शस्वं च।'</p>
+<p>( च. चि. १३) बंगुलि से उस पर हलका आघात कर आकोठन परीक्षा करनी चाहिए । उदर में ठोस या द्रव पदार्थ होने पर तथा यक्वत और प्लीहा के स्थान पर मन्द व्वनि ( Dull note ) एवं रिक्त उदर में रिक्त व्वनि ( Resonant sound ) होती हे। अ।घ्मान में अतिरिक्त घ्वनि ( Hyper-resonance ) मिलती है। उदरस्य जल यदि स्वतंत्र हो तो वह रोगी के पाग्व-परिवर्त्तन से दूसरे पार्थ्व में चला जाता हे सोर ऊपर का पार्श्व रिक्तघ्वनि युक्त तथा निचला पार्श्व जलयुक्त होने के कारण मन्दघ्वनि युक्त होता है। पार्थ्वं परिवर्त्तन से कभी इतिक्षोमवत् शब्द ( Splashing sound ) होता है। उदरस्थ जल की परीक्षा एक विशिष्ट आकोठन विघि (Percussion test) से भी होती है। उदर के एक पार्श्व में हाथ रख कर दूसरे पार्श्व में आघात किया जाता है। इससे पहले पार्श्व में जल की तरंगों की प्रतीति होती है। सापन ( Measurement )--- मापन सी स्पर्शन-परीक्षा का एक अंग है। इससे उदरवृद्धि का परिमाण पता चलता है। इसके लिए चार नाप लिए जाते हैं :--- १, नामि से ऊपर वक्षोस्थि के निम्न तरुणास्थि भाग तक । २. नाभि से नीचे भगास्थि के शीर्षभाग तक। ३. नामि से दक्षिण पूर्वोध्वं कुट तक । ४. नाभि से वाम पूर्वोध्वंकूट तक । सामान्यतः ये चारों नाप बराबर होते हैं। जलोदर में नं० २ नाप अधिक हो जाता है तथा गुल्म में नं० १ नाप बढ़ जाता है। गद-परीक्षा ( Rectal examinaton )- हाथ को खुब साफ कर विसंक्रामित रवर का दस्ताना पहन ले और तर्जनी अंगूलि को स्निग्ध कर गुदा में भीतर प्रविष्ट कर अर्श के अंकूरों की परीक्षा करे। शुष्क-खर-तीक्ष्ण बिम्बी, खर्जुर, वेर कदम्वपूष्य या सरसो के आकार के श्याब-</p>
+<p>1. 'तन्न पिच्छोरपत्तौ'''उटरं'''आकोठितमझब्दम् ।'</p>
+<p>( च. चि. १३ )</p>
+<p>२. 'आष्मातडतिवच्छव्दमाहतं प्रकरोति च।'</p>
+<p>(मानि.)</p>
+<p>'आहतमाध्मातहतिशब्द्वद्भवति ।'</p>
+<p>(च.चि. १३) 2. 'यथा इतिः प्रभ्यति कम्पते च वाब्दायते चापि वकोवरं तत् ।' (मा. नि. ). यणं अर्थं वातिक, मृदु-शिथिल तनु शुकजिह्वा, यक्वत्खण्ड, जलौकामुख के सहशपवकार नीलपीतवर्णं अर्थं पैत्तिक, स्निग्ध-पिच्छिल-प्रलक्ष्ण-स्थिर करीर या पनस को अस्थि के सदृश वृत्ताकार या गोस्तनाकार खेतवर्ण अर्श एलैष्मिक तथा पैत्तिक अर्श के समान वटप्ररोह, प्रवाल, गुञ्जा के सदृश रक्तवर्ण अर्श रक्तज होते हैं।</p>
+<p>अवण परीक्षा--- उदरावरणशोध में यकृत-प्लीहा के प्रदेश में घर्षणघ्वनि सूनाई पड़ती है। अन्त्रघात में घ्वनि का अभाव हो जाता है इसे निस्तब्व उदर ( Silent abodomen ) कहते हैं।</p>
+<p>यान्त्रिक परीक्षा-जीर्ण और कठिन रोगों में 'क्ष' किरण, बहुदन्त्रदर्शक, गुददर्शंक, अन्त्रनलिकादर्शक आरि यंत्रों द्वारा पेरीक्षा की जाती है।</p>
+<p>यक्त</p>
+<p>यकृत् मुख्यतः दक्षिण कुक्षिप्रदेश में रहता है। इसका वाम पिण्ड हृदयाधरिक प्रदेश से होकर वाम कृक्षि तक फैला रहता है।</p>
+<p>चित्र ११- यफ्रुत का मन्दघ्वनि-क्षेत्र</p>
+<p>३. पंचम पर्शका</p>
+<p>१. ऊर्ध्वसीमा</p>
+<p>२. अभःसीमा</p>
+<p>४. पष्ठ पर्श्वका</p>
+<p>६. दशम पर्शका ७. दादश पर्शका</p>
+<p>५. नवम पर्शका उत्तान मन्दघ्वनि-क्षेत्र हलके रंग से तया गंभीर मन्दव्वनि-क्षेत्र गहरे रंग से निदिष्ट है।</p>
+<p>बह्वनिलाः शुष्काश्चिमचिमान्विताः ।</p>
+<p>१. 'गरांकराः</p>
+<p>क्लानाः श्यावारुणाः स्तब्धा विश्वदाः परुषाः खराः ॥</p>
+<p>मिथोविरुहहा वक्रास्तीचणा विस्फुटिताननाः ॥</p>
+<p>बिःबीखर्जू रक्केन्धुकार्पासीफलसन्निभाः</p>
+<p>केचित कदम्बयुष्णमाः केचित सिन्दार्थकोपमाः ।’</p>
+<p>यकृत् की परीक्षा मुख्यतः दर्जन, स्पर्शन और आकोठन से होती है । कभी- कमी यान्त्रिक परीक्षा भी करनी पडती है।</p>
+<p>परीक्षा :-- दर्शन-परीक्षा में निम्नांकित बातों पर घ्यान देना चाहिए :---</p>
+<p>१. यकृत् विकारों में प्रायः कामला हो जाता है जिसके कारण खर्वप्रथम नेत्र तचा मुत्र और पण्चात् समस्त घरीर में पीलिमा उत्पन्न होती हैं। अतः वकुत् विकार का सन्देह होने पर कामला पर व्यान अवश्य जाना चाहिए । इसका विस्तृत वर्णन वर्ण-परीक्षा में किया जा चुका है।</p>
+<p>२. यकृत् के ज़णशोध में सींस लेने पर वक्ष का पूरा विस्तार नहीं होता और पीड़ा होती है। यकृत् का निचला किनारा आस-प्रश्वास के साथ नीचे-ऊपर गति ‘ करता प्रतीत होता है। अतः रोगी को भ्वास लेने के लिए आदेश देकर उसके वक्ष की गति तथा उसके साथ यकृत् की गति पर घ्यान देना चाहिए।</p>
+<p>२. यकृदाल्युटर तथा प्रतिहारिणी अवरोध में मुखमंडल एवं उदर पर सिरायें फूल जाती हैं और स्पप्टतः प्रतीत होने लगती हैं। इन्हें देखना चाहिए।'</p>
+<p>४. यक्रत् के अबुंद, विद्रघि आदि का परिज्ञान क्ष-किरण-परीक्षा से करना জানিত ৷</p>
+<p>रपर्शनः - स्पर्शन-परीक्षा से यकृत् को वृद्धि, घूल, अर्वुद आदि का झान होता है।</p>
+<p>१. यहाद वृद्धि-- रोगी के दाहिनी ओर खड़े होकर दाहिना हाथ ओणि- फलक की जजनवारा के ठीक ऊपर उदर के समानान्तर रखिये। वहाँ से ऊपर जीर भीतर की ओर दवाते जाइये । यदि यकुत् बढ़ा होगा तो तर्जनी अंगुलि पर सर्वं प्रथम उसकीं अधोधारा का स्वर्श प्रतीत होगा, अन्यया नहीं । सामान्यतः</p>
+<p>'वित्तोत्तरा बीट्युखा स्क्रपीतासिनप्रभाः।</p>
+<p>तन्वसम्नातिणो विस्नास्तनचो उदवः श्रथाः॥</p>
+<p>धाः जिताय सरलण्डलको को वरकसंनिभाः</p>
+<p>रलेप्सोरवणाः महासूला घना सन्दद्वाः सिताः।</p>
+<p>उस्सचोपचितदिनम्घस्तब्वनू त्रग्रहश्यिराः</p>
+<p>पिण्छलाः स्तिमिताः श्रूपगाः कण्डवाज्याः स्पर्शनप्रियाः i</p>
+<p>करीहपनसास्थ्यासास्तथयोस्तनसनिभाः 'रक्तवानि न्यग्रोधप्ररोहचिद्रं मकाकृणन्तिकाक्तलसद्दशानि पित्तलखणानि च (जु.नि.२)</p>
+<p>१. 'उदरप्रहणवर्ण विवर्ण वा बीलहरितहारिद्रराजिमद्ववात, एवसेब यङ्गद्षि</p>
+<p>वसिगपार्श्वस्थं अर्थात् ।’</p>
+<p>( च. चि. ११) किया जा सकता है, केवल वृद्धि होने पर वह बाहर था जाता है। बच्चों में स्वभावतः कुछ बड़ा होने से वह पर्शुंकातोरण के नीचे रहता है और उदर में प्रतीत किया जा सकता है।</p>
+<p>२. यकुच्छुल-यकृत् बड़ा होने पर उसके पृष्टमाग को अंगुलियों द्वारा दबा कर स्पर्श-पीड़ा, श्लक्ष्णता-खरता, अर्बुद एवं स्पन्दन का पता लगाना चाहिए । यकृत् में कोई व्रणशोध होने पर वहाँ दवाने से पीड़ा होती है । यकृ- द्दाल्युदर' में यकृत की वृद्धि समान रूप से होती है और पूष्ठ भाग पलक्षण-रूप होता है। यकृत के कैन्सर में पुष्ठभाग पर अनेक ग्रन्थियां होती हैं जिनके कारण यकृतप्रदेश उज्बड-खाबड प्रतीत होता है। हद्रोग ( त्रिपत्रक रक्त-प्रत्यावर्तन ) में समस्त मकृत प्रदेश में स्पन्दन का अनूभव किया जा सकता है।</p>
+<p>आकोठन - यक्वत् ठोस होने के कारण आकोठन करने पर इसकी घ्वनि मन्द होती है। अतः ऊपर की कोर फुफ्फुसों से आकोठन प्रारम्भ कर नीचे की वोर क्रमशः स्तनरेखा से अंसरेखा तक आने से जहाँ मन्द घ्वनि प्रारम्भ होती है वहां यहत की ऊर्घ्वधारा समझनी चाहिए। नीचे की बोर उदर में भी रिक्त घ्वनि होती है । वहां से आकोठन प्रारम्भ कर ऊपर की ओर बढ़ना चाहिए । यकुत् की अघोधारा से मन्द ध्वनि प्रारंभ हो जाती है ! इस आकोठन विधि से यकूत के उत्तान मन्दक्षेत्र ( Area of Superficial dullness ) का पता लगता है।</p>
+<p>यकृत विद्रधि या ग्रंथि आदि में अधिक गंभीर आकोठन करना पड़ता है जिससे फूपफूसों के द्वारा आवत यकृत् प्रदेश की गम्भीर मन्दच्वनि ( Deep Dullness) का पता चलता है।</p>
+<p>यकृत-क्षेत्र</p>
+<p>स्तनरेखा</p>
+<p>अंखरेखा उत्तान सन्दच्चनि-क्षेत्र -</p>
+<p>कंक्षारेखा ऊर्घ्वधारा---</p>
+<p>१०वीं पशुंकापर</p>
+<p>द वीं<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">2</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">3</a></sup><sup id="fnref:p150-3"><a class="footnote-ref" href="#fn:p150-3">4</a></sup> पूर्ण भोजन, मलसंचय, स्थूल वपा, पेशी-काठिन्य एवं उदरशोध के कारण यकृत् की परीक्षा में कठिनाई होती है। अतः प्रातःकाल शौच के अनन्तर खाली पेट उपयुक्त स्थिति में यक्कत की परीक्षा करनी चाहिए। निम्नांकित अवस्थाओं में यक्कत् का मिथ्याक्षय प्रतीत होता है- १. वायु के द्वारा आमाशय या अन्त्रों का प्रसार। २. यकृत्स्नायुकोष का संकोच। ३. वातोरस । ४. आमागय या अंत्र के विदार से उदरावरण में वाय, भर जाना । निम्नांकित अवस्थाओं में यकृत के स्थानच्युत होने से उसकी मिष्यावृद्धि प्रतीत होती हैं- १. वातोरस, फूफ्फूसावरणशोय आदि। २. वक्षीय अर्बुद । ३. हृदय-प्रसार या हृदयावरण में जल भर जाना । अतः यक्वतू की परीक्षा करते समय उपर्युक्त बातों पर अवस्य घ्यान रखनाः पाहिए ।</p>
+<p>पित्ताशय ( Gall bladder ) स्पर्शन-रोगी को सीधा लिटाकर तथा जानुओं को ऊपर की ओर मोड़ कर रोगी को सांस लेने को कहें या रोगी बैठ कर थोड़ा आगे की ओर मुक जाय भौर जानुओं छो भी मोड़ ले। रोगी जव गहरी सांस ले तब अंगुलियों से दक्षिण पर्शुकाओं के नीचे दबावें। यदि पित्ताशय बढ़ा होगा तो नवम दक्षिण पशुंका- तदणास्थि के अग्रभाग पर एक पीड़ायुक्त गोलाकार ग्रन्थि के रूप में प्रतीत होगा । श्वासप्रश्वास के साथ इसकी गति ऊपर नीचे भी होती है किन्तू पार्श्व में गति नहीं होती । अधिक वृद्धि होने पर आकोठन के द्वारा इसमें मन्दध्वनि मिलती है मोर इसका विस्तार दक्षिण श्रोणिखात ( Right iliac fosea ) तक होता है। कैन्सर होने पर उसका ५४ भाग कड़ा और ग्रंथियुक्त प्रतीत होता है। यदि पित्ताशय अधिक नहीं बढ़ा हो और केवल शोय हो तो दक्षिण उवरदण्डिका के कर्ष्य भाग में काठिन्य मालूम होता है। यदि यक्नत् की अघोषारा की सीम मागों ६ रो० प० वि० पर पीड़ा हीती है, अन्य भागों में नहीं । पीड़ा के कारण रोगी गहरी सांस भी नहीं ले सकता । इसे मर्फी का चिह्न ( Murphy's sign ) कहते हैं ।</p>
+<p>पित्ताशय के रोगों में पीड़ा फैल कर पीठ की ओर भी जाती है। अतः ११-१२वीं दक्षिण पर्णुंका. ५ वीं और प वीं वक्षीयकशेरकंटक तथा पृष्ठवंशीय पेशियों (विशेषतः दक्षिण भाग की) पर विशेष घ्यान देना चाहिए । पित्तनलिका- शोथ में वक्षोस्थि का अग्रपत्र दबाने से पीड़ा होती है इसे अग्रपत्र-चिह्न (Xiphoid Sign) कहते हैं । पित्ताशय को वृद्धि पित्ताश्मरी तथा अग्न्याशयार्बुद के कारण होती है। यदि पित्ताशयवृद्धि के साथ-साथ कामला भी हो तो पित्ताश्मरी नहीं होगा अन्य कारण होगी । यदि पित्ताश्मरी के साथ कामला हो तो पित्ताशय-वृद्धि नहीं होगी । इसे कार्वोजियर का नियम ( Courvoisier's Law ) कहते हैं।</p>
+<p>अवण-कभी-कभी श्रवण परीक्षा के द्वारा पित्ताशयशोध में वहां घर्षण- घ्वनि सुनाई पड़ती है।</p>
+<p>यान्त्रिक परीक्षा-क्ष-किरण द्वारा पित्ताग्मरी, अर्बुद आदि तथा पित्ता- शयदर्शन यंत्र ( Cholecystograph ) द्वारा पित्ताशय की क्रिया की परीक्षा की जाती है।</p>
+<p>प्लीहा</p>
+<p>दर्शन-प्लीहावृद्धि अधिक होने पर दर्शन-परीक्षा दारा प्लीहा के प्रदेश में उभार प्रतीत होता है जो ख्वास के साथ गति करता है।</p>
+<p>स्पर्शन रोगी को शय्या पर सीधा लिटा कर उसके दाहिनी ओर खड़े हो जाँय । बायाँ हाथ उदर के ऊपर से ले जाकर वाम एकादश पशुंका के पीछे रक्खें । दाहिना हाथ उदर के समानान्तर रक्खें तथा अंगुलियाँ ११ वीं पशुंका के नीचे रहें। रोगी को गहरी सांस लेने कहें और बायें हाथ से ऊपर की ओर<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">5</a></sup> हरेगा। प्लीहा के बढ़ने पर उसकी पश्चिम घारा और पूछवंशीय पेशियों के बीच गवकाश स्पष्ट हो जाता है जिसमें अंगुलियां प्रविष्ट की जा सकती हैं। कभी-कभी प्लीहा की यथार्थ वृद्धि न होने पर भी विक्रत वक्ष, फुफ्फूसावरण- गोय, वातोरस आदि के कारण स्थानच्युति होने पर प्लीहा का स्पर्श प्रतोत होता है। आफोठन - स्वमावतः प्लीहा पर्युकावलय के भीतर नवीं पर्युका की ऊर्व- ारा से ११वीं पर्युका की अघोषारा तक वाम कुक्षि में वक्षीय एवं अंसीय बाओं के बीच रहती है। इसका अपरी है भाग फुफ कुस से आवृत रहता है। वाम कक्षा के मध्यभाग से तिरखे सामने और नाचे की ओर नामि तक यदि क रेखा (Gairdner's line) खींची जाय तो इस समस्त रेखा पर आकोठन से नभावतः रिक्त घ्वनि मिलनी चाहिए । सामान्यतः प्लोहा इस रेखा के पोछे रहती किन्तु वृद्धि होने पर यह रेखा के मध्यम तथा निम्न तृतीयांशों के संधिस्यज को गर्श करने लगती है और वहाँ आकोठन करने पर मन्दव्यांने मिलने लगती । प्रश्वास के बाद आकोठन परीक्षा करना अच्छा है क्योंकि इस समय फूफ्कुस ाली होने से प्लीहा अधिक अनावृत होती है। कमी-कभी आई फुफ्फुसावरणशोथ या वाम फुफ्फुस के सान्द्रीमवन से प्लीहा- दि के समान मन्द व्वनि मिलतो है। इसके विपरीत, वातोरस या कोष्ठवात के ारण मन्दघ्वनि का क्षत्र कम मालूम होता है। अमगगील प्लीहा (wandering pleen ) या उसका सहज अभाव होने पर गन्दव्वनि बिलकुल नहीं मिलती । रीक्षाकाल में इन बातों पर भी व्यान रखना चाहिए ।</p>
+<p>रक्तवह संस्थान द्शॉन-रोगी की शय्या के पायताने खड़े होकर सावधानी से दर्शन परीक्षा रनी चाहिये । इसमें निम्नांकित बातों पर ध्यान देना चाहिए- १. 'तस्य श्रीहा कठिनोऽष्ठीलेवादौ वर्धमानः कण्छपसंस्यानः उपछभ्यते । स चोपेश्वितः क्रमेण क्रमिं जठरमरन्य धिष्ठानं द परिचित्रन्तु वरमभिनिवर्चयदि।</p>
+<p>( च. चि. १३)</p>
+<p>१. रोगो की आकृति- यद्यपि अष्टस्थान-परीक्षा का वर्णन हो चुका है। तथापि हृद्रोग में विशेषतः इस प्रकरण में उसे पुनः देखना आवश्यक है। निम्नांकित आकृतियां हृद्रोग की दृष्टि से महत्त्वपूर्ण हैं-</p>
+<p>रक्ताभ मुखमण्डल-जन्मोत्तर द्विपत्रकपाटीय संकोच में।</p>
+<p>अविकसित देह तथा रक्ताभनील आक्वति--सहज पुपफुसकपाटीय संकोच में।</p>
+<p>क्षीण देह, गुष्क आकृति, उभरी शंसीय घमनियां —हद्रक्तवह अवकर्ष में ।</p>
+<p>पीताभ, मृत्तिकावणँन, चिन्तित मुद्रा-संक्रामक हृदन्तः शोथ में ।</p>
+<p>बृहत् श्वेत मुखाकृति-वृक्क रोग में।</p>
+<p>नीलाभ आकृति - सहज द्विपत्रकपाट-विकार तथा हुत्कार्यावरोष में ।</p>
+<p>चिन्तित मुद्रा - हच्छल में।</p>
+<p>पाण्डुर, शोथयुक्त आकृति- हृदयावरणशोथ में देखा जाता है।</p>
+<p>२. शरीर की स्थिति - हुद्रोगों में प्रायः रोगी दुर्बल हो जाता है और श्वासकष्ट का अनुभव करता है। अतः वह तकिये के सहारे बैठकर ( आसोन- स्थिति में ) सांस लेता रहता है । जीर्ण हुद्रोगों में अंगुलियों का अग्रभाग मुद्गर फे समान स्थूल हो जाता है। इसे 'मुद्गरीभवन' (Clubbing) कहते हैं। अव- एग्रंथि की वृद्धि भी देखनी चाहिए।</p>
+<p>३. चक्ष को आकृति-हृदय-प्रदेश की आकृति पर घ्यान देना चाहिए। सहज हु दरोग में यह उभरा हुवा होता है । हृदयावरणकी संसक्ति में संकोचकाल में हृदयाग्रभाग का वक्षप्रदेश भीतर की ओर खींच जाता है। इसी प्रकार ऊर्घा- माशयिक भाग तथा पृष्ठ में होता है। इसे 'ब्रोडवेन्ट का चिह्न' ( Broadbent's sign ) कहते हैं।</p>
+<p>४. सिराओं की स्थिति-सिराओं का उभार विशेषतः उदरप्रदेश तथा वक में प्रतीहारिणी सिरावरोघ के कारण होता है। सिराओं के स्पन्दन पर भी ज्यान देना चाहिए । विशेषतः प्रीवा सीर आमाशयिक प्रदेशों की सिरामों को अवश्य देखना चाहिए । महाधमनी-कपाट के प्रत्यावत्तन में ग्रीवा की सिराओं में तीव्र स्पन्दन होता. है। १ (क) इत्प्रतीघात का स्थान दुवंल और क्रश व्यक्तियों में हृत्अतीघात का स्थान स्पष्ट मालूम होता है। स्वभावतः यह पंचम पर्शुकान्तराल में मघ्याक्षकीय रेखा के आधा इच भीतर की ओर तथा मघ्यवक्षीय रेखा हे तीन इच को दूरी पर होता है।</p>
+<p>चित्र १२-हदय की स्थिति क. अन्तर्मातकाधमनी ख. प्राणदा नाडी तथा स्वरयन्त्रीय नाडी ग. प्राचीरिका नाडी ष. रसकल्या च. वाम अध्वकाधरीय धमनी छ. वाम अक्षकाधरीय सिरा ज. धमनीकुल्ला इ. फुफ्फुसी धमनी ट. फुफ्फुसी सिरा 3. श्वासप्रणालिका</p>
+<p>ब. सलिन्दपुल्छ</p>
+<p>२. द्र्य गुलं हृद्यम्'-( च. वि. ८ )</p>
+<p>(ख) स्वरूप-हत्प्रतीघात तीव्र ओर केन्द्रित या मन्द तथा प्रसरणभील है इसे भी देखना चाहिए। हृदय की वृद्धि होने पर हृत्प्रतीधात तीन्न हो जाता है।</p>
+<p>स्पर्शन-स्पर्शन के द्वारा हत्प्रतीघात के स्थान, स्वरूप ओर संख्या का ज्ञान किया जाता है।</p>
+<p>(क) हत्प्रतीघात का स्थान-हथेली को वक्ष पर चपटे रखकर हुत्प्रतीघात का प्रत्यक्ष करना चाहिए । उसके बाद अंगुलियों के अग्रभाग से असका निश्चित स्थान-निरूपण करना चाहिए । दर्शन-परीक्षा के प्रसंग में हृदय का प्राकृत स्थान बतलाया गया है किन्तु यह आयु के अनुसार विभिन्न होता है। बच्चों में ६ वर्ष की उम्र तक हृदयाग्र स्तन रेखा के बाहर प्रायः चतुर्थं पर्शुकान्त- राल में होता है। दक्षिणमाग में भी यह वक्षोस्थि की दक्षिण धारा के भी बाहर निफला रहता है। हृदयाग्र का निश्चित स्थाननिरूपण मध्याक्षकीय रेखा से किया जाता है। सामान्यतः वक्षोस्थि की मध्यरेखा से हृदयाग्र की दूरी नापी जाती है भीर फिर ग्रीवा की मध्यरेखा से वाम अक्षकास्थि के मध्यभाग तक नाप लिया भाता है। प्राक्ठत स्थिति में ये दोनों नाप समान होने चाहिए। कम से कम हुदयाग्र गो किसी भी दशा में इसके बाहर (बाई ओर ) नहीं होना चाहिए ) हृदयाग्र कभी-कभी पर्शुंका, के पीछे या दक्षिण पार्श्व में ( दक्षिणहृदयता-Dextrocardia ) होता है, तब परीक्षा में थोड़ी कठिनाई होती है।</p>
+<p>वातोरस या आईं फुफ्फुसावरणशोथ में हृदयाग्र नीचे की ओर हट जाता है। यदि ये विकार वामपार्श्व में हों तो हृदयाग्र वक्षोस्थि की दक्षिण धारा के भी बाहर चला जाता है। हृदयावरणशोथ, फूफ्फूससंकोच, आध्मान और उदरस्थ अर्बुंद के कारण हृदयाग्र ऊपर की ओर हट जाता है।</p>
+<p>( ख ) हत्प्रतीघात का स्वरूप-हत्प्रतीघात दो प्रकार का होता है:-- (१) तीव और केन्द्रित (२) मन्द और प्रसरणशील ।</p>
+<p>तीव हत्प्रतीघात हृदय-वृद्धि के कारण होता है और महाधमनी-रक्तप्रत्या- वर्त्तन, रक्तभाराधिक्य तथा हृदयावरणसंसक्ति में पाया जाता है। मन्द ओर प्रसरण शील हत्प्रतीचात हृदय विशेषतः उसके वाम निलय की दुर्बलता का सूचक है। यह निम्नांकित अवस्थाओं में मिलता है:---</p>
+<p>१. जब वाम निलय में रक्त पूरा नहीं आता, फलतः उत्तेजना कम होने से संकोच भी पूर्ण नहीं होता, यथा - द्विपत्रकपाटसंकोच ।</p>
+<p>२. हत्पेशी के दौर्बल्य से, यथा-हत्पेशीशोथ, मेदस हृदय आदि।</p>
+<p>३. हत्पेशी के विषाक्त होने से, यया - विषजन्य हत्पेशीशोथ ।</p>
+<p>वाम निलय की वृद्धि में हत्प्रतीघात नीचे और बाहर की ओर हट जाता है तया प्रतीघात तीव और प्रवल होता है। दक्षिण निलय की वृद्धि में हृदयाग्र तो प्राकृत स्थान में रहता है किन्तू आमाशयिक प्रदेश तथा निम्न पर्शुकान्तराल भागों में स्पन्दन होता है। हृदयविस्तृति में हृत्प्रतीघात अस्पष्ट और तरंगित होता है। वक्ष में पेशी तथा मेद के बाहुल्य से या वातोरस (Emphysema) के कारण हत्प्रतीघात स्पष्ट नहीं प्रतीत होता । मेदस हृदय में यह प्रतीघात अति क्षीण होता है। सजल हृदयावरणशोध तथा निलय-विस्तृति में प्रतीघात तरंगित होता है । हृदयावरण-संसक्ति एवं हृदय-वृद्धि के कारण संकोचकाल में हृत्प्रदेश भीतर की ओर खींच जाता है।</p>
+<p>(ग) हत्प्रतीघात की संख्या-हत्प्रत्रीघातों की संख्या ठीक से गिननी चाहिए और नाडी की गतिसंख्या से इसकी तुलना करनी चाहिए। हृदयगति नियमित होने पर दोनों में समानता होती है किन्तु अनियमित गति, अधिसंकोच या अलिन्दीय सूत्रमयता की अवस्थाओं में इन दोनों में विभिन्नता होती है। इस अन्तर को नाडीवेंभिन्य ( Pulse deficit ) कहते हैं।</p>
+<p>(घ) स्फूरण (Thrills) -- स्पर्शन के द्वारा स्फूरण की प्रतीति की जाती है तथा उसका निष्चित स्थान देखा जाता है। वह सान्तर है या निरन्तर पह भी देखना चाहिए।</p>
+<p>पर्वसंकोचकालिक ( Presystolic ) तथा प्रसारकालिक ( Diastolic ) स्फुरण द्विपत्रकपाटसंकोच में मिलता है । संकोचकालिक (Systolic) स्फुरण दिपत्रकपाट-रक्त प्रत्यावर्त्तन में हृदयाग्र पर, फ़ुफ़ुसीकपाट-संकोच में फ़ुफ़ुसीय स्थान पर तथा महाधमनीकपाटसंकोच तथा धमनीग्रंथि में महाधमनीकपाट के स्थान में प्रतीत होता है। इसके अतिरिक्त, हृदयावरणसंघर्ष, सहज हुद्रोग विशेषतः फूफूसीकपाट संकोच तथा अन्तर्निलयकपाटविकृति में भी पाया जाता है।</p>
+<p>( प ) अन्य रपन्दन--अन्य अंगों में स्पन्दन की परीक्षा भी स्पर्णन द्वारा करनी पाहिए। विशेषतः ग्रीवा, उदर, यक्कत्, प्लीहा के स्वदन को अवस्य देखना चाहिए । बाहवी घमनियों की स्थिति भी देखनी चाहिए । रक्तभाराधिक्य तथा हृदयवृद्धि में उनमें काठिन्य हो जाता है।</p>
+<p>आकोठन----आकोठन के द्वारा हृदय के स्थान तथा आकार का परिज्ञान जोता है। हत्प्रदेश में इस परीक्षा से मन्द घ्वनि मिलती है। यह मन्दता दो प्रकार की होती है :-- (१) उत्तान (Superficial), (२) गम्भीर (Deep) । प्रथम प्रकार की मन्द व्वनि हलके आकोठन से उत्यन्न होती है और इससे फुकुसों से बनायत हत्सेत्र की स्थिति का परिज्ञान होता है। वातोरस में यह नहीं मिलता । वितीय व्वनि गंभीर आकोठन से उत्पन्न होती है ओर इससे फुफुसों से सावृत हृदय प्रदेश का भी पता चलता है और इस प्रकार हृदय के आकार- निरूपण में सहायता मिलती है। प्राकृतं हृदय की दक्षिण धारा वक्षोस्थि के किश्वित बाहर की ओर, वामघारा हृदयाग्र के कुछ बाई ओर स्तनरेखा के भोतर को सोर, जर्ष्वधारा तृतीय पर्शुकान्तराल के समानान्तर होता है। गम्भीर मन्द- च्वनि का क्षेत्र उत्तान की अपेक्षा प्रत्येक पार्थ्व में हे इश्व तथा ऊपर की ओर १ इस अधिक होता है। हुद्रोगों के निदान में गम्भीर मन्दता का क्षेत्र अधिक महत्वपूर्ण है क्योंकि यह बाहरी कारणों से कम प्रमातित होता है । हृदयावरण में द्रवसंचय, हृदयविस्तृति, सद्रव फुफुसावरणशोथ, मध्यान्तरालीय अर्बुद या धमनी- ग्रंथि, फुफूस के अर्बुद, घनीभवन तथा संकोच में गंभीर मन्दघ्वनि का क्षेत्र बढ़ जाता है। इसके विपरीत, वातोरस, वायुकोषविस्तृति तथा सवात हृदयावरण में यह क्षेत्र कम हो जाता हे । आकोठन-परीक्षा में निम्नांकित कठिनाइयों को च्यान में रखना चाहिए :---</p>
+<p>१. वातोरस में मन्दता का पता ठीक नहीं लगता ।</p>
+<p>२. वाम फुफुस के सोत्रिक संकोच के कारण मी मन्दता उत्पन्न होती है जोर हृदय के तुल्य व्वनि मिलती है।</p>
+<p>३. वक्षः स्थ अर्बुद के कारण हृदय स्थानान्तरित होने से भी ध्वनि-निरूपण में कठिनाई होती है। ऐसी ही कठिनाई आर्द्र फुफुसावरणशोथ, जलोदर तया सम्य उपरबुद्धि में होती है।</p>
+<p>अचण-अवणयन्त्र (Stethoscope) को सहायता से हृदय की गति से उत्पन्न व्वनियों का प्रत्यक्ष करना चाहिए। चार क्षेत्रों में इन व्वनियों की परीक्षा की जाती है :--</p>
+<p>चित्र १३-हत्कपाटों का क्षेत्र म = महाधमनी कपाट फ = फुफ्फुसी कपाट त्रि = त्रिपत्रक कपाट द्वि = द्विपत्रक कपाट</p>
+<p>१. हृदयाग्र-पह द्विपत्रकपाट का क्षेत्र है।</p>
+<p>२ वक्षोस्थि का अधः प्रान्त- यह त्रिपत्रकपाटीय क्षेत्र है।</p>
+<p>३. दितीय दक्षिण पर्युकातरुणास्थि ( वक्षोस्थि से सटे हुए ) - यह महाधमनी कपाट का क्षेत्र है।</p>
+<p>४. दितीय वाम पर्युंकान्तराल ( वक्षोस्थि से लगे हुए )---फुफ्फुसीकपाट का क्षेत्र है।</p>
+<p>इन स्थानों पर प्रतीत घ्वनियों के द्वारा विशिष्ट कपाटों के विकारों का पता चलता है।</p>
+<p>सामान्यतः हृदय में दो घ्वनि मिलती है :-- १. प्रथम घ्वनि संकोचकालिक होतो है और स्वरूप में दीघं, मन्द और प्रबल होती है। हृत्प्रतीघात के स्थान पर पंचम पर्शुकान्तराल में यह घ्वनि सबसे स्पष्ट प्रतीत होती है। यह घ्वनि दो कारणों से उत्पन्न होती है :-- (१) निलयपेशी के संकोच से तथा (२) अलि- न्दनिलय-कपाटों के बन्द होने के कारण उत्पन्न कम्पन से । २. द्वितीय व्वनि प्रसारकालिक, ह्रस्व, तीव तथा प्रसरणगील होती है और हृदयाग्र एवं हृदयमूल भाग में द्वितीय पशुंकातरुणास्थि के समानान्तर सुनी जाती है। यह महाधमनी एवं पुफुसीय अर्धचन्द्र कपाटों के बन्द होने-से उत्पन्न होती है। कभी-कभी प्रसारकाल में एक तृतीय घ्वनि भी प्रतीत होती है जिसका स्पष्ट परिज्ञान हृदय- घ्वनि मापक यंत्र ( Cardio-phono-graph ) के द्वारा किया जाता है । बच्चों में हृदयाग्र पर प्रथम घ्वनि हस्व तथा मूल भाग पर फुफुसीय द्वितीय घ्वनि तीव्रतर होती है। व्वनियों का क्रम भी अनियमित होता है, अन्तःश्वसन के समय ध्वनि तीवतर हो जाती है।</p>
+<p>हृदय के विकारों में प्रावृत हुच्छब्दों में परिवर्तन तो होता ही है अनेक नवीभ वैक्रत हुच्छब्द आविर्भूत हो जाते हैं। ये 'ममंरघ्वनि' कहलाते हैं। अतः श्रवण-परीक्षा से प्राकृत हुच्छन्द तथा वैकृत हुच्छन्द दोनों को देखना चाहिए ।</p>
+<p>(क) प्राकृत हुच्छब्दः---</p>
+<p>(१) हृदय के अग्रभाग पर- प्रथमध्वनिः—</p>
+<p>प्रथम घ्वनि निलयसंकोच तया अलिन्दनिलय कपाटों के बन्द होने के कारण होती है । अतः निलयपेशी के विकार तथा कपाटों के वैषम्य के कारण इस घ्वनि में विकार उत्पन्न होता है। यह विकार निम्नांकित चार प्रकारों का होता है-</p>
+<p>१. हस्वीभवन ( Shortening ) - कभी-कभी यह घ्वनि दितीय घ्वनि के सदृश ह्रस्व और तीव्र हो जाती है। यह निलयसंकोच की दुबंलता का सूचक है तथा व्रणशोथ, क्षय, विषमयता तथा द्विपत्रकपाटसंकोच में मिलती है।</p>
+<p>२. युग्मीभवन ( Reduplication ) - हृदय के वाम और दक्षिण भागों के कपाट जब एक साथ बन्द नहीं होकर क्रमगः बन्द होते हैं तब एक व्वनि के स्थान पर युग्म ध्वनियाँ थोड़ा अन्तर देकर होती हैं।</p>
+<p>३. क्षीणता ( Weakening )- हृदयावरणशोथ ( सजल ), वातोरस, इत्पेशीक्षय आदि विकारों में प्रथम घ्वनि क्षीण या अवरुद्ध हो जाती है।</p>
+<p>४. रुपान्तर ( Modification ) -- कभी कभी प्रथम व्वनि मर्मरध्वनि के साथ संयुक्त होती है या उससे पूर्णतः आवृत हो जाती है। वितीय ध्वनिः---</p>
+<p>१. स्पष्ट ( Distinct ) - यह बचों में मिलती है तथा फुफ्फ्सीय या सावदहिक रक्तभार की वृद्धि में होती है।</p>
+<p>२. युग्मीभवन ( Reduplication )- फुफ्फुसीय तथा सार्वदेहिक रक्त- भारों में जब अन्तर होता है और जब महाधमनीकपाट एवं फुफ्फुसीकपाट एक साथ बन्द नहीं होते तब यह घ्वनि मिलती है।</p>
+<p>३. तीव्रता ( Accentuation ) - फुफ्फुसी या सार्वदैहिक रक्तभार अति अधिक होने पर व्वनि तीव्र होती है।</p>
+<p>४. रूपान्तर ( Modification )- जब इस घ्वनि के साथ मर्मघ्वनि मिली रहती हे तथा द्विपत्रकपाटसंकोच में। हृदयाग्र पर एक और घ्वनि मिलती है जिसे त्रितयगति ( Triple Rhythm ) कहते हैं। इसमें हृदयाग्र के ठीक भीतर की ओर तीन स्पष्ट शब्द क्रमशः मिलते हैं। त्रितयगति भी दो प्रकार की होती है-मध्यम ( Canter ) अोर तीव्र ( Gallop ) । यह घ्वनियां हच्छन्दों के युग्मीभवन के कारण होती हें और निलय के कार्यारोध की सूचक हैं। विशेषतः वृक्कविकारजन्य हुद्रोगों में मिलती हैं।</p>
+<p>(२) हृदय के मूलआग पर --</p>
+<p>महाधमनी राव्द ( Aortic Sound ):-</p>
+<p>यह दितीयघ्वनि स्वभावतः हस्व, तीव्र और प्रसरणशील होती है तथा महाघमनीगत अर्डचन्द्र कपाटों के बन्द होने से उत्पन्न होती है । इसके विकार चार प्रकार के होते हैं-</p>
+<p>१. तीव्रता ( Accentuation )- रक्तमाराधिक्य में यह घ्वनि तीव्र हो जाती है।</p>
+<p>२. घण्टिकाघ्वनि ( Ringing )-महाधमनी के अर्बुद ग्रन्थि तथा कपाटों के विस्तार और काठिन्य में मिलती है।</p>
+<p>३. अयोग ( Absence )- कभी कभी महाघमनी शःद सुनाई नहीं पड़ता । यह स्थिति आघात, क्षय, एवं अनुपस्थिति के कारण कहाघमनी-कपाटों के न बन्द होने से होती है। कभी कभी ये कपाट इतने घीमे बन्द होते हैं कि उनसे कोई व्यक्त शब्द उत्पन्न नहीं होता ।</p>
+<p>४. रूपान्तर-मर्मध्वनि से संयुक्त होकर यह शब्द रूपान्तरित हो जातां है।</p>
+<p>फ्रफ्फ़सी शब्द ( Pulmonary Sound ):-</p>
+<p>यह दितीयध्वनि फुफ्फुसी कपाटों के बन्द होने से उत्पन्न होती है और हस्व, तीव एवं सहसा होती है। युवा व्यक्तियों में यह महाधमनी प्राज्द की अपेक्षा स्पष्ट होती है किन्तु बच्चों में यह उलटी ( तीव्रतर ) होती है। इसके विकार निम्तां- कित प्रकार के होते हैं---</p>
+<p>१. तीव्रता --- यह द्विपत्रकपाटसंकोच तथा अन्य फूफूसी विकारों के कारण फुफुसगत रक्तभार अधिक होने से होती है।</p>
+<p>२. युग्मीभवन - यह महाघमनी एवं फ़ूफ़्सी कपाटों के एक साथ वन्द न होने से होता है । दिपत्रकपाटसंकोच तथा अन्य फुफ़ुसी विकारों में मी मिलता है।</p>
+<p>३. रूपान्तर---मर्मर के साथ संयुक्त होने पर यह व्वनि रूपान्तरित होती है।</p>
+<p>(ख) वैकृत हुच्छब्द (Adventitious heart sounds or murmurs) ---</p>
+<p>हृदय में प्राक्तत ध्पनियों के अतिरिक्त जो अन्य बैकृत ध्वनियां प्रतीत होती हैं उन्हें मर्मरव्वनि कहते हैं। इन हुच्छव्दों की परीक्षा में निम्नांकित बातों पर ध्यान देना चाहिए।</p>
+<p>१. स्वरूप -- ममंरव्वनि उत्पत्ति की दृष्टि से दो प्रकार को होती हैं। (१) अन्तहर्दिक ( Endocardial ) - जो कपाट द्वार में उत्पन्न होती हैं। ( २ )) बहिहाँदिक ( Exocardial ) जो हृदय के बाहर उत्पन्न होती है । अन्तर्हादिक मर्मर भी दो प्रकार का होता है।</p>
+<p>१. रचनात्मक ( Organic )- यह कपाटों की रचनासंबन्धी विकृति के कारण होता है।</p>
+<p>२. क्रियारमक (Functional) - जो कपाटों की दुबंलता या कोमलता के कारण होता है। रचनात्मक विकारों से उत्पन्न घ्वनि भी दो प्रकार की होती है--- १. अवरोधज ( Obstructive ) - यह कपाटों के संकोच से उत्पन्न अवरोघ के कारण होती है।</p>
+<p>२. प्रत्यावर्तनजन्य ( Regurgitant ) - यह रक्त प्रत्यावर्तन के कारण जत्पन्न होती है। अवरोघज व्वनि रूक्ष तथा प्रत्यावर्तनज व्वनि कोमल होती है।</p>
+<p>अन्तर्हार्दिक मर्मर की विशेषतायें--</p>
+<p>१. यह कपाटों के नियत स्थान पर सर्वोत्तम प्रतीत होती है।</p>
+<p>२. इनका प्रसार एक निश्चित दिशा में होता है.</p>
+<p>३. इनका स्वरूप कठोर और भस्त्रिकाघ्मान के सहश होता है।</p>
+<p>वहिहादिक मर्मर की विशेषतायें---</p>
+<p>१. यह उत्तान होती है और ठीक श्रवणगंत्र के नीचे सुनाई पड़ती है।</p>
+<p>२. कपाट-क्षेत्रों के अतिरिक्त भी प्रतीत होती है।</p>
+<p>३ नियत दिशा में ही प्रसार नहीं होता ।</p>
+<p>४. इनका काल नियत नहीं होता ।</p>
+<p>५. गंभीर श्वसन या बाहरी दबाव से इनमें परिवर्तन होता है।</p>
+<p>अन्तहीदिक मर्मर कपाटों की विकृति में तथा बहिहादिक मर्मर हृदयावरण शोथ में दिखता है। अन्तर्हादिक मर्मरों में कुछ विशेष प्रकारों का वर्णन नीचे किया जाता हे-</p>
+<p>कियात्मक ममेर (Functional murmurs)-यह व्वनि कोमल स्वरूप की होती है और स्थिर या प्रसरणशील होती है। यह प्रायः श्वासकाल में सुनाई पड़ती है। रक्त विकारों में पाया जाता है। यह संकोचकालिक होता है और फुफुसी कपाठ क्षेत्र पर सर्वाधिक प्रतीत होता है। विशेषतः जब रोगी लेटा रहता है तब यह ठीक सुनाई देता है।</p>
+<p>रक्तवाहिनीगत मर्मर (Vascular murmurs)-यह महावमनी- रक्तप्रत्यावतन में मिलता है।</p>
+<p>अशक्तताजन्य ममर ( Atonicity murmurs )-यह व्वनि हृत्येशी- शोथ या रक्ताल्पता के कारण उत्पन्न अशक्तता के कारण द्विपत्रकपांट के प्रसार से होती है।</p>
+<p>२. उत्पत्ति काल-मर्मर घ्वनि हत्कार्यचक्र के किस काल में उत्पन्न होती है यह भी महत्वपूर्ण है क्योंकि इससे विक्रति का ठीक-ठीक पता चलता है। काल की दृष्टि से मर्मरष्वनि तीन मागों में विभक्त है-</p>
+<p>१. संकोचकालिक ( Systolic )</p>
+<p>२. प्रवंसंकोचकालिक ( Pre-Systolic )</p>
+<p>३. प्रसारकालिक ( Diastolic )</p>
+<p>प्रसारकालिक भी पूर्व, मध्य और अन्त इन तीन भागों में विभक्त है। विभिन्न कपाटों के क्षेत्र में उत्पन्न मर्मरष्वनि का काल क्रम से नीचे दिया जाता है---</p>
+<p>१. द्विपत्रकपाटीय मर्मर - ( क ) अवरोधज -- प्रसारकालिक</p>
+<p>( ख ) प्रत्यावत्तांनज - संकोचकालिक</p>
+<p>२. त्रिपत्रकपाटीय मर्मर-(क) अवरोधज-संकोचकालिक । यह बहुत कम मिलता है।</p>
+<p>३. महाधमनीकपाटीय मर्मर-( क ) अवरोधज-संकोचकालिक</p>
+<p>( स ) प्रत्यावर्त्तनज-प्रसारकालिक मिलता है। a a Ta</p>
+<p>क. पूर्वसंकोचकालिक मर्मर ख. प्रसारकालिक मर्मर</p>
+<p>चित्र १४ ३ उत्पत्तिस्थान-ममंरष्वनि किस स्थान पर सुनाई पड़ती है यह उस क्षेत्रीय कपाट की विकृति का सूचक होता है। अतः ममर के उत्पत्तिस्थान का विचार अवश्य करना चाहिए। ४. प्रसार ( Conduction ) - ऊपर वतलाया गया है कि अन्तर्हादिक ममंरघ्वनियां एक नियत दिशा में फ़ैलती हैं, अत: उनके विनिश्चय में प्रसार की दिशा का ज्ञान अतीव सहायक होता है यया--- १. दिपत्रकपाटीय ममंर (प्रत्यावत्तंनज)-कक्षा या अंस की ओर फैलता है। २. महाघमनीकपाटीय मर्मर ( अवरोधज )-- धमनियों में रक्तप्रवाह के साथ फैलता है। महाधमनीकपाटीय मर्मर ( प्रत्यावर्त्तनज ) -- वक्षोस्थि के अवः प्रान्त तक फलता है। ३. त्रिपत्रकपाटीय मर्मर (अवरोधज)-वक्षोस्थि के अधः प्रान्त में सर्वोच्च होता है । ४. फुफुसीकपाटीय ममरंर---सिराओं में स्पन्दन के रूप में फैलता है। ५. प्रभाव-प्राकृत हुच्छब्दों पर मर्मरघ्वनियों का क्या प्रभाव पड़ता है यह भी महत्वपूर्ण है। श्रवणयंत्र द्वारा यह देखना चाहिये कि ममंरघ्वनियाँ प्राकृत हुच्छन्दों के साथ मिल कर रहती हैं या उन्हें विलकुल स्थगित कर पूर्णत: अपना आधिपत्य कर लेती है। कपाटों की विक्रति किस सीमा तक हुई है इसका -पनिजान इससे होता. है।</p>
+<p>१. हदय-शक्ति की परीक्षा ( Estimation of Myocardial efficiency ) -</p>
+<p>हृदय के सशक्त रहने पर उसका कार्य ठीक होता है और शारीरिक परिश्रम बढ़ने पर उसके अनुकूल उसकी क्रिया भी बढ़ जाती है और कोई कष्ट प्रतीत नहीं होता । हत्पेशी की दुर्बलता में थीड़े परिश्रम से ही खास कष्ट का अनुभव होने लगता है। अत्यधिक दुर्बलता में तो लेटे-लेटे भी दम फूलता रहता है। अतः श्वासकष्ट का लक्षण हृदयशक्ति की परीक्षा में महत्वपूर्ण है। इसका लक्षण नाड़ी की तीव्रता है जो परिश्रम के बाद होती है। परिश्रम करने पर यदि नाड़ी की गति अधिक बढ़ जाय तो वह हृदय की दुर्बलता का सूचक है।</p>
+<p>हृदयशक्ति की परीक्षा की विधि यह है--रोगी के गरीर का भार ले लें और उसे आराम कूर्सी पर लिटा दें। इस स्थिति में नाड़ीगति, संकोचकालिक रक्त- भार तथा श्वसन को देखकर विवरण लिख लें। अब उसे आधे मिनट में बीस फीट सीढ़ियों पर चढ़ने को कहें और जब यह कार्यं सम्पन्न कर वह आराम कुर्सी पर आ जाय तब नाड़ी, रक्तभार और श्वसन पुनः देखें। जबतक ये तीनों' प्राकृत स्थिति में न आ जाय तब तक प्रति मिनट इन्हें देखते रहे। सामान्यनः हृदय ठीक रहने पर कार्य के साथ ये तीनों बढ़ने चाहिए और कार्य के बाद तीन मिनट के भीतर अपनी प्राकृत स्थिति में पूनः आ जाने चाहिए । यदि हृत्पेशी रुग्ण हो तो रक्तभार नहीं बढेगा या कम हो जायगा। अत्यन्त दुर्बल रोगियों में जिसे अत्यल्प आयास से ही श्वासकष्ट होता है यह परीक्षा नहीं करनी चाहिए ।</p>
+<p>२. यान्त्रिक परीक्षा--विद्यतृहन्मापक ( Electro-cardiograph ), क्ष-किरण (X-ray) आदि यन्त्रों के द्वारा हृदय की स्थिति का अध्ययन करते हैं।</p>
+<p>उवसनसंस्थान</p>
+<p>द्रांन - श्वसनसंस्यान के विकारों में सर्वप्रथम मुखनासा और गजे की परीक्षा करनी चाहिए। नासाशें में क्वासकष्ट तथा गलशोष, उपजिह्विकाशोथ एवं काकलकवृद्धि से कास होता है। अधिनासीय प्रन्थि ( Adenoids ) के सारा नासगत श्वसनपथ अवरुद्ध होने पर रोगी मुख खोल कर श्वास लेता है। यह विशेषतः बच्चों में देखा जाता है।</p>
+<p>चित्र नं० १५-अधिनासीय-प्रन्थिजन्य आकृति दर्शन-परीक्षा के लिए रोगी को पूर्ण प्रकाश में खड़ा कर या बैठा कर गैंसीर खास लंने को कहे और तब वक्ष की गति को घ्यान से देखें। दर्शन के दारा विकृति के अधिष्ठान-निरूपण के लिए वक्ष के कुछ पृष्ठगत शारीर विभाग निष्चित केये गये हैं। वक्षोस्थि के ऊर्घ्व भाग और मध्यभाग के सन्धिस्थल पर एक उभरी रेखा रोती है जो दितीय पर्शुका-तरुणास्थि के सामने पड़ती है। इसके सहारे ऊपर- तेचे पशुँकाओं की गणना में आसानी होती है। स्तन-चूचुक चतुर्थ पशुंका रुणास्थि के जरा बाहर की ओर उसके तया पर्गुका के सन्धिस्थल पर होता है। ष्ठभाग में अंसफलक का अधःकोण सप्तम पर्श्नका को ढँकता है। अंसफलक के रघःकोण से नीचे की ओर जो रेखा खींचो जाती है वह ‘अंसीय रेखा’ कहलाती । अंसफलक के आघार पर पूछभाग तीन भागों में विभक्त है---‘अंसोत्तरिक, १० रो० प० चि० अंसीय तथा अँसाघरिक । अंसीय भाग भी अंसकण्टक के द्वारा दो भागों में विमक्त हे- उर्घ्वकण्टकीय तथा अधःकण्टकीय ।</p>
+<p>दर्शन-परीक्षा के द्वारा निम्नांकित बातों का पता लगाते हैं---</p>
+<p>१. श्वसन की संख्या- प्रति मिनट, श्वास की संख्या देखनी चाहिए । स्वभावतः क्वास की संख्या प्रति मिनट १४-२० होती है। साथ ही नाड़ी और श्वास का पारस्पहिक अनूपात भी देखना चाहिए । सामान्यतः श्वास-नाड़ी में १:४ का अनुपात होना चाहिए । न्युमोनिया आदि श्वासकष्ट के रोगों में यह अनुपात विषम हो जाता है।</p>
+<p>२. श्वसन का स्वरूप-स्वसन तीन्न या मन्द, गंभीर या उत्तान और नियमित या अनियमित है इसकी परीक्षा करनी चाहिए । अत्यधिक श्वासकष्ट में नासाफलक भी प्रसारित होते रहते हैं अतः इनको भी देखना चाहिए । रोहिणी तया म्वासपय के अवरोध में श्वसन काल में पर्शुकान्तराल भीतर की ओर खिचते हैं। ब्रांकोन्यूमोनिया में प्रस्वास नादमय होता है'।</p>
+<p>३. वक्ष की गति - ख्वसन के समय वक्ष के सब भागों की गति समान अोर निर्वाध होनी चाहिए । यदि किसी भाग में गति नहीं होती तो वहाँ फ़ूफ़ूस में फ़ूफ़ूसावरणशोथ, न्यूमोनिया, सौत्रिकार्बुंद आदि विकार समझना चाहिए। जब फूफूसावरणशोथ आदि में वक्ष की गति से पीड़ा होती है या जब वक्ष की पेशियां निष्क्रिय हों तब वक्ष की गति नहीं होती और 'अौदर्य म्वसन' होता है। इसके विपरीत, जब महाप्राचीरा क्रियाहीन हो ( यथा उदररोगों में ) तब वक्ष को गति अत्यधिक बढ़ जाती है और स्वसन तीव तथा नादयुक्त होता है।</p>
+<p>४ वक्ष को आकृति-स्वस्थ युवा व्यक्ति के वक्ष का अनुप्रस्य छेद अण्डाकार होता है जिसकी लम्बाई पार्श्व की ओर अधिक होती है । बच्चों में यह</p>
+<p>१. शीतपादकरोच्छासशिखन्नश्वासश्च यो भवेत्।</p>
+<p>काकोच्छासश्च यो मर्स्यस्तं धीरः परिवर्जयेत ॥’</p>
+<p>(स.स.३१)</p>
+<p>‘तस्यचेदुच्छ्रासोऽतिदीर्घोऽतिहस्वो वा स्यात् परासुरिति विद्यात् ।’</p>
+<p>पर्श्वकाम्राणि गृहीस्वोरश्च मारुतः।</p>
+<p>२. 'वितत्य</p>
+<p>स्तिमितस्यायताचस्य सचो मुष्णाति जीवितम् ॥’</p>
+<p>( च. इ. १०) वृत्ताकार होता है । वृक्ष के दोनों पार्श्व समान होते हैं यद्यपि वस्तूतः दक्षिण पार्श्व वाम पार्श्व की अपेक्षा कुछ बड़ा होता है। वक्ष में कहीं गढ़ा नहीं होना चाहिए तथा अक्षक का उभार साधारण होना चाहिए । वक्ष की परिधि पूरुष की लम्बाई के अनुसार बदलती रहती है तथापि ४ के फीट लम्बे पुरुष के वस को परिधि अीसतन ३४-३४ इच होती है। गंभीर श्वसन-काल में यह १३-२ इच अधिक डो जाती है। वक्ष की कुछ सहज आकृतियाँ कुछ विशिष्ट रोगों के अनुकूल होती हैं पया कपोतवक्ष ( Pigeon-chest ) यक्ष्मा के लिए, गोलक वक्ष ( Barrel chest ) व ायुकोषविस्तृति के लिए, शुष्क वक्ष ( Rachitic chest ) अस्थिशोष के लिए आदि । रायापि इन रोगों के साथ इनका नियत सम्बन्ध स्थापित करना कठिन है। इनके अतिरिक्त, पक्षाकृति वक्ष ( Alar chest ) शंकाकृति वक्ष ( Funnel chest ) आदि भी महत्त्वपूर्ण है। विकार की दृष्टि से वक्षः स्थल को आकृति के निम्नांकित परिवतंन महत्त्वपूर्ण हैं--- (१) निम्नता या चिपिटता ( Hollowing or flattening )- अक्षकाघरीय भाग का दब जाना या चिपटा होना क्षय तथा ऐसे विकार का सूचक है जिसमें सोत्रिकता तथा फ़फ़ूस का संकोच हो जाता है। (२) उन्नतता ( Prominence )-वक्ष की दीवाल में उमार निम्नांकित कारणों से होता है- १. प्रष्ठवंश को वक्रता २. वक्ष के भीतर स्थित अबुंद, सिराबुंद, जल, विद्रधि, बात ३. हद्रोग ४. यकृत, प्लीहा, अर्बुद या विद्रधि-( उदरगत ) १. 'द्रशांगुलविस्तीणें द्वादशांगुलायामे पार्श्व, द्वादशागुलं स्तताम्तरं, द्वयक्रुलं स्तनपर्यन्तम्, चतुर्विंशत्यंगुलविंशालं द्वाद्शांगुलोत्सेधमुरः ।’ ( च. वि. ८ ) २. 'तथोरस्यवलीढानि न च स्यात् पृष्ठमायतम् ।</p>
+<p>'प्रेज्ञते यश्च विस्रान्तं सं जीवेत् पञ्चविंशतिम् ।'</p>
+<p>(स.स.१५)</p>
+<p>१. अवस्त्वक् वायुकोषविस्तृति, शोथ, मेदःसंचय तथा अर्बुद ।</p>
+<p>६. स्थानिक पेशीवृद्धि ।</p>
+<p>( ३ ) संकोच ( Contraction' ) वक्ष के पार्श्व का संकोच निम्नांकित अवस्थाओं में होता है :--</p>
+<p>१. न्यूमोनिया, रोमान्तिका, कुकूरखांसी आदि के बाद उत्पन्न सोत्रिकता ।</p>
+<p>२. प्रयोरस ।</p>
+<p>३. सौत्रिक यक्ष्मा ।</p>
+<p>३. फ्रुफुस संकोच ।</p>
+<p>इसके अतिरिक्त ।</p>
+<p>५. हत्प्रतिघात का स्थान और स्वरूप-भी देखना चाहिए । फ़ुफ़ुसा- वरण में द्रवसंचय होने पर तथा वातोरस के कारण हत्प्रतिघात विपरीत दिशा की खोर हट जाता है। सत्रिकता में वह उसी दिशा में खिच जाता है तथा वायु- कोषविस्तृति से वह आच्छन्न हो जाता है।</p>
+<p>इनके अतिरिक्त, महाधमभी क्षेत्र में स्पन्दन, सिराओं की स्थिति, हाथ और मुख मण्डल में नीलिमा तथा अंगुलियों की मुद्गरता पर भी घ्यान देना चाहिए।</p>
+<p>ल्पर्धन</p>
+<p>स्पर्शन परीक्षा के द्वारा दर्शन से परिज्ञात भावों की सम्पूष्टि होती है। इसके अतिरिक्त, निम्नांकित आवों की परीक्षा स्पर्शन द्वारा की जाती है।</p>
+<p>१. शब्दतरंग-स्पर्श (Vocal fremitus) - रोगी से १-२-३ गिनने को कहते हैं और उसी समय वक्ष पर हाथ रखते हैं। हाथों में मब्दतर कों की प्रतीति होती है । इसे शब्दतरङ्ग-स्पर्श कहते हैं । स्त्रियों और बच्चों में उच्च स्वर के कारण इसकी प्रतीति ठीक नहीं होती किन्तु युवा पुरुषों में इसका प्रत्यक्ष ठीक होता है। स्वभावतः यह फ़ुफ़ूस के अप्रभाग में वाम की अपेक्षा दक्षिण</p>
+<p>१. 'ओष्ठयोः पावयोः पाण्योर्चणोर्म्नपुरीषयोः।</p>
+<p>नखेष्वपि च वैवर्ण्यमेसत् चीणवलेऽब्रहत्॥'</p>
+<p>'युलसब्दअवाषोष्ठी शुक्लश्यावातिलोष्ठितौ।</p>
+<p>विकृत्वा यस्य वा नीछी न स रोगादु विमुख्यसे ॥ पार्श्व में अधिक तीव्र होता है। मूलभाग में कुछ मन्द किन्तु दोनों ओर समान होता है। शब्दतरङ्ग — स्पर्श की परीक्षा फुफ्फुस में स्थित ठोस और द्रव विकारों के विनिक्चय के लिए महत्वपूर्ण है । फुफ्फुस के ठोस होने पर ( यथा न्यूमोनिया, यक्ष्मा आदि में ) यह बढ़ जाता है और द्रव या वायु का संचय होने पर ( यथा सद्रव फुफुसावरणशोथ, उरस्तोय, वातोरस आदि में ) यह कम हो जाता है। इसकी कभी-वृद्धि के आघार पर विकार में परिणाम का भी निष्चय होता है। २. क्रजन-स्पर्श ( Rhonchial fremitus )-श्वासनलिकाशोध से उत्पन्न वालिक कास में कूजन घ्वनि का स्पर्श प्रतीत होता है ! ३. घर्षण-स्पर्शे (Friction)-तरुण फुफुसावरणशोथ और हृदया- वरणशोय में वर्षणघ्वनि का स्पर्श किया जा सकता है। ४. द्रवसंक्षोभ ( Splashing ) - उरस्तोय में पार्श्वपरिवर्तन से द्रवसंक्षोभ की प्रतीति होती है। ध. रूजा ( Tenderness )-पूर्यारस, पर्युकाभग्न, अधस्त्वक् वायुकोष विस्तृति, बाह्यार्बुद में वक्ष को छूने से पीड़ा होती है।</p>
+<p>आकोठन वायें हाथ की तर्जनी या मध्यमा अंगुलि को वक्ष पर समानान्तर रख कर दाहिने हाथ की मघ्यमा अंगुलि के अप्रभाग से उस पर हलका आघात करे । इस प्रकार ऊपर से आकोठन प्रारम्भ कर क्रमशः नीचे की और बढ़ता जाय और दोनों पाश्वों की तूलनात्मक परीक्षा करे जिससे स्वस्थ एवं अस्वस्थ पाश्वों का अन्तर स्पष्ट हो जाय । इसी प्रकार पृष्ठभाग की भी परीक्षा करे किन्तु उसके लिए रोगी बैठ कर आगे की ओर फ़ंक जाय और दोनों हाथों को भीतर की ओर मोड़ ले। पार्श्वभागों की परीक्षा के लिए रोगी हाथों को सिर के ऊपर उठा ले । फ़ुफ़ूस की प्राकृत व्वनि पीछे की ओर दक्षिण पार्श्व में ग्यारहवीं पर्श्रका की ऊर्घ्व घारा तक तथा वाम पार्श्व में उसकी अधोधारा तक मिलती है। गंमीर श्वसन में यह क्षेत्र एक इच नीचे तक चला जाता है और गंभीर प्रश्वास में एक इन्द जपर जा जाता है। pant ) होती है । इसमें निम्नांकित विकार होते हैं-</p>
+<p>१. घनध्वनि ( Dull )- फुफुस के ठोस होने पर यथा न्यूमोनिया, द्रव होने पर यथा सद्रव फुफुसावरणशोथ, फुफुसावरण की स्थूलता, अर्बुद में मिलती है।</p>
+<p>२.अतिसौपिरध्वनि (Hyper-resonant) - जब फ्रुपूस या फ्रुपूसा- वरण में अधिक वायु भरी होती है यथा वायुकोषविस्तृति, वातोरस ।</p>
+<p>३. आध्मातध्वनि (Skodaic Resonance)-जब फूफुसावरण में स्थित द्रव फुफुस के निचले भाग को दवाता है और ऊपरो भाग उसके ऊपर तरता है तब उसकी घ्वनि अत्यन्त सौषिर आध्मात आमाशय के सदृश होती है।</p>
+<p>श्रवण</p>
+<p>श्ररण यत्र ( Stethscope ) के द्वारा फुफुसीय ध्वनियों की श्रवणपरीक्षा फरनी चाहिए । इनमें निम्नांकित बातों का विचार करना चाहिए- श्वसित ध्वनि -</p>
+<p>सामान्यतः श्वसनकाल में फुफुसों में जो घ्वनि मिलती है उसे 'कोषीय घ्वनि' ( Vesicular or Respiratory murmur ) कहते हैं। यह कोमल तीव स्वरूप की होती है। इसकी विशेषता यह है कि श्वास और प्रश्वास काल में इस व्वनि में कोई व्यवधान नहीं होता तथा श्वास प्रश्वास की अपेक्षा तिगुना लम्बा होता है। यह घ्वनि बच्चों में स्वभावतः अतितीव्र होती है अतः युवा व्यक्तियों में भी जब तीन ध्वनि मिलती है तब उसे 'शैशव श्वसन' ( Puerile breathing) कहते हैं। दक्षिणपार्थ्व के ऊर्ध्वभाग में श्वासपथ एवं श्वास- प्रणालिका निकट होने के कारण ध्वनि अधिक व्यक्त होती है।</p>
+<p>जब फुफुस ठोस होता है तब स्वरयंत्र में उत्पन्न शब्द श्वासपथ एवं श्वास अणालिकाओं से होकर फुफुस के ठोस तन्तुओं से भी शोघ्र वाहित होता है और स्पष्ट सुनाई देता है। इसे 'श्वसनी ध्वनि' (Bronchial breathing) कहते हैं। परमां, न्यूमोनिया और कमी-कभी सद्रव फुफुसावरण शोथ में यह ध्वनि मिलती है। स्वभावतः यह ध्वनि वक्षोस्थि के ऊर्ध्वं माग में या प्रष्ठ में चतुर्थं वक्षीय फोलेरका के निकट सुमी जा सकती है। श्वसनी ध्वनि की दो विशेषतायें हैं जिनके और प्रश्वास की लम्बाई प्रायः समान होती है या प्रश्वास अधिक लम्बा होता है अोर दूसरा यह कि श्वास और प्रश्वास के बीच में एक स्पष्ट व्यवधान होता है। प्रसारित खानलिका या कोटर में एक विशिष्ठ प्रकार की मन्द खतसनी घ्वनि मिलती है जिसे कोष्ट्रीय घ्वनि ( Cavournous respiration ) कहते हैं । वस में अधिक वायु भरने से यथा वातोरस, बृहत् कोटर आदि में वायवीय व्वनि (Amphoric breathing) मिलती है। अत्युच्च श्वासनी घ्वनि को 'नलीय घ्वनि' ( Tubular breathing ) कहते हैं। २. श्वास और प्रश्वास को ध्वनियों का आपेक्षिक अनुपात- यद्यपि वस्तुतः श्वास की अपेक्षा प्रस्वास लम्बा होता है तथापि उसमें वार का वेग कम होने के कारण उसका अधिकांश श्रवणयन्त्र से सुनाई नहीं पड़ता। अतः श्रवण परीक्षा में श्वास प्रश्वास की अपेक्षा तिगुना लम्बा होता है। जब फुफुसी घातु की स्थितिस्थापकता नष्ट हो जाती है यथा वायुकोषविस्तृति में भौर जब उसकी वाहकता बढ़ जाती है यथा घनीभवन में तब प्रस्वास लम्या हो जाता है। ३. वाचिक ध्वनि ( Vocal resonance )- रोगी को १-२-३ गिनने को कहें और उस समय वस पर अयण-यण्य लगाकर वाचिक घ्वनियों की परीक्षा करें'। यक्षमा, न्यूमोनिया आदि में अब फफस धनीभत हो जाता है तब उसकी बाहकंता बढ़ जाती है फलतः वाणक घ्वनि भी तीव मिलती है। इसे 'तीव स्वसनीघ्वनि' (Bronchophony) कहते हैं। यह जब इतनी तीव हो जाती है कि बुदबूद (अतिमन्द ) उच्चारण से भी यह स्पष्ट प्रतीत होती हो तब इसे 'अतितीन्न श्वसनीघ्वनि' ( Whispering Pectoriluy ) कहते हैं। जब फुफुस और वक्षभिति के बीच में द्रव या वायु का संचय होता है ( यथा सद्रवं फुफुसावरणशोथ, वातोरस, या फुफुसावरण की स्थूलता में ) तष वाचिकव्वनि का ह्वास हो जाता है। जब फुफुसावरण में द्रव का संचय कम होता है या केवल ऊर्ज्वमाग में होता है तब उच्च स्वर से उच्चारित खन्दी का वाहन की आवाज के सहश व्वनि होती है। इसे अजध्वनि ( Aegophony ) फहते हैं।</p>
+<p>मुद्राघ्वनि या घण्टाघ्वनि ( Coin or bells-ound ) भी एक विशिष्ट वाचिक व्वनि है और वातोरस में मिलती है। एक रूपये को वक्ष पर रखकर दू उरे रुपये से आहनन करते हैं और उसो समय वक्ष के दूसरे भाग में कुछ दूरी पर श्रवण यंत्र से सुनते हैं। जब यह ध्वनि स्पष्ट प्रतीत होती हो तो यह विकार का सुचक है।</p>
+<p>वाचिक शब्दतरंगों का वहन श्वासनलिकाओं के पथ की प्रशस्ति पर निर्भर है। जब कभी श्वासपथ या उसकी शाखाओं में कोई बृहत् अवरोघ होता है ( यथा फुफुसमूलस्य अर्बुद में ) तब वाचिक म्वनि कम हो जाती है।</p>
+<p>४. चिशिष्ट वैक्तत ध्वनि ( Adventitious Sounds )-</p>
+<p>फुफुस एवं म्वासपथ के विकारों में अनेक प्रकार की विशिष्ट व्वनियां मिलती हैं जिनमें निम्नांकित मुख्य हैं-</p>
+<p>१. घर्षणघ्वनि ( Friction Sound )-फुफुसावरणशोध ( वातिक ) में फुफुसावरण के दोनों स्तरों के परस्पर रगड़ने से यह ध्वनि उत्पन्न होती है। यह घ्वनि-श्वास-प्रश्वास दोनों कालों में मिलती है।</p>
+<p>२. आर्द्र या बुद्बुद ध्वनि ( Rales ) - बड़ी श्वासनलिकाओं में श्लेष्मा या अन्य द्रव का आधिक्य होने से पानी में बुलबुले निकलने के समान घ्वनि होती है। जब छोटी श्वासप्रणालिकायें आक्रान्त होती हैं तब केशों को परस्पर रगड़ने के सदृश ध्वनि होती है। यह कर्करायन ( Crepitation ) कहलाती हैं। छोटी म्वासप्रणालिकाओं के विकृत होने से फुफुस के वायुकोष भी संक्रान्त हो जाते हैं। वतः यह व्वनि फुफुस के कफप्रषान विकार न्यूमोनिया, फुफुसशोथ आदि में मिलती है। कर्करायन व्वनि केवल क्वासकाल में मिलती है, प्रक्वास में नहीं ।</p>
+<p>यह व्वनियां जब वत्यल्प होती हैं तब थोड़ा खांसने के बाद रोगी जब ( Post-tussic rales ) कहते हैं।</p>
+<p>ପ୍ପ</p>
+<p>चित्र-१६ आई तथा शुब्क घ्वनियों का उद्गम</p>
+<p>१•वर्षर, शुष्कध्वनि</p>
+<p>२ वेणुध्वनि ३ अल्प आई ध्वनि ४ वेणुध्वनि 13. 34 3. शुष्क ध्वनि ( Rhonchi )-जीर्ण श्वसन विकारों में जब वात की प्रधानता से कफ शुष्क होकर श्वासपथ की अन्तःकला में जम जाता है तथा कम्पन होने से संगीतवत् ध्वनि होती है। इसे 'शुष्क ध्वनि' कहते हैं। यह श्वास रोग में मिलती है। शुष्कंध्वनि दो प्रकार की होती है---मन्द और तीन्न। मन्द घ्वनि में भारी घर्षराहट-सी आवाज होती है इसे 'घर्षर भूष्कघ्वनि' (Sonorous Rnonchi ) कहते हैं । जब व्वनि अतितीव सीटी बजाने के सदद होती हैं तब उसे 'वेग्राध्वनि' ( Sidilant or Whistling Rhonchi ) कहते हैं।</p>
+<p>परीक्षण में कठिनाइयाँ</p>
+<p>वक्ष की पञ्चेन्द्रिय-परीक्षा में निम्नांकित मुख्य कारणों से भ्रम होने की आशंका रहती है -- '</p>
+<p>१. वक्ष अतिक्रश या अतिस्थूल होने से ।</p>
+<p>२. वक्ष पर केशों की अधिकता ।</p>
+<p>३. वक्ष के अर्बुद, रक्तसंचय या वातसंचय ।</p>
+<p>४. फ़ुफ़ुस की वृद्धि ( Hypertrophy ) ।</p>
+<p>४. उदरावरण शोय ।</p>
+<p>६. उदर वृदि।</p>
+<p>यान्त्रिक-परीक्षा</p>
+<p>१. इवास-पशद्दांक ( Bronchoscope ) - झ्वासपथ का शोथ, अर्बुद, बहिः शल्य आदि विकारों के निर्णंय में इस यंत्र से बडी सहायता मिलती है। चिकित्सा में भी इसका उपयोग होता है ।</p>
+<p>२. झ-फिरण-- श्वासपथ तथा फुफुस के अनेक गंभीर और अस्पष्ट विकारों के निर्णय में क्ष-किरण का उपयोग किया जाता है जिससे भीतरी विक्वति का चित्र स्पष्ट हो जाता है।</p>
+<p>मूत्रवह-संस्थान</p>
+<p>वृक</p>
+<p>दर्शन-उदर के भीतर पृष्ठभाग की छोर स्थित होने के कारण वृक्कों की परीक्षा दर्शन द्वारा सम्भव नहीं है। वनक की अधोधारा का स्पर्श किया जा सकता है। स्पर्शन-परीक्षा के लिए रोगी सीधा लेट जाय और पैरों को ऊपर की ओर मोड़ ले जिससे उदर्य पेशियाँ शिथिल हो जाँय। वैद्य रोगी के दाहिनी ओर खड़ा हो जाय और बायाँ हाथ रोगी की पीठ की ओर, पर्ग्रकाओं के नीचे, कटिचतूरसा पेगी के ठीक बाहर की ओर रखे। दाहिना हाथ उदर के पूर्वपूछ पर, मध्याक्षकीय रेखा में, ठीक यकूत के नीचे समानान्तर और अंग्लियों को ऊर्ध्व मुख करके रक्खे । अब दाहिने हाथ को पीछे बायें हाथ की ओर दबा ले और साथ ही रोगी को गम्भीर श्वास लेने को कहे। वुक्क का निचला गोला किनारा दोनों हाथों के बीच में प्रतीत होगा ।</p>
+<p>जब वुक्क की स्नायु जिथिल होती है तब दाहिने हाथ से उसकी ऊर्ध्वधारा भी प्रतीत होगी और दुनक पूरी पकड में आ सकता है। इसे 'गतिशील वुनक' ( Movable kidney ) कहते हैं । जब वुक्क अत्यन्त शिथिल होकर नाभि के नीचे तक आ सकता है तथा उदरगुहा में स्वतंत्र संचरण कर सकता है तब उसे 'तरण शील वनक' ( Floating kidney ) कहते हैं।</p>
+<p>आकोठन - वक्क अत्यन्त भीतर स्थित होने से आकोठन परीक्षा के दारा उसकी धाराओं की निश्चिति अशक्य है तथापि वृक्क के अर्बुद में यह परीक्षा महत्त्वपूर्ण है। अबूंद में अम्त्र सामने की ओर हट जाता है जिससे आकोठन के द्वारा सामने तो रिक्त ध्वनि मिलती है किन्तू पार्श्व से निरन्तर पृष्ठ तक मन्द- ध्वनि मिलती है। प्लीहा और पित्ताशय की वृद्धि में इसके विपरीत पूर्वभाग में मन्दध्वनि तथा पार्श्व में रिक्तध्वनि मिलती है।</p>
+<p>यान्त्रिक-परीक्षा--क्ष-किरण से वृक्काश्मरी का पता लगता है। इसके अतिरिक्त, बस्तिदर्शंक यंत्र (Cystoscope) से वुक्क, गवीनी आदि की स्थिति का परिज्ञान होता है।</p>
+<p>बरित</p>
+<p>दर्शन-बस्तिप्रदेश में बस्ति की स्थिति का अवलोकन करना चाहिए । मुत्राघात में बस्ति फूली हुई होती हैं। . १. 'बरस्याध्माने तदासन्नदेशेषु परितोऽतिरुक्।'</p>
+<p>(मा० नि०)</p>
+<p>'नाभेरथस्तावाध्मानं</p>
+<p>जनयेत्तीव्रवेदनम् ।</p>
+<p>तन्मूत्रजठरं विद्याद्धोबस्तिनिरोधनम् ॥'</p>
+<p>(मा० नि०) होता है। बस्तिशैथिल्य में बस्ति के दबाने पर मूत्र बाहर आता है।</p>
+<p>यान्त्रिक परीक्षा - बस्तिदर्शक यन्त्र से बस्तिगत अश्मरी, अर्बुद आदि का पता चलता है। क्ष-किरण से भी परीक्षा की जाती है।</p>
+<p>मूत्रप्रसेक</p>
+<p>द्र्शन - समस्त मूत्रमार्ग का निरीक्षण करना आवध्यक है। पौरुषग्रंथि की वृद्धि में मूत्रमार्ग का वह भाग फूला हुआ प्रतीत होता है। पूयमेह तथा मूत्रप्रसेक शोध में मूत्रमार्ग शोधयुक्त, रक्तिम तथा पूययुक्त होता है। मूत्रक्रच्छ्र में मूत्र बूँद- बुँद कर आता है।</p>
+<p>रपर्शेन-स्पर्शन के द्वारा पौरुष ग्रंथि तथा मूत्रमार्ग के मार्दव-काठिन्य का निर्णय करना चाहिए । जीगं पूयशेह में मुत्रमागं में स्थायीकाठिन्य और संकोच हो जाता है ( Gleet ) तथा अन्न में मार्ग अवरुद्ध भी हो जाता है ।</p>
+<p>यान्त्रिक परीक्षा-- शलाका यन्त्र से मूत्रमार्ग के संकोच-विस्तार का परिप्रान होता है।</p>
+<p>प्रजनन संस्थान</p>
+<p>( १३ ) पुं-प्रजनन-यन्त्र</p>
+<p>হিাহন</p>
+<p>दर्शन-दर्शन परीक्षा में निम्नांकित बातों पर ध्यान देना चाहिए :---</p>
+<p>१. आकृति: शिश्न की वक्रता, उसके ऊपर सिराओं का उभार, अग्रभाग स्यूल तथा मूलभाग क्रश ये अतिमैथुन तथा अप्राकृतिक मैथुन के कारण होते हैं और क्लैब्य के सूचक हैं।</p>
+<p>१. 'पीडितस्त सुजेद्धारां संस्तम्भोद्वे छनात्तिमान् ।</p>
+<p>बस्तिकुण्डलमाहुस्तं घोरं राम्रविषोपमम् ॥’</p>
+<p>(मा. नि.)</p>
+<p>२. अन्तर्बस्तिमुखे वृत्तः स्थिरोःऽल्पः सहसा भवेत्।</p>
+<p>अश्मरीतुल्यस्ग्य्रन्थिर्म्त्रयन्थिः स उच्यते ॥’</p>
+<p>(मा. नि.)</p>
+<p>३. व्यायामाध्वातपैः पित्तं बस्ति प्राप्यानिलान्वितम् ।</p>
+<p>बस्ति मेढ्ं गुदं चैव प्रदृहेत् स्नावयेद्धः ॥</p>
+<p>मूत्रं हारिद्रमथवा सरक्तं रक्तमेव वा।</p>
+<p>(मा. नि.</p>
+<p>कुच्छात् पुनः पुनर्जन्तोरुष्णवातं अवन्ति तस् ॥</p>
+<p>वण-फिरंग का वण मणिभाग पर कटोरे के सदृश होता है। शुकदोषों को स्थिति भी देखनी चाहिए। घ्वजमंगजन्य क्लैब्य में भी व्रण होते हैं तथा शिश्न में अन्य विनाशात्मक परिवर्त्तन होते हैं।</p>
+<p>रपर्शन-स्पर्शन के द्वारा शिश्न की पेशियों की मृदुता-काठिन्य और रूजा की परीक्षा करनी चाहिए । व्वजभंग में पेशियाँ शिथिल और अशक्त हो जाती हैं । 3 फिरंग का व्रण वटन की तरह कड़ा होता है ( Hard Chancre ), अत: उसे भी अङ्गुलियों के बीच दबाकर देखना चाहिए। * फिरङ्गज वर्ण शिक्ष्नमणि, भगास्थिप्रदेश में विशेषतः होता है । शिश्नत्वचा को मणिभाग से सटा कर देखना चाहिए । इससे निषद्वप्रकश ( Phimosis ), परिवर्तिका ( Paraphimosis ) आदि विकारों का पता लगता है।</p>
+<p>व्यण</p>
+<p>दर्शन-दर्शन से वूषण की आकृति की परीक्षा की जाती है। वृद्धिरोग में वृषण बढ़ जाते हैं। ' पैत्तिक वृद्धि ( वृषणशोथ ) में अण्ड बड़े और लालिमायुक्त होते हैं।" श्लीपद में भी वृषण बढ जाते हैं।</p>
+<p>स्पर्शन-स्पर्शं कर मादंव-काठिन्य, रूजा का पता लगाना चाहिए । वृषण- में छने से पीड़ा होती है।</p>
+<p>( ख ) स्त्री-प्रजनन-यन्त्र</p>
+<p>भग (Vulva)</p>
+<p>दर्शन-भग में दर्शन के द्वारा शोथ, व्रण आदि का पता लगाना चाहिए । उपदंग-फिरंग में भग के निचले पृष्ठ पर वण होते हैं।</p>
+<p>१. 'श्वयथुर्वेदना मेहे रागश्चैवोपळच्यते।</p>
+<p>स्फोटाश्च तीवा जायन्ते छिंगपाको भवस्यपि॥</p>
+<p>मांसवृद्धिर्भवेष्चास्य व्रणाः चित्रं भवन्त्यपि।</p>
+<p>पुलाकोदकसंकाशः स्नावः श्यावारुणप्रभः॥</p>
+<p>वल्यीकुरुते चापि कठिनस</p>
+<p>परिग्रहः ।’</p>
+<p>( च. चि. ३०)</p>
+<p>२. 'म्छानशिश्वश्च निर्वीजः स्यादेतत् क्लेच्यलचणम् ।'</p>
+<p>(च.चि.३०)</p>
+<p>३. 'तत्र बाह्यः फिरंगः स्याद्विस्फोटसहशोऽल्परुक् ।'</p>
+<p>(मा. नि.)</p>
+<p>४. 'प्रपीड्य धमनीर्वृद्धिं करोति फकछोषयोः ।'</p>
+<p>(मा. नि.)</p>
+<p>५. 'पछौद्रम्परसंकाशः पित्ताहाहोप्मपाकवान् ।'</p>
+<p>(मा. नि.)</p>
+<p>स्परान-भगशोथ में छने से वेदना होती है।</p>
+<p>योनि (Vagina)</p>
+<p>योनि की परीक्षा करने के लिए रोगिणी को सीघा लिटाकर पैर ऊपर को मोड़ दे तथा जानु से लेकर उदर तक कम्बल से ढंक दे।</p>
+<p>दर्शन - योनि को प्रसारित कर योनिदर्शक यन्त्र (Vaginal speculum) से देखना चाहिए कि योनि लालिमा-शोथयुक्त तो नहीं है।</p>
+<p>रपर्शन-एक या दो अंगुलियों में रबर का दस्ताना पहन कर तथा चेसलीन, घृत आदि से स्निग्ध कर योनि में प्रविष्ठ करना चाहिए । इससे निम्नाकित बातों का पता लगता है :-</p>
+<p>१. योनिच्छदा ( Hymen )-योनिच्छदा क्षत है या अक्षत इसे देखना चाहिए । अनेक नारियों में यौनिच्छदा का समूचित विदार न होने के कारण आर्त्तव रुका रहता है।</p>
+<p>२. योनि पथ - संकीर्ण है या प्रशस्त इसे देखना चाहिए । सूचीमूखी योनि में योनि अत्यन्त संकीर्ण तथा महायोनि में योनि अत्यन्त विस्तृत होती है।</p>
+<p>.३. योनिभित्ति - योनि की अन्तःकला शुष्क है या आहूँ इसकी परीक्षा करनी चाहिए । वातिक योनिव्यापदों में योनि गुष्क तथा श्लेष्मल व्यापदों में आर्द्र होती है। पैत्तिक योनिव्यापदों में योनि उष्ण और दाहपाकयुक्त होती है।</p>
+<p>४. रूजा - योनिशोथ होने पर स्पर्शन के द्वारा योनि में वेदना होती है।</p>
+<p>१. 'मातृदोषादणुद्वारां कुर्यात् सूचीमुखी तु सा ।'</p>
+<p>'असंहतमुखी सातिः सफेनार्रुववाहिनी।</p>
+<p>मांसोस्सन्ना महायोनिः पर्ववंच्रणश्रलिनी ॥’</p>
+<p>( च. चि. ३०)</p>
+<p>२. विवृद्धो योनिमाश्रित्य योनेस्तोदं सवेदनम् ।</p>
+<p>स्तम्भं पिपीलिकासप्तिमिव कर्कंशतां तथा॥</p>
+<p>करोति सुप्तिमायासं वातजाँश्चापरान् गदान् ।’</p>
+<p>'दाष्ठपाकज्वरोष्णात्ती नीलपीतासितार्त्तवा ।</p>
+<p>भृशोष्णकुणपस्नावा योनिः स्यात् पित्तदूषिता ॥’</p>
+<p>'स शीतां पिच्छिकां कुर्यात् कण्डुग्रस्ताल्पवेदनाम् ।</p>
+<p>णण्डुवर्णां तथा पाण्डुपिधिछलात्तंववाहिनीम् ॥</p>
+<p>(च.चि.३०)</p>
+<p>राओंशय द्र्शन-- उदर के निचले माग में दर्शन के द्वारा गर्भाषाय की स्थिति का पता लगाना चाहिए । गर्भावस्था, अर्बुंद तथा गर्भाषाय के स्थानर्भ्रंश में गर्भाशय बढ कर ऊपर की ओर उदर में आ जाता है। म्पर्शन--वहिः स्पर्शन से गर्भासय के मार्दव-काठिन्य, वेदना तथा योनि में अंगुलियों को प्रविष्ट कर अन्तःस्पर्शन से गर्भाशय-ग्रीवा तथा बीजकोष की स्थिति का पता लगाना चाहिए । व्रणशोथ तथा बीजकोष के विकारों में स्पर्शन से वेदना होती है। गर्भावस्था में गर्भाषायग्रीवा शिथिल और कोमल होती है। उभयहस्तात्मक परीक्षा (Bimanual examination) से जिसमें एक हाथ योनि में प्रविष्ट कर भीतर की ओर तथा दूसरा हाथ बाहर बस्तिप्रदेश में रख कर देखा जाता है। गंभीषय की आकृति, स्थिति, गतिशीलता, अर्बुद आदि का पता चलता है। अवण-गर्भावस्था के निर्णय के लिए उदर के गर्भाषाय प्रदेश में श्रवणयंत्र लगा कर गर्भ में हवय की अभिव्यक्ति का निष्चय किया जाता है।</p>
+<p>जाखायँ प्रयम ऊर्ष्वशाखा तत्पश्चात् अघःशाखा को क्रमगः परीक्षा करनी चाहिए । दर्शन--दर्शनपरीक्षा में निम्नांकित बातों का विचार किया जाता हैं :-- १. शोष-अंस, बाहु, उरू, पिण्डिका आदि प्रत्यंगों का उपचय प्राकृत है या उनकी पेशियां शुष्क हो गई हैं, यह देखना चाहिए । शोषरोग तथा वातव्याघि ( अंसगोष, पक्षाघात आदि ) में शाखाओं में शोष उत्पन्न होता है। कभी-कभी पेशियां पूष्ट प्रतीत होती हैं किन्तु उनमें कार्य-शक्ति नहीं होती इसे मिथ्यापूछि ( Psendo-hypertrophy ) कहते हैं । पेशियों की सौत्रिकता से उनमें कम्प हीता है। २. शोध-शाखा के किसी भाग में शोथ हो तो उसे घ्यान में रखना चाहिए । श्लीपद, पाण्डु, शोथ आदि में शाखायें शोधयुक्त होती हैं । सन्धियों के शोय को भी देखना चाहिए। आमवात तथा संघिवात में संघियाँ शोथयुक्त होती हैं। ३. ग्रन्थि-कक्षा, कूर्पर, वंक्षण आदि स्थानों में ग्रन्थियों की वृद्धि की १. 'योनिः स्थानापवृत्ता हि शख्यभूता स्त्रिया मता ।'</p>
+<p>( ㅋ. च. २०) परीक्षा करनी चाहिए । जीवाग्युज संक्रमण, यक्ष्मा, घातक अर्बुद, फिरंग, व्रध्न, विशिष्ट ज्वर, स्वेतकणमयता, प्लेग आदि में ग्रंथियां बढ़ जाती हैं। ग्रंथिक कुछ में ग्रन्थियाँ निकल आती हैं।</p>
+<p>४. मण्डल-वातरक्त विशेषतः पादमूल से आरम्भ होता है किन्तु कभी- कभी हाथ से भी होता है शाखाओं की त्वचा पर लालिमा शोधयुक्त मण्डल की परीक्षा करनी चाहिए ।</p>
+<p>५. सिरा-सिराबुंद की परीक्षा करनी चाहिए । वातप्रकृति के व्यक्तियों में शाखाओं की त्वचा पर नीली सिरायें उभरी होती हैं।</p>
+<p>६. संकोच और काठिन्य- वाताव्याधि में शाखायें संकुचित हो जाती हैं और संधियों का कार्य नष्ट हो जाता है। पेशियों का काठिन्य तीन प्रकार का होता है :--- (क) चाक-सददा काठिन्य ( Clasp-knife rigidity ) :---</p>
+<p>प्रसारित कूर्परसंधि को संकूचित करने में प्रथम अधिक बल लगाना पड़ता है फिर संधि अनायास संकुचित हो जाती है। यह क्रिया ठीक वैसे ही होती है जैसे एक खुले चाकू को मोड़ने में । यह काठिन्य मुकूल मार्ग की विकृति से उत्पन्न अंगघात में मिलता है ( ख ) शीशनलिका-सदृश या दन्तचक सदृश काठिन्य</p>
+<p>( Lead-pipe or Cog-wheel rigidity )-</p>
+<p>इसमें कूर्पर संधि को संकुचित करते समय शीशनलिका को मोड़ने के समान अनुभव होता है। यह काठिन्य अतिरिक्त मुकुल मार्गं की विकृति में पाया जाता है। (ग) अपतन्त्रकीय काठिन्य (Hysterical spasm) :--</p>
+<p>अपनन्त्रक में शाखाओं को संकूचित या प्रसारित करते समय उतने ही प्रतिरोध के कारण काठिन्य बढ़ जाता है और संकोच या प्रसार कठिन हो जाता है।</p>
+<p>विशिष्ट पेशियों के काठिस्य की परीक्षा के लिए निम्नांकित दो प्रयोग मुख्य हैं :---</p>
+<p>१. कर्निंग का चिह्न ( Kernig's Sing ) इसकी परीक्षा की दी विधियां हैं :---</p>
+<p>(क) रोगी जतान स्थिति में दोनों पैरों को फैला कर लेट जाय। इसी स्थिति में उसे उठ बैठने को कहा जाय । इस प्रयत्न में उसकी जानू संघियाँ संकूचित हो जायेंगी और पुनः प्रसारित न होंगी ।</p>
+<p>( ख ) रोगी उत्तान स्थिति में लेट जाय और दक्षिण ऊरू को ऊपर की</p>
+<p>चित्र नं० १७ सोर पूरा मोड़ ले । अब उसी पैर की जानुसंधि को प्रसारित करने को कहे । इस प्रयत्न में दूसरे पैर की जानूसंघि स्वयं संकूचित हो जायगी ।</p>
+<p>यह चिह्न मस्तिष्कावरणशोय, धम्मिलकीय रक्तसाव, ऊर्घ्वचेष्टावह नाडचण् के विकार, गृध्नसी तथा शाखाओं के अप्रयोग की स्थिति में मिलता है।</p>
+<p>२. शिरःसंकर्षण या बुडजिस्को का चिह्न ( Brudzinki's Sign )</p>
+<p>मस्तिष्कावरणशोथ, घनुस्तम्भ आदि विकारों में रोगी का शिर पीछे की ओर भुका रहता है और ग्रीवा स्तब्ध रहती है। इस स्थिति में यदि रोगी वक्ष की</p>
+<p>११ रो० प० वि० हो जायगी ।</p>
+<p>३. आकृति-चैषम्य---हाथ की अंगुलियों की मुदगरता ( Clubbing ) सहज हद्रोग, हत्कपाटविकृति, घातक हृदन्तःशोथ, यकृद्दाल्युदर, सौत्रिक फुफ्फुस, वायुकोष-विस्तृति, जीणं यक्षमा और कफज विकार में मिलती है। स्निग्ध, गियिल अंगुलियां जिनकी त्वचा मृदु और पतली होती है ्नाड़ीदीवंल्य, वातरक्त सौर कुछ में पाई जाती है।</p>
+<p>४. नख---पाण्डु में नख धूमिल और पाण्डुर, कामला में हारिद्र वर्ण तथा हूद्रोग में नील वर्ण के होते हैं।' कुछ, फिरंग आदि में नख गिरने लगते हैं।</p>
+<p>2. चेष्टा--- शाखाओं के विभिन्न उपांगों की चेष्टा ठीक होती या नहीं इसकी परीक्षा करनी चाहिए । वायु शरीर की विभिन्न चेष्टाओं का कारण होता है अतः वातविकार में चेष्टा के विकार होते हैं। पक्षाघात में विकृत अंगों की चेष्टा नष्ट हो जाती है। आक्षेपक, अपतंत्रक, अपस्मार आदि में शाखाओं में आक्षेप आते हैं। सन्धिशोध, आमवात में सन्धियों की चेष्टा नष्ट हो जाती है।</p>
+<p>शरीर की चेष्टायें नाड़ी-संस्थान के चेष्टावह विमाग ( Motor system ) द्वारा परिचालित होती हैं, वतः इस विभाग का सामान्य परिचय चेष्टा सम्बन्धी विकारों के अधिष्ठान निर्णय के लिए आवश्यक है।</p>
+<p>चेष्टावह संस्थान के तीन भाग होते हैं :----</p>
+<p>१. ऊर्घ्व चेष्टावह नाड्यणु (Upper motor neurone) इसे मुमुलमार्ग ( pyramidal tract ) भी कहते हैं । यह मस्तिष्क के सर्वोच्च भाग मस्तिष्कबाह्यक के चेष्टावह क्षेत्र से आरम्भ होकर आन्तर कूचंवल्लिका होते हुए सुषुग्नाशीर्षंक पार कर सुषुग्ना के पूर्व श्रांगकोषाखुमों की घूसर वस्तु में समाप्त होता है। इसके सूत्र मस्तिष्कबाह्यक में पुराक्-पुराक् होते हैं। आन्तर</p>
+<p>ा. 'तस्य चेन्नसा वीतमांसकोणिताः पद्मवाम्यवचर्णाः स्युः परासुरिति विद्यात् ।'</p>
+<p>२. 'प्रवर्षकत्रेष्टानामुख्यावचानाम् ।'</p>
+<p>च. सू. १२) कूचँवल्लिफा में परस्पर वा जाते हैं और सुषुम्नामोर्षक में एक का दूसरे उल्लंघन कर दूसरे पार्थ्व में चले जाते हैं। इसके द्वारा प्रयत्नज गतियों का प्रवर्तन तथा अघो चेष्टावह नाड्यणु एवं अतिरिक्त मुकुलमार्ग का नियन्त्रण होता है । २. अतिरिक्त मुकुलनाड्यणु ( Extra-Pyramidal neurone ) इसके सुत्र उष्णीषक, मध्यमस्तित्क, मस्तिष्कस्कन्ध तथा धम्मिलक से प्रारम्भ होकर सुषुम्ना के पूर्वश्रुङ्ग कोषाग्गुओं तक विषाणिका-सुषुम्ना-माग, शोणज अुषुम्ना-मार्गं तथा स्पर्श-सौषुम्निक-मार्ग इन तीन मार्गी से जाते हैं। इस भाग का अघोचेष्टावह नाड्यरणु पर नियन्त्रण रहता है। ३. आधोचेष्टावह नाड्यणु ( Lower motor neurone ) यह सुषुम्ना के पूर्व श्रुङ्गकोषागुओं से प्रारम्भ होकर पेशियों में समाप्त होती है। यह चेट्टावह संस्थान का अन्तिम भाग है। इसका नियन्त्रण उपर्युक्त दोनों भागों के द्वारा तथा सौषुम्निक प्रत्यावर्तित वक्र ( Reflex arc ) छे होता है। इस मार्ग का सम्बन्ध पेशियों को पोषण से है, अतः इसके अंगघात से पेशियों का क्षय होने लगता है। चेष्टावह संस्थान के इन भागों के अंगघात से विभिष्ट लक्षण उत्पन्न होते ह जिनका निर्देश यहां किया जाता है :---</p>
+<p>(क) ऊर्ध्व चेष्टावह नाड्यणु इसके अंगघात में निम्नांकित लक्षण उत्वन्न होते हैं :--- १. अंगघात पूर्णं नहीं किन्तु विस्तृत, विशेषतः गति के विकार यया पक्षा-</p>
+<p>घात, एकांगघात, ऊहस्तंभ आदि। २. पेशीक्षय अल्प। ३. पेशीस्तम्म ( Spastcity ) । ४ कंडराक्षोभ स्पष्टतर । ४. गुल्फ एवं जानु का आकुञ्चन ( Clonus ) अस्त्यात्मक । ६. उत्तान प्रत्यावत्तित क्रियायें अल्प या परिवत्तित । ओदयं प्रत्यावतंन नष्ट । ७. बैबिस्की चिह्न अस्त्यात्मक। सहकारी गतियां कभी-कभी उपस्थित । १. पेशिगों में वैद्युतिक अपकर्षात्मक परिवर्त्तन का अभाव । १०. त्वचा में पोषणात्मक परिवर्त्तन प्रायः नहीं ।</p>
+<p>( ख ) अतिरिक्त मुकुल नाड्यणु इसके अंगघात से निम्नांकित लक्षण होते हैं :--- १. केवल पेशी-दौर्बल्य । २ पेशी-ंकांठिन्य । ३. कम्प या स्वतन्त्र गतियां। ४. कण्डरा-प्रत्यावर्त्तन अपरिवर्त्तित, आकृञ्चन अनुपस्थित । ४. बैंबिस्की चिह्न अस्त्यात्मक। ६. औदरिक प्रत्यावर्त्तन अपरिवर्त्तित । ७. सकम्प गतियां कभी-कभी मिलती हैं।</p>
+<p>(ग) अधोचेष्टावह नाड्यणु इसके अंगघात में निम्नांकित लक्षण मिलते हैं :--- १. सीमित अंगघात । २. पेशीक्षय अधिक, कभी-कभी सौत्रिकता । ३. पेशी-शैथिल्य । ४. त्वचा में पोषणांत्मक परिवत्तंन फलतः शैंत्य, नीलिमा, स्निग्धत</p>
+<p>वण आदि। ४. कण्डराक्षोभ अल्प या लूप्त । ६. आकुञ्चन नास्त्यात्मक। ७. उत्तान प्रत्यावर्त्तन अपरिवर्त्तित । महकारी गतियां अनुपस्थित । १. वैद्युत अपकर्षात्मक परिवर्त्तन । १०. वैबिस्को चिह्न अपरिवर्त्तित ।</p>
+<p>धम्मिलकीय संस्थान इसके अंगघात में निम्नांकित लक्षण होते हैं :-- १. वास्तविक अंगघात नहीं । ३. परतन्त्र पेशियों के सहयोग ( Co-ordination ) में ही विकृति ।</p>
+<p>चेष्टावह संस्थान की विकृति का परिणाम चेट्रावह संस्थान के विभिन्न भागों की विकृति से क्या परिणाम होते हैं इसका ज्ञान आवस्यक है क्योंकि इसके विकार के अधिष्ठान का निर्णय होता है। (क) मस्तिष्क-वाद्यक-इस भाग में विकृति होने से प्रायः शिथिल प्रकार का एकांगघात होता है क्योंकि यहाँ नाड़ीसूत्र पुथक-पुथक स्थित हैं। गंभीर विक्रुति होने से अंगघात व्यापक और स्तम्भयुक्त हो सकता है। ( ल ) आन्तर क्रञ्चवसिका-इसकी विकृति से स्तम्भयुक्त पक्षाघात. होता है। विकृति के विपरीत पार्ख में अंगघात होता है। (ग) मध्यमस्तिष्क-इसकी विकृति से विपरीत पार्श्व का पक्षाधात किन्त उसी पार्श्व की नेत्रचेष्टनी का घात होता है। इसे वेबर चिह्न ( Weber Synbrome ) कहते हैं । ( घ ) उष्णीषक-इसकी विकृति होने से विपरीत पार्ष्व का पक्षांघाते बीर उसी पार्म्व की मोखिकी तथा नेत्रपास्विकी नाही का अंगधात होता. है। ( च ) सुषुम्ना-इसमें विकृति होने से अधःशाखा का स्तम्भयुक्त अंगधात होता है। पंचम ग्रैवेयक खण्ड के ऊपर विकृति होने से ऊर्घ्वशाखा का भी घात होता है। शरीर की चेहा के परीक्षणकाल में पेशियों की वैक्रत गति, सहयोजन, अंगघात एवं दोवरूप का पता लगाना चाहिये। इसके लिए विशिष्ट परीक्षायें की बाती हैं। (क) पेशियों की वैकृत गति- चेष्ठासंबन्धी विकारों में पेशियों में स्वतन्त्र और अनियन्त्रित रूप से गतियाँ होने लगती हैं जो कभी किसी विशेष अंग में सीमित और कभी समस्त गरीर में म्पाप्त होती हैं। ये गतियां मुख्यतः चार प्रकार को होती हैं- १. स्तम्म ( Spasm )-- यह निरन्तर ( Continuous or tonic ) या सान्तर ( Intermittent or clonic ) दो प्रकार का होता है।</p>
+<p>२. कम्प ( Tremor )--- यह 'विशेषतः हाय की अंग्रलियों और जिहा में देखा जाता है और बहिनेंत्रिक गलगण्ड, मद्यपान, तम्बाकू एवं धातुविषाक्तता की अवस्थाओं में मिलता है।</p>
+<p>३. प्रकम्प ( Choreic movements )- इसमें विशिष्ट कम्प होता है और अंगुलियों की गति एक विशेष प्रकार से गोली बनाने के समान होती है।</p>
+<p>४. आक्षेप ( Tetanic )- इसमें पेशियों में अनियमित संकोच और स्तम्भ होते हैं। यह आक्षेपक, कुपील्विष, जलसंत्रास, अपतन्त्रक आदि में देखा जाता है।</p>
+<p>( ख ) सहयोजन ( Co-ordination )</p>
+<p>शरीर की विभिन्न पेशियां सहयोगात्मक आधार पर कार्य करती हैं जिससे विशिष्ट गतियां उत्पन्न होती हैं। अनेक वातिक विकारों में यह शक्ति नष्ट हो जाती है। इसके लिए निम्नांकित परीक्षण किये जाते हैं :---</p>
+<p>उच्चेशासा-तब्वं शाखा की पेशियों की सहयोजन-शक्ति की परीक्षा के लिए निम्नांकित प्रयोग किए जाते हैं -</p>
+<p>१. नासांगुलि परीक्षा ( Finger-nose test ) - रोगी को नेत्र खुला रख कर अपनी तजनी अंगूली से नासा के अप्रमाग का स्पर्श करने को कहना चाहिए । फिर नेत्र बन्द कर यह परीक्षा करनी चाहिए "</p>
+<p>२- अंग्रल्यंग्रष्ठ परोक्षा ( Thumb and finger test )- रोगी अपने अंगुष्ठ से उसी हाथ की अन्य अंगुलियों के अग्रभाग का स्पर्श करे।</p>
+<p>अधःशाखा-अधःशाखा में सहयोजन की परीक्षा के लिए निम्नांकित प्रयोग किये जाते हैं --</p>
+<p>१. रॉम्बर्ग का चिह्न ( Romberg's sign )-- रोगी को नेत्र बन्द कर दोनों पैर मिला कर खड़ा होने को कह तथा फिर सीधी रेखा पर चलने को कहे 1 सहयोजन नष्ट होने पर रोगी एक पार्थ्य में मुक जाता है और गिरने संगता है। २. जानपार्षिण परीक्षा ( Heel-knee test )--- रोगी की उत्तान स्थिति में लेटा कर एक पैर की एँड़ी से दूसरे पैर की जानूसंधि का स्पर्शन करने को कहे और पूनः इसी प्रकार दूसरे पैर से भी करे। असहयोजित गतियां धम्मिल्लक-विकार ( Cerebeller ataxy ) तथा सांवेदनिक संस्थानगत विकृति (Sensory ataxy) के कारण होती है। प्रयम विकार में रोगी नेत्र खुला रख कर भी कम्प के बिना अंगूली से नासाग्र को नहीं छू सकता । और दूसरे विकार से नेत्र बन्द कर किसी अंग का स्पर्श ठीक से नहीं कर सकता।</p>
+<p>(ग) अंगघात और दौर्बल्य अंगघात और पेशियों के दोबँल्य की परीक्षा के लिए निम्नांकित प्रयोग किये गाते हैं :--- १. रोगी अभने दोनों हायों से वैद्य के दोनों हायों की दवावे । २. रोगी उत्तान स्थिति में लेट कर अपनी जानुसन्धि को संकुषित कर ले। चिकित्सक रोगी के सामने वड़ा होकर उसके पादतलों को हावों से स्वावे और उसी समय रोगी को दोनों पैर सीघा करने के लिए कहे। रुपर्शन-स्पर्शन के द्वारा निम्नांकित माथों की परीक्षा होती है :--- संज्ञा-संज्ञा वो प्रकार की होती है :- उत्तान और गंभीर । उत्तान संज्ञा में मुंदू स्पर्शन, उसान पीड़ा, स्वल्प उष्णता और शैरम का समावेस होता है। गंमीर संज्ञा में पेशी-संघि तथा कण्डराओं की संज्ञा, गंमीर स्पर्श, गंमीर पीछा, कम्पसंज्ञा स्पर्शाविद्वान संज्ञा. परिमाण-आकार एवं क्षेत्र की संज्ञाओं का अस्तर्मीव होता है। प्रान्तीय नाड़ियों से उत्तान संज्ञाओं का तथा चेष्टावह नाडियों से संबद्ध सुत्रों के द्वारा मंभीर संजाओं का ज्ञान होता है। संज्ञा का वहन वायु के द्वारा संज्ञावह नाडियों के मार्ग से होता है। संज्ञावह माडीसंस्थान के दो भाग हैं-प्रान्तीय तथा केन्द्रीय । प्रान्तीय भाग में प्रान्तीय सीषम्निक नाडियाँ होती हैं। केन्द्रीय भाग में तीन प्रकार के सूत्र होते हैं :--- १. प्रायमिक संज्ञावह सूत्र जो सुषुम्ना में रहते हैं। २. ब्रितीयक संज्ञावह सुत्र जो सुषम्नाभीषंक जोर वल्लिका में स्थित हैं तथा ३. ततीयक संज्ञावह सुन्न भी मस्तिथ्क-यांग्रक में समाविष्ट हैं । सुषुम्मा के पश्चिम नाडीमूल में संज्ञावह पूर्वी में वीर खण्डित संज्ञानाम होता है।</p>
+<p>संज्ञावह नाडी संस्थान की विकृति का परिणाम</p>
+<p>विशिष्ट संज्ञा की विकृति से उसके अधिष्ठान का निर्णय किया जाता है। (क) मस्तिष्क-वाद्यक-इनसे विकृति होने से निम्नांकित लक्षण होते हैं :---</p>
+<p>१. ताप और पीड़ा की स्थूल संज्ञायें अविकृत ।</p>
+<p>२. स्पर्शाधिष्ठान-संज्ञा ( Localisation of touch ) का नाश ।</p>
+<p>३. परिमाण, आकार तथा संहनन की संज्ञा का नाश ।</p>
+<p>४. मृदुस्पर्शं की संज्ञा की सम्यक् प्रतीति का अभाव।</p>
+<p>४. क्षंत्रज्ञान का अभाव।</p>
+<p>६. संज्ञा की तीव्रता के ज्ञान का लोप।</p>
+<p>७, विक्रत शाखा में असहयोजित गतियां।</p>
+<p>( ख ) अधोमस्तिष्क-बाद्यक-इसकी विकृति से निम्नांकित लक्षण होते हैं :---</p>
+<p>१. अर्घसंज्ञानाम ( Hemi-anaesthesia ) तथा विपर्यस्त अर्घसंज्ञानाम ।</p>
+<p>(ग) आज्ञापण्ड-इसमें विकृति होने से शरीर के विपरीत पार्श्व में अर्घसंज्ञानाश, सहसा पीडा तथा पीडाकर उत्तेजनाओं का अतिग्रहण होता है।</p>
+<p>( घ ) सुषुम्ना की केन्द्रीय नलिका- इसमें विकृति होने से मुदुस्पर्ग की संता ठीक रहती है किन्तु सूचीवेघ, ताप एवं शीत की संज्ञा का लोप हो जाता है।</p>
+<p>( च ) सुषुम्ना के पश्चिम नाडीमूल-इसमें विकृति होने से सभी संगायें नष्ट हो जाती हैं।</p>
+<p>वातरक, कुछ आदि में स्पर्शज्ञान नष्ट हो जाता है । अपतंत्रक में वढ़ जाता है ।</p>
+<p>१. रुजा-स्पर्श के तारा सन्वियों, पेशियों आदि में पीड़ा का पता लगाना माहिए । आमवात, संधिवात में सोथ, लालिमा के साथ पीड़ा होती है । विशिष्ट खातव्याचि में नाडी के समस्त मार्ग नें खुने से पीड़ा होती है यथा गृझसी कोर किल्लाची हे ३. ग्रन्थि -- ग्रंथियों का स्पर्श कर देखना चाहिए। फिरझ रोग में कर्पर- ात के ऊपर ग्रांथ ( Supra-trochicar ) बढ़ जाती है। ४. स्पन्दन - रक्तगत वात तथा महाधमनी-रक्तप्रत्यावर्त्तन में अंगुलियों में क का स्पन्दन प्रतीत होता है। ४. बीतोष्णता - त्वचा शीत है या उष्ण यह भी स्पर्श से पता लगाना हिए । ऊरस्तम्भ में वहां की त्वचा शीत होती है तथा सन्धिशोथ में त्वचा उष्ण ती है । ६. अङ्गलिस्फुटन -- अंगुलियों को फोड़ने से यदि न फूटें तो यह विकृति ा सुचक होता है। विशेषतः वातरक्त में होता है।'</p>
+<p>संज्ञावह नाडीसस्थान की परीक्षा १. स्पर्श-मुद्र स्पर्श की संज्ञा के परीक्षण के लिए रोगी की त्वचा पर मल रूई का हलका स्पर्श करे। गंभीर स्पर्श के लिए शरीर के भाग को दबा र परीक्षा करे। २. पीडा-उत्तान पीड़ा की संज्ञा देखने के लिए त्वचा में तीक्ष्णाग्र पिन या का स्पर्श करे। अंगूलि से दबाने पर गंभीर पीड़ा का ज्ञान किया जाता है। ३. ताप -- उष्ण या गीत पदार्थों के क्रमिक स्पर्श से ताप का ज्ञान होता है। ४. स्थिति- स्थिति-संज्ञा के परीक्षण के लिए गरीर के किसी अवयव रोषतः शाखाओं को एक विशिष्ट स्थिति में नेत्र वन्द कर रोगी से रखने के ए फरें। इसी प्रकार परिणाम, आकार, भार, संहनन, कम्पन आदि संज्ञाओं की ीका की जाती है।</p>
+<p>८. प्रत्यावर्तित किया शरीर की प्रत्यावर्त्तित क्रियायें तीन प्रकार की होती हैं :--- ( क ) उत्तान प्रत्यावत्तित किसायें ( Superficial reflexes ) 'अधारयांगुछीरायच्छेद्-तस्य चेवंगुछय आयम्यमाना म चेष् स्क्रुटेयुः, परासु- रिति विद्यात ।'</p>
+<p>( ख ) गंभीर प्रत्यावत्तित क्रियायें ( Deep reflexes )</p>
+<p>(ग) आशयिक प्रत्यावत्तित क्रियायें (Organic reflexes)</p>
+<p>उत्तान प्रत्यावर्त्तित क्रियाये</p>
+<p>उत्तान प्रत्यावत्तित क्रियाओं में पादतल-प्रत्यावत्तंन, ओदरिक प्रत्यावर्त्तन, नेत्रकला-प्रत्यावर्त्तन, कनीनिका-प्रत्यावर्त्तन, तालू प्रत्यावर्त्तन ये मूख्य हैं।</p>
+<p>पादतल-प्रत्यावर्त्तन ( Plantar reflex )</p>
+<p>पादतल का भाग यदि किसी तीक्ष्ण वस्तू से रगड़ा जाय तो स्वभावतः अंगुष्ठ नीचे की ओर मुड़ जाता है। किन्तू यदि यह ऊपर की ओर मुड़ जाय और अंगुलियां परस्पर पृथक हो जांय तो यह विकार का सुचक है। इसे बैबिस्की का चिह्न ( Babinskis's sign ) कहते हैं। यह ऊर्घ्व चेष्टावह नाड्यणुघात में</p>
+<p>चित्र १८ बैविंस्की का चिह्न मिलता है। बाल्यावस्था में स्वमावतः मिलता है। इसी प्रकार पिण्डिका पेशियों को दवाकर (अोपेनहेम का चिह्न), पण्णिकण्डरा को दवा कर ( गाँडन का चिह्न) तया जंघास्थि की अन्तर्घारा को ऊपर से नीचे की ओर दवाकर यह परीक्षा की जाती है।</p>
+<p>औद्रिक प्रत्यावर्त्तन ( Abdominal reflex )</p>
+<p>स्वमायतः उवरभित्ति पर पिन रगडने से उदर पेमियां संकुषित होती हैं। ऊर्ध्वचेष्टावह-नाड्यण्घात में यह नष्ट हो जाता है।</p>
+<p>कनोनिका-प्रत्यावर्तन ( Pupillary reflex ) इसके दो भाग है- प्रकाश-प्रत्यावर्त्तन और अनुकूलन-प्रत्यावर्त्तन । प्रथम प्रत्यावत्तंन में प्रकाश से कनीनिका संकुचित होती है और द्वितीय प्रत्यावत्तंन में दृष्य वस्तू ज्यों-ज्यों निकट लाई जाती हे त्यों त्यों कनीनिका संकुचित हो जाती हे। फिरंग संजता (Tabes dorsalis), अलस मस्तिष्कशोय (Encerhalitis lethargica ), सुषुम्नाकूल्या विस्तीर्णता ( Syringomyelia ) इन रोगों में प्रकाश प्रत्यावत्तंन लूप्त हो जाता है किन्तू अनुकूलन प्रत्यावर्त्तन बना रहता है। इसे आजिल रॉबर्टसन कनोनिका (Argyll-Robertson pupil) कहते हैं।</p>
+<p>तालु-प्रत्याचर्चन कोमल तालू का स्पर्श करने से उसकी श्लेष्मलकला ऊपर की ओर उठ जाती है। कण्ठरासनी नाडी तथा प्राणदा नाडी के विकारों में यह प्रत्यावर्त्तन लुफ्त हो जाता है।</p>
+<p>चित्र १९ जान्वीय प्रत्यावर्त्तन ( ख ) गंभीर प्रत्यावर्त्तितकियायें या कण्डरा-प्रत्यावत्तन यह प्रत्यावर्तित क्रियायें अघोचेष्टावह-नाडचरणु के विकारों में लुप्त हो जातीहैं तथा ऊर्ध्वंचेष्टावह-नाडचरणु के विकार, कुपीसुविष, आक्षेपक और अपतस्त्रक मेंबढ़ जाती हैं। इन प्रत्यावर्तित क्रियाओं में जानु-प्रत्यावर्त्तन, गु गल्फिकाकुचन, जान्विकाकुचन मूख्य है।</p>
+<p>रोगविज्ञान की दृष्टि से उत्तान प्रत्यावर्त्तित क्रियाओं की अपेका गंभीर प्रत्यावत्तित क्रियामों का महत्त्व अत्यधिक है। इससे यह पता चलता है कि विकृति अर्ध्व चेष्टावह कोषाग्रुओं में है या अधोचेष्टावह कोषाग्रुओं में । ऊर्ध्व चेष्टावह कोषाएकों की विक्रति में ये क्रियायें बढ़ जाती हैं और अघोकोषाएकों की विक्रति में घट जाती हैं। इससे यह भी जात होता है कि सूषम्ना का कौन सा भाग विकृत है। गंभीर प्रत्याव तित क्रियाओं का स्वरूप निम्नांकित तालिका से स्पष्ट होगा :--- प्रत्यायतित किया</p>
+<p>परिणाम</p>
+<p>सुषम्नाकेन्द्र</p>
+<p>आहत कण्डरा १. जान्वीय (Knee जान्वीय कंडरा</p>
+<p>चतुःशिरस्का पुशी का</p>
+<p>२-३-४ कटि-</p>
+<p>संकोच, जंघा का प्रसार jerk)</p>
+<p>प्रदेश २. गुल्फीय Ankle पिण्डिका कंडरा जंघार्पिडिका का संकोच</p>
+<p>१-२ त्रिक jerk)</p>
+<p>पाद का प्रसार</p>
+<p>४-६ ग्रैवेयक ३. दिशिरस्कीय</p>
+<p>दिशिरस्काकण्डरा दिशिरस्का का संकोच, (Biceps reflex)</p>
+<p>अग्रबाह का संकोच, ४. त्रिशिरस्कीय</p>
+<p>त्रिशिरस्का कण्डरा</p>
+<p>त्रिशिरस्का का संकोच.</p>
+<p>६-७ ग्रेवेयक (Triceps reflex)</p>
+<p>अग्रवाह का प्रसार</p>
+<p>इनमें भी जान्वीय प्रत्यावर्त्तित क्रिया सर्वप्रघान है और यह समस्त नाही- संस्थान विशेषतः सूप्रम्नाकाण्ड को स्थिति की निर्देशिका है। जाम्वीय प्रत्या- वत्तित क्रिया निम्नांकित अवस्थाओं में बढ़ जाती है :--</p>
+<p>१. ऊर्ध्वंचेष्टावह नाडीकोषागुओं के सभी विकारों में ।</p>
+<p>२. उच केन्द्रों का निरोधक प्रभाव विकृत होने पर यथा अपतन्त्रक में !</p>
+<p>३. प्रत्यावर्त्तन वक्र की क्षोभता बढ़ जाने से-यथा हनुस्तम्भ और कुचला विष में।</p>
+<p>४. किसी शारीरिक रोग में।</p>
+<p>४. भावावेश की अपस्था में।</p>
+<p>यह प्रत्यावचित क्रिया निम्नांकित दशाओं में कम या लुप्त हो जाती हैं':---</p>
+<p>१. अधोचेष्टावहनाडी कोवाणुओं के विकार में-यथा ग्रीगव पक्षाघात ।</p>
+<p>२. परिषम मुलों के विकार में।</p>
+<p>३. दितीय कटिप्रदेश में स्थित सुषुम्ना के स्थायी विकार ।</p>
+<p>४. विषमयता-सहित ओपसगिक रोग ।</p>
+<p>५. मानसिक विश्राम यथा निदा।</p>
+<p>६. निद्रानाश या श्रम की अवस्था ।</p>
+<p>७. न्यमोनिया ।</p>
+<p>म्प्रिस्मार के आक्रमण के बाद ।</p>
+<p>९. मूत्र-विषमयताजन्य संन्यास ।</p>
+<p>१०. अहिफेन-विष ।</p>
+<p>गुल्फिकाकुञ्चन (Ankle clonus)</p>
+<p>पाद को ऊपर की ओर मोड़ लो और पादतल को हाथ से दबाओ जिससे पिण्डिकां कण्डरा के खिचाव के कारण जंघापिण्डिका में संकोच होने लगेगा। यह संकोच नियमित रूप से लगभग द सेकण्ड होता है। स्वभावतः यह स्वस्थ व्यक्तियों में नहीं मिलता, किन्तु कुछ विकारों में, जिनमें जान्वीय प्रत्यावर्त्तन वढ़ जाता है; यह देखा जाता है। ?</p>
+<p>(ग) आशयिक प्रत्यावर्त्तित कियाये</p>
+<p>निगलन-प्रत्यावर्त्तन, पुरीषोत्सर्ग-प्रत्यावर्त्तन, मूत्रोत्सर्ग-प्रत्यावर्त्तन में आग- यिक प्रत्यावत्तित क्रियायें हैं। अंगघात विशेषतः सूष्मना के विकारों में यह क्रियायें अपने आप होने लगतीं हैं।</p>
+<p>जिर</p>
+<p>दर्शन--- दर्शन के द्वारा निम्नांकित भावों की परीक्षा की जाती है :--- १. 'तस्य चेत् परिमृश्यमानानि पृथक्त्वेन गुल्फजानुवंचणवृषणमेदनाभ्यंसस्तन-</p>
+<p>मणिकहनुपर्शुकानासिकाकर्णोत्तिअशंखादीनि स्नस्तानि व्यस्तानि च्युतानि</p>
+<p>स्थानेभ्यः स्कन्नानि वा स्युः परासुरयं पुरुष'''इति विद्यात् ।' ( च. इ. ३ ) २. " तथा स्रस्ते च पिण्डिके । सीदतश्चाप्युभे जंघे तं भिषक् परिवर्जयेत् ।"</p>
+<p>(च. इ ६ )</p>
+<p>१. आकृति-- शिरस्तोय में शिर की आकृति बड़ी हो जाती है। शोष में शिर सुस कर छोटा हो जाता है।</p>
+<p>२. स्वरूप-अदित रोग में शिर के प्रत्यंश, अ, नेत्र, नांसा, जिह्वा, मुख आदि वक्र हो जाते हैं।</p>
+<p>३. शोध-सन्निपात तथा कर्णमूलिकावृद्धि में कर्णमूलशोध हो जाता है। शोयरोग में मुखमण्डल शोधयुक्त हो जाता है।</p>
+<p>४. केश-कालज्वर आदि जीर्ण रोगों में केश फड़ने लगते हैं, खालित्य में बिलकुल गिर जाते हैं।</p>
+<p>स्पर्शन-दर्शन द्वारा परीगृहीत भावों की निष्चिति स्पर्शन द्वारा करनी चाहिए तथा वेदना आदि का ज्ञान करना चाहिए।</p>
+<p>ਸ਼ੁਕਸਪਤਲ</p>
+<p>मुखमण्डल की परीक्षा करते समय उसके ऊर्ध्व और अघोभागों की ऐच्छिक गतियों तथा भावावेग्रजन्य प्रत्यावतंन क्रियाओं का अवजोकन किया जाता है। रसग्रहा कर्णान्तिका नाड़ी के साथ मिले रहने के कारण जिह्ना के अग्रिम 🔮 भाग की रसनाशक्ति से भी इसका संबन्ध रहता है, इसलिए उतने भाग की आस्वादन शक्ति को भी परोक्षा इसके द्वारा की जाती है।</p>
+<p>मुखमण्डल की पेशियों का संबंध एवं नियन्त्रण वक्र नाड़ी से होता है जो नेत्रोन्मीलनी को छोड़ कर मुखमण्डल की सभी पेशियों तथा गलपार्श्व च्छदा का नियमन करती है। यह नाड़ी पूर्ण चेष्टावह है अतः इसके घात से मुखमण्डल में चेष्ठासंबन्धी विकार होते हैं। अदित रोग में ये विकार स्पष्ट रूप से मिलते हैं। इस नाडी का घात होने पर विशेषतः निम्नांकित लक्षण होते हैं-</p>
+<p>१. मुखमण्डल के विकृत ऊर्घ्वमाग में स्तब्धता ।</p>
+<p>२. नासोष्ठवलि की स्पष्टता ।</p>
+<p>१. ग्लायतो नासिकावंशः प्रथुरवं यस्य गच्छति ।</p>
+<p>'अग्रनः ग्रनसंकाशः प्रत्याख्येयः स जानता॥</p>
+<p>अस्यर्थविवृता यस्य चस्य चार्य्ययसंवृता।</p>
+<p>जिसा वा परिशुष्का वा नोसिका न स जीवति॥' ४. विकृत पार्श्व का नेत्र अतिविस्फारित । . स्वस्य भाग की ओर मुख का खींचना । ६. सीटी बजाने या गाल फुलाने में असमर्थता । ७ चर्वण में कठिनाई फलतः दतों के बीच में भोजन का एकत्रीभवन । म. जल पीते समय विक्रत पार्श्व से जल बाहर गिर जाना । वक्त्रनाड़ी का घात अधिष्ठान भेद से दो प्रकार का होता है। १. ऊर्ष्व केन्द्रकीय घात ( Supranuclear paralysis )-- यह घात अध्वें चेष्टावह-नाड़ीकोषारगु प्रकार का होता है । इसमें विपरीत पार्श्व का घात होता है तथा मुखमण्डल का अधोभाग विशेषतः विकृत होता है, किन्तु इसमें रेशियों का क्षय नहीं होता और न इनमें वैद्युत अपकर्षात्मक प्रतिक्रिया होती है। २. अधः केन्द्रकीय घात ( Infranuclear paralysis or Bell's palsy )-- यह घात अधोचेष्टावह नाड़ीकोषारगु स्वरूप का होता है। इसमें सम पार्श्व का घात होता है तथा 'मुखमण्डल के ऊर्घ्व और अघः दोनों भाग समान इप से विक्रुत होते हैं। इसमें मुखमण्डल की-पेशियों का क्षय होता है तथा उनमें मेयुत अपकर्षास्मक परिवर्तन मिलते हैं। इसके अतिरिक्त, इस विकार में लाला- ताव एवं अश्रुस्नाव अधिक होता है। भौंहों को ऊपर चढ़ाने पर ललाट पर रेखायें हों बनतीं ।</p>
+<p>परीक्षण उन्वं मुखमण्डल की चेष्टा का परीक्षण करने के लिए निम्नांकित प्रयोग कये जाते हैं--- १. दोनौं नेत्रों को बन्द करना । २. मौंहों को ऊपर चढ़ाना । अघो मुखमण्डल की परीक्षा निम्नांकित प्रकार से की जाती है :--- १. सीटी बजाना. २. गाल फुलाना ३. मुसकाना ४. दांत दिखाना</p>
+<p>५. जिह्वा के अग्रिम 3 भाग पर शर्करा, लवण, अम्ल, आदि रखकर उसका स्वाद बतलाना ।</p>
+<p>चेष्टात्मक परीक्षण के अतिरिक्त, मुखमण्डल में कर्णमुलिक आदि लालाग्रंथियों के शोथ का निरीक्षण भी करना चाहिए । आकृति, सामान्य शोथ आदि का वर्णन अष्टस्यान-परीक्षा में किया गया है।</p>
+<p>म्रीवा</p>
+<p>दर्धान-- दर्शन-परीक्षा से निम्नांकित बातों की परीक्षा होती है :---</p>
+<p>१. आकृति-अदित में ग्रीवा वक्र हो जाती है' और मन्यास्तम्म जकड जाती है।</p>
+<p>२. शोध- गलगण्ड में अग्रभाग शोययुक्त प्रतीत होता है जो निषण-काल में ऊपर नीचे गति करता है।</p>
+<p>३. ग्रन्थियाँ--- यक्ष्मा में उरः कर्णमुलिका के सामने तथा फिरद्ध में उसके पीछे की ग्रंथियां बढ़ जाती हैं। गण्डमाला में समस्त ग्रीवा में ग्रन्थियों की श्रंखल बन जाती है। अपची रोग में ग्रन्थियां पकती और फुटती रहती हैं।</p>
+<p>४. रपन्दन--हद्रोग में शिराओं का स्पन्दन तीव्र हो जाता है।</p>
+<p>स्पर्शन-स्पर्शन-परीक्षा से उपयुंक्त भावों की निषिचति और संपूर्वि होती है।</p>
+<p>ग्रीवा के परिक्षण काल में ग्रीवापृष्ठगा नाड़ी (Spinal accessory nerve की भी परीक्षा करनी चाहिए क्योंकि ग्रीवा की पेशियों का सम्बन्ध इससे होत है। इस नाड़ी के घात से पृष्ठच्छदा पेशी के ऊर्घ्वभाग तथा ऊरःकर्णमुलिका पेशी का घात होता है। इनका परीक्षण निम्नांकित रोति से किया जाता है :---</p>
+<p>१. प्रष्ठच्छदा--- रोगी के पीछे खडे होकर उसके दोनों कंघों पर अपने हाथ रखकर धीरे से दबायें और उसी समय उसे कन्धों को ऊपर की ओर उठ कर कान तक ले जाने को कहें। इससे इस पेशी की चेष्टा का पता चलता है।<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">6</a></sup> पए रोगी को कहे या रोगी के ललाट पर अपना दाहिना हाथ रख कर घीरे से गवे और उसी समय झिर नीचे की कोर भुकाने को कहे। उरःकणमुलिका ी के घात में यह चेष्टा नष्ट हो जाती है। घी, घृति और स्मृति ये तीन तत्त्व मन में प्रधान होते हैं। इनके विपयंग 'प्रज्ञापराघ' कहते हैं जो सामान्यतः रोगों की उत्पत्ति में कारण होता है। नसिक विकारों के विशेष रूप से इनका अन्यथाभाव देखा जाता है। अतः इन न तत्त्वों की परीक्षा सावधानी से करनी चाहिए । सुक्ष्मता के कारण इनका ण प्रत्यक्ष से संभव नहीं, अतः अनुमान के द्वारा इनका ज्ञान प्राप्त किया जाता रज और तम ये दो दोष भानसिक विकारों के कारणभूत होते हैं, परीक्षण के ा इनको स्थिति का ज्ञान करना चाहिए। स्वभावतः मन के ढारा झांन्द्रयायों का ग्रहण होता है किन्तु मन विकृत होने उनका ग्रहण ठीक टीक नहीं होता । उग्र एवं गंभीर विकारों यथा संन्यास, मन्यास आदि में इन्द्रियार्थों का अयोग और सन्निपात, विष, उन्माद आदि में यायोग के रूप में ग्रहण होता है। मिथ्यायोग में भी निरालंबन विपर्यय fallucination ) तथा . सालंबन विपर्यय' ( Illusion ) मुख्य रूप से जाते हैं। इसके अतिरिक्त भ्रम, भावावेश, स्वप्न, प्रलाप आदि भावों की परीक्षा ी चाहिए जिससे मन की स्थिति का ज्ञान होता है।</p>
+<p>इन्द्रियाँ झाण, चक्षु, श्रोत्र, रसना और स्वक् ये पांच जानेन्द्रियां हैं जिनसे क्रमशः . 'अन्तरेण लपस्तीझं योगं वा विधिपूर्वकम् । इन्द्रियेरधिकं पश्यन् पञ्चत्वमधिगच्छति॥ इन्द्रियाणामृते इष्टेरिन्द्रियार्थान्न परयति। विपर्ययेण यो विद्यासं विद्याद्वि गतायुषस् ॥ स्वस्थाः प्रज्ञात्रिपयांसैरिन्द्रियार्थे वैकृतम् । परयन्ति ये सुदहुशस्तेषां मरणमादिशेत्॥' १२ रो० प० बि० गन्ध, रूप, शब्द, रस और स्तर्श इन इन्द्रियार्थों का प्रहण होता है। इन्द्रियार्थी का बहन विणिष्ट नाड़ियों द्वारा इन्द्रियाघिष्ठानों से मस्तिष्क तक होता है जहाँ विशिष्ट केन्द्रों में इन्द्रियों की स्थिति होती है। इदियां अतीन्द्रिय हैं अतः इन्द्रियाधिष्ठानों तथा उनके कार्यों से उनकी स्थिति का ज्ञान अनुमान के द्वारा होता है ।' इन्द्रियाधिष्ठान तथा इन्द्रियार्थवाहक नाड़ी-मार्गों में विक्वति होने से इन्द्रियों का कार्य नहीं हो पाता । अतः इस प्रकरण में इन्द्रियाधिष्ठानों तथा इन्द्रियार्थवह विशिष्ट शीर्षण्य नाड़ियों की परीक्षा करनी चाहिए । शोर्षण्य नाडियों को विकृति विशेषतः आघात, रक्तवह स्रोतों के विकार, शोष, अर्बुद, अपकर्ष, विषमयता, दीबंल्य एवं सहज कारणों से होती है।</p>
+<p>१. घाण</p>
+<p>सर्वप्रथम नासिकावंश के स्वाभाविक प्रमाण एवं आकृति पर ध्यान दना</p>
+<p>चित्र २० सहज फिरंग में नासावंश चाहिए । नासावंश को स्थूलता, शोध, वक्रना, शुष्कता ये अरिष्ट लक्षण हैं । सहज फिरंगरोग में नासावंश दवा रहता है ओर कुष्ठ में विशीणं हो जाता है।</p>
+<p>१. 'अनुमानैः परीचेत दर्शनादीनि तत्त्वतः ।</p>
+<p>अद्धा हि विदिनं ज्ञानमिन्द्रियाणामतीन्द्रियम् ॥' नासा टेढ़ी हो जाती है। नासाविवरों के विस्फार का भी निरीक्षण करना वाहिए । अतिविस्फारित या अतिसंवृत नासाविवर विकारों के झोतुक हैं ! नासा के भीतर श्लेब्मल कला को परीक्षा करनी चाहिए और उसमें व्रण, अर्बुद आदि का पता लगाना चाहिए। इन्द्रियाधिष्ठान ( नासा ) की परीक्षा के वाद झाणेन्द्रिय की परीक्षा करनी बाहिए। इसके लिए रोगी को आँखें बन्द करा के पिपरमिण्ट, लैवेण्डर, हींग, अवंगतैल आदि सूँघने के लिए देना चाहिए । दोनों नासापुटों से प्रयक्-प्रयक् रीक्षा करनो चाहिए । अमोनिया आदि अतितीक्ष्ण वस्तुओं का प्रयोग नहीं रना चाहिए क्योंकि ये त्रिधारा नाड़ों के सूत्रों को उत्तेजित कर देती हैं फलतः मिशक्ति का विवेचन ठीक-ठीक नहीं हो पाता। गंध का वहन झाण नाड़ी (Olfactory nerve) द्वारा होता है। उक्त रीक्षा के द्वारा इस नाड़ी की वाहकता का निर्णय हो जाता है। अभिघात, मज्ञ, केप्मावरण, अर्बुद आदि कारणों से वातप्रकोप होने पर झाण नाडी का काय क नहीं होने पाता, फलतः गंध का ज्ञान नहीं होता ( Anosmia ) । झाणे- न्द्र-कणिका (Uncinate gyrus) और उपघानकणिका ( Hippocampus yrus) में स्थित झाणकेन्द्र में विकृति होने के कारण तथा अनेक मानसिक गों में गन्ध का विपर्ययज्ञान ( Parosmia ) होता है।</p>
+<p>२. चक्ष पहले नेत्र की वक्रता तथा पलक, पक्ष्म एवं विभिन्न पटलों में लालिमा, य, वर्ण आदि के लिए परोक्षण करना चाहिए तदनन्तर दृष्टियक्ति, दृष्टि-क्षेत्र र्गसंज्ञातया नेत्रदर्शक यंत्र द्वारा नेत्र के आभ्यन्तर भागों की परीक्षा होनी हिए। कनीनिका का प्रमाण भी देखना चाहिए। 3</p>
+<p>१. 'ग्लायतो नासिकावंशः प्रथुखं यस्य गच्छति ।</p>
+<p>अशूनः शूनसंकाशः प्रस्याख्येयः स जानता॥</p>
+<p>अस्यर्थविवृता यस्य यस्य चारयर्थसंवृता।</p>
+<p>जिह्वा वा परिशुक्ता वा नासिका न स जीवति॥' (च. इ. ८) २. 'तस्य चेचचुवी प्रकृतिहीने विकृतियुक्तेऽस्युरिपण्डितेऽतिप्रविष्टेऽतिजिह्येऽति- मेऽतिप्रस्नुतेऽतिविमुक्तवन्धने सततोन्मेषिते सततनिमेषिते निमेषोन्मेषाति- रूपसंज्ञा का वहन करती है; नेत्र चेष्ट्रनो ( Oculomotor nerve ), कटाक्षिणो (Trochlear nerve) तथा नेत्रपाश्विकी (Abducens nerve) नेत्र की चेष्टाओं का नियमन करती है और त्रिधारा नाडी की चाक्षणी शाखा वत्मंसंज्ञा का वहन करती है। इसके अतिरिक्त, ग्रैवेयक सांवेदनिक नाडीसत्र कनीनिका के त्रसारक सूत्रों, नेत्रोन्मीलनी पेशी के स्वतंत्र भाग तथा नेत्रगोलक के पश्चिम भाग में स्पित स्वतंत्र पेशी का नियन्त्रण करती हैं।</p>
+<p>नेत्र की परीक्षा के प्रकरण में इन नाड़ियों की परीक्षा आवश्यक है ।</p>
+<p>दष्टिनाडी</p>
+<p>इसकी परीक्षा में निम्नांकित बातें देखनी चाहिए-</p>
+<p>१. द्राप्ट-शक्ति- विशिष्ट परीक्षण-पट्टिका पर अंकित लिपि को रोगी से २० फीट की दूरी पर बैठा कर दोनों नेत्रों से अलग-अलग पढ़ाना चाहिए ।</p>
+<p>२. वर्ण-संवेदना - विभिन्न वर्ण की वस्तुओं को दिखला कर वर्णसंवेदना की परीक्षा की जाती है।</p>
+<p>३. दृष्टिझेच-रोगी को अपने सामने एक गज की दूरी पर बैठावे । उसकी एक आँख वन्द कर दूसरी आँख के सामने अपनी मुट्ठी बाँधकर ऊपर-नीचे तथा बगल में घुमादे । जहाँ तक रोगी देख सके वही उसका स्वाभाविक दृष्टि- सेत्र. हे।</p>
+<p>४. नेत्रदर्शकर्यंत्र-परीक्षा-इससे नेत्र के गम्भीर रोगों में दृष्टिविम्ब तथा इ उवितान की परीक्षा की जाती है।</p>
+<p>दृष्टिनाड़ी के विकृत होने पर निम्नांकित लक्षण होते हैं---</p>
+<p>१. समान पार्श्व की अन्वता होती है।</p>
+<p>२. समान पार्थ्व की कनीनिका विस्फारित और निश्चल होती है।</p>
+<p>३. प्रकाश-प्रत्यावत्तंन समाप्त हो जाता है। प्रवृते विखान्तदृष्टिके विपरीतदृष्टिके हीनदृष्टिके व्यस्तदृष्टिके नकुलान्धे कपोतान्धे- sळातवर्णे कृष्णनीलपीतश्यावताम्रहरितहारिद्रशुक्लवैकारिकाणां वर्णानामन्यतमे· नातिसंयुते वा स्यातां, परासुरिति विद्यात् ।'</p>
+<p>नेत्रचेष्टनी नाड़ी ( Oculomotor nerve ) यह नाड़ी नेत्र की मुख्य चेष्टावह नाड़ी है। इसका संबन्ध निम्नांकित पेशियों चे होता है --- १. वहिर्दीशनी और वकोर्घ्वदर्शिनी पेशियों को छोड़ कर नेत्र की समी</p>
+<p>पेशियां। २. कनीनिकासकीचनी पेशा। ३. अनुकूलनी पेशी। ४. नेत्रोन्मीलनी पेशी । इस नाड़ी की परोक्षा के लिए कनोनिका की स्थिति और नेत्र की मबियों को देखना चाहिये।</p>
+<p>कनीनिका कनोनिका सम है या विषम तथा उसकी आकृति क्या है वह देखवा गहिए । इसके अतिरिक्त, प्रकाश-प्रत्यावर्त्तन तथा अनुकूलन-प्रत्यावर्त्तन की की ारीक्षा करती चाहिए । (क) कनीनिका का विस्फार निम्नांकित रोगों में होता है-- १. अवट्-वृद्धि</p>
+<p>२. चिन्ता ३. तारामंडलीय संशक्तिं ४. नेत्र में अत्रपीन का प्रयोग ४. नेत्रचेष्ट्रनी का अंगघात (ख) कनीनिका का संकोच निम्नांकित रोगों में होता है- १. नाड़ीगत फिरंग विशेषतः फिरंगी खंजता । २. अहिफेन-विष ३. धमनीकाठिन्य ४, इसेरीन का नेत्र में प्रयोग (ग) निय्नांकित रोगों में विषम कनीनिका मिलती है-</p>
+<p>१. नेत्रचेष्ट्रनी नाडी के विकार</p>
+<p>२. सांवेदनिक नाडी का एकपाश्विक विकार</p>
+<p>३. तारामंडलशोध</p>
+<p>४. फिरंग</p>
+<p>५. मस्तिष्कगत अबूंद (ष) अनियमित कनीनिका निम्नांकित रोगों में मिलती है-</p>
+<p>१. तारामण्डलीय संसक्ति</p>
+<p>२. फिरंग</p>
+<p>३. मस्तिष्कशोथ ।</p>
+<p>नेत्र में प्रकाश देने पर स्वभावतः कनीनिका संकूचित हो जाती है, इं अक्राशप्रत्यावर्त्तन कहते हैं। इसी प्रकार कोई वस्तू समीप ले जाने पर कनीनिक संकूचित हो जाती है इसे अनुकूलन-प्रत्यार्त्तन कहते हैं। प्रकाश-प्रत्यावर्त्तन निम्नांकित रोगों में कम या नष्ट हो जाता है-</p>
+<p>१. दृष्टिनाडी के विकार ।</p>
+<p>कमी-कमी प्रकाश-प्रत्यावर्त्तन नष्ट हो जाता है किन्तु अनुकूलन-प्रत्यावत्त बना रहता है इसे आजिल रॉवर्टसन कनोनिका ( Argyll Robertson Pupil फहते हैं। यह निम्नांकित रोगों में किलता है-</p>
+<p>१. मस्तिष्कसूषुम्नागत फिरंग।</p>
+<p>२. निदालसी मस्तिष्कशोथ ।</p>
+<p>अनुकूलन-प्रत्यावत्तंन नेत्रचेष्टनी नाही के अंगघात में नष्ट हो जाता है। वेत्रचेष्टनी नाडी के अंगघात में निम्नांकित लक्षण होते हैं---</p>
+<p>१. वातहतं वत्मं ।</p>
+<p>२. कनीनिका विस्फार।</p>
+<p>३. अनुकूलनप्रत्यावत्तंन का लोप ।</p>
+<p>कटाक्षिणी नाडी (Trochlear nerve) इसका संबन्ध नेत्र की वक्रोध्वंदाशनी पेशी से है अतः इसके अंगचात में नेत्रगोलक को नीचे घुमाने में कठिनाई होती है।</p>
+<p>नेत्रपार्श्विकी नाडो ( Abducens nerve ) इसका संबन्ध नेत्र की बहिदंशिनी पेशी से है अतः इसके घात में नेत्रगोलक बाहर की ओर नहीं घुमाया जा सकता । बाहर की ओर देखने से एक वस्तु युग्म रूप में दिखाई पड़ती है इसे युग्मह ष्ट्रि ( Diplopia ) कहते हैं । इस अवस्था में रोगी की दृष्टि अन्तस्तिर्यक ( Internal squint ) हो जाती हैं। अनेक नाड़ी संस्थानगत विकारों में अस्थिर दृष्टि ( Nistagmus ) हो जाता है जब किसी दृश्य वस्तू को देखने से नेत्र गोलक में कम्पन होने लगता है । इसकी परीक्षा भी नेत्रपरीक्षणकाल में करनी चाहिए।</p>
+<p>निधारा नाडो ( Trigeminal nerve ) इसको तीन शाखायें हैं--- १. चाक्षषी ( Oph halmic )-- यह संज्ञावह है । २. ऊर्घ्वहानव्या ( Maxillary )-यह संज्ञावह सूत्रों से बनी है। ३. अघोहानव्या ( Mandibular )- इसमें संज्ञावह और चेष्टावह दोनों प्रकार के सुत्र रहते हैं। त्रिधारा नाड़ी के संज्ञावह सूत्र कपाल नेत्र, मूखमण्डल, नासा, मूख, कर्ण अोर जिह्वा के अग्रिम भाग एवं सुपुम्ना के बाह्य दरण में फैले रहते हैं। इसके मेष्टावह सूत्रों का संवन्ध चवंण की पेशियों, हनूकृटक विणी, हनुमूलक विणी, दिगुम्फिका पेशी का अग्रभाव, तालूत्तंशिनी, पटहोत्तंसिनी, एवं शंखच्छदा पेशी से होता है। इस नाड़ी के घात में निम्नाकित लक्षण होते हैं-- १. इस नाडी से संबद्ध अंगों में संज्ञानाश । २. पर्वण में कठिनाई।</p>
+<p>३. संबद पेशियों का क्षय ।</p>
+<p>४. लाला, मुख एवं अश्रु की ग्रन्थियों के स्नाव में कमी ।</p>
+<p>५. समान पार्श्व में जिह्वा में अग्रिम 🔮 भाग में रस-संज्ञा का लोप।</p>
+<p>६. स्वच्छमंडल-प्रत्यावर्त्तन का लोप ।</p>
+<p>७. अघोहनू का विक्वत पार्श्व की ओर भुकना । इस नाड़ी की परीक्षा-निम्नांकित प्रकार से की जाती है- संज्ञा-परीक्षा-</p>
+<p>१. संबद्ध भागों की त्वचा पर स्पर्श कर संज्ञा की परीक्षा करनी चाहिए ।</p>
+<p>२. प्याले से जल पीते समय रोगो को सन्देह होता है कि प्याला हटा तो नहीं हैं क्योंकि वह उसके एक हा भाग को स्पर्श कर पाता है।</p>
+<p>३. जिह्वा के अग्रिम के माग पर शकरा, लवण आदि रख कर रस-संज्ञा की परीक्षा करे।</p>
+<p>४. स्वच्छमंडल-प्रत्यावर्त्तन ( Corneal reflex )-</p>
+<p>स्वभावतः नेत्र के स्वच्छमंडल को छुने से नेत्र बन्द हो जाता है। नाड़ी के जंगचात में यह प्रत्यावर्त्तन नष्ट हो जाता है। चेष्टा-परीक्षा-</p>
+<p>१. रोगी को दाँत दताने को कहे और उसी समय उसके चर्वण-पेशियों तथा शंखच्छदा-पेशियों को देखें।</p>
+<p>२. रोगो को मुख खोलने को कहे । नाही के अंगवात में अघोहनु विक्रतपार्श्व की कोर मुक जाता है।</p>
+<p>श्रोत्र</p>
+<p>कर्णमल, कर्णसाव आदि के लिए बाह्य कर्ण को परीक्षा करनी चाहिए। श्रोनदर्शक यंत्र से कर्ण की आभ्यस्तर स्थिति देखनी चाहिए तथा कण्ठकर्णी नलिका में अवरोव आदि का निरीक्षण करना चाहिए । श्रोत्र से शब्द का ग्रहण ठीक-ठोक होता है या नहीं इसे देखना चाहिए । श्रोत्र से श्रतिनाड़ी (Auditory nerve) का संबंध है जो बब्द-संज्ञा का यहन करती है। यह कार्य इस नाड़ी के शंबूकीय भाग से होता है। बाधियं दो कारणों से होता है :- १. इस माडी के घात से २. कर्गस्रोत में अवरोध होने से । अतः यदि बाधियं का कर हो तो पता लगाना चाहिए कि यह नाड़ीघातजन्य है या मार्गावरोधजन्य ? इसके लिए निम्नांकित परीक्षायें की जाती हैं :--- १. रिनो की परीक्षा ( Rinne's test ) :-- एक कम्पनशील घातूयंत्र को व्यनित कर शंखास्यि के गोस्तन भाग पर रक्सें । जब ध्वनि का सूनना वन्द हो जाय तब इसे उठा कर कर्णदार के समोप रक्लें । कर्णस्रोत ठीक होने पर इसकी घ्वनि सुनाई देगी अन्यथा नहीं । श्रुतिनाड़ो की विकृति से घ्वनि कहीं नहीं सुनाई देगी । २. वेवर की परीक्षा (Weber's test.) :-- इसमें कम्पनशील घातूपत्र को व्वनित कर ललाट पर रखते हैं। स्वभावतः यह घ्वनि दोनों कानों से समान सुनाई पड़तो है। मध्यकर्ण को विकृति में यह ध्वनि विक्रुत कर्ण में अधिक सुनाई पड़ती है जब कि श्रतिनाड़ी को विक्रति में यह केवल प्राकृत कर्ण में ही सुनाई देती है। श्रतिनाड़ी के क्षोभ से कान में एक प्रकाव की आवाज वराबर गूंजती रहती है इसे कर्णक्ष्वेड कहते हैं । यह वातप्रकोप के कारण होता है । श्वतिनाड़ो के तुम्बिकाधरीय भाग (Vestibular part ) में विकृति होने से शरीर का सन्तुलन नष्ट हो जाता हैं थार भ्रमरोग होता है।</p>
+<p>रचना जिह्वा का वर्ण, शोच, विदार, वग आदि देख ले। रोगी से जिह्वा बाहर निकालने को कहें। अदित में जीभ टेढ़ी निकलती है। जिह्वास्तम्भ में जोभ बाहर नहीं निकलती । जिह्वा को रसनाशक्ति की परीक्षा करनी चाहिए । जिह्वा के अग्रिम डे भाग से रस-संज्ञा का संवहन त्रिवारा नाड़ी से तथा पश्चिम ; भाग से कण्ठरासनी नाड़ी के दारा होता है। जिह्वा की चेटाओं का सन्वन्य जिह्वामूलिनी नाड़ी हे है। तालु और स्वरयंत्र से प्राणदा नाड़ी का संबन्ध होता है। अत इन नाड़ियों की परीक्षा इस प्रसंग में आवश्यक है।</p>
+<p>कण्ठरासनी आड्री (Glosso-pharyngeal nerve)</p>
+<p>यह नाड़ी सिश्र स्वरूप की है और इसमें संज्ञावह और चेष्ट्रावह दोनों प्रकार के सूत्र हैं । संज्ञावह भाग का संबन्ध जिह्ना के पश्चिम के भाग से तथा ग्रसनिका की क्लेष्मल कला से होता है और चेष्टावह भाग का संबन्ध कण्ठसंकोचनी पेकी तथा शिफागलान्तरीय पेशी से है।</p>
+<p>जिह्वा के पश्चिम के भाग में स्वाद की परीक्षा करने तथा ग्रसनिका-प्रत्या- वर्तन ( Pharyngeal reflex ) को देखने से इस नाड़ी की स्थिति का ज्ञान होता है। नाडी के घात में ये संज्ञायें नष्ट हो जाती हैं।</p>
+<p>जिह्वामूलिनी नाडी ( Hypoglossal nerve )</p>
+<p>यह पूर्ण चेष्टावह है और जिह्वा तथा कण्ठिकास्थि की अवनामक पेशी से इसका संबन्ध रहता है। नाड़ी के घात में जिह्वा ठीक से बाहर नहीं निकल पाती और विकृत पार्श्व की ओर फुक जाती है।</p>
+<p>प्राणदा नाडी ( Vagus nerve )</p>
+<p>यह मिश्र नाड़ी है। इसका चेष्टावह भाग कोमल तालु, प्रसनिका, स्वरयंत्र एवं हृदय आदि आशयों से संबद्ध है और संज्ञाजह भाग श्वसनमार्ग, हृदय आदि आधायों से संवन्ध रखता है।</p>
+<p>इस नाड़ी के घात में तालु की चेष्टा नष्ट हो जाती है। जल पीते समय जल माक से बाहर आ जाता हैं। घ्वनियों का उच्चारण सानुनासिक होता है। स्वरतन्त्रिका शिथिल हो जाती है और व्वनि रूक्ष एवं गंभीर हो जाती है।</p>
+<p>त्वक</p>
+<p>वर्ण, विस्फोट, शोथ आदि के अतिरिक्त त्वचा की स्पर्ण-शक्ति की परीक्षा रोगी की आंख वन्द करा के करनी चाहिए। केशों और रोमों को भी खींच कर देखना चाहिए।'</p>
+<p>१. 'क्षायज्योग्पाटितान केशानू यो नरो नापजुष्यते ।</p>
+<p>अगातुरों वा रोगी वा पड़ात्रं नातिवर्त्तते ॥'</p>
+<p>निका<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">7</a></sup></p>
+<p>शिरम्धद द्रु</p>
+<p>मालागोमाणुउत्वक्पाक</p>
+<p>वारुण</p>
+<p>युवान पिडुका दारुण</p>
+<p>कण्ह</p>
+<p>िर्लेटम किटिम कण्ड</p>
+<p>करा</p>
+<p>फिरंगज उद्रवण पामा</p>
+<p>पामा</p>
+<p>Mill</p>
+<p>( पादिकतिराभग महिककिरिभ</p>
+<p>फिरंग्रजण फिरंगवण</p>
+<p>मामा</p>
+<p>HIN चित्र २२-त्वक्रोगों के अधिष्ठान वय के अनुसार बालक तीन प्रकार के होते हैं---</p>
+<p>१ वर्षं की आयु तक। १. क्षीरप २. क्षीराम्नाद २ वर्षं की आयु तक ।</p>
+<p>१६ वर्ष की आय तक। ३. अन्नाद मामूनिक दृष्टि से बालकों का विभाजन निम्नांकित रीति से किया गया है--- १. नवजात ( Newborn ) १ मास की आयु तक । २. भिग् ( infant )</p>
+<p>२ वर्षं की आयु तक। ३. बालक (Child) १२ वर्षकी आयु तक। ४. किशोर ( Adolescent ) १६ वर्ष की आयु तक।</p>
+<p>प्रक्र-परीक्षा बालकों के संबन्ध में रोगी का इतिवृत्त लेते समय निम्नांकित बातों पर विश्रेव घ्यान देना चाहिए- १. पारिवारिक वृत्त- माता-पिता तथा माई-बहन के स्वास्य्य विशेषतः फिरंग, अपस्मार आदि रोगों के विषय में पूछना चाहिए । माता की गर्भावस्था एवं गभंपात आदि के संबन्ध में भी जानकारी करनी चाहिये। २. पूर्ववृत्त-बालक के पूर्वकालिक स्वास्थ्य के संबन्ध में प्रश्न करना पाहिए । विशेषतः प्रसव एवं जन्मकाल में बालक की क्या स्थिति थी इसका पता वावश्य लगाना चाहिए। ३. वर्त्तमान वृत्त-वर्त्तमान वृत्त में बालक के आहर, बिहार, निद्रा के संबन्ध में पूछना चाहिए । लक्षणों में विबन्ध, अतिसार, वमन, कास, ज्वर पर विशेष घ्यान देना चाहिए।</p>
+<p>पञ्चेन्द्रिय-परीक्षा परीक्षा के द्वारा वालक की वेदना का पता लगाना बहुत कठिन होता है। बालक के निद्राकाल में परीक्षा अण्छी तरह की जा सकती है। जाग्रत अवस्था में उसका पूर्ण विश्वस्त बन कर तथा उसका व्यान दूसरी ओर आकर्षित कर कायँ यह कार्य बड़ी सावधानी एवं चतुरता से करना चाहिए ।</p>
+<p>बालक के रुदन से उसकी व्यया का संकेत मिलता है। उसकी विशिष्ट चेष्टा में या जिस जिस अंग पर उसका हाथ बार बार जाय वहां वेदना का अधिष्ठान समभा जाता है, यथा-नेत्र बार बार मूंदने से या ललाट पर रेखायें होने से शिरःशूल का अनुमान किया जाता है। स्तनदंश, अन्त्रकूबन, आध्मान आदि के द्वारा कोष्ठगत शूल का पता लगता है। ‘ वक्ष में शूल होने पर नासापुट विस्फारित हो जाते हैं। इसी प्रकार अन्य विकारों का संकेत प्राप्त होता है।</p>
+<p>बालकों के रोग</p>
+<p>बालकों में विशेषतः निम्नांकित रोगों का बाहुल्य देखा जाता है अतः इन पर विशेष ध्यान देना चाहिए-</p>
+<p>(क) प्रसवकालीन आघातजन्य विकार।</p>
+<p>(ग) स्तन्यदोषजन्य विकार-यथा कुकूणक, पारिगॉयक बादिः।</p>
+<p>(घ) ग्रहदोषजन्य विकार ---अपस्मार, आक्षेपक सादि ।</p>
+<p>(च, सहज विकार--अतिहस्वता, अतिदीर्घता आदि ।</p>
+<p>(छ) क्षयजन्य विकार-बातवलासक, अस्थिक्षय आदि ।</p>
+<p>(ज) अोपसगिक विकार--विसर्प, मसूरिका, रोमान्तिका, रोहिणी,</p>
+<p>मस्तिष्कावरणशोध, प्रवाहिका, आमवात, कुकास, उत्फूल्लिका, यक्षमा</p>
+<p>आदि ।</p>
+<p>(क) क्रमिरोग---</p>
+<p>(ट) अन्य विकार--- यक्रदाल्युदर, अश्मरी आदि ।</p>
+<p>१. 'किशोस्तीवामतीवां च रोदनान्नचयेदुजम् ।</p>
+<p>स यं स्पृशेदुन्छ्वां देवां यत्र च स्पर्शनाचमः ॥</p>
+<p>तत्र विद्यादु जं मूर्षिन रुजं चादिगिमोछनात् ।</p>
+<p>कोष्ठे विबन्धवमधुस्तनदंशान्त्रकूजनैः</p>
+<p>आध्मानपृष्ठनमनजठरोन्नमनैरपि</p>
+<p>बस्ती गुह्ये च विण्मूत्रसंगन्नासदिगी खणैः॥</p>
+<p>चोतांस्यंगानि संधींश्च पश्येद् यरनान्युहर्मुहः ।</p>
+<p>(मांनि.) स्त्रियों की रोग-परीक्षा करते समय उसका पति या कोई संबन्धी अवश्य हना चाहिए । यह व्यक्ति स्त्री का ऐसा आत्मीय हो जिसके सामने वह अपनी तारी वेदना खूल कर कह सके । अन्य पूरुषों के समक्ष इनकी परोक्षा न कर एकांत में करनी चाहिए ।</p>
+<p>प्रइन-परीक्षा लियों से निम्नांकित प्रश्न विशेष रूप से करने चाहिए । १. आर्त्तव - आर्त्तव प्राकृत परिमाण में और नियम अवधि तक रहता है या कम या अधिक होता है ? आर्त्तनकाल में पीड़ा तो नही होता है ? आर्त्तवकाळ या वीच मे योनि से श्वेत स्नाव तो नहीं होता ? २. गर्भ और खन्तति-रोगिणी की गर्भावस्था कैसी रहती है ? गर्भपात तो नहीं होता ? सन्तति कितनी है और उसका स्वास्थ्य कैसा है। फिरंग आदि रोगों का पता अवश्य लगाना चाहिये। ३. स्तन्य-स्तन्य का प्रमाण और स्वरूप कैसा रहता है ? ४. अन्य लक्षण - ज्वर, छदि शिरःशूल बस्तिशूल, हाथ पैर में जलन, मूच्छी बादि लक्षणों के संबन्ध में प्रश्न होना चाहिये।</p>
+<p>पञ्चेन्द्रिय-परीक्षा यौन रोगों में उदर योनि और गर्भाशय की परीक्षा पूर्णरूप से होनी चाहिए । गभं और अर्बूद की परीक्षा कर उसका निर्णय करना चाहिये।</p>
+<p>वैकती परीक्षा स्तन्य और बात्तंव की परीक्षा करनी चाहिए ।</p>
+<p>स्त्रियों के रोग रतियों में विशेषतः निम्नांकित रोगों पर ध्यान देना चाहिए-</p>
+<p>६, आमवात १. योनिव्यापद २. स्तन्यदोष<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">8</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0209.jpg" alt="Page 209 of the scan: a picture, a plate or a page with little text." loading="lazy" width="541" height="882">
+<figcaption><strong>Scan page 209.</strong> Page 209 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0210.jpg" alt="Page 210 of the scan: a picture, a plate or a page with little text." loading="lazy" width="541" height="882">
+<figcaption><strong>Scan page 210.</strong> Page 210 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 137–213 of the <a href="https://archive.org/details/b30093569">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p144-1">
+<p>१. 'तत्र वातोदरे-श्यावारुगत्वगादित्वमकरमादुवृद्धिहासवत्।'</p>
+<p>(मा.नि.) २. 'तत्र पिच्छोत्पत्तौ मण्डलम्दरम्'</p>
+<p>(च.चि. १३) ३. 'हन्नाभिमध्ये परिवृद्धिमेति तस्योव रं बद्धगढं बद्नित ।</p>
+<p>(मा. नि.)</p>
+<p>‘उदरं प्रायो नाभ्युपरिगोपुच्छवदभिनिर्वर्तते ।’</p>
+<p>(च.चि. १३) ४. 'नाभेरधश्चोदरमेति वृद्धिं निस्तु वते दाल्यति चातिमात्रम् ।</p>
+<p>एतत्परिसाब्युदरं प्रदिष्टम्-'</p>
+<p>(मा. नि.) ५. 'पवनो विगुणीकृत्य •स्वनिवेशाद्धो नयेत् ।</p>
+<p>कुर्याद्वं खणसंधिस्थो ग्रन्थ्यामं श्वयधं तदा ॥'</p>
+<p>(मा.जि.) ६. 'हिनग्दं महत्तत् परिष्ट्रत्तनाभि समासलं पूर्णसिवाल्लना खः.</p>
+<p>(मा. नि.)&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>ठीं सन्दच्यनि का क्षेत्र लम्बाई में---</p>
+<p>ने इश्व गंभीर मन्दच्वनि-क्षेत्र- जब्बे धारा---&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>वीं ७ वीं पशुंकान्तराल ६ वीं पशुंका मन्सच्वनि का क्षेत्र लंबाई में -&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-3">
+<p>इन्द</p>
+<p>9. 'सब्बाध्ययायर्थे यक्तति प्रमुद्धे देयं यकृत्वाद्युग्र तदेव ।'</p>
+<p>(गा. नि.)&#160;<a class="footnote-backref" href="#fnref:p150-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>दवाकर दाहिने हाथ से स्पर्श करें । यदि प्लीहा बढ़ी होगी ' तो उसकी पूर्व धारा</p>
+<p>१. ‘च्छीहामिकुद्धि कुदतः प्रकृद्धौ प्छीहोश्यमेतजठरं वदन्ति !</p>
+<p>तचामपार्थं प्रिवृत्तिसेति'-</p>
+<p>(मा. नि.)&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>घात में यह चेप्टा नष्ट हो जाती है। १. 'तस्मिनू संकोचयत्यर्धे मुखं जिह्यं करोति हि ।'</p>
+<p>( च. चि. २८&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>मुखबुषिका</p>
+<p>मुख्यपुषिका</p>
+<p>रम श्रुपिडक</p>
+<p>मन्द्र</p>
+<p>कच्छ</p>
+<p>त्रिप्म</p>
+<p>ਸਾਤੁਰ</p>
+<p>anti</p>
+<p>वामा</p>
+<p>कम्</p>
+<p>Arina Enter-</p>
+<p>100</p>
+<p>कच्छू</p>
+<p>अनस</p>
+<p>किरंगज किरिय</p>
+<p>व्यणकार्ध्य</p>
+<p>En se</p>
+<p>204</p>
+<p>किरिभ.</p>
+<p>- किरिम</p>
+<p>अलमविपादिका</p>
+<p>अलम ______निपादिका</p>
+<p>ग्रन्थिविसर्प</p>
+<p>ग्रन्थिवसर्प</p>
+<p>पारिका</p>
+<p>चित्र २१--- त्वक्रोगों के अधिष्ठान&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>यक्षमा.</p>
+<p>३. रक्तगुल्म तथा अन्य अर्बुद</p>
+<p>द. हलीमक</p>
+<p>९. हद्रोग</p>
+<p>४, अपतःत्रक</p>
+<p>.५. सोमरोग&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. द्वितीय अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. द्वितीय अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. चतुर्थ अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. चतुर्थ अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

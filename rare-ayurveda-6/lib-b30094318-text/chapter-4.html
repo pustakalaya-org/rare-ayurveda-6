@@ -1,0 +1,1441 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094318-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ज्वरचिकित्सा - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ज्वरचिकित्सा
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vaidyarahasya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ वैद्यरहस्य रंथकी अनुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ वैद्यरहस्यप्रारम्भः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ज्वरचिकित्सा
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ज्वरचिकित्सा
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ज्वरचिकित्सा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अतिसारचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. रक्तातिसाराचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. संग्रहणीचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अर्घाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अर्शचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अग्निमांद्यचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. कुम्यधिकारचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. पांडुरोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. रक्तपित्तचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. राजयक्ष्माचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. कासचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. हिकाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. श्वासचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. स्वरभेदचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. रोचकचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. छदिचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. पिपासाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. मदात्ययाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. दाहाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. उन्मादचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. वातव्याधिचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ऊरुस्तंभचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. आमवातचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. वातरक्तचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. शूलचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ग्रलचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. गुल्मचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. प्रीहचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. हद्रोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. मूत्रकुच्छचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. अरुमरीचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रमेहचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. उदरचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. श्वयथुचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. अंड रूदिचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. गंडमालाचिकित्वा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. विद्रधिचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. त्रणज्ञोथचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. व्रणशोथचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. सद्योव्रणचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. अग्निद्ग्धचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. भग्ररोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. भगंदरचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. कुष्ठचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. शीतपित्तचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. अम्लपित्तचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. विसर्पचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-52.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. स्नायुकचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-53.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. फिरंगवातचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-54.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. मसूरिकाचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-55.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. क्षुद्ररोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-56.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. शिरोरोगाचीकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-57.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. नेत्ररागचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-58.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. कर्णरोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-59.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. नासारोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-60.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. मुखरोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-61.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. विषरोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-62.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. स्त्रीरोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-63.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. गर्भवतीचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-64.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. बाल्ररोगचिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-65.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. रसायनाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-66.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. वाजीकरणाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-67.html" class="md-nav__link">
+<span class="md-ellipsis">
+यंथपूर्तिः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ज्वरचिकित्सा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: ज्वरचिकित्सा<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 ज्वरचिकित्सा<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>विनापि भेषजैब्यांधिः पथ्यादेव निवर्त्तते ।</p>
+<p>न तु पथ्यविहीनस्य भेषजानां इतिरापे ॥ १० ॥ अर्थ-विना औषधीकेभी व्याधि केवल पथ्यसेंही निवृत्त होजातीहै, परंतु पथ्यराह- त रोगोकी व्याधि सेंकडो औषधें सेंभी नही निवृत्त (नष्ट) होती है।</p>
+<p>तरुणज्वरमें पथ्य।</p>
+<p>परिपेकान्प्रदेहांश्च स्नेहान्संशोधनानि च।</p>
+<p>दिवा स्वप्नं व्यवायं च व्यायामं शिशिरं जलं।</p>
+<p>कोधप्रवातभोज्यानि वर्जयेत्तरुणज्वरी ॥ १९ ॥ अर्थ-परिषेक ( सेकना ) प्रदेह ( पसीनेछाना ) स्नेह ( तैछादिछगाना ) सं- शोधन ( वमनविरेचनादि ) दिनमें सोना, मैथुन, दंडकतरत, शीतलजल पीना, कोध, पवन, और भोजन ये तरुणज्वरवालेकी वर्जितहै अर्थात् इनको न करे।</p>
+<p>तरुणज्वरमें परिषेकादि सेवनके उपद्रव।</p>
+<p>ज्ञोपं छहिं मदं मूच्छां अमं तृष्णामरोचकम्।</p>
+<p>प्राप्तोत्युपद्रवानेतान्परिषेकादिसेवनात् ॥ १२॥ अर्थ-शोष, वमन, मस्तपना, मूच्छों, अप, प्यास, अरुचि, इत्यादि उपद्रव ज्वरमें परिषेकादि सेवन करने में होते हैं। अत एव ज्वरमें परिषेकादि करना वर्जितहै।</p>
+<p>सज्वरो ज्वरमुको वा विदाहीनि गुरूणि च।</p>
+<p>असात्म्यान्यन्नपानानि विरुद्धाध्यज्ञनानि च ॥ १३॥</p>
+<p>व्यायाममतिचेष्टाञ्चाभ्यङ्गं स्नानं च वर्जयेत् ।</p>
+<p>तेन ज्वरः इामं याति शान्तश्च न पुनर्भवेत्॥ १४॥</p>
+<p>अर्थ-ज्वरवाला या ज्वररहित मनुष्यको दाहकारी और भारी तथा जो अर्- पने आत्माके अनुकूल न हो ऐसे अन्नपान तथा विरुद्ध और अध्यशन ( भोज- नके ऊपर भोजन ) दंडकसरत, अतिचेष्ठा, उवटना, और स्नानकरना वर्जितहै। इस प्रकार वत्तनेसें ज्वर शमनहोताहै । और शांतज्वर फिर कभी उत्पन्न नहीं होवे ।</p>
+<p>लंघन करानेका कारण।</p>
+<p>आमाज्यस्थो इत्वाभिं सामो मार्गान्पधापयन् ।</p>
+<p>विदधाति ज्वरं दोषस्तरमाइंघनमाचरेत् ॥ १५॥</p>
+<p>अर्थ-आमाशयस्थ दोष जठराग्रिको नष्टकर आमसहित मार्गोंको आच्छादन करताहुआ ज्वरकी प्रगट करेंहै। अत एव उस आमके नष्ट करनेको और अग्निके प्रज्वलित करनेको छंघन करना चाहिये । इसजगे अग्निशब्दकरके आग्निकी उब ष्माका यहणहै।</p>
+<p>छंघनेन क्षयं नीते दोषे संक्षुभितेऽनले ।</p>
+<p>विज्वरत्वं लघुत्वञ्च क्षुचैवास्योपजायते ॥ १६ ॥</p>
+<p>अर्थ-दोष, लंघनदारा क्षीण होनेपर और जठराग्नि प्रबल होनेसें रोगी विज्वर और छघु ( इलका ) होताहै । तथा इस रोगीको क्षधा लगतीहै ।</p>
+<p>उत्तमलंघनके गुण ।</p>
+<p>वातमूत्रपुरीषाणां विसगों गात्र छाघवम् ।</p>
+<p>हृदयोद्वारकण्ठास्यशुद्धौ तन्द्राक्तमे गते ॥ १७ ॥</p>
+<p>स्वेदे जाते रुचौ वापि क्षुत्पिपासासहोदये।</p>
+<p>कृतं छंघनमादेइयं निर्व्यथे चान्तरात्मानि ॥ १८ ॥</p>
+<p>अर्थ-अधोवायु, मल, मूत्रका अच्छी तरह उतरना, देह हलका होवे, हृद्य, डकार, कंठ, मुख ये शुद्धहोवे; तन्द्रा और क्रम जातेरहे, पसीने आवे, अन्नपर रुचि होवे, तथा भूखप्यासका एकबाथ लगना, और अंतरात्मा व्यथारहित होवे तब वैद्य जाने कि इस रोगीको उत्तमलंघन हुए।</p>
+<p>हीनलंघनके छक्षण।</p>
+<p>कफोत्के इाः सहछासः ष्ठीवनं च मुहुर्मुहुः ।</p>
+<p>कण्ठास्य हरयाशुद्धिस्तन्द्रा स्याद्वीनलंघने ॥ १९॥</p>
+<p>अर्थ-कफ, क्वेश, तथा सूखी रहके साथ वारंवार थूके; कंठ, मुख, और हृदय ये अशुद्ध हो तथा तन्द्राहों ये लक्षण हीन लंघनवाले रोगीके हैं।</p>
+<p>अतिलंघनके उपद्रव ।</p>
+<p>पर्वभेदोङ्गमर्दश्च कासः शोषो मुखस्य च।</p>
+<p>क्षुत्प्रणाज्ञोऽरुचिस्तृष्णा दौर्बल्यं श्रोत्रनेत्रयोः ॥ २० ॥</p>
+<p>मनसः संभ्रमोऽभीक्ष्णमूर्ध्ववातस्तमो हादि ।</p>
+<p>देहामिबलहानिश्च लंघनेऽतिकृते भवेत् ॥ २१ ॥ अर्थ-गाँठगाँठमें पीड़ा, अंगफूटन, खाँसी, मुखका सूखना, भूख जातीरहे, सुने, मनमें संभ्रम, वारंवार डकार आवे; हृद्यमें अंधकार प्रतीतहो, देह, आंग्रे और बलकी हानी, ये लक्षण अत्यंत छंघन करनेके है।</p>
+<p>बलके अविरोधी लंघनकथन ।</p>
+<p>बलाविरोधिना चैनं लंघनेनोपपादयेत ।</p>
+<p>बलाधिष्ठानमारोग्यं यदथौंऽयं कियाकमः ॥ २२ ॥</p>
+<p>अर्थ-वैद्यको उचितहै कि जैसें रोगीका बल क्षीण नहोवे इसप्रकार लंघन क- रावे क्योंकि आरोग्यता बलके आधीग्रहे । और उसी आरोग्यताके लिये यह चिकित्साक्रमहे ।</p>
+<p>लंघनमें वर्जित मनुष्य ।</p>
+<p>तदिम्। रुततृष्णाश्चन्मुखशोषभ्रमान्वितैः ।</p>
+<p>न कार्य गुर्विणीबालवृद्धदुर्बलभीरुभिः ॥ २३ ॥</p>
+<p>न क्षयाऽध्वश्रमकोधकामज्ञोकचिरज्वरे। अर्थ-बादीवालेको, प्यासेको, भूखेको, मुशखोषी, अमवाला, गर्भवती स्त्री, बा- ल्डक, वृद्ध, दुर्बल, डरनेवाला, खईरोगी, मार्गमें, परिश्रमी, कोधी, कामी, श्रो- कवाला, और जिसको बहुतदिनका ज्वरहो इतने मनुष्योंको वैद्य लंघन न करावे।</p>
+<p>ज्वरपाककी अवधि।</p>
+<p>वातिकः सप्तरात्रेण दुइारात्रेण पैत्तिकः ॥</p>
+<p>श्चैष्मिको द्वादशाहेन ज्वरः पाकं प्रपद्यते ॥ २४ ॥</p>
+<p>यावत्तु छंघनं कायें तावत्तप्तोदकं भजेत् ।</p>
+<p>निर्वाते च गृहे वासस्तावत्कार्यः प्रयत्नतः ॥ २५ ॥ अर्थ-वातज्वर सातरात्रिमें, पैत्तिकज्वर दुशरात्रिमें, कफज्वर १२ दिनमें पाक होताहै। रोगी जबतक छंघन करे तावत्काछपर्यंत गरम जल पीवे, और तबतक निर्वात स्थानमें रहे, [ परंतु वैद्यको उचितहै कि रोगीको स्वच्छ मकान और उन ज्ज्वल शय्यापर सुलावे ]।</p>
+<p>कथितजलके पृथक् पृथक् गुण।</p>
+<p>तत्पादहीनं पित्तघ्रमर्धहीनन्तु वातनुत् ।</p>
+<p>त्रिपादहीनं श्रेष्मन्नं संयाह्यस्रिप्रदं लघु ॥ २६ ॥</p>
+<p>पादशोषन्तु यत्तीयं आरोग्याम्बु तदुच्यते ।</p>
+<p>अर्थ-अब ओंटाएहुए जलके गुण कहते हैं। पादहीन अर्थात् सेरका तीनपाद जल पित्तनाशकहै, अर्धहीन अर्थात् सेरका आधारक्खा जल वातनाशकहै, और सेरका पाउभरं जो ओंटानेसें रहे वह जल कफनाशक संग्राहि, जठराग्निकी ब- ढानेवाला, और हलका होताहै। पाद्शेष अर्थात् सेरका पावभर रहे जलको आरोग्याम्बु कहतेहैं।</p>
+<p>आरोग्याम्बुके गुण ।</p>
+<p>आरोग्याम्बु सदा पथ्यं कासश्वासकफापहं ॥ २७ ॥</p>
+<p>सद्योज्वरहरं शाहि दीपनं पाचनं ऌघु ।</p>
+<p>आनाहपांडुशूलाशांगुल्मशोथोद्रापहम् ॥ २८ ॥</p>
+<p>अर्थ-आरोग्याम्बु सदैव पथ्यहे । खाँसी, श्वास, और कफको नाज्ञ करे, शीघ्र ज्वरको हरणकरे, याही है दीपन और पाचन तथा हलकाहै । अफरा, पांडुरोग, शूल, बदासीर, गोला, सूजन, और उदररोग इनको दूर करताहै।</p>
+<p>शीतलजलयोग्य रोगी।</p>
+<p>मूच्छोपित्तोष्णदाहेषु विषे रक्ते मदात्यये ।</p>
+<p>अमश्रमपरीतेषु तमके वम्थौ तथा॥ २९॥</p>
+<p>धूमोहारे विदग्धेऽन्ने शोषे च मुखकण्ठयोः।</p>
+<p>ऊर्ध्वगे रक्तपित्ते च इातिमम्भः प्रशस्यते ॥ ३० ॥</p>
+<p>अर्थ-मूच्छित, पित्त और गरमीके दाहमें, विष, रक्त, और मदात्ययमें, अम, श्रम, तमक, श्वास, वमन, धूमोद्राररोगमें, विदग्धान्नमें, मुख कंठके सूखनेमें, ऊर्ध्वगत रक्तपित्तमें, इन रोगोंमें शीतल जल देवे, गरम जल न देय ।</p>
+<p>वातश्चेष्मज्वरात्तीय हितमुष्णाम्बु सर्वदा । तत्कफं विलयं</p>
+<p>नीत्वा तृष्णामाशु निवर्त्तयेत् ॥ ३१ ॥ उदीर्यं चाग्निस्रोतांसि</p>
+<p>मृदूकृत्य विशोधयेत्।वातपित्तकफस्वेदशकृन्मूत्राणि सारयेत् ३२</p>
+<p>अर्य-वातकफज्वरवालेको गरम जलही सर्वदा हितहै, यह गरम जल कफको नष्टकर शीघ प्यासको निवृत्त करताहै । और जठरााग्रिके स्रोतोको खोल नम्रक- रके विशाधन अर्थात् शुद्ध करे है । तथा वात, पित्त, कफ, पसीने, मल, और मूत्रको निकाले है।</p>
+<p>ञ्चतज्ञीतयोग्यरोगी ।</p>
+<p>दुाहातीसारपित्तासृङ्मूच्छामद्यविषार्त्तिषु ।</p>
+<p>शृतज्ञीतं पडड़ं वा जलं देयं प्रयततः ।</p>
+<p>अर्थ-दाह, अतीसार, रक्तपित्त, मूच्छी, मद्यावस्था, और विषविकार, मूत्रकुच्छ्र, पांडुरोग, प्यास, वमन, और अम इनरोगोंमें ठातज्ञीत वा षडङ्गजल यतपूर्वक देना चाहिये। (जिस जडको ओंटाकर शीतल कराजाय उसको घृतशीत कहते हैं)।</p>
+<p>गृतशीत वा षडङ्गजल ।</p>
+<p>मुस्तपर्पटकोदीच्यक्षत्राख्योशीरचन्दनैः ॥ ३४ ॥</p>
+<p>श्तर्शातं जरुं चैतत् षडङ्गोदकमीरितम् ।</p>
+<p>अर्थ-नागरमोथा, पित्तपापड्ा, नेत्रवाछा, धनियां, खस, और चंदन, इन औषधोंको डालकर जो जल वासितकरा जावे उसको शृतशीत जल वा षड- ङ्गोदक कहते हैं।</p>
+<p>अन्न देनेका काल ।</p>
+<p>प्रायशः सप्तदिवसैज्र्वरः पाकं प्रपद्यते ॥ ३५ ॥</p>
+<p>क्षुत्संभवति पकेषु रसदोषमलेषु च।</p>
+<p>काले ना यदि नाकाले सोऽन्नकाल उदाहतः ॥ ३६ ॥</p>
+<p>अर्थ-प्रायः ज्वरपाक सातदिनकरके हो जाता है। जब रस दोष और मङ पकते है तभी क्षुधा उत्पन्न होती है। चाहिये कालहो या अकालहो वही भोजनका काल कहा हैं। ( अत एव जिससमय भूख लगे उसीसमय भोजन देना चाहिये)।</p>
+<p>त्रिविधपुरुष।</p>
+<p>बलवान् निर्वलोऽतीव बलहीनस्त्रिधा नरः ।</p>
+<p>बलवान् ज्वरमुक्तयंतं निर्वलो दोषपाकतः ॥ ३७॥</p>
+<p>अतीवबल्हीनं हिं लंघनं नैव कारयेत् ।</p>
+<p>अर्थ-रोगीमनुष्य तीन प्रकारका होता है। बलवान्, निर्वल, और अतीवबल- हीन, तहां बलवान्को ज्वरमुक्तहोनेपर भोजन देवे, और निर्बल मनुष्यको दोष- पाकसें, तथा जो अत्यंत बलहीन मनुष्यहै उसको लंघन कदाचित् न करावे, (परंतु भारतवर्षके बहुतसे मूर्ख वैद्य इस श्लोककी तरफ ध्यान नहीं करते)।</p>
+<p>ये गुणा छंघने प्रोक्तास्तेगुणा छघुभोजने ॥ ३८ ॥</p>
+<p>तस्माद्यपेश्च मण्डेश्च पेयाद्यैस्तानुपाचरेत ।</p>
+<p>ज्वरो बलवतः पुंसो लंघनादेव नइयति ।</p>
+<p>अर्थ-जो गुण छंघन करानेमें है वही अल्प भोजनमें कहे है। इसीसें वैद्यको डचित है कि यूष, मंड, और पेयादि देकर चिकित्सा करे, और जो निर्वल तथा सर्वथा बलहीन है उनको पाचनादि औषध देकर चिकित्सा करे और भोजन कराता रहे। जो बलवान् पुरुष है उसको छंघनही कराना हितहै, क्योंकि बलिष्ट षुरुषका ज्वर लंघन करानेसेंही नष्ट होता है। [ परंतु इस पैंदकी तरफ डाक्टर और इकीमलोग नहीं निगाह करते हैं, चाहे रोगी मरही क्यो न जावे धन्यरे गड़- रिया प्रवाह धन्य है ! ]</p>
+<p>सज्वरं ज्वरमुक्तं वा दिनान्ते भोजयेछघु ॥ ४० ॥</p>
+<p>गुर्वभिष्यन्द्यकालेषु ज्वरी नाद्यात्कथंचन ।</p>
+<p>नतु तस्य हितं भुक्तमायुषे वा सुखाय च ॥ ४९ ॥</p>
+<p>अर्थ-ज्वरवाला हो चाहिये विना ज्वरवाला रोगी हो वैद्यको डचित है कि सा- यंकालमें हलका भोजन देवे । भारी, अभिष्यन्दी, और कुतमय ज्वरवान्पुरुषको भोजन कदाचित् नहीं करना चाहिये, यदि करावे तो वह भोजन आयु और सुखके लिये हित नहीं है।</p>
+<p>आनद्धस्तिमितैदोंषैर्यावन्तं कालमातुरः।</p>
+<p>तावत्कालं स लघ्वन्नमश्रीयात्स विरक्तवत् ॥ ४२ ॥ • अर्थ-जबतक यह प्राणी दोषसें धिरा रहै अर्थात् जबतक दोष शुद्ध न होवे तबतक रोगी मनुष्यको विरक्तके तुल्य हलके अन्नका सेवन करना चाहिये।</p>
+<p>सप्ताहात्परतो दुष्टे सामे स्यात्पाचनं ज्वरे ।</p>
+<p>निरामे ज्ञमनं स्तब्धे सामे नौषधमाचरेत् ॥ ४२ ॥</p>
+<p>अर्थ-सात दिनसें उपरांत यदि ज्वर होवे तो जानेकी यह साम ज्वर है, उसमें औषध न दे, किंतु और छंघन करावे । यदि निराम ज्वर होवेतो पाचन देवे और स्तब्धज्वरमें ज्ञामनकरता औषाधि देवे ।</p>
+<p>आमलॅक्यादिचूर्ण ।</p>
+<p>आमलक्यभया कृष्णा चित्रकश्चेत्ययं गणः ।</p>
+<p>सर्वज्वरकफातङ्कभेदी दीपनपाचनः ॥ ४४ ॥</p>
+<p>अर्थ-आमले १ तोला, हरडा वकल १ तोला, पीपल १ तोला, चीतेकी छा- नीमें ओंटाय चतुर्थांश रहे तब उतार छान रोगीको देनेसें सर्वज्वर, कफके रोगों- को दूरकरे, दस्तावर और दीपनपाचन है (यदि छहमासे सैंधानिमक मिलाय चूर्ण बनायलेवे तो इसकी मात्रा ६ मासे रात्रिको गरमजलसें ले गरमीमें झीतलज- लके साथ लेबे।)</p>
+<p>अमृतादिकाथ ।</p>
+<p>अमृतारिष्टकुचन्दनपद्मकधान्योद्भवः काथः।</p>
+<p>ज्वरहछासच्छदितृष्णादाहारुचीईन्यात् ॥ ४५ ॥</p>
+<p>अर्थ-गिलोय, नीमका छाउ, होहुवेर, लालचंदन, पद्माख, और धनिया प्र- त्येक बराबर छेकर काथ करे. इसके पीनेसें ज्वर, सूखीरद, वमन, प्यास, दाह और अरुचि ये दूर हो।</p>
+<p>अनंता वालकं मुस्तं नागरं कटुरोहिणी।</p>
+<p>पिवेत्सुखाम्बुना चूर्णं पाययेद्क्षसम्मितम् ॥ ४६ ॥</p>
+<p>चूर्णमल्पेन कालेन हन्यात्सर्वज्वरामयम् ।</p>
+<p>विद्ध्यात्कोष्ठसंशुद्धिं दीपयेच हुताशनम् ॥ ४७॥</p>
+<p>अर्थ-जवासा, नेत्रवाला, नागरमोथा, सोंठ, कुटकी, इन सबकी बराबर ले कूट पीस चूर्णकर छहमासे गरमजलके साथ देवे, यह चूर्ण थोडेही कालमें संपूर्ण ज्वरोंको दूरकरे और कोठेको शुद्धकर जठराग्निको दीपित करेंहै।</p>
+<p>आरग्वधादिकाथ।</p>
+<p>आरग्वधकणामूलमुस्तातिकाभयाकृतः ।</p>
+<p>काथः ज्ञमयति क्षित्रं ज्वरं वातकफोद्भवम् ॥ ४८ ॥</p>
+<p>अर्थ-अमलतासका गूदा, पीपरामूल, नागरमोथा, कुटकी और हरड ये समानभाग छे काढा करे इसके पनिसें जीघ्र वातकफज्वर ज्ञांतिहोवे।</p>
+<p>गुडूच्यादिकाथ ।</p>
+<p>गुडूचीपिप्पलीमूलनागरैः पाचनं रुमृतम् ।</p>
+<p>दद्याद्वातज्वरे पूर्णलिङ्गे सप्तमवासरे ॥ ४९ ॥</p>
+<p>अर्थ-गिलोय, पीपरामूल और सोंठ ये पाचन औषधी है । इसको वातज्वर<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">1</a></sup></p>
+<p>पर्पटो वासकस्तिका कैरातो धन्वयासकः।</p>
+<p>मियंगुश्च कृतः काथ एषां पित्तज्वरापहः ॥ ५० ॥</p>
+<p>अर्थ- पित्तपापरा, अडूसा, कुटकी, चिरायता, धमासो और फूलप्रियंगु इ- नका काढा पित्तज्वरको दूर करताहै।</p>
+<p>द्राक्षादिकाथ।</p>
+<p>झाक्षा हरीतकी मुस्ता कटुकं कृतमलिकः ।</p>
+<p>पर्पटश्च कृतः काथ एषां पित्तज्वरापहः ॥ ५१ ॥</p>
+<p>तृण्मूच्छांदाइपित्तासृक्छमनो भेदनः रुमृतः ।</p>
+<p>अर्थ-दाख, हरड़, नागरमोथा, कुटकी, अमलतालका गूदा और पित्तपापडा इनका काढा पित्तज्वरको दूरकरे । तृषा, मूच्छी, दाह, रक्तपित्त, इनको शमन करे । और दस्तावरहे ।</p>
+<p>पित्तज्वरे तु कुटकीकल्कः इार्करयान्वितः ॥ ५२ ॥</p>
+<p>प्रशस्यते चित्तदोषे सर्वोपद्रवनाइानः</p>
+<p>अर्थ-कुटकीके कल्कमें मिश्री भिलाकर पीनेसें पित्तज्वर तथा पित्तके सर्व उ- पद्रवोंको नाजाकरे।</p>
+<p>-हीबेरादिकाथ।</p>
+<p>ह्रीवेरचन्दनोर्जारचनपर्यटसाधितम् ॥ ५३ ॥</p>
+<p>दद्यात्सु झीतलं वारि तृट्छईिज्वरदाहनुत्।</p>
+<p>अर्थ-नेत्रवाला, लालचंदन, खस, नागरमोथा और पित्तपापडा इनकरके साधित काथ और ज्ञीतलजल देनेसें प्यास, वमन, ज्वर और दाह दूरहो।</p>
+<p>भूनिम्बादिकाथ।</p>
+<p>भूनिम्बातिविषालोध्रमुस्तकेंद्रयवामृताः ॥ ५४ ॥</p>
+<p>वालकं धान्याबिल्वे च कषायो माक्षिकान्वितः।</p>
+<p>विड्भेदश्वासकासांश्च रक्तपित्तज्वरं हरेत् ॥ ५५ ॥</p>
+<p>अर्थ-चिरायता, अतीस, छोध, नागरमोथा, इन्द्रजो, गिछोय, नेत्रवाला, धनिया, बेलगिरी, प्रत्येक तोले २ भर ले कूटकर काथ करे इसमें सहत मिलायकर- छेय तो दस्तोंका होना, श्वास, खांसी, रक्तपित्त और ज्वरको दूरकरे।</p>
+<p>ड़ाक्षाचन्दनपद्मानि मुस्तातिकामृतापिच । धात्रीवालमुशीरं</p>
+<p>च लोधेन्द्रयवपर्पटाः ॥५६॥ परूपकंप्रियङ्गश्चयवासोवासक-</p>
+<p>स्तथा। मधुकंकुलकंचापि किरातोधान्यकस्तथा॥ ५७॥ ए-</p>
+<p>षांकाथोानिहन्त्येव ज्वरंपित्तसमुद्रवम् । तृष्णांदाहंप्रछापंच र-</p>
+<p>कापित्तभ्रमं हुमं ॥ ५८ ॥ मूच्छांछईितथाशूलं मुख्शोपमरो-</p>
+<p>चकम् । कासंश्वासंचहृ छासं नाज्ञायेत्रात्र संज्ञायः ॥ ५९ ॥</p>
+<p>अर्थ-दाख, लालचंदन, पद्माख, नागरमोथा, गिलोय, आमला, नेत्रवाला, खस, लोध, इन्द्रजौ, पित्तपापडा, फालसे, फूलप्रियंग्र, जवासा, अडूसा, मुलहटी परवलके पत्ते, चिरायते। और धनिया, प्रत्येक तोले तोले लेय जब कुटकर १ तोलेका काढाकरके पीवे तो पित्तज्बर, तृषा, दाइ, बकवाद, रक्तापत्त, अम, छम, मूच्छी, वमन, शूल, मुखशोष, अरुचि, खांसी, श्वास और हळास इन सबको यह महाद्राक्षादिकाथ दूर करे।</p>
+<p>अन्यप्रतीकार।</p>
+<p>द्राक्षामलककलकेन कवलोत्रहितोमतः।पक्तदाडिमवीजैर्वा धा-</p>
+<p>न्यकल्केनवाकचित् ॥ ६०॥ दाहवम्याईतंक्षामं निरत्नंतृष्ण-</p>
+<p>यान्वितं । इार्करामधुसंयुक्तं पाययेछाजतर्पणम् ॥ ६९ ॥</p>
+<p>अर्थ-दाख और आमडेके कल्कका कवछ पित्तज्वरमें हित है, अथवा पके अ- नारके दाने अथवा धनियेके कल्कका कवल हित है, दाहरोग और वमनसें जो पीडितहै अथवा जो अन्न नही खाय तथा तृषामें पीडितहै उस रोगकि खीलोंके यूषमें मिश्री और सहत मिलायकर पीना हित कहा है।</p>
+<p>कफज्वरप्रतीकार।</p>
+<p>श्चेष्मके द्वादशाहेन ज्वरे युंजीत भेषजम्।</p>
+<p>वासाक्षुद्रामृताकाथः शौद्रेण ज्वरकासहत् ॥ ६२ ॥</p>
+<p>अर्थ-कफज्वरमें १२ दिन औषध देनी चाहिये. अडूसा, कटेरी और गिलो- य इनका काढा सहतके साथ देनेसें ज्वर और खांसीको दूरकरे ।</p>
+<p>कट्फलादिकाथ।</p>
+<p>कट्फलं पौष्करं शृंगी कृष्णा च मधुना सह।</p>
+<p>अर्थ-कायफर, पौहकरमूल, कांकडासिंगी और पीपल इनको सहतके साथ सेवन करे तो श्वास, खांसी और ज्वरको नष्ट करे तथा कफको नाशकरे।</p>
+<p>कवल</p>
+<p>सिन्धुत्रिकटुराजीभिराईकेण कफे हितः ॥ कवलुः इति शेषः।</p>
+<p>अर्थ-कफके रोगमें सेंधानिमक, त्रिकुटा, और राई इनको अदरखके रसके साथ कवल देना हित है।</p>
+<p>मुद्रयूषोदनो देयो ज्वरे कफसमुत्थिते।</p>
+<p>अर्थ-कफज्वरमें मूंगका यूष और भातका पथ्य देना चाहिये।</p>
+<p>वातापत्तज्वरे पंचभद्रकं ।</p>
+<p>गुडूची पर्पटो मुस्ता किरातो विश्वभेषजम् ॥ ६४ ॥</p>
+<p>वातापत्तज्वरे देयं पञ्चभद्रमिंदं ग्रुभम् ।</p>
+<p>अर्थ-गिलोय, पित्तपापडा, नागरमाथा, चिरायता और सोंठ यह पंचभद्र काथ वातपित्तज्वरमें देना चाहिये।</p>
+<p>मुद्रामलकयूषस्तु वातश्चेष्मज्वरे हितः ॥ ६५ ॥</p>
+<p>अर्थ-मूंग और आमलेका यूष वातपित्तज्वरमें पथ्यहै।</p>
+<p>वातकफज्बरे।</p>
+<p>पंचकोलकृतः काथो वातश्चेष्मज्वरापहः ।</p>
+<p>द्ञामुलीरसः पीतः कणाढचः कफवातजे ॥ ६६ ॥</p>
+<p>अर्थ-पंचकोलका काढा वातकफज्वरको दूरकरे. उसीप्रकार दुशमूलका रस अथवा काढा करके उसमें पीपछ डालके पीवेतो वातकफज्वर दूरहोय।</p>
+<p>स्वेदोद्रमे ।</p>
+<p>स्वेदोद्गमे भृष्टकुलत्थचूर्णनिपातनं शस्तमिति बुवन्ति ।</p>
+<p>जीणें शकुद्रोर्छवणस्य भाजनं संचूणितं स्वेदहरं सुधूलम् ॥६७॥</p>
+<p>अर्थ-यदि पसीने आते होय तो कुल्थीका चूर्ण करके देहमें मालिसकरे अथ- वा पुराना गौका गोबर और नोनका पात्र इनको पीस उद्धू अनकरना पसीने आनेको दूरकरेई ।</p>
+<p>उद्धू लनम् ।</p>
+<p>भूनिम्बकारवीतिकावचाकट्फलजं रजः।</p>
+<p>अर्थ-चिरायता, कछोजी, कुटकी, वच और कायफर इन सबका महीन चूर्ण- कर उद्धलनकरना निरंतर पसीने आनेको दूर करेहै।</p>
+<p>पित्तकफज्वरे ।</p>
+<p>पित्तश्चेष्मज्वरे देयमौषधं दशमेऽहाने ।</p>
+<p>गुडूच्यांदिभवः काथः पूर्वोक्तश्चात्र इस्यते ॥ ६९ ॥</p>
+<p>अर्थ-पित्तकफज्वरमें दुशवे दिन औषध देनी चाहिये इस पित्तकफज्वरमें पू- र्वोक्त गुडूच्यादिकाथ देना हित होताहै।</p>
+<p>नागरोशीरबिल्वाब्दधान्यमोचरसाम्बुभिः ।</p>
+<p>कृतः काथो भवेद्वाही पित्तश्चेष्मज्वरापहः ॥ ७० ॥</p>
+<p>अर्थ-सोंठ, खस, वेलगिरी, नागरमोथा, धनिया, मोचरस और नेत्रवाला इनका काढा याहींहे तथा पित्तकफज्बरको दूरकरे।</p>
+<p>इार्करामक्षमात्रं तु कटुका चोष्णवारिणा ।</p>
+<p>पीत्वा ज्वरं जयेजन्तुः पित्तश्चेष्मसमुद्भवम् ॥ ७१ ॥</p>
+<p>अर्थ-कुरकीका चूर्ण १ तोले मिश्रो १ तोले दोनोंको गरमजलके साथ लेय तो यह पुरुषके कफपित्तज्वरकी नष्टकरे।</p>
+<p>सनिपातज्वरे।</p>
+<p>मृत्युना सह योद्धव्यं सन्निपातं चिकित्सता ।</p>
+<p>यश्च तत्र भवेजेता स जेतामयसङ्कले ॥ ७२ ॥</p>
+<p>अर्थ-जो वैद्य सन्निपातकी चिकित्सा करताहै वह मृत्युके साथ युद्ध करताहै बदि संनिपातको जीतलेवे ते। वह संपूर्ण रोगोंका जीतनेवाला जानना।</p>
+<p>लंघनं वालुकास्वेदो नस्यं निष्ठीवनं तथा।</p>
+<p>अवलेहोऽअनं चैव प्राक्प्रयोज्यं त्रिदोषजे ॥ ७३ ॥</p>
+<p>अर्थ-त्रिदोषज्वरमें प्रथम छंघन, वालुंतें सेककर पसीने निकालना, नस्य, ाने- ष्ठीवन, अवलेह और अंजन इत्यादि कर्म करने चाहिये।</p>
+<p>सप्तमे दिवसे प्राप्ते दशमे द्वादशेऽपि च।</p>
+<p>पुनचाँरतरो भूत्वा प्रशमं याति हन्ति वा ॥ ७४ ॥ शांति होजाय अर्थात् फिर न आवे अथवा उस रोगीके प्राण हरणकरे।</p>
+<p>धातुपाकमलपाकके लक्षण।</p>
+<p>नाभेरूर्ध्व हरोऽधस्तात्पीडिते चेद्रचथा भवेत ।</p>
+<p>धातोः पाकं विजानीयादन्यथा तु मलरूय च ॥ ७५ ॥</p>
+<p>अर्थ-जिस ज्वरवान् पुरुषके नाभीके ऊपर और हृदयके नीचे द्वायके देख- नेसें जो व्यथा होय उसके धातुपाक हुआ जानना और ये लक्षण न होवे</p>
+<p>किंत क्षुधादिके लगनेसें मलपाक जानना ।</p>
+<p>तथाच</p>
+<p>स स्याद्वीन्द्रियपञ्चकस्य पटुता वन्हेश्च यत्र कमा-</p>
+<p>त्तृष्णादिप्रज्ञमो ज्वरस्य मृदुता तं दोषपाकं वदेत् ।</p>
+<p>हन्नाभ्योरतिवेदनातिसरणं तीत्रो ज्वरस्तृण्मदः</p>
+<p>श्वासाधिक्यमरोचकोऽरतिरिति स्याद्वातुपाकाकृतिः ॥७६॥</p>
+<p>अर्थ-इन्द्रियपंचक ( नेत्र, कान, त्वचा, जिव्हा, अरु नासिका )की और जठरा- ग्रिकी प्रसन्नता होय तथा कमसें तृष्णाआदिकी शांति और ज्वरका हलका होना ये मलपाकके लक्षणहें. और जिसमें हृदय नाभिमें अत्यंत पीडा होय अत्यंत दस्त होतेहा अत्यंत तीव्रज्वर अत्यंत तृषा और मद् होय तथा श्वासकी वृद्धि, अरुचि, अरति ( मनका न छगना ) ये धातुपाकीज्वरके छक्षणहै [ ये छक्षण छंघनके अंतमें होतेहैं।]</p>
+<p>नस्यम् ।</p>
+<p>सैन्धवं श्वेतमरिचं सर्षपाः कुष्टमेव च।</p>
+<p>बस्तमुत्रेण संपिष्टं नस्यं तन्द्रानिवारणम् ॥ ७७ ॥</p>
+<p>अर्थ-सेंधानिमक, धुलीहुई कालीमिरच, सरसो और कूठ इनको बकरेके मूत्रसें पीसकर नस्य देनेसें तन्द्रा दूरहोय । pp a p p</p>
+<p>आहेकस्वरसोपतं सन्धवं कटुकत्रयम् । आकण्ठं धारयदास्यं</p>
+<p>निष्ठीवेच पुनःपुनः॥ ७८ ॥ तेनास्य हर्यक्वोममन्यापार्थ-</p>
+<p>शिरोगलान् । लीनोप्याकृष्यते श्रेष्मा लावनं चास्य जाय-</p>
+<p>ते ॥ ७९ ॥ मुखाक्षेगोरवं जाडचमुत्के राश्वोप राम्यति । ह-</p>
+<p>च कासं च कंठरोगं विनाहायत्।</p>
+<p>अर्थ-अद्रकके स्वरसमें सेंधानिमक और त्रिकुटा मिळाय मुखमें कंउपर्यंत उतार फिर कुछा करदेवे, इसप्रकार वारंवार करनेसें मुख, हृदय, क्वोमस्थान, मन्या, शिर और गला इनमें लिहसे हुए कफको निकालता है आर देहको इलका करे, मुख ने- त्रका भारीपना जडता और वबराहटको दूर करे. उसीप्रकार अष्टांगावलेह दारुण संनिपातको दूर करे. तथा हिचकी, श्वास, खांसी, और कंठके रोग इनको दूरकरे ।</p>
+<p>सूतंविषंचमरिचं तुत्थकं नवसादरम्॥८९॥ चूर्णितंस्वरसैमई</p>
+<p>धूत्तंपत्ररसोनयोः । सत्रिपातकृतेमोहे मुर्धिछिम्पेत्पदोपरि ॥८२॥</p>
+<p>अर्थ-शुद्धपारा, विष, काडीमिरच, नीछाथोथा और नोसहर इन सबका चूर्ण- कर फिर धतूरेके पत्तांके रसमें और छहसनके रससें घोटकर इसकी टिकियासी बनाय मस्तकके ऊपर बांधे तो सन्निपातका बेहोसी दूर होय।</p>
+<p>भैरवाञ्चनम् ।</p>
+<p>सूततीक्ष्णकणागन्धमेकां इां जयपालकम्</p>
+<p>सर्वेंस्रिगुणितं जृम्भवारिपिष्टं दिनाष्टकम् ॥ ८३ ॥</p>
+<p>नेत्राअनेन हंत्याशु सर्वोपद्रवयुग्ज्वरम् ।</p>
+<p>अर्थ-शुद्धपारा, लोहभस्म, पीपल और गंधक ये एक एक भागले और जमाल- गोटा सबसें तिगुना लेय जंभीरीके रसमें आठदिन खरल करे इसको नेत्रमें अंजन करनेसें सवींपद्रवयुक्त ज्वर नष्टहोय ।</p>
+<p>गंधेशौ छगुनाम्भोभिर्मईयेद्याममात्रकम् ॥ ८४॥</p>
+<p>तस्योद्केन संयुक्तं नस्यं तत्प्रतिवोधकृत् ।</p>
+<p>मरिचेन समायुक्तं हन्ति तन्द्राप्रलापकान् ॥ ८५ ॥</p>
+<p>अर्थ-गंधक और पारा दोनों समान छेवे दोनोंको छहसनके रसमें एकदिन घोटे उस घुटे हुए जलके नस्य लेनेसें संज्ञा होय, यदि इसी रसमें कालीमिरच डा- लके चोटे और नस्य देवे तो तन्द्रा, प्रलाप आदिको नष्टकरे।</p>
+<p>खदुलनम् ।</p>
+<p>मरिनं पिपली शुंठी पथ्या लोधं सपुष्करम् । भूनिम्नं क-</p>
+<p>टुका कुष्ठक देरेन्द्रयवा सटी ॥ ८६ ॥ एतानि समआगानि</p>
+<p>ष्यते । एतदुदू छनं श्रेष्ठं सन्निपातहरं परम् ॥ ८७ ॥</p>
+<p>अर्थ-मिरच, पीपछ, सोंठ, इरड, छोध, पुहकरमूछ, चिरायता, कुटकी, कूठ, कचूर, इन्द्रजों और सटी इन सबको समभाग लेकर महीन चूर्ण करे, यह पसीने, कंठरोधमें, संधियोंमें मर्दन कर, यह उत्तम उद्भुलन सनिपातको दूर करे है ।</p>
+<p>तथाच</p>
+<p>रसविषमरिचमहेशप्रियभस्मैकभूचतुर्वसुभिः ।</p>
+<p>भागेमितमुद्रूलनमिदममितस्वेद्शैत्यहरम् ॥ ८८ ॥</p>
+<p>अर्थ-पारा एक भाग, विष एकभाग, कालीमिरच १ भाग, गंधक चारभाग, राख &lt; भाग, सबको पीसे तो यह उदूछन अत्यंत पसीने और शीतको हरण करे है।</p>
+<p>स्वच्छन्दभैरवरसः ।</p>
+<p>समभागं च संश्राह्यं पारदामृतगंधकम्। जातीफलं च भागाधें</p>
+<p>दत्वा कुर्याच कजलीम् ॥ ८९॥ सर्वार्द्धं मागधीचूर्णं खल्वे</p>
+<p>क्षित्वा विमर्दयेत् । इतिज्वरे सन्निपाते विषूच्यां विषमज्वरे</p>
+<p>॥९०॥जीर्णज्वरे च मन्दायौँ झिरोरोगे च दारुणे । योजयेद्रे-</p>
+<p>षजं सम्ययसः स्वच्छन्द्भेरवः ॥९१ ॥</p>
+<p>अर्थ-पारा १ भाग, विष १ भाग गंधक १ भाग, जायफल ॥ आधा भागले ख- रलमें डालकर कज्जली करे, इसमें सबकी बराबर पीपलका चूर्ण मिलाय खरलकरे, इस्सें सन्निपातमें शीतज्वरमें विषूचिका, विषमज्वर, जीणेज्वर, मंदाग्रि, दारुण मस्तकरोग, इनरोगोंमें यह स्वच्छंदुभैरव रस देवे ।</p>
+<p>गुंग्यादि ।</p>
+<p>शृंगीभाङ्गर्चभयाजाजीकणाभूनिम्बपर्पटैः । देवदारुवचाकुष्ठ-</p>
+<p>यासकद्फलनागरैः ॥ ९२ ॥ मुस्तानागरतिकेन्द्रसठीपाठा-</p>
+<p>हरेणुभिः । हस्तिपिप्पलिचव्याग्निपिप्पलीमूलचित्रकैः ॥९३॥</p>
+<p>निम्बारग्वधत्रायन्तीविशालासोमराजिभिः । विडंगरजनी-</p>
+<p>दार्वीयवानीद्रयसंयुत्तैः ॥ ९४ ॥ राजिकारोहिणीच्छिन्नापञ्च-</p>
+<p>मूलीद्रयान्वितैः । समानैःसाधितःकाथोहिंग्वाई्रससंयुतः ॥</p>
+<p>पातंतथारौद्रंत्रयोदशविधंजयेत् ॥ ९६ ॥ कर्णमूळंचहिकां</p>
+<p>चमूच्छांग्लानिंविशेषतः । तन्द्रांकासंमूत्रकुच्छ्रंतथाशीत-</p>
+<p>ज्वरंतृषाम् । दाहंज्वरंच शमयेत्पृष्ठभङ्गंशिरोयहम् ॥ ९७॥</p>
+<p>अर्थ-कांकडासिंगी, भारंगी, हरड, जारी, पीपल, चिरायता, पित्तपापडा, देवदारु, वच, कूठ, धमासा, कायफर, सोंठ, नागरमोथा, कुटकी, इन्द्रजो, क- चूर, पाठा, रेणुका, गजपीपल, चव्य, चीता, पीपरामूल, चित्रक, नीमकी छाल, अमलतास, बला, इन्द्रायनकी जड, वाकुची, वायविडंग, हलदी, दारुहलदी, अ- जमायन, खुराखानी अजमायन, राई, कंभारी, गिलोय, दुरामूल, ये सब औषध समानभाग लेवे जब कुटकर १ तोलेका काढा करके उसमें हिंग, और अदरकका रस मिलायके पीवेतो तंद्रायुक्त घोर अभिन्यास ज्वरको दूरकरे तेरह प्रकारके घोर सत्रिपातोंको, कर्णमूलका, हिचकी, मूच्छी, ग्लानि, तन्द्रा, खांसी, मूत्रकुच्छ, शीतज्वर, प्यास, दाहज्वर, पीठका रहजाना, और मस्तकपीडा, इत्यादि रोगोंको यह युंग्यादिकाय दूर करे है।</p>
+<p>दशमूल</p>
+<p>ज्ञालिपर्णापृष्ठपर्णाबृहतीद्रयगोक्षुरैः । बिल्वाग्निमन्थस्योना-</p>
+<p>कपाटलागणकारिकाः ॥ ९८ ॥ दुइामूलमितिख्यातंकथितं</p>
+<p>तज्जरुंपिवेत् । पिप्पर्हीचूर्णसंयुक्तंसन्निपातज्वरापहम् ॥ ९९॥</p>
+<p>अर्थ-शालपणी पृष्ठपणी, (पिठवन), छोटी बडी कटेरी, गोखरू, वेलगिरी, अरणी, टैंटू, पाढल, गनयारी, यह दशमूल है । इसके काढेको पीपलके चूर्णको डालकर पीवे तो सन्निपात दूर होय।</p>
+<p>अष्टादशाङ्ग ।</p>
+<p>भूनिम्बदारुद्रामूलमहौषधाब्द्तिक्तेन्द्र्वीजधनिकेभकणाक-</p>
+<p>तन्द्राप्रलापकसनारुचिदाहमोहश्वासादियुक्तमखि-</p>
+<p>षायः</p>
+<p>लज्वरमाशुहन्यात् ॥ १००॥</p>
+<p>अर्थ-चिरायता, देवदारु, दशमूल, सोंठ, नागरमोथा, कुटकी, इन्द्रजो, ध- नियां, गजपीपछ, इनका काढा तन्द्रा, प्रलाप, खांसी, अरुचि, दाह, मोह, और श्वासयुक्त संपूर्ण ज्वरोंको ज्ञीव दूर करे।</p>
+<p>गन्धेशौटङ्कमरिचविषंधत्तूरजद्रवेः । दिनंसंमर्दितंशुष्कंपञ्च-</p>
+<p>वक्रोभवेद्रसः ॥ १०१ ॥ आईकस्यद्ववेणैवदातव्योरत्तिका-</p>
+<p>मितः । सन्निपातज्वरंघोरंनाज्ञायेन्नात्रसंज्ञायः ॥ १०२ ॥</p>
+<p>अर्थ-गंधक, पारा, सुहागा काली मिरच और विष इन सबको धतूरेके रससें १ दिन खरलकर गोली बांध लेवे; तो यह पंचवक्ररस सिद्ध होय । इसको अद्र- खके रखके साथ १ रत्ती देनेसें घोर सन्निपातज्वरको दूर करे।</p>
+<p>रसादेकोविषादेकोभागष्टङ्कणगंधयोः । प्रत्येकंभागयुग्मंस्या-</p>
+<p>इन्ताबीजाचकट्फलात् ॥ १०३॥ मरिचादेकैकशः पंचभागाः</p>
+<p>श्रक्षणंविचूर्णयेत्।धातुपाकरसःसर्वज्वरन्नोनारन्यतोवरः॥ १०४॥</p>
+<p>अर्थ-पारा १ भाग, विष १ भाग, और सुहागा, गंधक, दोनोंके दो दो आग छेय, जमालगोटा १ भाग, कायफर १ भाग, काली भिरच पांच भाग, इन सबको चूर्ण करे इसको धातुपाकरस कहते हैं। इस्सें बटकर दूसरा प्रयोग ज्वर- नावाक नहीं है।</p>
+<p>उद्कमअरीरसः ।</p>
+<p>सूतोगन्धष्टङ्कणःसोषणश्चसर्वेस्तुल्याज्ञर्करामत्स्यपित्तैः । भू-</p>
+<p>योभूयोमईयेत्तंत्रिरात्रंवछोदेयःशृङ्गवेरद्ववेण ॥ १०५ ॥ ता-</p>
+<p>पेर्झातंभोजयेत्तकभक्तंवृंताकाढचंपथ्यमेतत्प्रदिष्टम् । अन्हे-</p>
+<p>वोग्रंहन्तिसद्योज्वरन्तुपित्ताधिक्येमुर्धितोयंविद्ध्यात्॥ १०६॥</p>
+<p>अर्थ-पारा, गंधक, सुहागा, त्रिकूटा, सब समान छेय सबके बराबर मिश्री मिलावे, फिर इसमें मछलीके पित्तेकी भावना देकर तीन रात्रि घोटे और गोली बनाय छेवे, १ गोली अदरखके रससें देय । यदि इस रसकी गरमी होय तो शीतल वस्तु जैसें भात, छाछ, वेंगनका साग देय, यह रस एकही दिनमें घोर ज्वरको दूर करे। यदि पित्तकी वृद्धिसें रोगी घबरावे तो उसके मस्तकपर जलकी धारा देनी चाहिये।</p>
+<p>महाज्वरांकुशः ।</p>
+<p>शुद्धःसूतोविषंगन्धः प्रत्येकं शाणसम्मितः ॥ धूर्त्तवीजंत्रिशाणं</p>
+<p>स्यात्सर्वेभ्योदिगुणाभवेत् ॥ १०७ ॥ हेमाह्वाकारयेदेषां</p>
+<p>11 १०८ ॥ आईकस्यरसेनापिज्वरंहन्तित्रिदोषजम् । विषमं</p>
+<p>चज्वरंहन्यान्नवंजीणंचसर्वथा ॥ १०९॥</p>
+<p>अर्थ-शुद्ध पारा, विष, गंधक, प्रत्येक ३ मासे लेवे; धतूरेके बीच ९ मासे, और सब औषधोंसे दूना चोक लेय, सबका चूर्ण कर जंभीरी और जीरेके साथ २ रत्ती देवे अथवा अद्रखके रससें देय तो सन्निपातज्वर, विषमज्वर, नवीन ज्वर, और जीर्णज्वरको दूर करे।</p>
+<p>जयरसः ।</p>
+<p>रसंगंधंचदरदंजैपाछंकमवर्द्धितं । दुन्तीरसेनसंपिष्यवटीग्र-</p>
+<p>आमिताकृता ॥ ११० ॥ प्रभातेसितयासार्द्धमशिताशी-</p>
+<p>तवारिणा । एकेनदिवसेनैवज्ञीतज्वरमपोहति ॥ ११ ॥</p>
+<p>अर्थ-पारा, गंधक, हिंगुल, जमालगोटा, ये कमसें एक भाग, दो भाग, तीन और चार भाग छेवे, सबको दुंतीके रसते पीस १ रत्तीके प्रमाण गोली बनावे, आतःकाल मिश्री या वूरेके साथ खाय ऊपर शीतल जल पीवे तो यह रस एकही दिनमें शीतज्वरको दूर करे।</p>
+<p>रामबाणरसः ।</p>
+<p>हरबीजकटुत्रयटङ्कणकंजयपालकहंसकगन्धयुतं । गरलं</p>
+<p>चसमंसहज्ञर्करयासहसाजयातिज्वरमष्टविधम् ॥ ११२ ॥</p>
+<p>अर्थ-पारा, त्रिकुटा, सुहागा, जमालगोटा, हिंगुल, गंधक और सिंगियाविष ये सब समान भाग लेय इसमें सें २ रत्ती वूरेके साथ लेय तो आठ प्रकारके ज्वर दूर होय ।</p>
+<p>लीलावतीवरी।</p>
+<p>पारदंगन्धकञ्चैवविषंहेमवतींतथा । पञ्चमंदन्तिबीजंचकम-</p>
+<p>वृद्धानियोजयेत् ॥ ११३ ॥ निंबुनीरेणवटिकाकर्त्तव्यामाप-</p>
+<p>सत्रिभा । इतिलेनजलेनेपानवज्वरहरीमता ॥ ११४ ॥</p>
+<p>एषालंलावतीनाम्नालीलयाज्वरनाशिनी ।</p>
+<p>अर्थ-पारा, गंधक, विष, चौक, और जमालगोटा, प्रत्येक कमसें १-२-३-४ और ५ भाग छेवे; सबको पीस नींबूके रससें उडदके प्रमाण गोजी बनावे एक गोली शीतल जलके साथ लेवे तो नवीनज्वरको दूर करे; इसको लीखावती वर्टी कहतेहैं।</p>
+<p>शुद्धसूतंविषंगन्धंधूर्त्तवीजंत्रिभिःसमं ॥ ११५ ॥ चतुर्णांद्रिगु-</p>
+<p>णंव्योषंचुणंगुंजाद्वयोन्मितम् । आर्द्रकस्यरसैःकिंवाजम्बीर-</p>
+<p>स्यरसैर्युतं॥ ११६॥ महाज्वराङ्कु इाः सर्वज्वरघ्नः सन्निपातजित्।</p>
+<p>अर्थ-शुद्ध पारा, विष, गंधक, ये सब समान लेय सबके बराबर धत्तूरेके बीज लेवे, और सबसें टूना त्रिकुटेका चूर्ण लेय, सबको एकत्र पीस इसमेंसें २ रत्ती चूर्ण अदरखके रससें अथवा जंभीरीके रससें देय तो यह महाज्वरांकुश सर्व प्रका- रके ज्वरोंको नष्ट करे।</p>
+<p>ज्जुद्वंजेपालटङ्कंतुकर्द्वाटङ्कद्रयोन्मितां ॥ १९७॥ गैरकंटंकमे-</p>
+<p>कञ्चकन्यानीरेणमर्द्येत् । कलापसहज्ञीकार्यावटिकातांच</p>
+<p>भक्षयेत् ॥ ११८ ॥ श्रीतलेनजलेनैषावटीजीर्णज्वरापहा ।</p>
+<p>श्वासाधिकारोक्तःश्वासकुठारोरसोऽतीवज्वरेहितः ॥ ११९ ॥</p>
+<p>अर्थ-शुद्ध जमालगोटा ४ मासे, सुहागा ४ मासे, कुटकी ८ मासे, गेरू ४ मासे, इन सबको घीगुवारके रसमें खरल कर, मटरके प्रमाण गोली बनावे, १ गोली शीतल जलके साथ खाय तो जीर्णज्वर दूर होय । अथवा श्वासाधिकारमें जो श्वासकुठाररस कहाँहै वह ज्वरमें देना अतीव हितहै।</p>
+<p>अग्निकुमारोरसः ।</p>
+<p>द्रौकपौंसूतकाद्याह्योगन्धकाद्दोतथैवच । कर्षेंकममृतंमर्द्य</p>
+<p>दिनंहंसपदीरसैः ॥ १२० ॥ कल्कस्यवटिकांकुत्वानिःक्षिपे-</p>
+<p>त्काचभाजने । कूपिकायाःपरौभागौवाळुकाभिःप्रपूरयेत् ॥</p>
+<p>॥ १२१ ॥ साईंयावदहोरात्रंतावत्तत्ररसंपचेत् । दीपमा-</p>
+<p>त्रोऽनलोदेयःस्वाङ्गर्शातंसमुद्धरेत् ॥ १२२ ॥ तोलार्धममृतं</p>
+<p>तत्रक्षिपेत्तावत्तथोषणं । भक्षितोरक्तिकामात्रोरसरूत्वग्निकुमा-</p>
+<p>रकः ॥ १२३ ॥ सन्निपातज्वरंहन्याद्वातंमन्दाग्नितामपि ।</p>
+<p>ज्यू रुंसंग्रहणींगुल्मंक्षयंपांडुगदंतथा ॥ १२४॥ श्वासकासा-</p>
+<p>दिकान्सर्वान्गदानेषविनाज्ययेत् ।</p>
+<p>अर्थ-शुद्ध पारा २ तोले, गंधक २ तोले, विष १ तोला, इनको इंसपदीके रसमें एक दिन खरल करे फिर कल्ककी गोली बनाय कांचकी जीशीमें भरे, इ- रिपूर्ण करे, फिर उसको एकदिनरात भट्टीपर धरके दीपककी आंचसें पचावे, जब स्वांगशीतल होजावे तब उतार रसको निकास लेवे, उसमें आधातोला विष और इतनाही त्रिकटा मिलाय गोली बनाय लेवे। १ रतीके खानेसें यह अग्रिकु- मार रस सन्निपातज्वर, वादी, मंदाग्रि, शूल, संग्रहणी, गोला, क्षई, पांडू, श्वास, खांसी आदि संपूर्ण रोगोंको दूर करे ।</p>
+<p>ज्वरन्नगुटिका ।</p>
+<p>तालकं शुक्तिकाचू र्णतुल्यंतत्रोभयोरपि॥ १२५॥ नवमां शं</p>
+<p>चतुत्थंस्यान्मईयेत्कन्यकाद्रवैः । तत्तुसंशुष्कमुपलैर्वन्यैर्गज-</p>
+<p>पुटेपचेत् ॥ १२६ ॥ शीतंगुआमितंशीतज्वर घ्रंसितयासह ।</p>
+<p>पथ्यंसितादधियुतंभक्तंमध्यंदिनेपुनः ॥ १२७॥ वान्तिर्भ-</p>
+<p>वतिकस्यापिभूतभैरवसंज्ञकः ।</p>
+<p>अर्थ-हरताल, सीपको चूर्ण, दोनों समानभाग लेय, और इन दोनोंका नव- मांश लीलाथोथा लेवे, सबको घीगुवारके रसमें खरलकर टिकिया बांधलेवे फिर सरावसंपुरमें धर आरनें उपलोंके गजपुरमें फूक देवे, जब झीतल होजाय तब २ रत्ती मिश्रीके साथ देय तो शीतज्वर दूर होय। इसके ऊपर दही वूरा मध्यान्हमें खानेको देय इस भूतभैरव रसके सेवनसें किसी किसीको वमन होती है।</p>
+<p>द्वितीयभूतभैरवरसः ।</p>
+<p>एककर्षभवेत्तालंद्विकर्षतुत्थकंभवेत् ॥ १२८ ॥ पट्कर्षभृष्ट-</p>
+<p>शुक्तीनांचूर्णमेकत्रकारयेत् । धत्तूरपत्रस्वरसैर्मर्इयेद्याममात्र-</p>
+<p>कम् ॥ १२९ ॥ निधायभाजने छोहे संमर्यक्रम शोबुधः । उ-</p>
+<p>पर्यग्नेःस्थापयित्वातद्वसंशोषयेद्रिपक् ॥ १३०॥ पुनःपर्य्यु-</p>
+<p>षितंप्रातर्ग्रहीत्वाकिञ्चिद्गितः । कोष्णंकृत्वाकल्कमेतत्ततोवै-</p>
+<p>द्यप्रसाधितः ॥ १३१ ॥ चणकप्रमितास्तासामेकाहार्करया</p>
+<p>सह । श्रीतज्वरानिहन्त्येवसवैनास्त्यत्रसंशयः ॥ १३२ ॥ अर्थ-हरताल १ तोला, लीलायोथा २ तोले, सीपका चूना ६ तोले, सबको एकत्र कर धतूरेके रससें १ प्रहर छोहेके पात्रमें खरलकर आग्निके ऊपर स्थापन करके रसको सुखाय देवे फिर दूसरे दिन रस डालके उसीप्रकार अग्निके ऊपर धरके गोली मिश्रीके साथ खाय तो खंपूर्ण शीतज्वरोंको नष्ट करे इसमें संदेह नहींहै।</p>
+<p>चिन्तामणिरसः।</p>
+<p>रसंगन्धंमृताभ्रंचमृतंताम्रंकटुत्रिकम् । त्रिफलाजयपालंच</p>
+<p>द्रोणपुष्पीदलद्रवैः ॥ १३३ ॥ संघृष्ययामयुग्माभ्यांज्ञोषये-</p>
+<p>दातपेरवेः । द्विरक्तिरेकरक्तिर्वादीयतेऽस्ययथावलम्।। १३४॥</p>
+<p>ज्वरमष्टविधंशुलमजीर्णह्यामवातकम् । हिकाहलीमकंहन्या-</p>
+<p>चितामाणिरसःस्वयम् ॥ १३५॥</p>
+<p>अर्थ-पारा, गंधक, अभ्रकभस्म, ताम्रभस्म, त्रिकुटा, त्रिफला, और जमालगोटा इन सबको गोमाके पत्तेके रसमें २ प्रहर घोट धूपमें सुखाय लेके, इसमें २ रत्ती अ- थवा १ रत्ती बलाबल देखकर देवे तो आठप्रकारके ज्वर, शूल, अजीर्ण, आमवात, हिचकी, हलीमक इन खब रोगोंको यह चिंतामणिरस दूर करता है।</p>
+<p>आरोग्यरागीरस:</p>
+<p>रसोगन्धः कणामू छंवद्व चं राजयपालकम् । व्योषंचवाणलव-</p>
+<p>कंविषंचन्द्रलवंक्षिपेत् ॥ १३६ ॥ ताम्बूलरागतोमद्यीदेनं</p>
+<p>ताम्बूलपत्रयुक् । दत्तोनवज्वरंहन्तितापेशीतकियोचिता ॥</p>
+<p>॥ १३७ ॥ सर्वज्वरेसन्निपातेददीतामुंद्रिगु अकम् । आरो-</p>
+<p>ग्यरागीनामायंरसःपरमदुर्रुभः ॥ १३८॥</p>
+<p>अर्थ-पारा, गंधक, पीपरामूल, ये तीनो दोभाग, और जमालगोटा एकभाग,त्रिकुटा ७ भाग, विष १ भाग, इन सबको पानके रससें १ दिन खरछकरे, इस रसको २ रत्ती पानमें धरके देवे यदि गरमी माळूम हो तो शीतल उपचार करे यह सर्वप्रकारके ज्वरों- को दूर करे इस परमदुर्ऌम रसको आरोग्यरागी कहतेहैं।</p>
+<p>पञ्चामृतपर्भरी ।</p>
+<p>रविरसभुजगायोवङ्गतोगन्धकस्यद्रिगुणरचितभागंद्रावयेछो-</p>
+<p>हउष्णम् ॥ समविनिहितपङ्कास्थायिरम्भादछस्थंतदितर-</p>
+<p>दलयोगात्प्रदुतंयत्समंतात् ॥ १३९॥ तदातुपञ्चामृतपर्प-</p>
+<p>र्टातिस्मृतंज्वराशेषविशेषहारि । कासक्षयाशोंग्रहणीगदन्नं</p>
+<p>वछद्रयंक्षौद्रकणावलीढं ॥ १४० ॥ गंधक छेवे, छोहेके करछुडामें गंधकको तपाय और उसमें सब उक्तवस्तु मिंडायकेलेके पत्तेपर डालदेवे, और दूसरेपत्तेसे ढकदेवे, तो यह पंचामृतपर्पटीसंज्ञक रस बने, यह संपूर्णज्वर, खांसी, क्षई, ववासीर, संग्रहणी आदिरोगोंको सहत पीपलके साथ खान- सें दूरकरे इसकी मात्रा ४ रत्तीकी है ।</p>
+<p>उपायान्तरम् ।</p>
+<p>त्रपुसंभक्षयित्वायेतकमम्लंपिवेद्नु ।</p>
+<p>ततोहुताइांसेवेतप्रावृतोवातपंस्फुटम् ॥ १४१ ॥</p>
+<p>ततः प्रस्विद्यसर्वा क्रेयाति शीतज्वरः क्षयं।</p>
+<p>अर्थ-शीतज्वरवाला मनुष्य प्रथम खीरको खाय उसके ऊपर त्रिकुटामिली छाछ पीवे, फिर अग्रिसें तापे, अथवा सौंड रिजाई आदि वस्त्रोंको ओटकर धूपमें बैठजावे तो सर्वांगमें पसीने आतेही ज्ञीतज्वर दूरहोय ।</p>
+<p>अपथ्यदोषाद्यदिसंप्रवृत्तोभवेज्ज्वरश्चेद्वलिनश्चपुंसः। हितंपुन-</p>
+<p>र्छंघनमादिज्ञान्तिसन्तोऽल्पदोषस्यचभेषजानि ॥ १४२ ॥</p>
+<p>अर्थ-जिस बाछिष्ठपुरुषके कुपथ्यआदिसे यदि ज्वर फिर आय जावेतो उसको छंघन फिर करावे और यदि दोष अल्प होवे तो औषध देनी चाहिये।</p>
+<p>यदिवानिर्हतमलः पुनरेवभवेज्ज्वरः ।</p>
+<p>मलंचनिईरेच्छीवंततःसम्पद्यतेसुखम् ॥ १४३॥</p>
+<p>अर्थ-यदि मलके संचयसै फिर ज्वर आयजावे तो उस रोगीका वैद्य शीघ्र जुला- ब देकर मल निकाले तो ज्वरशांति होय।</p>
+<p>मद्यजन्यज्वरे ।</p>
+<p>शुकवछभमृद्रीकापकाम्लीकापरूषकैः ।</p>
+<p>स्वरसैः इार्कराय्यैश्वपाययेन्मद्यजेज्वरे ।</p>
+<p>पित्तज्वरोक्तंयत्कर्मतत्सर्वचात्रइष्यते ॥ १४४ ॥</p>
+<p>अर्थ-अनारदाना, दाख, पकी इमली, फालसें इनके स्वरसमें मिश्री मिलाकर मद्यजन्य ज्वरवालेको पिलाना चाहिये, और जोजो विधि पित्तज्वरमें कहीई वो सब इस मद्यजन्य ज्वरमें करनी चाहिये।</p>
+<p>जलजनितज्वर।</p>
+<p>औपत्यकेमद्यसमुद्भवेचहेतुंज्वरेपित्तमुदाहरन्ति । दाहश्वज्ञो-</p>
+<p>लातिपातरूत्वतिबद्धताचऔपत्यदोषेणभवेज्ज्वरेण।</p>
+<p>अर्थ-औपतिक ( जलजनित ) और मद्यजन्य ज्वरके उत्पन्नहोनेका कारण पित्त है उसके लक्षण ये है दाह, सूजन, मस्तकपीडा, उदरकी वृद्धि, करमें पीडा, खुजली, अत्यंत मलका गिरना, अथवा बद्धहोना, ये लक्षण औपत्य दोषजन्य ज्वरमें होते हैं।</p>
+<p>किराततिक कंतिकामुस्तापर्पटकाऽमृता ।</p>
+<p>निःकाथ्यपीतानिन्नंतिपुनरावर्त्तकज्वरम् ॥ १४७॥</p>
+<p>अर्थ-चिरायता, नीमकी छाल, कुटकी, पित्तपापरो, और गिलोय इनका काढा करके पीवेतो वारंवार छोटकर आनेवाछे ज्वरकी शांति होय।</p>
+<p>काथपंचकं पंचविधज्वरे।</p>
+<p>कलिङ्गकंपटोलस्यपत्रंकटुकरोहिणी । पटोलंसारिवामुस्ता-</p>
+<p>पाठाकटुकरोहिणी ॥ १४८ ॥ निम्बंपटोलंत्रिफलामुद्री-</p>
+<p>कामुस्तवत्सको । किराततिक्तममृताचन्द्नंविश्वभेषजम् ॥</p>
+<p>॥ १४९॥ गुडूच्यामलकंमुस्तमईश्चोकसमापनाः । कषा-</p>
+<p>याः इामयन्त्याशुपंचपंचविधंज्वरम् ॥ १५० ॥</p>
+<p>अर्थ-इन्द्रजौ, पटोलपत्र, कुटकी इनका काढा सततज्वरको दूरकरे । पटोलपत्र, सारिवा, नागरमोथा, पाढ और कुटकी इनका काढा संततज्वरको दूर करे। नी- मकी छाल, पटोलपत्र, त्रिकला, मुनकादाख, नागरमोथा और कूडाकी छाल इ- नका काढा इकतरा ज्वरको दूरकरे। चिरायता, नीमकी छाल, गिलोय, लाल चं- दन, और सोंठ इनका काढा तृतीयक (तिजारी) को दूरकरे गिलोय आमरे और नागरमोथा, इनका काढा चातुर्थिक ज्वरको दूर करेहै । एक एक काढा आ- धे आधे श्लोकमें कहाहै, ये पांच काटे पंचविध ज्वरोंको दूर करतेहैं, सो इमने पृथक् पृथक् खोछदीनेहै ।</p>
+<p>वर्द्धमानपिष्पछी ।</p>
+<p>त्रिभिरथपरिवृद्धंपञ्चभिः सप्तभिर्वादशभिरपिविवृद्धंपिप्पली-</p>
+<p>वर्द्धमानम् । इतिपिबतिनरोयस्तस्यनश्वासकासज्वरजठर-</p>
+<p>गदाशों वातरक क्षयाः स्युः ॥ १५१ ॥ ताः क्षीरपिष्टाः क्षीरो-</p>
+<p>दनाहारेणपातव्याइति ॥ १५२ ॥ पीताहै, उसके श्वास, खांसी, ज्वर, उदररोग, बवासीर, वातरक्त; ये रोग नष्ट होते हैं परंतु इसको जिस दूधमें औटावे उसमें पीसकर पीवे और इसके ऊपर दूध- भातका भोजन करे।</p>
+<p>सुश्रुते ।</p>
+<p>पिप्पलीर्वाक्षीरपिष्टाःपञ्चभिर्वृद्धचादरावृद्धचावापिवेत्।</p>
+<p>क्षीरोदनाहारंद्र शात्रंद्र शात्राद्धयश्चाकर्षयेत् ॥ १५३ ॥</p>
+<p>अर्थ-सुश्रुतमें लिखाँहै कि पांचकरके अथवा दशसै बढाई पीपलोंको दूधमें पीसकर पीवे और द्वारात्रिपर्यंत दूधभात भोजनकरे । जब द्वारात्रि व्यतीतहो जावे तब क्रमसें घटाय देवे।</p>
+<p>तथा वाग्भटेपि ।</p>
+<p>कमवृद्धादु शाहानिदु शापिप्पलिकंत्विदुम् । वर्द्धयेत्पयसासा-</p>
+<p>ईतथैवापनयेत्पुनः ॥ १५४ ॥ पिप्पर्छनिांसहस्रस्यप्रयोगो-</p>
+<p>यंरसायने । पिष्टास्तावलिभिःपेयाःशृतामध्यवलैर्नरैः॥१५५॥</p>
+<p>चूर्णिताहीनबलिनांहितामधुसमायुताः । कासाजीर्णरुचि-</p>
+<p>श्वासहत्पांडुक्रमिरोगिणां ॥ १५६॥ अर्थ-उसीप्रकार वाग्भट प्रंथमें लिखाँहे कि कमसें बढीहुई ये द्रापिप्पलको कमसें दूधके साथ द्रादिन बढावे और फिर उसीकमसें घटाय देवे यह रसायनमें हजार पीपछका प्रयोगहे इस वर्द्धमान पीपछको बली पुरुष पीसकर पीवे और मध्यबली पुरुष ओटायकर पीवे और जो हीनबलीहे वो पीपलका चूर्णकर उ- सकी प्रथम फर्की लेकर फिर दूध पीवे यदि पीपलके चूर्णके बराबर सहत मिलाय- कर सेवन करे तो खांसी, अजीर्ण, अरुचि, श्वास, हृद्यरोग, पांडुरोग और कुमिरोगवाछोंको हितहै [ अर्थात् उक्तरोगोंको नाज्ञ करे ]।</p>
+<p>मन्दामिविषमामीनां शस्यतेगुडपिप्पली । अर्थ-जिन पुरुषोंकि मंदाग्नि अथवा विषमाग्नि है उनको गुड़के साथ पीपल सेवन करनी चाहिये।</p>
+<p>पंचद्रौसप्तद्शवापिप्पल्यः क्षौद्रसर्पिषा ॥ १५७॥</p>
+<p>लीढाज्वरंश्वासकासत्दद्रोगंपांडुकामलां।</p>
+<p>प्रदरंचप्रमेहंचहन्यादत्रकिमद्भतम् ॥ १५८॥ सेवन करनेसें ज्वर, श्वास, खांसी, हद्रोग, पांडु, कामला, प्रदर, और प्रभेहको दूर करे।</p>
+<p>हरीतकीत्रिवृद्वृद्धदारकाणांपृथग्भवेत्।पलुद्रयंकणाशुंठीगुडू-</p>
+<p>चीगोक्षुरोवरी॥ १५९॥ सहदेवीविडंगंचप्रत्येकंपलसम्मि-</p>
+<p>तं । मधुनावटिकाकृत्वाखादेज्ज्वरमपोहति ॥ १६०॥ का-</p>
+<p>संश्वासंगलस्तं भंवह्निमान्द्यंनियच्छति ।</p>
+<p>अर्थ-हरड, निसोथ, विधायरो, ये प्रत्येक दो दो पल लेय, और पीपल, सोंठ, गिलोय, गोखरू, सतावर, सहदेई, वायविडंग, ये प्रत्येक एक एक पल लेय सबको कूट पीख सहतके साथ गोली बनावे, इसके खानेसें ज्वर, खांसी, गलस्तंभ, और मंदााग्नि दूर होय ।</p>
+<p>शीतज्वरे अनुभूताअनम् ।</p>
+<p>फलत्रिकंव्योषरजः ससूतं लोहार्कभृङ्गं समभागिकं स्यात्॥ १६ १॥</p>
+<p>पुत्रस्यमातुःपयसाविमर्घवटीचकार्याचणकप्रमाणा।</p>
+<p>अर्थ-त्रिफला, त्रिकुटा, पारा, गंधक, लोहभस्म, ताम्रभस्म, भांगरा, प्रत्येक समान भाग छेवे, पुत्रवती स्त्रीके दूधसें खरछकर चनेके प्रमाण गोली बनावे इ- सको जलमें विसकर अंजन करे तो शीतज्वर अवश्य दूर होय यह अंजन ज्वरआ- नेके समय लगावे।</p>
+<p>बृहत्क्षुद्रादिकाथः ।</p>
+<p>क्षुद्राधान्यकशुण्ठीभिग्रेडूचीमुस्तपद्मकैः ॥ १६२ ॥ रक्तच-</p>
+<p>न्दनभूनिम्बपटोऌवृषपौष्करैः । कटुकेन्द्रयवारिष्टभार्ङ्गापर्प-</p>
+<p>टकैःसमैः ॥ १९३ ॥ काथंप्रातर्निषेवेतसर्वज्ञीतज्वरापहम् ।</p>
+<p>अर्थ-कटेरी, धनिया, सोंठ, गिलोय, नागरमोथा, पद्माख, लाल चंदन, चि- रायता, पटोलपत्र, अडूसा, पौहकरमूल, कुटकी, इन्द्रजो, नीमकी छाल, भारंगी, और पित्तपापडा,ये समान भाग ले प्रातःकाल काथकरके सेवनकरे तो सर्व शीतज्वर दूरहोय ।</p>
+<p>निम्बादिचूर्णम् ।</p>
+<p>निम्बच्छदंदशपलंत्र्यूषणंचपलत्रयम् ॥ १९४ ॥ त्रिपलंत्रि-</p>
+<p>फलाचैवपैलंत्रिलवणंभवेत् । क्षारयोर्द्रिपलंचैवयवानीपलप-<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">2</a></sup></p>
+<p>काहिकंद्याहिकंचञ्याहिकंचचतुर्थकम्॥ १९६ ॥ संततंस-</p>
+<p>ततं चोरंत्रिदोषोत्थं ज्वरंजयेत् ।</p>
+<p>अर्थ-नीमके पत्ते १० पछ, त्रिकुटा ३ पछ, त्रिफछा ३ पछ, तीनो छवण इ पल, क्षार २ पल, अजमायन ५ पल, इन सबको एकत्रकर प्रातःकाल सेवन करे तो ऐकाहिक, द्याहिक, ज्याहिक, चातुर्थिक, संतत, स्रतत और त्रिदोषजन्य इन सबप्रकारके ज्वरोंको दूरवरे।</p>
+<p>पिप्पलीमोदकः ।</p>
+<p>क्षौद्राद्दिगुणितंसर्पिर्घताद्दिगुणपिप्पली ॥ १६७॥ सिताच</p>
+<p>दिगुणातस्याः क्षीरंदेयंचतुर्गुणं । चातुर्जातं क्षौद्रतुल्यंपक्त्वा</p>
+<p>कुर्याचमोदकान् ॥ १६८ ॥ धातुरुथांश्वज्वरान्सर्वाञ्छा-</p>
+<p>। धातुक्षयंवह्निमान्द्यंपिप्पलीमोद्को</p>
+<p>संकासंचपांडुताम्</p>
+<p>जयेत ॥ १६९॥</p>
+<p>अर्थ-सहतसें दूना घी, और, घृतसें द्रिगुण पीपल, और पीपलसें दूनी खांड, और खांडसें चौगुना दूध लेय, और चातुर्जात (तज, पत्रज, इलायची, नागके- शर) ये सहतके समान लेय, इन सबको पाकविधिसैं पक कर लड्डू बनावे यह धातुगतज्वरोंको, श्वास, खांसी, पांडुरोग, धातुक्षय, और मंदाग्रिको पिप्पली- मोदक दूर करताहै।</p>
+<p>लञ्चनप्रयोगः ।</p>
+<p>तिलतैललवणयुक्तःकल्कोलग्रुनस्यसेवितःप्रातः ।</p>
+<p>विषमज्वरमपिहरतेवातव्याधीनज्ञेषांश्च ॥ १७० ॥</p>
+<p>अर्थ-जो मनुष्य प्रातःकाल तिलका तैल और लवणमिश्रित लहसनके कल्कको स्वेवन करे तो विषमज्वर और संपूर्ण वातव्याधियोंको दूर करे।</p>
+<p>कालाजाजीतुसगुडाविषमज्वरनाशिनी । पीतोमरिचचूर्णे-</p>
+<p>नतुलसीपत्रजोरसः ॥ १७१ ॥ द्रोणपुष्पीरसोवापिनिह-</p>
+<p>न्तिविषमज्वरान् ।</p>
+<p>अर्थ-गुडमें मिली कलै।जीका सेवन विषमज्वरको दूर करे है। तथा तुलसीके पत्तोंके स्वरसमें कालीमिरचका चूर्ण मिलाकर पीनेसें विषमज्वर दूर होय । अथवा द्रोणपुष्पी ( गौंमा ) के रस पनिसैंभी विषमज्वर दूर होताहै ।</p>
+<p>एरण्डस्यतुपत्राणिलित्वाभूमौनिधापयेत् ।</p>
+<p>तेननइयतिदाहोऽस्यज्वरश्चेवोपज्ञाम्यति॥ १७२॥</p>
+<p>अर्थ-पृथ्वीको लीप उसपर अरंडके पत्ते बिछाय इस प्राणीको सुलानेसैं इसका दाह नष्ट होय और ज्वरज्ञांति होय।</p>
+<p>षट्तकतैलम् ।</p>
+<p>सुवर्चिकानागरकुष्ठमूर्वालाक्षानिज्ञालोहितयषिकाभिः।</p>
+<p>सिद्धंहरेत्पड्गुणतकपकंतैलंज्वरंदाहसमान्वतंच ॥ १७३ ॥</p>
+<p>अर्थ-हुलहुल, सोंठ, कूठ, मूर्वा, लाख, हलदी, मजीठ, ये प्रत्येक औषध एक एक पल लेय और तेल प्रस्थभर और छाछ छः प्रस्थ लेय तैलकी विधिसें इसको बनाय छेवे तो यह तैल दाहयुक्त ज्वरको तत्काल दूर करे।</p>
+<p>महिश्वरधूपः ।</p>
+<p>रुद्रजटागोशृङ्गंबिडालविष्ठोरगस्यनिमोंकः । मदनफलभूत-</p>
+<p>केइयौवं इात्वयुद्र निर्माल्यं ॥ १७४ ॥ घृतयवमयूरचन्द्रकछ-</p>
+<p>गळकलोमानिसर्षपासवचा । हिडुःयवास्थिमरीचाःसमभा-</p>
+<p>गाइछागमूत्रसंपिष्टाः ॥ १७५ ॥ धूपनविधिनाइामयन्त्येते</p>
+<p>सर्वज्वरान्नियतम् । ग्रहडाकिनीपिज्ञाचप्रेतविकारानयंधूपः ॥</p>
+<p>अर्थ-ईश्वरालिंगी गौका सींग, बिलाईकी विष्ठा, सांपकी कांचली, मैनफल, छड, वांसका छिलका, शिवनिर्माल्य, धी, जो, मोरकी चंद्रिका, बकरेके गलेके वाछ, सरसों, वच, हींग, गौकी हड्डी और मिरच, ये समानभाग छेवे सबको वकरीके मूत्रमें पीस धूप तयार करले, इसकी धूनी देनेलें सर्वप्रकारक ज्वर, बा- लयह, डाकिनी, पिशाच और प्रेतविकार, इन सबकी यह माहेश्वरधूप नाश करे है।</p>
+<p>त्रिकण्टककाथः।</p>
+<p>निद्गिधकानागरकामृतानांकाथंपिवेन्मिश्रितपिप्पलीकं॥</p>
+<p>जीर्णज्वरारोचककासशुरुश्वासाग्निमान्द्याद्दितपीनसेषु ॥ १७७॥</p>
+<p>अर्थ-कटेरी, सोंठ, और गिलौय इनके काढेमें पीपल डालकर पीवे तो जी- र्णज्वर, अरुचि, खांसी, शूल, श्वास, मंदामि, अदित, और पीनसरोग इनको दूर करे।</p>
+<p>द्वितीयं आमलक्यादिचूर्णम्।</p>
+<p>शिवाग्निपिप्पलीपथ्याभूषितासैंधवैःकृतम् ।</p>
+<p>चूणसर्वज्वरहरंदीपनंपाचनंस्मृतम् ॥ १७८॥ सर्व ज्वरको हरण करे तथा दीपन पाचन कहाहै।</p>
+<p>द्राक्षादिकाथः ।</p>
+<p>द्राक्षाऽमृतासटीशृंगीमुस्तकंरक्तचन्दनम् । नागरंकटुकापाठा-</p>
+<p>भूनिम्बः सदुरालभः ॥ १७९ ॥ उर्शारंधान्यकंपद्मंवालकंकंट-</p>
+<p>कारिका। पुष्करंपिचुमन्दश्चद्शाष्टाङ्गमिदंस्मृतम् ॥१८०॥</p>
+<p>जीर्णज्वरारुचिःश्वासकासश्वयथुनाज्ञनम् ।</p>
+<p>अथ-दाख, गिलोय, कचूर, काकडासिंगी, नागरमोथा, लालचन्दन, सोंठ, कुटकी, पाढ, वकायनकी छाल, धमासी, खस, धनियां, पद्माख, नेत्रवाला, कटें- रीकी जड, पौहकरमूल नीमकी छाल, यह अष्टाद्शांग काथ है, यह जीर्णज्वर, अरुचि, श्वास, खांसी और सूजन इनको दूर करे।</p>
+<p>दुर्जलजेता रसः ।</p>
+<p>विषभागद्वयंदग्धकपर्दुःपञ्चभागिकः । मरिचंनवभागंस्याचू-</p>
+<p>र्णवस्त्रेणशोधयेत् ॥ १८१ ॥ आईकस्यरसेनास्यकुर्यान्मुद्र-</p>
+<p>निभांवटीम् । वारिणावटिकायुग्मंप्रातःसायंचभक्षयेत् ॥</p>
+<p>॥ १८२॥ अयंरसोज्वरेयोज्यस्तस्मिन्दुर्जलजेपिच । अ-</p>
+<p>जीर्णाध्मानविष्टम्भज्ञूलेषुश्वासकासयोः ॥ १८३ ॥</p>
+<p>अर्थ-विषके दोभाग, कौडीकी अस्म ५ भाग, मिरच ९ भाग, सबका चूर्ण कर कपडछान करलेवे । फिर इसकी अदरखके रससें मूंगके समान गोली बनावे, नित्य प्रातःकाल और सायंकालमें दो गोली जलके साथ भक्षण करे यह रस सा- धारणज्वरमें देना और दुर्ज्ञछजनितज्वरमेंभी देवे तो अजीर्ण, अफरा, मल रोध, शूल, श्वास, और खांसीमेंभी देवे तो उक्तरोग दूर होय।</p>
+<p>ज्ञानोदयरसः ।</p>
+<p>कलविदाङ्गचन्द्रांशैः सर्वांशसितयायुतैः । शकासनरजोजा-</p>
+<p>तीफलज्जु कैं:सुमेलितैंः ॥ १८४ ॥ ज्ञानोदयोभवेदेषसाधका-</p>
+<p>नन्दसिद्धिदः । सेवितःसात्म्यतोयाहीजलदोषापनोद्नः॥</p>
+<p>॥ १८५॥ वातश्चेष्मामयध्वंसीज्वरातीसारनाज्ञनः। आग, सबको एकत्र कर गोली बनावे यह ज्ञानोद्य रस साधकोंको आनंद सि- द्विका दाता है । इसके सेवनकरनेसें जलदोष, वात कफके विकार, ज्वर, अ- तीसार, इनको नष्ट करे और आत्माको हित है। [ कोई वैद्य शुक्र शब्द सें पारदका यहण करते हैं।]</p>
+<p>भोजनादौसदाश्रीयाच्छुण्ठ्याजाज्यभयोत्थितम् ॥१८६॥</p>
+<p>चूर्णंचशमयेद्रारिदोषंसर्वप्रदेशजम् ।</p>
+<p>अर्थ-इस प्राणीको भोजनके पूर्व सोंठ, जीरा, घृत, और हरड इनके चूर्णका स्रोवन करनेसें सर्वदेशका पानी अवगुण नहीं करे [ अर्थात् इसके सेवनसें जल नहीं छगे ]</p>
+<p>किरातादिचूर्ण ।</p>
+<p>किराततिकात्रिवृदम्बुपिप्पलीविडङ्गविश्वाकटुरोहिणीरजः ॥</p>
+<p>॥ १८७॥ निहन्तिलीढंमधुनातिसंज्वरंसुदुस्तरंदुर्जलदोष-</p>
+<p>जंज्वरम्।</p>
+<p>अर्थ-चिरायता, गिलोय, निसोथ, नेत्रवाला, पीपल, वायविडंग, सोंठ, क्र- टकी इन सबका चूर्ण कर सहतमें मिलाय सेवन करनेसें अत्यंत ताप देनेवाला दुस्तर दुर्जलजनित ज्वरको दूर करताहै।</p>
+<p>[एवंज्वरेश्वासेचातुर्भद्रिकाष्टाङ्गावलेहोदियों] ॥ १८८॥ आई-</p>
+<p>कस्यरसैर्नस्यंमूच्छांयामाचरेन्नरः। श्वासकुठारनस्यमपिदात-</p>
+<p>व्यम् । अरुचौदाडिमवीजानांसर्सेंधवंचर्वणंकार्यम्] ॥ १८९॥</p>
+<p>अर्थ-इसीप्रकार ज्वरमें श्वास होय तो चातुर्भद्रक और अष्टांगावलेह काढा देना, यदि सन्निपातमें मूच्छी होय तो उस रोगीको अदरखके रसकी तथा श्वासकुठार रसकी नस्य देवे, यदि अरुचि होय तो अनारके दानेमें सेंधानिमक मिलायकर चवावे।</p>
+<p>काथोगुडूच्याःसमधुःसुशीतःशीवंप्रशान्तिवमनस्यकुर्यात्।वि-</p>
+<p>ण्मक्षिकाणांमधुनाऽवलीढासचन्दनं शर्करयान्वितावा॥ १९०॥</p>
+<p>अर्थ-यदि ज्वरमें वमन होती होय तो गिलोयके काहेमें सहत मिलाय और उसको शीतल कर पीनेसें शीघ वमनको नष्ट करे। अथवा मक्खियोंकी वीठ सह- तके वा चंदन और मिश्री मिलाकर सेवन करे तो ज्वरमें वमन होना दूर होय।</p>
+<p>र्शातंपयः शोद्रयुतंनिपीतमाकण्ठमास्येनतदुद्रमेच ।</p>
+<p>तर्षप्रकर्षप्रशमायवक्रेदध्याहद्शोद्रवटाग्रलाजा॥ १९१॥ अर्थ-यदि ज्वरमें तृपाकी विशेषता होय तो शीतलजलमें सहत भिलायके मु- खसे आकंठपर्यंत पीवे और फिर वमनदारा निकाल डारे अथवा तृषा दूर करनेको कमलगट्टेकी मिंगी, सहत, वडके अंकुर और खील इनकी गोली मुखमें राखे।</p>
+<p>दंत इाठवीजपूर कदाडिमबदरें सचुककें कल्कः ।</p>
+<p>सद्योजयतिपिपासामथरजतगुर्टीमुखान्तः स्था॥ १९२॥ अर्थ-जंभीरी, विजोरा, अनारदाना, वेर, और चूका इनका कल्क शीघ्र प्यासको दूर करे अथवा चांदीकी गोली मुखमें रक्खे तो प्यास दूर होय।</p>
+<p>अथ ज्वरातिसारचिकित्सा ।</p>
+<p>लंघनमेकंमुक्त्वानचान्यदुस्तीहभेषजंबलिनः।</p>
+<p>समुदीर्णदोषनिचयं इामयतिपाचयत्यपिच ॥ १९३ ॥ अर्थ-बलीज्वरातिसारवालेको केवल लंघनके अन्य औषध नहीं है। लंघन क- रनेसें बढेहुए दोष रामन होतेहै और पाचन होते हैं। वत्सादनीवत्सकवारिवाहाविश्वंभरानिम्बविषाः सविश्वाः । ज्वरेतिसारंत्वरितं जयन्तिविश्वामृतावत्सकवारिवाहाः॥ १९४॥ पाठाऽमृतापर्पटमुस्तविश्वाकिराततिकेन्द्रयवान्विपाच्य। पिबन्हरत्येवहठेनसर्वज्वरातिसारानपिडुर्निवारान् ॥ १९५ ॥ अर्थ-गिलोय, कूडाकी छाल, नागरमोथा, सोंठ, नीमकी छाल, अतीस और कलोजी इनका काढा तत्काल ज्वरातिसारको दूर करे । अथवा सोंठ, गिलोय, कुडाकी छाल, नागरमोथा, इनका काढा, अथवा पाढ, गिलोय, पित्त- पापड़ा, नागरमोथा, सोंठ, चिरायता, कुटकी, इन्द्रजौ, इन सब औषधोंका काटा पीनेसें वलपूर्वक संपूर्ण अनिवार्य सर्व ज्वरातिसारोंको दूर करे ।</p>
+<p>ज्वरेविड्यहचिकित्सा । हरीतकीमेषशृङ्गीपिप्पर्छात्रिवृताशिवा । सैन्धवंचित्रकंवी- जंदाडिमस्यसमंमतम् ॥ १९६॥ चूर्णमेतत्प्रयोक्तव्यंकासेश्वा- सेचविड्र ग्रहे। वडवानलमेतदिवद्धकोष्ठज्वरापहम् ॥ १९७॥ नारदाना इसका चूर्ण बनाय खांसी, श्वास, मलके न उतरनेपर देवे यह वडवानल- चूर्ण बद्धकोष्ठको दूर करेहै।</p>
+<p>पथ्यारग्वधतिकात्रिवृतामलकैःशृतंतोयं।</p>
+<p>जीर्णज्वरेविवंधेदद्यादाश्वेवविड्यहः झाम्येत ॥ १९८॥</p>
+<p>अर्थ-हरड, अमलतास, कुटकी, निशोथ और आमरे इनका काटा जीणेज्वर, विबंध और मलका रुकना तत्काल दूर करे।</p>
+<p>डपायान्तरम् ।</p>
+<p>हरीतक्यादिगुटिकामामलक्यादिचूर्णकम् ।</p>
+<p>विड्यहेसंप्रयोक्तव्यंभेषजंनारुत्यतःपरम् ॥ १९९ ॥</p>
+<p>अर्थ-विड्रग्रह अर्थात् दुस्त न होनेपर हरीतक्यादि गुटका अथवा आमलक्यादि चूर्ण देना चाहिये । इससें परे मलबद्धताको दूर करनेवाली दूसरी औषध नहीहै ।</p>
+<p>हिकाचिकित्सा ।</p>
+<p>अश्वत्थवल्कलंशुष्कंदुग्धंनिर्वापितंजले।</p>
+<p>तज्जरुंपानमत्रिणहिकांछर्दिंचनाइायेत् ॥ २००॥</p>
+<p>अर्थ-यदि हिचकी होवे तो पीपलकी सुखी छालको जलायकर जलमें डाल- देवे, फिर इस जलको नितारकर पीवे तो हिचकी और वमनहोना दूर होय।</p>
+<p>जुष्कस्याश्वपुरीषस्यधूमोहिकांनिवारयेत् ।</p>
+<p>अपिसर्वात्मिकांचैवयोगराडयमीरितः ॥ २०१ ॥</p>
+<p>जावकस्यरसोवापिनस्यतोहन्तिहिक्किकाम् ।</p>
+<p>अर्थ-अथवा सूखी घोडेकी छीदकी धूनी देना हिचकीको दूरकरे यह सर्वयो- गोंमें बढकर है । अथवा महावरकी नस्य छेनेसें ज्वरवान्की हिचकी दूरहोय [ और साधारणहिचकी दूरहोतीहै ]।</p>
+<p>कासचिकित्सा।</p>
+<p>विभीतकघृताभ्यक्तंगोशकृत्परिवेषितम् ॥ २०२ ॥</p>
+<p>स्वित्रमग्नौहरेत्कासंधुवमास्येविधारितम् ।</p>
+<p>अर्थ-बहेडेको घींसें चुपड और उसपर गोवर लपेट अग्निमें पुटपाक करलेवे। इसको मुखमें रखनेसें निश्चय खांसी दूर होय।</p>
+<p>बब्बूलजकाथकृतावटीयंमुखास्थिताकासहरीक्षणेन ।</p>
+<p>अष्टाङ्गावलेहिकापिदातव्याचात्र॥ २०४॥ अर्थ-बहेडेकी छालं १ भाग, काली मिरच १ भाग, लौंग १ भाग, खैरसार ३ भाग ये सबको कूटपीस बब्बूलके काटेसें इसकी गोली बनावे इस गोलीको मुखमें रखनेसें क्षणमात्रमें खांसीको दूर करतीहै, इस जगे अष्टांगावलेह पेनेसेंभी खांसी दूर होतीहै</p>
+<p>कर्णमूलचिकित्सा ।</p>
+<p>अशिशिरजलपरिमृद्तिंमरिचकणाजीरसिंधुजंत्वरितम् ।</p>
+<p>नस्यविधिंसेवितमिहकर्णकनाज्ञार्थमेवोक्तम् ॥ २०५॥</p>
+<p>कृष्णापमार्गवीजाभ्यांनस्यंवाकट्फलोद्रवम्। उपणोषणतुम्बनिांनस्यंकण्ठामयंहरेत् ॥ २०६॥ अर्थ-गरमजलमें मिरच, पीपल, जीरा और सैंधानिमक मिलाय नस्य होवे तो कर्णकरोग दूर होय । अथवा तुल्रसी और ओंगाके बीजोंकी नस्य, अथवा कायफर, मिरच, पीपल और दूंबेका रस इनकी नस्य लेय तो कंठरोग दूर होय। विषतिन्दुकनागरकट्फल्रैकरसिताविधिजीरकयामिलितैः कृतलेपउपैतिविनाइामतःश्वतिमूलगदानजदृष्मतः ॥२०७॥ अर्थ-सिंगियाविष, कुचला, सोंठ, कायफर और कालीजीरी इन सबको पानीसे पीस विधिपूर्वक लेप करनेसें कर्णमूलको नष्टकरे यह परिचित औषध है।</p>
+<p>लेपैर्यदिनज्ञाम्येतकर्णमूलभवोगदः ।</p>
+<p>जलौकापातनं शस्तं पकेत्रणचिकित्सितम् ॥ २०८॥ अर्थ-यदि लेपके करनेसें कर्णमूल न जाय ते। जौक लगायके रुधिर निकाल डाले और वण पक जावे तो उसकी चिकित्सा करे।</p>
+<p>मुखरोषमुखवैरस्यचिकित्सा ।</p>
+<p>शकरादाडिमाभ्याञ्चद्राक्षादाडिमयोस्तथा।</p>
+<p>कल्कंविधारयेदास्येशोषवैरस्यनाशनम् ॥ २०९ ॥ अर्थ-मिश्री और अनारके दाने, अथवा दाख और अनारदानेके कल्कको मुखमें धारण करनेसें शोष और विरसताका नाझ होय ।</p>
+<p>अलूबुखारानाम्रोहिफलंताहक्समीरितम्। दूर होय।</p>
+<p>निद्रानाशे ।</p>
+<p>भृष्टंतुविजयाचूर्णंमधुनानिशिभक्षयेत् ॥ २१० ॥</p>
+<p>निद्रानाइोऽतिसारेचयहण्यांपावकक्षये।</p>
+<p>अर्थ-भुनीहुई भांगका चूर्ण, सहतके साथ रात्रिमें खाय तो निद्रानाज्ञ, अति- सार संग्रहणी और मंदाग्नि दूर होय।</p>
+<p>गुडंपिप्पलिमूलस्यचूणैंनालोडितंलिहन् ॥ २११ ॥ चिराद-</p>
+<p>पिचसन्नष्टांनिद्रामाप्रोतिमानवः । काकजंघाजटानिद्रांजन-</p>
+<p>येच्छिरसिस्थिता ॥ २१२ ॥ केशसंमार्जनतिद्वद्विषग्भिःस-</p>
+<p>मुदीरिता । निद्रानाज्ञेतुकर्त्तव्यंपादयोर्मटुमर्इनम् ॥ २१३ ॥</p>
+<p>अर्थ-जिस मनुष्यको बहुतदिनोंसें निद्रा न आतीहो वह पीपलामूलके चूर्णको गुडमें मिलायकर खाय तो तत्काल निद्रा आवे । अथवा काकजंघा ( कैवैया )की जटा मस्तकमें रखनेसें निद्रा प्रगट करेहै । अथवा बालोंको सुधारनेकी कंघी (क- गही, कंगा )को सिरानेधरनसें निद्रा आवे अथवा धीरे धीरे पांमोंको दावे तो निद्रा आवे।</p>
+<p>पुष्पतैलारनालाभ्यांचुकाद्येनविशेषतः । सुस्विन्नंकोमलंरा-</p>
+<p>त्रीकृष्णवृन्ताकनंफलं ॥ २१४ ॥ प्रातर्मधुयुतंखादेच्छीन्नं</p>
+<p>निद्रामवामुयात् ।</p>
+<p>अर्थ-अथवा फुलेल, कांजी और चूका आदिसें रात्रिमें कोमल स्वेदनविधि करे तो निद्रा आवे, अथवा डबलेहुए सतके वासी काले बेंगन प्रातःकाल सहतसें वाय तो निद्रा अवश्य आवे।</p>
+<p>एरण्डतैलमतसीतैलंकांस्येविचर्षयेत् ॥ २१५ ॥</p>
+<p>अंगुल्याचांजयेत्तेननिद्वांसंजनयेत्पराम् ।</p>
+<p>अर्थ-अंडका और अलभी दोनों तेलोंको कांसेकी थालीमें घिसकर नेत्रोंमें आंजे तो घोर निद्रा आवे।</p>
+<p>शतपुष्पांचविजयांछागीक्षीरेणपेषयेत् ॥ २१६ ॥</p>
+<p>छिंपेत्पादौकवोष्णेननिद्रांसंजनयेत्पराम् । लेप करे तो अवरय निद्रा आवे।</p>
+<p>छागीक्षीरेणचरणौसुखंसंमर्दयेहुधः ॥ २१७ ॥</p>
+<p>दाहश्चेवोपशम्येतनिद्रांसंजनयेत्पराम् । अर्थ-अथवा बकरीके दूधकी पैरोंमें मालिस करे तो दाहशांति होय और घोर निद्रा आवे।</p>
+<p>कस्तूरिकाञ्जनंकार्यंस्तन्येनपयसाऽथवा॥ २१८॥</p>
+<p>चिरादापिचसन्नष्टांनिद्रांसंजनयेत्पराम् । अर्थ-अथवा स्त्रीके दूधसैं वा केवल गौआदिके दूधसैं कस्तूरी धिसके नेत्रोंमें आंज तो बहुतकालकी गईहुईभी निद्रा आवे।</p>
+<p>शिरोतिंचिकित्सा ।</p>
+<p>कुष्टमेरण्डजंमूळंलेपात्कांजिकपेषितं ॥ २१९॥</p>
+<p>शिरोत्तिवातजांहन्यातपुष्पंवामुचुकुन्दजम् । अर्थ-कूठ, और अंडकी जडको कांजीमें पीस मस्तकमें लेप करे तो वातजन्य मस्तकपीडा दूर होय । अथवा मुचुकुंदके फूलोंको पीसके लेपकरे तो वातजन्य म- स्तकपीडा जाय।</p>
+<p>चंदनोर्शारयष्टचाह्ववलाव्याघ्रनखोत्पलैः ॥ २२० ॥</p>
+<p>क्षीरपिष्टः प्रलेपः स्याद्रकपित्ता शिरोर्त्तिनुतं । अर्थ-चंदन, खस, मुलेठी, खरेटी, नख ( गंधद्रव्य ) और कमलगट्टा इन स- बको दूधमें पीसके छेपकरे तो रक्तपित्तकी मस्तकपीडा दूरहोय।</p>
+<p>तन्द्रायां ।</p>
+<p>मरिचवचाईकनस्यंप्रभुग्रनेत्रंज्वरंजयति ॥ २२१ ॥ अर्थ-कालीमिरच, वच और अद्रक इनकी नस्य लेना प्रभुन्ननेत्र अर्थात तंद्राकों और ज्वरकी दूर करे। निस्तुषंजयपालस्यबीजंस्यादशशाणिकम् । मरिचंपिप्पली- मूळं शाणमात्रं विचूर्णयेत् ॥ २२२ ॥ जम्बीरनीरेरसकुत्स- प्ताहान्मर्दयेहढं। रसोयमअनेदत्तः सन्निपातंनियच्छति॥२२३॥ अर्थ-छिलेहुए जमालगोटाके बीज १० टंक, मिरच, पीपलामूल, ये १ एक एक<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">3</a></sup> लकरे इस रसको लगानेसें सन्निपात दूर होय [इस्सें जयपालादि अंजन कहते हैं। ]</p>
+<p>उन्मत्ताख्यरसः ।</p>
+<p>सूतकंगंधकंतुल्यंधत्तूरफछजैईवैः।संमर्द्यदिनमेकंतुत-</p>
+<p>त्तुल्यंत्र्यूषणंक्षिपेत् ॥ २२४ ॥ उन्मत्ताख्योरसश्चायंन-</p>
+<p>स्यतःसन्निपातजित् ॥ २२५ ॥</p>
+<p>अर्थ-पारा, गंधक समान छे धत्रेके फलरससें १ दिन खरल करे फिर परि गंधकके समान त्रिकुटा भिलावे तो यह उन्मत्ताख्य रस सिद्ध होय । इसकी नस्य देनेसें सन्निपात दूर होय ।</p>
+<p>तालीसादिचूर्ण</p>
+<p>तालीसोषणविश्वपिप्पलितुगाकर्षाभिवृद्धाषुटिःकर्षाद्धा</p>
+<p>त्वगपिप्रकामधवलाद्रात्रिं शकर्षांसिता । ताली साद्यमि-</p>
+<p>दंसुचूर्णमरुचावाध्मानमन्दानलश्वासच्छर्द्यतिसारज्ञोष-</p>
+<p>कसनम्रीहज्वरेज्ञस्यते ॥ २२६ ॥</p>
+<p>अर्थ-तालीसपत्र १ तोला, काली मिरच २ तोडे, सोंठ३ तोले, पीपल ४ तोले, वंसलोचन ५ तोले, छोटी इलायची ६ तोले, तज ९ मासे, मिश्री ३२ तोले सबको कूट पीस चूर्ण करलेवे । यह तालीसादि चूर्ण अरुचि, अफरा, मन्दाग्नि, श्वास, वमन, अतीसार, शोष, खांसी, प्लीहा और ज्वर इन सबको दूर करें।</p>
+<p>अपथ्यं।</p>
+<p>व्यायामप्छवनव्यवायहरितासात्म्यान्नविष्टंभकृत्पिष्टान्नातिगु-</p>
+<p>रूण्यजाङ्गलपरुंशुष्कानिशांकानिच । वर्ज्यान्यावललाभतो- अन्यसहसासर्वात्रभुग्विज्वरः स्यादंत्येवहिदुर्बरुंप्रतिगतोनूनंज्व- रोऽसात्मिकम् ॥२२७॥ the state of the</p>
+<p>अर्थ-अब ज्वरवान रोगीको अपथ्य वस्तू कहते हैं। जैसे कि दंडकसरत, स्नान, मेथुन, हरितशाक और जो अपने आत्माको अनुकूल न हो, और विष्टंभकारी अन्न पिष्टान्न ( मेंदाआदि ) अत्यंत भारी, अनूपदेश और याम्यआदि जीवोंका मांस तथा सूखा साग ये सब वस्तु जबतक देहमें बल न आवे तबतक त्याज्य है। यादे वर्जित वस्तुओंको खाय तो उसके देइमें फिर ज्वर असात्म्यकारणसे बढकर उस रोगीको मृत्यु करे। गम्भीरोवलवानसाध्यउदितोयोदर्घिरात्रिस्थितः सश्वासभ्रम- णकुमप्रलपनोहृच्छूलयुग्रकहरू । व्यामुढोविगतेन्द्रियः कृ- शतरोनिद्राश्चयेनार्दिताः सोऽतिर्क्षाणबळाल्पवह्निपिशितोऽ- स्यातीवतीव्रोज्वरः ॥ २२८ ॥ अर्थ-जो ज्वर गंभीर और बलवान्हो तथा जो बहुतकालका होय वो असाध्य है। तथा जिसमें थास, भ्रम, कुम, प्रलाप और हदयमें शूलयुक्त लालनेत्र हो, वे- होस, नेत्र नासिकाआदि इन्द्री जिस्में जातीरहे, अत्यंत कुज्ञहो, अत्यंत नींद आ- तीहो, रोगीका देह अत्यंत क्षीण हो और मन्दाग्नि तथा देहमें मांस न रहाहो और अत्यंत तीव्र ज्वर आताहो ऐसे लक्षणवाला रोगी असाध्य है।</p>
+<p>विष्णुं सहस्रमूर्द्धानं चराचरपतिविभुम् ।</p>
+<p>स्तुवन्नामसहस्रेणज्वरान्सर्वान्व्यपोहाते॥ २२९॥ अर्थ-सहस्रमस्तकवाले चराचरके पति और समर्थ ऐसे विष्णुभगवान्को स- इस्रनाम ( विष्णुसहस्रनाम ) सें स्तुतिकरे तो सर्वप्रकारके ज्वर दूर होय ।</p>
+<p>इतिकिंचिज्ज्वरस्योक्तं संप्रदायचिकित्सितम् ।</p>
+<p>मयादैर्घ्यभयादस्यमन्थस्यबहुनोदितम्॥ २३०॥ अर्थ-यह ज्वरचिकित्साकी संप्रदाय कुछ थोडीसी मेंनें कहींहै। ग्रंथ बढनेके भयसें विस्तारपूर्वक नही कही।</p>
+<p>इति श्रींवैद्यरहस्ये ज्वरचिकित्ता समाप्ता।</p>
+<p>इति श्रीमाथुरकृष्णलालतनयेन दत्तरामेण कृतायां वैद्यरहस्यप्रका-</p>
+<p>शिकाटीकायां ज्वराधिकारः समाप्तः ॥</p>
+<p>ज्वरातिसाराचिकित्सा ।</p>
+<p>ज्वरातिसारयोरुक्तंभेषजंयत्पृथकपृथक्।</p>
+<p>नतन्मिलितयोःकार्यमन्योन्यंवर्द्धयेद्यतैः ॥ १ ॥ अर्थ-ज्वरातिसारमें जो औषध पृथक् पृथक् कहाहै वो मिलायकर न करे। क्योंकि वे औषध अन्योन्य एकदूसरेको बढातीहै।<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">4</a></sup></p>
+<p>द्शांशंषोडशांशंवाशतांशंवाश्वतंजलं । सुशतिंपाचनंत्राहि</p>
+<p>दीपनंदोषनाज्ञनम्॥ २ ॥ यथायथाश्वतंतोयंज्वरातीसा-</p>
+<p>रिणोभवेत् । दीपनंपाचनंत्राहिआरोग्यत्वंतथातथा ॥ ३ ॥</p>
+<p>अर्थ-द्रशांश ( अर्थात् जो ओंटानेसें द्शामा हिस्सा रहे ) एवं षोडशांश और बातांशजल औटेहुएको शीतलकर देय तो वह पाचन, याही, दीपन और दोषना- शक है। जैसै जैसै ज्वरातिसारवालेको आधिक औटाया जल दियाजाय उसी उसी- प्रकार दीपन और पाचन, याही तथा आरोग्यदाता हौताहै।</p>
+<p>नागरातिविषामुरुतभूनिम्बामृतवत्सकैः।</p>
+<p>सर्वज्वरहरःकाथः सर्वाती सारनाइानः ॥ ४॥</p>
+<p>अर्थ-सोंठ, अतीस, नागमोथा, चिरायता, गिलोय और कूडाकी छाल इन सब औषधोंका काढा ज्वरको हरण करे, और सर्व अतिसारोंको नाश करे।</p>
+<p>हीबेरादिकाथः ।</p>
+<p>ह्वीवेरातिविषामुस्ताविल्वधान्यकनागरैः । पिवेत्पिच्छाविवं-</p>
+<p>धन्नंशूलदोषामपाचनम् ॥ ५ ॥ सरकंहन्त्यतीसारंसज्वरंचा-</p>
+<p>थविज्वरम्।</p>
+<p>अर्थ-नेत्रवाला, अतीस, नागरमोथा, वेलगिरी, धनिया, सोंठ यह हबिरादि- काथ विबंध, शूलदोष और आमको पाचन करे। और ज्वरसहित वा ज्वरराहित रक्तातीसारको नाश करे।</p>
+<p>बृइदुुडूच्यादिः ।</p>
+<p>गुडूच्यतिविषाधान्यग्रुण्ठीबिल्वाब्दवालकैः ॥ ६ ॥ पाठाभूनि-</p>
+<p>म्बकुटजचन्दनोइारिपद्मकैः । कषायः इति रूः पेयोज्वरातीसा-</p>
+<p>रज्ञान्तये॥ ७॥ हछासारोचकच्छर्दिपिपासादाहनाज्ञनम्।</p>
+<p>अर्थ-गिलोय, अतीस, धनिया, सोंठ, वेलगिरी, नागरमोथा, नेत्रवाला, पाट, चि- रायता, कूडाकी छाल, लाल चंदन, खस और पद्माख इनका काथ शीतलकरके पीवे तो ज्वर और अतीसार दूर होय। हुछास, अरुचि, वमन, प्यास और दाह इनका नाज्ञ होय।</p>
+<p>उशीरादिकाथः ।</p>
+<p>उर्शारंवालकंमुस्तंधान्यकंबिल्वमेवच ॥ ८ ॥ समंगाधातकी-</p>
+<p><em>Scan pages 31–66 of the <a href="https://archive.org/details/b30094318">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p37-1">
+<p>पूर्णस्वरूप होनेसें सातवे दिन देवे, (यदि अपूर्ण रूप होय तो तीसरे चोथेही दिन देवे। पूर्णरूप निदानसें निश्चय करे।)&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>त्रिपलंलवणत्रयमितिपाठान्तरम् ।&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>शुंठीप्रपुन्नाटदेवकाष्ठसंमिलितैरेभिरौषधेः कफजन्यामस्तकपीडाशांताभवति ।&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>लंघनमुभयेनोक्तं मिलितंकार्यं विशेषतस्तदनु ।&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. अथ वैद्यरहस्यप्रारम्भः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. अथ वैद्यरहस्यप्रारम्भः
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. अतिसारचिकित्सा">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. अतिसारचिकित्सा
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

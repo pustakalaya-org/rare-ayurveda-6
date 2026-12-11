@@ -1,0 +1,681 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0006-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. कामलाकर्मविपाकः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ब्रह्न्ननिघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बृहन्निघण्टुरत्नाकरपंचमभागविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अजीर्ण रोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मूर्च्छादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पानात्ययादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. दाहकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. उन्मादरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अपस्मारकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. वातव्याधिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. वातरक्तकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: कामलाकर्मविपाकः<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 कामलाकर्मविपाकः<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>विडंगं देवदारु च ॥ वृश्चिकाली च भार्झी च सक्षीरेस्तैर्घतं</p>
+<p>श्रुतं । सर्वान्प्रज्ञामयत्याशु विकारान् मृत्तिकाकृतान् ॥</p>
+<p>अर्थ-सोंठ, मिरच, बेलगिरी, हरदी, दारुहरदी, हरड, बहेडा, आंवला, सपेद पुनर्नवा, लाल पुनर्नवा, नागरमोथा, लोहभस्म, पाढ, वायविडंग, देवदारु, मेढासिंगी, भारंगी और दूध इतनी औषघों के काढे में सिद्ध करा हुआ घी मही खाने से हुए सर्व विकारों को नाश करे।।</p>
+<p>इति श्रीआयुर्वेदोद्धारे बृहत्रिघंटुरत्नाकरे पांडुरोगनिदानचिकित्सा समाप्ता ॥</p>
+<p>कामलाकर्मविपाकः।</p>
+<p>कामली भक्तचोरः स्यात्तस्य वक्ष्यामि निष्कृतिं । कुर्य्याच प-</p>
+<p>क्षिराजानं विष्णोर्वाहनमुत्तमं ॥ सुवर्णेन यथा शत्तम्या पक्षयो-</p>
+<p>मौंक्तिकद्वयं । नासिकायां तथा वज्रमुत्तरीयं च राजतं ॥ एवं</p>
+<p>कृत्वा गरूत्मंतं घृतद्रोणोपरि न्यसेत् । श्वेतवस्त्रेण संवेष्टच श्वेत-</p>
+<p>माल्यैः समर्चयेत् ॥ सर्वज्ञास्त्रार्थतत्त्वज्ञो वैष्णवो धर्मपाठकः ।</p>
+<p>ब्राह्मणरुत्वर्चितो भक्तया यजमानेन शक्तितः॥उपचारैः षोडश-</p>
+<p>भिर्द्विजमभ्यर्चयेत्तथा॥</p>
+<p>अर्थ-जो प्राणी पूर्वजन्म में भात की चोरी करे है वो कामलारोगी होवे उस पाप के दूर करने को प्रायश्चित कहते हैं सुवर्ण का गरूड पक्षी बनायके उस के पंखों में मोती, नाक में हीरा और उस को चांदी के वस्त्र उढावे. ऐसा गरुड करके १०२४ तोछे घी के ऊपर रखके और सपेद वस्तों से छपेट कर सपेद फूछमाछा से सुशोभित कर पूजा करे. फिर इस को सर्वशास्त्र के तत्ववेत्ता वैष्णव धर्म और पाठ करनेवाला ऐसे ब्राह्मण का पूजन करके यथाशक्ति षांडशांपचार से पूजा करके उस को उस गरुड का दान देवे तो कामलारोग नष्ट होवे ॥</p>
+<p>प्रतिमादान</p>
+<p>पीनांगः कामलारोगः कपालमुसलान्वितः ।</p>
+<p>पूजाविधानं त्वातंको देवतात्वमुदाहृतः ॥ कपाछ और मूसल धारण करे होवे ऐसी बनायके उस की पूजा करके ब्राह्मण को देवे ॥</p>
+<p>कामलानिदान</p>
+<p>पांडुरोगीति योत्यर्थं पित्तलानि निषेवते ।</p>
+<p>तस्य पित्तमसुङ् मांसं दग्ध्वा रोगाय कल्पते ॥</p>
+<p>अर्थ-जो पांडुरोगी अत्यंत पित्तकारक वस्तुओं का सेवन करे उस के पित्त, रू- धिर, मांस को जलाय ( दुष्ट कर ) कामलारूप रोग प्रगट करने को समर्थ होय ॥</p>
+<p>लक्षण</p>
+<p>हारिद्रनेत्रः सुभृशं हारिद्रत्वङ्नखाननः । रक्तपित्तशकुन्मूत्रो भे-</p>
+<p>कवर्णों हतेंद्रियः ॥ दाहाविपाकदौर्बल्यसदनारुचिकर्षितः ।</p>
+<p>कामला बहुपित्तेषा कोष्ठज्ञाखाश्रया मता ॥</p>
+<p>अर्थ-उस मनुष्य के नेत्र अत्यंत पीले होय. त्वचा, नख और मुख ये पीले होय मल मुत्र काले होय, अथवा पीले होय, वह मनुष्य वर्षाऋतु के मेंडक के समान पीला होवे, इन्द्रियों की शक्ति नष्ट होय, दाह, अन्न पचे नहीं दुर्बछता, अंगग्छानि, अन्न में अरुचि इन से पीडित होय जिस में पित्त मबल ऐसी यह कामला एक कोष्ठाश्रय और दूसरी शाखा (रक्तादि धातु) आश्रित है. उसी प्रकार कामला स्वतंत्र होय है॥</p>
+<p>कामलाचिकित्साकम</p>
+<p>रेचनं कामलार्तस्य सिग्धस्यादेौ प्रयोजयेत् ।</p>
+<p>ततः प्रज्ञमनी कार्या किया वैद्येन जानता ॥</p>
+<p>अर्थ-ज्ञाता वैद्य होवे उस को कामलारोग से पीडित ऐसे मनुष्य को दूध, घी, कोईसा सिग्ध पदार्थ पिछायके दुस्त करावे फिर दोष शमन करनेवाली औषध देनी चाहिये ॥</p>
+<p>नस्य व अंजन</p>
+<p>हिंगु वा छोचने न्यस्तं कामछोन्मूछने क्षमं।</p>
+<p>कामलार्तस्य चैरंडंपिप्पल्यो नविनांजने॥</p>
+<p>अर्थ-कामला के नाश करने को हींग का अंजन करे. अथवा अंड का रस तथा पीपल का चूर्ण इन की नस्य देवे ॥</p>
+<p>जालिनीफलादि नस्य</p>
+<p>जालिनीफलमाध्मानं नस्यं वा तंडुलांभसा।</p>
+<p>जालिनीफलमध्यस्थं इयामासर्षपनस्यतः ॥</p>
+<p>अर्थ-कडुई तोरई के फल के बीजों के धोवन के जल की नस्य देवे अथवा क- डुई तूंबी के बीच में पीपल और सरसों भरके थोडी देर रख देवे फिर उस को पीस- के उस की नस्य देवे तो कामछारोग दूर हो ॥</p>
+<p>कुमारीकंदनस्य</p>
+<p>किंवा तोयेन सा पिष्टः कुमारीकंदनस्यतः ।</p>
+<p>जायते कामछोपेता पित्तनेत्रांतकामछा ॥</p>
+<p>अर्थ- चीगुवार का रस निकालके उस में घी डालके नस्य देवे तो कामला क- रके नेत्र पीछे भी हो गये हों तो भी उस का नाश करे ॥</p>
+<p>कामलापर अन्न</p>
+<p>यवगोधूमज्ञाल्यन्नं रसैजॉग्लजैः शुभैः ।</p>
+<p>मुद्राढकामसूराद्यैस्तयोर्भोजनामिष्यते ॥</p>
+<p>अर्थ-जों, गैहूं और शालीचावल, ये अन्न, जांगली जीवों के मांसरस करके युक्त अथवा मूंग, मसूर इत्यादि करके युक्त जो भोजन वो कामछावाछे रोगी को और पांडुरोगी को देना चाहिये॥</p>
+<p>कामलापर काढा</p>
+<p>त्रिफलाया गुडूच्या वा दार्व्या निंबस्य वा रसं।</p>
+<p>प्रातर्मधुयुतं वैद्यः कामलार्ताय योजयेत्॥</p>
+<p>अर्थ-हरड, बहेडा, आमला, इन का काढा, अथवा गिलोय का काढा अथवा दारुहलदी वा नीम के काढे में सहद डालके प्रातःकाल वैद्य कामलारागपीडित को देवे तो कामछारोग दूर होवे ॥</p>
+<p>पुनर्नवादि काढा</p>
+<p>पुनर्नवानिंबपटोलतिक्ताविश्वाभयादारुनिज्ञामृतानाम् ।</p>
+<p>कषायकः पांडुगदं निहंति सश्वासकासोद्रश्यूल्शाथम् ॥</p>
+<p>अर्थ-पुनर्नवा, नीम, पटोलपत्र, कुटकी, सोंठ, हरड, दारुहलदी, हलदी और को नाश करे॥</p>
+<p>त्रिफछादि काढा</p>
+<p>त्रिफलानिंबकेराततिकावासामृताभवैः ।</p>
+<p>काथो मधुयुतो हंति कामलां पांडुतामपि॥</p>
+<p>अर्थ-हरड, बहेडा, आंवला, नीम की छाल, चिरायता, कुटकी, अडूसा और गिछोय इन का काढा सहत डालके पीवे तो कामलारोग और पांडुरोग नष्ट होवे ॥</p>
+<p>गोदुग्धपान</p>
+<p>अये मनोज्ञकुंडले स्फुरन्मुखेंदुमंडले।</p>
+<p>गवां पयः सनागरं प्रिये निहांति कामलां ॥</p>
+<p>अर्थ-हे मनोज्ञकुंडले ! हे स्फुरन्मुखेन्दुमंडले प्यारी ! गौ के दूध में सोंठ डालके पीवे तो कामलारोग निश्चय दूर होवे ॥</p>
+<p>हरीतक्याद्यंजन</p>
+<p>हरीतकी च धात्रिका तथा मनोज्ञगैरिका ।</p>
+<p>इति प्रयोजितांजनं निहंति कामलाननं ॥</p>
+<p>अर्थ-हरड, वच, आंमलां और स्वर्णगेरु इन की नस्य कामलारोग का नाश करे है।</p>
+<p>खरविट्स्वरस</p>
+<p>खरविडू दुधिना सार्धं सम्यक् संमर्घ पाययेत्।</p>
+<p>महत्पत्तोद्भवं रोगं कामलां च प्रणञ्यति ॥</p>
+<p>अर्थ-गधे की छीद दही के साथ पीसके उस का रस निकाछ छेवे इस के पी- ने से घोर पित्त के दोष से उत्पन्न कामलारोग नष्ट होवे ॥</p>
+<p>गुडूचीकल्क</p>
+<p>गुडूचीपत्रकल्कं वा पिवेत्तकेण कामली॥</p>
+<p>अर्थ-कामलारोगवाला गिलोय के पत्ते के कल्क को छाछ के साथ पीवे तो काम- छा दूर हो ॥</p>
+<p>धाव्यादिवूर्ण</p>
+<p>धात्री छो हर जोव्योषनि शाक्षोंद्राज्य शर्करा ।</p>
+<p>र्छीढानि वारयंत्याशु कामलामुद्धतामपि॥</p>
+<p>अर्थ-आंवले, लोहे की भस्म, सोंठ, मिरच, पीपल, हलदी, सहत, घी और खां- ड इन को मिलायके नित्य पीवे तो घोर बढी हुई कामलारोग को तत्काल दूर करे ॥</p>
+<p>अयोरजादिचूर्ण</p>
+<p>अयोरजोव्योषविडंगचूर्ण लिह्याद्वरिद्वात्रिफलान्वितं वा ।</p>
+<p>सरार्करा कामलिनां त्रिभंडी हिता गवाक्षी सगुडा च छुंठी ॥</p>
+<p>अर्थ-लोहे की भस्म, सोंठ, मिरच, पीपल, वायविडंग, हलदी, हरड, बहेडा, आंमला इन का चूर्ण अथवा निशोथ और मिश्री अथवा इन्द्रायन का गूदा, सोंठ और गुड ये देवे तो कामलारोग नष्ट होय ॥</p>
+<p>व्योषादिचूर्ण</p>
+<p>व्योषाग्निवल्यत्रिफलामुस्तैस्तुल्यमयोरजः ।</p>
+<p>चूर्णितं तक्रमध्वाज्यं कोष्णतोयोपयोजितम् ॥</p>
+<p>कामलापांडु हदागकुष्ठाशों मेहनाशनम् ॥</p>
+<p>अर्थ-सोंठ, मिरच, पीपल, चित्रक, काली मिरच, हरड, बहेडा, आंवला और नागरमोथा ये सब समान भाग छेवे तथा सब की बराबर छोहे की भरम छेवे सब को एकत्र चूर्ण कर छाछ सहत और घी अथवा गरम जल इन के साथ देवे तो कामला, पांडुरोग, हृद्यरोग, कोढ, बवासीर और प्रमेह इन को नष्ट करे ॥</p>
+<p>अयोरजादियोग</p>
+<p>तुल्यमयोरजः पथ्या हरिद्रा क्षौद्रसर्पिषा ।</p>
+<p>चार्णतं कामली लिह्यादुडक्षौद्रेण वाभया॥</p>
+<p>अर्थ-लोहे की भस्म, हरड, हलदी इन का चूर्ण सहत और घी से देवे अथवा हरड के चूर्ण को सहत में मिलायके देवे तो कामलारोग नष्ट होवे ॥</p>
+<p>अजन</p>
+<p>अंजनं कामळातांनां द्रोणपुष्पीरसं शुभम्।</p>
+<p>निशागेरिकधात्रीणां चूर्णवासं प्रकल्पयेत् ॥</p>
+<p>अर्थ-गोमा का रस अथवा हलद, गेरू और आंवले इन को पीसके अँजन करे तो कामलारोग नष्ट होवे इस में संदेह नहीं ॥</p>
+<p>नस्य</p>
+<p>वेणीफलरसः स्वच्छो नस्यतस्तस्य सादुरम् ।</p>
+<p>कामला कामलोपेता याति दूरं च सर्पिषा ॥ दूर होवे अथवा कुछ २ दोषों करके युक्त जो कामछा वो घी के पीने से नष्ट होती है॥</p>
+<p>लोहादिचूर्ण</p>
+<p>लोहचूर्णनिशायुग्मं त्रिफलाकटुरोहिणी ।</p>
+<p>प्रलिह्य मधुसपिभ्यां कामलार्तः सुखी भवेत् ॥</p>
+<p>अर्थ-लोहे की भस्म, हलदी, दारुहलदी, हरड, बहेडा, आंवला और कुटकी इन के चूर्ण को सहत और घी इन में मिछायकर देवे तो कामछारोगी अच्छा होय॥</p>
+<p>एलादिचूर्ण</p>
+<p>एलाजीरकभूधात्रीसिता गव्येन भावयेत्।</p>
+<p>प्रातः संसेवनं कुर्यात् कामलानाज्ञनं परं॥</p>
+<p>अर्थ-इलायची, जीरा, भूयआंवला और मिश्री इन को दूध में औटायके प्रातः- काल के समय सेवन करे तो कामला का नाश होवे ॥</p>
+<p>हरिद्राच्नणं</p>
+<p>निशाचूर्ण कर्षमितं दुध्नः पलमितं तथा।</p>
+<p>प्रातः संसेवनं कुर्यात् कामलानाज्ञानं परं॥</p>
+<p>अर्थ-हलदी का चूर्ण १ तोले और दही 8 तोला दोनों को मिलायके प्रातःकाल सेवन करे तो कामलारोग का नाश होवे ॥</p>
+<p>दार्व्यादिचूर्ण</p>
+<p>दार्वीषत्रिफलाव्योषविडंगानयसो रजः।</p>
+<p>मधुसर्पिर्युतं लिह्यात्कामलापांडुरोगवान् ॥</p>
+<p>अर्थ-दारुहलदी, हरड, बहेडा, आंवला, सोठ, मिरच, पीपल और लोहे की अस्म ये समान भाग छेवे चूर्ण करके सहत और घी के साथ पांडुरोगी और कामला- वाछे रोगी को सेवन करना चाहिये ॥</p>
+<p>इरिद्रात्रिफलानिंबबलामधुकसाधितम्।</p>
+<p>सक्षीरं माहिषं सपिंः कामलापहमुत्तमं ॥</p>
+<p>अर्थ-हलदी, हरड, बहेडा, आंवला, नीम की छाल, खिरेटी और मुलहटी इन<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">1</a></sup></p>
+<p>एरंडस्वरस</p>
+<p>वातारेश्च जटाद्रावं कर्षोर्धं दुग्धमिश्रितं ।</p>
+<p>पाययेचु प्रतिदिनमेवमेव दिनत्रये॥</p>
+<p>घृतं दुग्धोदनं पथ्यं कुर्याद्वे ऌवणं विना ।</p>
+<p>कामलां नाशयत्याशु वायुनाभ्रं हरेद्यथा॥</p>
+<p>अर्थ-अंड की कोमल २ डंडी ले उन का रस निकालके छः मासे लेवे उस को</p>
+<p>में मिलाय प्रतिदिन रोगी को पिलावे इस प्रकार तीन दिन देवे और पथ्य में घी दूध और भात देवे. तो यह कामछारोग को नष्ट करे जैसे पवन बादछों को नष्ट</p>
+<p>देती है. इस पर निमक खाना वर्जित है ॥</p>
+<p>कटुकीयोग</p>
+<p>पिवेत्कवोष्णेन जलेन तिक्तां सहार्करां पाणितलप्रमाणां ।</p>
+<p>निहंति दुप्टामपि कामलां सा हरीतकी वा मधुना प्रयुक्ता ॥ अर्थ-गरम जल के साथ कूठ के चूर्ण में मिश्री मिलायके एक तोले के प्रमाणपीवे. अथवा सहत में मिलायके हरड देवे तो कामलारोग नष्ट होवे ॥</p>
+<p>कुंभकामलानिदान</p>
+<p>कार्छातरात्खरीभूता कुच्छा स्यात्कुंभकामला॥ अर्थ-बहुत काल से पुरानी पडने से जो कुंभकामला होवे सो कुच्छ्साध्य होतीहै. कुम्भ कहिये कोष्ठ तद्गत जो कामला अर्थात् कोष्ठाश्रय कामला ॥</p>
+<p>कामलाका असाध्य लक्षण</p>
+<p>कृष्णपीतशकुन्मूत्रो भृशं शूनश्च मानवः ।</p>
+<p>सरकाक्षिमुखच्छर्दिविण्मूत्रो यश्च ताम्यति॥ अर्थ-जिस मनुष्य का मछ काला और मूत्र पीला हो और शरीरपर सूजनविशेष होवे और नेत्र, मुख, वमन, मल और मूत्र ये अत्यंत लाल होय मोह होय वो कामछावान् रोगी बचे नहीं॥</p>
+<p>दूसरा प्रकार</p>
+<p>दाहारुचितृडानाहतंद्रामाहेसमान्वतः ।</p>
+<p>नष्टामिसंज्ञः क्षिप्रं हि कामलावान्विपद्यते ॥ अर्थ-दाह, अरुचि, प्यास, अफरा, तंद्रा, मोह इन छक्षणयुक्त तुथा मन्दाग्रिऔर बिस्मृतिवान् कामछावाळा रोगी तत्काळ मरे ॥</p>
+<p>कुंभकामलाका असाध्य लक्षण</p>
+<p>छर्चरोचकह्छासज्वरक्रमनिपीडितः । नर्यति श्वासकासातों विड्भेदी कुंभकामली ॥अर्थ-वमन, अरुचि, ओकारी का आना, ज्वर, अनायासश्रम इन से पीडित तथा श्वास, खांसी इन से जर्जरित और अतिसारयुक्त ऐसा कुम्भकामलावाला रोगी मर जावे॥</p>
+<p>कुंभकामलाचिकित्साक्रम</p>
+<p>कुंभाख्यकामलायां तु हितः कामलको विधिः ॥ अर्थ-कुंभकामलारोग में जो चिकित्सा कामलारोग में कही है वो करना हित है. अर्थात् वो कुंभकामलारोग को दूर करती है ॥</p>
+<p>ज्ञिलार्जातयोग</p>
+<p>गोमूत्रेण पिबेत्कुंभकामलायां झिलाजतु॥</p>
+<p>अर्थ-गोमूत्र के साथ शिलाजीत को मिलायके पीने तो कुंभकामलारोग नष्ट होने॥</p>
+<p>मंड्र</p>
+<p>दुग्ध्वाक्षकाष्टेर्मछमायसं तु गोमूत्रनिर्वाधितमष्टवारान् ।</p>
+<p>विचूर्ण्य छीढं मधुना चिरेण कुंभाह्ययं पांडुगदं निहंति ॥</p>
+<p>अर्थ-बहेडे के काष्ठ में छोहे की कीटी को फूंक देवे. जब छाछ हो जावे तब निकालके गोमूत्र में बुझाय दे इस प्रकार आठवार करे.फिर उस को बारीक पीस दो अथवा तीन रत्ती के अनुमान सहत के साथ चाटे तो कुंभकामला का शीघ्र ही ना- श करे॥</p>
+<p>नस्यादियोग अर्कमूळं इरेन्नस्यात्कामलां तंदुलोद्कं।एरंडमूलिका पीता मधुना इंति कामलां ॥ अपामार्गशिफा पीता सतका कामलापहा। विष्णुकांतशिफा तकपीता वा तदिनाशिनी ॥ छांगछीपत्रचूर्ण वा पिवेत्तकेण कामली। गुडाईकयुतं इंति कामलां त्रिफलाशिता॥</p>
+<p>अर्थ-कामला ( वा कुंभकामला ) पर आक की जड को चावलों के घोंवन में पीसके नस्य करे और अंड की जड का चूर्ण सहत में मिलाय खाने को देवे, तथा ओंगा की जड को छाछ में औटायके देवे तथा कोयलजड पीसके छाछ में मिला- यके देवे अथवा कलियारी के पत्तों का चूर्ण छाछ में मिलायके देवे. अथवा त्रिफला के चूर्ण को गुड और अदरख में मिछायके देवे तो कामलारोग नाश होवे ये छ: योग कहे हैं ॥</p>
+<p>पांडुरोग में कब हलीमक होता है यदा तु पांडुवर्णः स्याद्धरितस्यावपीतकः । बलोत्साहक्षयस्तंद्रा मंदामित्वं मृदुज्वरः ॥ स्त्रीष्वहर्षोङ्गमर्दश्च दाहरुतृष्णारुचिर्भ- मः । हलीमकं तदा तस्य विद्यादनिलपित्ततः ॥ अर्थ-जिस समय पांडुरोगी का वर्ण हरा, काला, पीला होय और बल व उत्साह इन का नाश, तंद्रा, मन्दाग्रि, महीनज्वर, स्त्रीसंभोग की इच्छा का नाश, अंगों का टूटना, दाह, प्यास, अन्न में अप्रीति और अम ये उपट्रव वातपित्त से प्र- गट हलीमक रोग के हैं ॥</p>
+<p>पानकीलक्षण</p>
+<p>संतापो भिन्नवर्चरुत्वं बहिरंतश्च पीतता ।</p>
+<p>पांडुता नेत्रयोर्थरुय पानकीलक्षणं भवेत् ॥ अर्थ-सन्ताप कहिये इन्द्री मन इन का ताप, मल का पतला होना, भीतर, बाहर पीछा हो जावे और नेत्रों का पीछा होना ये पानकीरोग के छक्षण हैं ॥</p>
+<p>हलीमकपरिभाषा</p>
+<p>पांडुरोगकियां सर्वा योजयेच हलीमके ।</p>
+<p>कामलायां तु या दृष्टा सापि कार्या भिषग्वरैः॥ अर्थ-जो यत्न पांडुरोग पर तथा कामलारोग पर कहे हैं वो दोनों उपचार वैद्य को हलीमकरोग पर करने चाहिये॥</p>
+<p>अयोभरूमयोग</p>
+<p>मारितस्यायसश्वूणं मुस्ताचूणेंन संयुतम् ।</p>
+<p>खदिरस्य कषायेण पिवेद्धर्त्तुं हलीमकम् ॥ अर्थ-लोहभस्म और नागरमोथे का चूर्ण ये एकत्र करके खैर के काढे के साथ पिछावे तो हलीमक रोग नष्ट होवे ॥</p>
+<p>सितादिलेह</p>
+<p>सितातिकाबलायष्टीत्रिफलारजनीयुगैः ।</p>
+<p>छेहं छिह्यात्समध्वाज्यं हलीमकनिवृत्तये॥ की अवलेह बनायके सहत और घी डालके चाटे तो हलीमक रोग दूर होवे॥</p>
+<p>अमृतादि्घत</p>
+<p>अमृतऌतारसकल्कं प्रसाधितुं तुरगविद्विषः सर्पिः ।</p>
+<p>क्षीरचतुर्ग्रणमेतद्वितरेच हलीमकार्तेभ्यः॥</p>
+<p>अर्थ-गिलोय का स्वरस अथवा कल्क इन से सिद्ध करा हुआ भेंस का घी उस में उस से चौगुना दूध मिलायके हलीमकरोगवाले को पिवावे तो यह रोग दूर होवे ॥</p>
+<p>गुडूचीस्वरसयोग</p>
+<p>गुडूचीस्वरसे सपिः सक्षीरं माहिषं घृतम् ।</p>
+<p>चतुर्गुणेन पयसा पाययेत्तद्वलीमके ॥</p>
+<p>अर्थ-गिलोय का रस, घी और दूध इन को मिलायके पीवे अथवा भैस के घी में चौगुना दूध डालके पीवे तो हलीमकरोग नष्ट होवे ॥</p>
+<p>पांडु कामला कुंभकामला हलीमक इन पर पथ्य</p>
+<p>छर्दिविंरेचनं जीर्णा यवगोधूमज्ञालयः । मुद्राढकीमसूराणां यूषा</p>
+<p>जांगलजा रसाः॥पटोलं वृद्धकुष्मांडं तरुणं कद्लीफलम्।जीवंती-</p>
+<p>क्षुरमत्स्याक्षी गुडूची तंदुलीयकम् ॥ पुनर्नवा द्रोणपुष्पी वार्ता-</p>
+<p>कं ऌशुनद्रयम् । पकाम्रमभया बिंबी शृंगी मत्स्यो गवां जलम् ॥</p>
+<p>धात्री तकं घृतं तैलं सौवीरकतुषोदकम्। नवनीतं गंधसारो हरि-</p>
+<p>द्रा नागकेसरम् ॥ यवक्षारो लोहभरुम कषायाणि च कुंकुमम् ।</p>
+<p>यथादोषमिदं पथ्यं पांडुरोगवतां नृणाम् ॥</p>
+<p>अर्थ-वमन, रेचन, पुराने जों, गेहूं और चावल, मूंग, अरहर, मसूर इन का यू- ष. जंगली जीवों का मांसरस, परवर, पुराना पेठा, नवीन केला की फली, जीवंति (डोडी), कालाईख, (तालमखाना), मछेली, गिलोय, चौलाई, पुनर्नवा (सांठ), द्रोणपुष्पी (गोंमा), बेंगन, दोनों छहसन (प्याज और एक पोतिया छहसन), पका हुआ आंब, हरड, बिंबी ( कंदूरी ), शुंगीनामक अर्थात् सींगवाली मछली, गोमूत्र, आंवले, छाछ, घृत, तेल, कांजी, तुषोदक, मक्खन, मलयागिरिचंदन, हलदी, नाग- केशर, जवाखार, छोहे की भस्म ( शीशे की भम्म ), कषेछे रस, केशर ये सब पांडुरोग में दोषों के अनुसार मनुष्यों को पथ्य देना॥</p>
+<p><em>Scan pages 145–154 of the <a href="https://archive.org/details/b30094884_0006">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p150-1">
+<p>के काटे में सिद्ध करा हुआ भेंस का घी उस को भेंस के दूध के साथ पीने तो का- मलारोग नष्ट होवे ॥&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. पांडुरोगकर्मविपाकः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. रक्तपित्तिकर्मविपाकः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

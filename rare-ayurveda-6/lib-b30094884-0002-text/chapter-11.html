@@ -1,0 +1,608 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0002-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. वर्षाचर्यावर्णनीया०। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. वर्षाचर्यावर्णनीया०।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brhannigantu-ratnakara.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRHANNIGANTU RATNAKARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथातः क्षारपाकविधिमध्यायं व्याख्यार-यागः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथातो जलौकावचारणीयमध्यायं व्याख्यास्यामः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. दोषधातुमलक्षयवृद्धिविज्ञा०।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथदोषवर्णनीयाध्यायंव्याख्यास्यामः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथातऋतुचयांध्यायंध्याख्यास्यामः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शिशिरचर्यावर्णनीया०।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. वसंतचर्यावर्णनीया० ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ग्रीष्मचर्यावर्णनीया०।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. वर्षाचर्यावर्णनीया०।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. वर्षाचर्यावर्णनीया०।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 वर्षाचर्यावर्णनीया०।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. शरदृतुवर्णनीया०।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दिनचर्यावर्णनीया० ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 वर्षाचर्यावर्णनीया०।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: वर्षाचर्यावर्णनीया०।<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 वर्षाचर्यावर्णनीया०।<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>सूर्यतप्तजलस्नानंग्रीष्मकालेघटस्तनि ॥ अर्थ--रात्रिमें जागना अभिसे तापना, अत्यंत पवन, और सूर्यकिरणसे तप्त जलसे स्नान ये सब वस्तु प्रीष्मऋतुमें अहितकारक हैं।</p>
+<p>इति श्रीबृहन्निघण्टुरत्नाकरे ग्रीष्मचय्यावर्णनम् ।</p>
+<p>अथ वर्षाचय्यविर्णनम् ।</p>
+<p>अभिनवतमालपछवनीलजलधरध्वनितमुदितमयूरसंघट्ट-</p>
+<p>विस्तारस्वमुखरितकाननगहनकेतकिकदम्बकुसुमनिचया-</p>
+<p>तिशयसुगंधरमणीयमारुतसंदीपितमदनदावानलदाहवेद-</p>
+<p>नाविधुरितविरहिजननिकरोगगनतलपतितविपुलसलिल-</p>
+<p>परिपूर्णवहलजलकछोलसंघट्टघटितसंवाहिनीसंघातोयःसव-</p>
+<p>र्षाइतिविजानीयात ।</p>
+<p>अर्थ-अभिनव रयामतमालके पह्लव ( पत्र ) वत् नीलजलधर ( बदल ) की ध्वनिसे मुद्ति मोर संघट्ट (समूह) विस्तार करके शब्दायमान कानन गहन तथा केतकी, कदंब, कुसुमो (फूल) के अतिशय समूह सुगंधसे रमणीय मारुत तिस करके संदीपित काम दावानलके दाह वेदनाविधुर विरही जनींके पुंज तथा गगनतलसे पतित विपुल जलकरके परिपूर्ण अत्यंत जलकल्लोल संघट घटित संवाहिनी (नदियोंके ) समूह जिसमें उसको वर्षाऋतु जाननी ।</p>
+<p>प्रावृष्यम्बरमानद्धं पश्चिमानलकर्षितैः । अम्बुदैर्विद्युदुद्योत-</p>
+<p>प्रस्तुतैस्तुमुलस्वनैः ॥ कोमलङ्यामञ्चाष्याद्याज्ञकगोषो-</p>
+<p>ज्ज्वलामही । कर्म्बनीपकुटजसर्जकेतकिभूषिता ॥</p>
+<p>अर्थ-सुश्रुतके मतसे प्रथम प्रावृट्ऋतुका वर्णन करते हैं, प्रावृट्ऋतुमें पश्चि- मकी पवन करके कर्षित विजली जिन्में चमक रही जलको त्यागकर रहे और अत्यंत तुमुल गर्जनाके करनेवाले ऐसे बादलोंकरके आकाश व्याप्त होता है। तथा कोमल रयाम (हरी) घाससे व्याप्त, और इन्द्रधूटी (वीरब-<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">1</a></sup></p>
+<p>कुर्वद्रिश्चातकान्हृष्टान्हंसान्मानसगामिनः ॥ भीमसंतमस</p>
+<p>प्रायेपथिदुर्गमकर्दमे।।जघनोद्वहनक्ठान्ताः प्रमृष्टासारमंडलाः।</p>
+<p>तंडित्प्रभाहतालोकनिमीलनयनोत्पलाः ॥ गर्जितध्वनिना-</p>
+<p>त्रस्तत्हद्याश्वाभिसारिकाः। भेकाकपोतसंकार्श्वेमें चैरुचाम्बु-</p>
+<p>भूषणैः॥ जितहंसावलीकांतिबलाकापांक्तिसारितैः। केकागर्भ-</p>
+<p>गलोद्मीवनृत्यबहिंणवीक्षितैः । अर्थ-चात्रिकोंको प्रसन्नकरती और हंसोंको मानससरोवर जानेवाले करती घोर अंधकारप्राय जगत् तथा मार्ग कीच पानी करके दुर्गम अर्थात् चलने योग्य नहीं, और जघनके उद्दहनसे थकित तथा ऊज्ज्वल आसार (धाराओंका पडना ) जिसमें तथा बिजलीकी प्रभासे हरण करा देखना जिसमें अतएव निमीलित है नयनोत्पल जिसमें तथा गरजनकी ध्वनिकरके त्रासित हृद्य जिनके ऐसी अभिसारिका स्त्री और मंडूक, कबूतरोंके सहश चित्रावचित्र रंगके मेघउच और जलकरके भूषित जिसमें तथा बलाका (बगलाओंकी) पंक्तिके आकाशमें उडनेसे जीती है हंसपंक्ति जिसमें तथा मधुरध्वनि और उच्चगीव तथा नाचतेहुए मौरोंकरके वीक्षित ऐसी यह प्रावृट् ऋतु हैं।</p>
+<p>गर्जद्रीमाम्बुवाहःक्षणरुचिरुचिराचुम्बिचंचदिगन्तः</p>
+<p>कामंकूजत्कलापीनिशितरुशिखरद्योतखद्योतपोतः ।</p>
+<p>धारासम्पातजातश्रवणसुखलसद्रेकभेरीनिनादः</p>
+<p>प्रावृट्कालगगोऽयंकुसमज्ञरसुहद्रंगसंगीतसंगी॥</p>
+<p>अर्थ-भयंकर बादलोंकी गर्जनक्षणहाचि करके सुंदर, तथा बिजलीकी चम- क करके आचुम्बित है दिशाओंके प्रान्त जिसमें, यथेष्ट मोरोंका बोलना और रात्रिमें वृक्षोंके ऊपर प्रकाशित है खद्योत (पटवीजनाओंके) झुंड जिसमें, धाराओंके पडनेसे प्रगट श्रवणसुखवाले दादुर, भेरी शब्द जिसमें और भेंगिओंका संगीतसंगी-हेमित्र ! यह कामदेवका परमसुहृद प्रावृट्कालका आगम है।</p>
+<p>वर्षाऋतुवर्णन ।</p>
+<p>तत्रवर्षासुनद्यम्भः पुरोभय्नतटद्रुमाः । वाप्यः प्रोत्फुछकुमुद-</p>
+<p>नीलोत्पलविराजिताः ॥ भूरव्यक्तस्थलश्वभ्रा बहुसस्योप-</p>
+<p>शोभिता। नातिगर्जत्मवन्मेचनिरुद्धार्क महंनभः॥ जिन्होंने ऐसी नदी होती है, प्रफुझित कमोदनी और नीलकमल जिन्हों में ऐसी बावडी [तालाव तलैयाआदि ] होती है अदृर्यस्थलगर्भा पृथ्वी होजाती है। अर्थात् बडे बडे कुवा गड्डे जलसे ढगढे जाते हैं और बद्धत हरित घाससे हतहो शोभित होती है अत्यंत गर्जनारहित ऐसे वर्षनेवाले मेघोंसे आच्छा- दित सूर्य और तारागणवाला आकाश होता है।</p>
+<p>सचनवारिदवारिसमाकुलविमलसत्प्रवरोदकपूजिताः।</p>
+<p>समद्वातकराहिदिशोदशप्रमुदिताः कृमिकीटभृतामही॥</p>
+<p>नील इास्यहारेतोज्ज्वलामही स्वल्पका सलिल संखुतामही ।</p>
+<p>इन्द्रगोपकविराजराजिता पंचभूषणविभूषिताबहु॥</p>
+<p>अर्थ-सघन बादलोंके जल करके समाकुल और विमल प्रवरोदक करके पूजित मदसहित वातकारी दशोदिशा और कृमी कीटको धारण करनेवाली पृथ्वी होती है। तथा हरीदूबसे हरित और उज्ज्वल तथा कहीं कहीं विना जलके संखत पृथ्वी होती है एवं इन्द्रगोप (वीरबहूटी) के शोभासे शोभित और पंचभूषण विभूषित होती हैं।</p>
+<p>उन्मत्तभूतांकुरभूधरंस्याद्रेजेवनंवामधुरंविकूजत् ।</p>
+<p>मृगामयूराजलदस्य घोषाः सर्वेपिजीवाजलमायुवंति॥</p>
+<p>अर्थ--उन्मत्त भूत और अंकुर जिसमें ऐसा पर्वत तथा मृग, मोर बादलों- की गर्जना सुनकर मधुर बोलरहे तिनसे वन शोभित होरहा इस वर्षाऋतुमें संपूर्ण जीव जलको प्राप्त होते हैं।</p>
+<p>केकीकूजतिकानने च सरसीम्लानाम्बुपूर्णातथा-</p>
+<p>हंसामानसमाव्रजांतिकमलानिम्लानतांयान्ति च।</p>
+<p>गर्जन्मेचमहीध्रकन्द्रद्री इास्यावृता इयामला</p>
+<p>भात्येवंपवनस्यकोपनकरीवर्षाऋतुश्रेयसी ॥</p>
+<p>अर्थ-वनमें मीठीध्वनिसे मोर बोलरहा है सरोवर गदले जलसे परि- पूर्ण और हंस मानस सरोवरको गमन करते हैं कमलकुम्हलाएसे होजाते हैं<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">2</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">3</a></sup> पृथ्वी घाससे हरी इसप्रकार वातके कोप करनेवाली कल्याणकारी यह वर्षा- ऋतु शोभा देती है।</p>
+<p>किंचिद्रभौद्रवानिस्युः शस्यानिहढतां शनैः। शिलोन्ध्रच्छत्र-</p>
+<p>संयुक्ताभूरव्यक्तजलस्थला ॥ कदंबनीपकुटजसजेकेतकिभू-</p>
+<p>षिता । एवंगुणसमायुक्ताभातिवर्षाऋतुःशुभा ॥</p>
+<p>अर्थ-गर्भसे उद्भव मनुष्य और घास धीरे धीरे हटताको प्राप्त होते हैं, शि- लीन्धछत्र ( छतोना जो वर्षाऋतुमें काष्ठके फूलनेसे प्रगट होता है ) तिस- करके संयुक्त और अप्रकटजलस्थला पृथ्वी होती है। कदंब, नीप, (जल- कदंब ) कुटज, रालके वृक्ष और केतकी इनके पुष्पोंसे भूषित होते हैं ऐसे गुणयुक्त वर्षाऋतु अतिशुभ नहींहै किंतु मध्यम है क्योंकि वर्षाऋतुमें सर्व कार्य रुकजाते हैं।</p>
+<p>प्रावृषि पथ्यम् ।</p>
+<p>गोधूमाः पष्टिकामाषाः कुलित्था रक्तज्ञालयः।राजिकाप्रावृ-</p>
+<p>पिश्रेष्ठाऽतसीसिद्धार्थ इत्यपि॥कूष्माण्डंत्रपुसंपकंतथापकं</p>
+<p>कलिंगकम् । कोशातकी चयुन्ताकं वास्तुको मारिषोपि च ॥</p>
+<p>चञ्चूपटोलौलगुनः पलांडुःससैन्धवंतकमुपोदिकाच।मद्यंसि-</p>
+<p>ताशित्ररयेरसालाचौंड्यंत्रियेसारसमम्बुपथ्यम्।</p>
+<p>अर्थ-गेई, सांठीचावल, उरद, कुलथी, लालचावल, राई, अलसी, सरसो, पकापेठा, और खीरा, तथा पकातरबूज, गलकातोरई, बेंगन, वास्तुक, मारि- षका साग, चूका, परवल, लहसन, प्याज, सैंधानिमक मिली छाछ, पोईका साग, मद्य, चीनी, सेहजना, सिखरन, ये पदार्थ तथा चौंख, और सरोवरका जल पीना प्रावृट्ऋतुमें पथ्य हैं।</p>
+<p>सगुडंद्धिचेक्षुगणंकृ शरावृतपूरकपायसकंसवतम् । कथिता</p>
+<p>हरिणाजकपोतपळंज्ञज्ञतित्तिरवार्त्तिरमांसमपि । लप्सिका-</p>
+<p>फेनिकेपूपसंयावकामोदकंचामिषंकाँकुटंकाच्छपम् । क्षुद्रम-</p>
+<p>त्स्यान्हितान्प्रावृषि प्रेयसिप्राहुरंभोजनेत्रेभिषक्सत्तमाः॥</p>
+<p>अर्थ-गुडमिला दही, ईख, खिचडी, घेवर, घृतपडी दूधकी खीर, और ह- रिण, बकरा, कबूतर, ससा, तीतर, बटेर, इनके मांस, लापसी, फेनी, माल- ऋतुमें हितकारी हैं।</p>
+<p>अपथ्यानि ।</p>
+<p>आमांकर्कटिकांतुंबीमामंचत्रपुसंयवान् । राजकोशातकींना-</p>
+<p>डींडिंडिज्ञंकारवेछकम्॥ कर्कोटकंचपालक्याज्ञ झाटंचकसे</p>
+<p>रुकम् । आलुकंमाहिपंक्षीरं प्रावृट्कालेविवर्जयत्।।निष्पावं</p>
+<p>वर्त्तुलंकंगुंराजमापंमकुष्टकम् । त्रिपुटांश्चणकान्मुद्रान्मसू-</p>
+<p>रीमाढकींत्यजेव॥</p>
+<p>अर्थ-कचीकाकडी, सपेद्धीया, कचाखीरा, जौं, घीयातीरई, नाडीका साग, टेंडस, करेले, बनकरेले, पालक, सिंघाडे, कसेरू, आलू, भैंसका दूध, ये पदार्थ प्रावृट्कालमें त्याज्यहै । तथा चौरा, वर्त्तुल, कांगनी, राजमास, मोठ, त्रिपुट ( मटर ) चना, मूंग, मसूर, और अरहरकीदाल, ये पदार्थ प्रावृट्का- लमें सेवन न करे।</p>
+<p>वङ्रंकोइवाञ्यामेरयामाकंजुर्णलीमापि । नीवारंलंघनंचैव</p>
+<p>कुल्माषानापिवर्जयेत् ॥ अतिव्यवायमेणाक्षिवछवद्रिग्रहंत-</p>
+<p>था ॥ अतिव्यायामकंचैवाध्यज्ञानंपरिवर्जयेत् ॥</p>
+<p>अर्थ-सुखा मांस, कोदों, सामखिया, ज्वार, पसाई, अर्ध पक यव, लंघन, इल्माष, ये पदार्थ और अत्यंत मेथुन बली पुरुषसे विरोध अत्यंत व्यायाम और अध्यशन ये प्रावृट्ऋतुमें वर्जितहैं।</p>
+<p>प्रधावनंप्रतपनमभिचातंप्रपीडनम् । प्रुवनं तरणंरात्रिजागरं</p>
+<p>विषमाज्ञनम् ॥ भारप्रहरणं वातमूत्रवचौंनिरोधनम् । क्षव-</p>
+<p>थूद्रारवाष्पाणां निरोधंछर्दिशुकयोः ॥</p>
+<p>कटुतिकल्यूनिच। रूक्षं च गुष्कज्ञाकंच वर्जयेत्प्रावृषिप्रि-</p>
+<p>ये ॥ मायूरमामिषंचर्यांगजाश्वरथपत्रकैः । एतानिवर्जयेत्रि-</p>
+<p>त्यं प्रावृट्कालेशुभानने ॥</p>
+<p>अर्थ-वेगसे दौडना, तापना, ऊँचेसे कुलाँच मारना, जिस कार्यसे धका- लगे ऐसा करना, देहको पीडाहो ऐसा कार्य करना, जलमें तैरना, उझलना कूदना, रात्रिमें जागना, अनियमित भोजन करना, बोझालेकर चलना, अधोवायु और मलमूत्र छींक, डकार, आंसू, वमन और शुक, इनके वेगको रोकना, शीतल, कषेले चरपरा, कडुए हलके, और रूक्ष, तथा सूखे साग इनको तथा मोरका मांस भक्षण, और हाथी, घोडा, और रथ, इनमें सवारी करना ये सिर्व बस्तू प्रावृट् ऋतुमें वर्जित कहीहै।</p>
+<p>वर्षासुगेहं निचितंसुयुक्तंपानेजलं सारसमावृतं वा ।</p>
+<p>स्यात्पञ्चकोळंसततं च सेव्यं तैळंतिळानामपियोजनीयम् ॥</p>
+<p>स्निग्धंतथाम्लंपिशितं च सेव्यंपथ्याचसेव्यासहसैंधवेन।</p>
+<p>धूपप्रयुक्तं ज्ञायनं च कुर्यादुद्रर्तनं कोंकुमकंरजन्या॥</p>
+<p>अर्थ-वर्षाऋतुमें अनेकप्रकारके पदार्थोंसे चित्रविचित्र उत्तम भवनमें रह- ना चाहिये। और पनिको जलढके हुए सरोवर या बावडीका पीना चाहिये। पंचकोल और तिलका तेल सेवन तथा चिकना, खट्टा पदार्थ, मांस, और सैंधानिमकमिला हरडका चूर्ण सेवन करना चाहिये। तथा अगर मृगमद्- आदिकी धूनी रक्खीहो ऐसे स्थानमें शयनकरना तथा हलदी और केश- रकी देहमें मालिस करना उचितहै।</p>
+<p>मानंविधायपरिहत्यपराङ्मुखीभिः कादाम्बिनीसमयगार्जित-</p>
+<p>कातराभिः । आर्लिङितोऽतिरभसातुरकामिनीभिर्धन्यः</p>
+<p>स्वहर्म्यसमयविचिनोतिनिद्राम्॥</p>
+<p>अर्थ-मानकरके विमुख माननी अपने प्यारेको परित्यागकरके बैठी फिर मेघमालके उमडघुमड कर गर्जनसे कातर ( कायर ) ऐसी कामिनियोंने आतुर होकर शीव आलिंगन करा इसप्रकार अपनी प्यारीन्को छातीसे छातीको लगाय इस वर्षाऋतुमें अपने महलोंमें निदा लेतेहैं वो धन्यहै।</p>
+<p>जलधरजलधारासीकराणामगम्यं</p>
+<p>शिशिरपवनपृथ्वीबाष्पसंसर्गयुक्तम् ॥</p>
+<p>धवलनिलयपृष्ठंनित्यमारुह्यातेष्ठे-</p>
+<p>दगरुसुरभिवस्त्रप्रावृताङ्गोमनुष्यः॥</p>
+<p>अर्थ-जलधर जलधाराके वोछार (जो कणकासे उडतेहैं) जहां जाने न पावे एवं शीतलपवन, और वाफके संसर्गयुक्त पृथ्वी होतीहै, अतएव उज्ज्वल महलोंके ऊपर रहना चाहिये। तथा मनुष्यको अगरकरके सुगंधित वस्त्रोंसे अंगोंको ढका रखना चाहिये।</p>
+<p>आदानग्छानवपुषामग्निःसन्नोपिसीद्ति । वर्षामुद्दोषेर्दुष्य-</p>
+<p>न्तितेम्बुलम्बाम्बुदेऽम्बरे ॥ सतुषारेणमरुतासहसाज्ञीतलेन</p>
+<p>च । भूबाष्पेणाम्लपाकेनमलिनेनचवारिणा ॥ वह्निनैवचम-</p>
+<p>न्देनतेष्वित्यन्योऽन्यदूषिषु।भजेत्साधारणं सर्वमूष्मणस्तेज-</p>
+<p>नंचयत्॥</p>
+<p>अर्थ--आदान कालके परिवर्त्तनसे ग्लानयुक्त देह जिन्होंके ऐसे पुरुषोंके अमि मंदहोकर शांति होतीहै, वर्षाऋतुमें जब मेघ जलके भारसे लंबायमान होतेहैं उस समय दोषद्वषित होतेहैं, अतएव अमिशांति होतींहै तथा सतुषार पवनका एकसाथही शीतल होनेसे अभ्यंतरवायु दूषित होतीहै, तथा पृथ्वीकी गरमकि निकलनेसे और जलोंके अम्लपाक होनेसे पित्त दूषित होताहै, तथा जलोंके गदले होनेसे ( अर्थात् लूतादि तंतु मलमूत्रादिके मिलापसे वर्षाका जल दूषित होताहै, और कालके स्वभावसे ) मंदामिकरके कफ दूषित होता- है, इसप्रकार इस वर्षाऋतुमें वातपित्त कफ एकही कालमें परस्पर दूषित होतेहैं । इसीसे अन्योन्य दूषितहोनेवाले दोषोंके एकही साथ प्रशमनकर्त्ता सब साधारण वस्तु और जो जठरामिको प्रबल कर्ता पदार्थहै उनका सेवन करे, इसमेंभी अमिदीपन करना मुख्यहैं।</p>
+<p>आस्थापनंशुद्धतनुर्जीर्णधान्यंरसान्कृतान् । जाङ्गलंपिशि-</p>
+<p>तंयूषान्मध्वरिष्टंचिरंतनम् ॥ मस्तुसौवर्चछाट्यं वा पंचको</p>
+<p>छावचूणितम् ॥ दिव्यंकौपंजातंचाम्भोभोजनंत्वतिदुर्दिने ॥</p>
+<p>व्यक्ताम्ललवणस्नेहं संशुष्कंक्षोद्रवछघु।</p>
+<p>अर्थ-वमन विरेचनादिसे शुद्धदेह जिसका ऐसा पुरुष आस्थापन ( निरू- हण वस्तीका ) सेवन करे तथा पुराने यव गेहूं आदि धान्य, स्नेह शुंख्यादि युत मांसरसोंका तथा जंगली हरिण ससे आदिके मांसका, यूषोंका, तथा पुराने मधु और अरिष्ट ( मद्यके भेद ) कालानिमक और पंचकोल ( पीपल, पीपलामूल, चव्य, चित्रक, और सोंठका चूर्ण) मिली छाछ, आकाशसे वर्षा और कूआका ओटाहुआ जल इतनी वस्तुओंका सेवन वर्षाऋतुमें करे तथा जिसदिन बादलेंसि आकाश घिराहो उसदिन खट्टेनोनके और<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">4</a></sup> चिकिने ऐसे भोजन प्रधान जिसमें तथा शुष्क और सहतमिले तथा हलके ऐसे पदार्थ सेवन करने चाहिये।</p>
+<p>अपादचारीसुरभिः सततंध्रपिताम्बरः ।</p>
+<p>इम्यपृष्ठेवसेद्वाष्पर्शातशीकरवर्जिते ॥</p>
+<p>अर्थ-इस वर्षाऋतुमें मनुष्य पैरोंसे न विचरे किंतु सवारीमें बैठकर आवे- जाय, सुंदर गंधयुक्त जलसे स्नानशीतलहो, सुगंधित वस्त्रींको धारण कर्ता, तथा भाप, शीत और शीकर (वोछार) रहित ऐसे महलोंके ऊपरले भागमें रहना चाहिये।</p>
+<p>नद्जिलोद्मन्थाहः स्वप्नायासात पांस्त्यजेत् ।</p>
+<p>अर्थ--नदियोंका जल, जलमें भीगे और घृतमिले सनू ( किंतु तकादि- संयोगसे सत्तूखाने चाहिये ) निदापरिश्रम और धूपमें डोलना त्यागदे ।</p>
+<p>ग्रन्थान्तरेतु ।</p>
+<p>अयेवालेभजेत्रारींप्रौढांमेचेसुगर्जति । कायस्थांद्राविडींगौरीं</p>
+<p>रसालांनवयौवने ॥ शिवमुष्णोदकंस्नानंघृतपानंपरूषकम् । चारमजादनंद्राक्षांप्रइांसंतिविचक्षणाः ॥</p>
+<p>अर्थ-वर्षाऋतुमें जिससमय मेव गर्जनाकरे उसी समय मौढास्त्रीसे रमण करना, हरड, इलायची। हलदी, और सिखरनका सेवन करना, तथा आमला गरमजलसे स्नान, घृतपीना, फालसें चिरोंजी और दाख इनका सेवन हितहै।</p>
+<p>भजेच्छिवांगुडेनसेंधवंयथेष्टभोजनम् । पटोलमोद्रिदंजलं</p>
+<p>कपित्थदाडिमीफले॥ उपोदिकापलांडुनारिकेलतैलसहका-</p>
+<p>न् । सितोपलामये झरत्सरोजलोचने प्रिये ॥</p>
+<p>अर्थ-हे प्रिये वर्षाऋतुमें गुडयुक्त हरडका सेवन, सैंधव नोन, यथेष्ट भोजन परवल ओदिद जल, केथ, अनार, पोईका साग, काँदे, सट्टक, गिरीका तेल मिश्री, ये पदार्थ सेवन करने चाहिये।</p>
+<p>शृतंदुग्धंचधान्याकमग्निसेवाचवास्तुकः । पद्मबीजंचखज्रेरं</p>
+<p>वीजपूरश्चमारिषः ॥ महाकोज्ञातकीचश्रुसुपकंकरमदेकम् ।</p>
+<p>तूतम आ रकंपकं सुपकं बद्री फलम्।। आम्रमामंतथा पकं नारिके-</p>
+<p>लंगवांपयः । दुग्धमाज्यंजलंदिव्यंपनसःकद्लीफलम्।।दाध-</p>
+<p>कोशातकीखंडंतकगोधूममुद्रकाः । पायसंऌप्सिकापूपः</p>
+<p>षधिकारकज्ञालयः । कुंडिलीपोलिकाफेनीमोदकास्तैत्त-</p>
+<p>रंपलम् । वार्त्तिकंहारिणंज्ञाज्ञांछागंचैवामिपंवरम् ॥ क्षुद्रम-</p>
+<p>त्स्यास्तथाहम्यें इायनं छल्नोत्तमे । मनुष्याणां हितायैतेवर्ष-</p>
+<p>तौंस्युरहर्निज्ञम्॥</p>
+<p>अर्थ-गरमकरा दूध, धनियां, अप्रिके पास देह सेकना, वथुएका साग, कमलगटा, खनूर, विजोरा, मारिष साग, गलकातोरई, चूकाका साग, पकेहुए करोंदा, सहतूत, अंजीर, पके बेर, कच्चा आम, वा पकाआम, नारि- यल, गौका दूध, बकरीका दूध, वर्षाका जल, पनस, गहर, दही तोरई, खांड, छाछ, गेहूं, मूँग, दूधकी खीर, लप्सी, पूआ, सांठीचावल लाल चावल, जलेबी, पूरी, फेनी, लड्डू, तीतरका, बटेरका, हरिण, शशा, बकरी इनका मांस, छोटीमछली, और घरमें शयनकरना, ये वर्षाऋतुमें हितकारक जानने।</p>
+<p>वर्षाऋतुमें अपथ्य।</p>
+<p>गोनिहांडिंडिसंचामंमनसंचिर्भटंगुडम् । मकुष्टंकर्कटीं पकां</p>
+<p>भंगांचित्रफलंतथा॥ वृन्ताकंत्रपुसंपकंपकंचापिकलिंगकम्।</p>
+<p>तौषारंपाल्वलंनीरंकैदारंतटिनीभवम् ॥ दिवानिद्रांचमायूरं</p>
+<p>मांसंपौर्वसमीरणम् । वृष्टिचर्मश्रमावू सं शीतं चैवा शनं प्रिये ।</p>
+<p>वर्जयदरविन्दाक्षिवर्षत्तींमनुजोऽनिज्ञम्।</p>
+<p>अर्थ-गोभी, ढेंडस, कचां पनस, चिर्भट ( चिरवा ) गुड, मोठ, पकी काकडी ( फूट ) भांग. चित्रफल, ( सैंध ) बैंगन, पके आर्याकी फूट, पका तरचूज, तुषारका किंवा छोटी तलैयाका पानी, खेतका पानी नदीका पानी, दिनमें सोना, मोरका मांस, पूर्वकी पवन, वर्षामें खडा रहना, धूपमें खडां रहना, परिश्रम करना, रूखा और शतिल पदार्थका<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">5</a></sup></p>
+<p>शरदतुवर्णनम् ।</p>
+<p>उद्यचण्डचण्डतरकिरणनिकरपरिशुष्ककद्मनिचयविगत-</p>
+<p>धाराधरसंरोधञ्ञञाधरधामधवलितसकलभुवनतलविरलज-</p>
+<p>लक छोल कंपितक मल कु मुदक हारमनोरमत डागभू पितत</p>
+<p>लोयः सञारदितिविजानीयात् ।</p>
+<p>अर्थ-उदित चंड सूर्यकी चंडतर किरणसमूहोंकरके शुष्ककर्दम ( कीच ) के स्थल और दूरहुआहे धाराधर (बादलोंका) संरोध अतएव चंद्रमाकी चांद्नीसे धवलित सकल भुवनतल कहीं कहीं</p>
+<p>जलकल्लोलसे कंपित कमल, कुमुद, कहार करके मनोहर तालाव तिनकरके भूषित पृथ्वी जिसमें उसको शरद्ऋतु जानना ।</p>
+<p>बभुरुष्णः शरद्यर्कः श्वेताभविमलंनभः। तथासरांस्यम्बुरुहेर्भा-</p>
+<p>न्तिहंसांसघट्टितैः॥ पङ्कर्युष्कदुमाकीर्णानिम्रोन्नतसमेषुभूः।</p>
+<p>बालसप्ताह्वबन्धूककाइासनविराजिताः ॥</p>
+<p>अर्थ-शरदऋतुमें सूर्य पीला और उष्ण होताहै, आकाश सपेद बादलयुक्त और स्वच्छ होताहै, तथा सरीवर हंसोंके स्कंधोंसे चालित कमलोंकरके शोभित होतीहै, निम्नोन्नत अर्थात् उँची नीची पृथ्वी कमसे कीच और वृक्षोंसे व्याप्त होतीहै, तथा वृक्षोंमें बमईके करनेवाली छोटी चैंटी (कीडी) होती है, पीयाबासा, सतवन, बंधूक (बादली वा मजनिया) कांस और असन ( साल ) इन वृक्षोंकरके शोभित होता है, अर्थात् इतने वृक्ष शरदऋ- तुमें प्रफुझित होते हैं।</p>
+<p>मेघाःसूयोंशिलासमानरुचयोद्यलपस्वनाः सारसाहंसालीजल-</p>
+<p>जालिमण्डितजलंपद्माकरंशोभनम्।तविस्तिग्ममयूखइन्दुवि-</p>
+<p>मलासानन्दनीकौमुदीचित्राघर्मविपकतोयसरसीस्यान्निर्मलं<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">6</a></sup></p>
+<p><em>Scan pages 157–166 of the <a href="https://archive.org/details/b30094884_0002">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p157-1">
+<p>हूटी ) करके उज्ज्वल पृथ्वी होती है कदंब नीप ( धूलीकदंब ) कुडा, रालके वृक्ष, और केतकी इनके पुष्पोंसे भूषित पृथ्वी होती है।&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>गर्जित मेघके ध्वनिसें पर्वतकी कंदरा और गुफाओंमें प्रतिध्वनि होरहीहै।&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>यत्रव्योमचितं चयैर्जलमुचांभूमिर्नवैः शाद्वलैः कापिकापितु नूतनाम्बुदजलच्छन्नोचानिस्रस्थली। भेकैः पक्तपलाण्डुखण्डरुचिभिस्तायाज्ञयाः सेविता नीपैः सर्वदिशश्च सोस्तुजगतो हर्षायवर्षागमः ॥ १ ॥&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>ज्ञान्तेमौम्रियतेयुक्तेचिरंजवित्यनामयः । रोगीस्याद्विकृतेमूलममिस्तस्मान्निरुच्यते इति ।&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>भोजन ये वर्षाऋतुमें वर्जितहै । इति श्रीबृहन्निघंटुरत्नाकरे वर्षर्तुवर्णनं समाप्तम् ॥ पुष्करम् । a second and a second अर्थ-- शरदऋतुमें मेघ सूर्यमणिके समान उज्ज्वल कांतिवाले होते हैं, और&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>यत्रोज्ज्वलाजलमुचोलसदिन्दुबिंबतारंनभोविकचनीरजकैरवाणि । नीराणिमानससमानिसतांविभांति स्वच्छानिकाशकुसुमानि च साशरतस्यात् ॥&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. ग्रीष्मचर्यावर्णनीया०।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. ग्रीष्मचर्यावर्णनीया०।
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. शरदृतुवर्णनीया०।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. शरदृतुवर्णनीया०।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

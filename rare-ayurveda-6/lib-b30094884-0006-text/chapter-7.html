@@ -1,0 +1,1000 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0006-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. रक्तपित्तिकर्मविपाकः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ब्रह्न्ननिघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बृहन्निघण्टुरत्नाकरपंचमभागविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अजीर्ण रोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मूर्च्छादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पानात्ययादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. दाहकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. उन्मादरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अपस्मारकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. वातव्याधिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. वातरक्तकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: रक्तपित्तिकर्मविपाकः<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 रक्तपित्तिकर्मविपाकः<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>अपथ्य रक्तस्रतिर्धूमपानं वमिवेगविधारणम् । स्वेदनं मैथुनं जिंाबी पत्र- शाकानि रामठम् ॥ माषोंबुपानं पिण्याकं तांबू छं सर्षपं सुरा । सर्वाण्यम्लानि दुष्टानि विरुद्धाध्यज्ञानानि च। गुर्वत्रं च विदाहीनि पांडुरोगवतां विषम् ॥ अर्थ-रुधिर का निकालना, धूमपान, वमन, मलमूत्रादि वेगों का धारण, स्वेदन- कर्म, मैथुन करना, सेम ( फली ) और पत्ते का शाक, हींग, उडद, जलपान, खल, नागरवेल के पान, सरसों, दारु, सर्व प्रकार के खट्टे रस, पुष्ट अन्न, विरुद्ध भोजन, अध्यशन ( भोजन के ऊपर तत्काल भोजन ), भारी अन्न और दाह करता अन्न ये पांडुरोगवाले को विष के सहज्ञ अपथ्य हैं ॥</p>
+<p>पांडुरोगपर दंभ</p>
+<p>दाहश्वरणयोः संधौ नाभेर्द्यगुलकाद्धः ।</p>
+<p>मस्तके हस्तयोर्मुले मध्ये च स्तनकुक्षयोः ॥ अर्थ-पांडुरोगवाले रोगी के दोनों पैरों की संधिपर और नाभी के नीचे दो अंगु- ल पर तथा मस्तक, स्तन और कूख इन में डाग देवे॥</p>
+<p>कामलापर दंभ</p>
+<p>कामलेषु करपृष्ठविभागे दुंभयेद्रविशलाकयैव।</p>
+<p>कूर्परार्धमितमध्यप्रदेशे द्रावितं द्रवति निश्चयेन रोगः ॥ अर्थ-कामलारोग में हाथों के पिछाडी पहुँचे के नीचे तथा पहुँचे के आधे भाग में अर्थात् कलाई में तामे की पट्टी से दाग देवे तथा उस को वहने देवे तो निश्वय कामला, कुंभकामला, हलीमकादि रोग नष्ट होवें॥</p>
+<p>रक्तपित्तिकर्मविपाकः ।</p>
+<p>मद्यपो रक्तपित्ती स्यात्स द्यात्सपिंषो घटम् ।</p>
+<p>मधुनोर्धघटं चैव सहिरण्यं विशुद्धये ॥ अर्थ-जो प्राणी पूर्वजन्म में मद्य पीता ( दारु पीता ) है वो इस जन्म में रक्त- घी के घडे पर रख उस को सुवर्ण युक्त दान करे तो रक्त पित्तरोग शांत होवे ॥</p>
+<p>ज्योतिः ज्ञास्त्राभिप्राय</p>
+<p>चंद्रक्षेत्रे यदा भौमो जायते मनुजस्तदा ।</p>
+<p>रक्तपित्तेन दुर्नाम्रो नानाव्याधिसमाकुलः ॥</p>
+<p>अर्थ-जिस के जन्मलय में चन्द्रमा के क्षेत्र में मंगल बैठा होवे तो रक्तापित्त और बवासीर ऐसी अनेक व्याधि करके युक्त होता है ॥</p>
+<p>दूसरा प्रकार</p>
+<p>रक्तपित्तं ज्वरं दाहमग्निवाय्वोरूपद्रवम् । लभते नात्र संदेहअंद्रम-</p>
+<p>ध्ये यदा अजः ॥ भौममंत्रजपः कार्यों होमः खादिरजैस्तिरुः ।</p>
+<p>घृतेन च समायुक्तं दानं रक्तवृषस्य च ॥</p>
+<p>अर्थ-चंद्रमा की द्शा में भौम के आने से रक्तापित्त, ज्वर, दाह, वादी इन उ- पद्रवों को करे. उस दोष के दूर करने को मंगल का जप करे और खैर की समिधा, तिल, घी इन का होम करे. तथा लाल बैल का दान करे ॥</p>
+<p>ज्योतिःशास्त्रोक्तचिकित्सा</p>
+<p>बिल्वचंदनवलाज्ञणपुष्पेहिंगुलूकफलिनीबकुलैश्च ।</p>
+<p>स्नानमद्भिरिदमग्नियुताभिभौंमदोषविनिवारणमाशु ॥</p>
+<p>अर्थ-बेलफल, चंदन, खिरेटी, सन, हींगलु, कठूमर, मौरसिरी के फल इन प- दार्थों को डालके पानी औटावे फिर इस जल से रोगी को न्हिलावे तो चंद्रमा के स्थान में स्थित भौमदोष की शांति होय ॥</p>
+<p>रक्तपित्तनिदान</p>
+<p>घर्मव्यायाम शोकाध्वव्यवायेरतिसेवितैः । तीक्ष्णोष्णक्षार खवणेर-</p>
+<p>म्लैः कटुभिरेव च ॥ पित्तं विदुग्धं स्वगुणैर्विंदुहत्याञु शोणितम् ।</p>
+<p>ततः प्रवर्तते रक्तमूर्ध्वं चाधो द्विधापि वा ॥ ऊर्ध्वं नासाक्षिकर्णा-</p>
+<p>स्यैमें द्रयोनिगुदुरधः । कुपितं रोमकूपेश्च समस्तैस्तत्प्रवर्तते ॥</p>
+<p>अर्थ-धूप में बहुत डोलने से, आति परिश्रम करने से, शोक से, बहुत मार्ग चल- ने से, आते मैथुन करने से, मिरच आदि तीखी वस्तु खाने से, आप्ने के तापने से, वस्तु के खाने से कोप को प्राप्त भया जो पित्त सो अपने तीक्ष्ण द्रव पूति इत्यादि गु- णों से रुधिर को बिगाडे तब रुधिर ऊपर के अथवा नीचे के मार्ग अथवा दोनों मार्ग होकर प्रवृत्त हो ( निकले). ऊपर के मार्ग नाक, कान, नेत्र, मुख इन के द्वारा निकले और अधोमार्ग कहिये छिंग, गुदा और योनि इन के रास्ते होकर निकले और जब रुधिर अत्यंत कुपित होय तब दोनों मार्ग और सब रोमांचें। से निकले हैं॥</p>
+<p>पूर्वरूपलक्षण</p>
+<p>सदनं ज्ञीतकामित्वं कंठधूमायनं वमिः ।</p>
+<p>लोहगंधिश्व निःश्वासो भवत्यस्मिन्भविष्यति ॥ अर्थ-ग्लानि, शीत की इच्छा, कंठसे धुआं निकलना, वमन और तपाये भयेलोहपर जल गेरने से जैसी गंध आवे ऐसी श्वास लेने से गंध का आना, जिस मनु- ष्य में इतने लक्षण मिलते होंय उस के जानना कि इस के रक्तपित्त प्रगट होवेगा ॥</p>
+<p>असाध्य लक्षण</p>
+<p>मांसप्रक्षालनामं कथितमिव च यत्कईमांभोनिभं च मेदः पूया-</p>
+<p>स्रकल्पं यकृदिव यदि वा पकजंबूफलाभम्। यत्कृणं यच नीलं</p>
+<p>भृशमतिकुणपं यत्र चोक्ता विकारास्तद्वज्यं रक्तपित्तं सुरपति-</p>
+<p>धनुषा यच्च तुल्यं विभाति ॥</p>
+<p>अर्थ-जो रक्तापित्त मांस धोये हुए जल के समान हो अथवा सडे पानी के स- मान अथवा कीच के समान, अथवा जल के समान, उसी प्रकार मेद राध रुधिर इन के समान, अथवा कलेजे के टुकडे के समान, अथवा पकी जामन के समान, किंवा काले रंग का किंवा नील कहिये पपैया पक्षी के पंख के समान अथवा जिस में मेरखठ मलकिसी वास आवे और जिस में पूर्वोक्त कहे श्वासकासादि विकारयुक्त हों ऐसा रक्तपित्त वर्जित है और जो रक्तपित्त इन्द्रधनुष के वर्णसमान रंग हो सो भी त्याज्य है अर्थात् ऐसे रक्तांपेत्त का वैद्य चिकित्सा न करे ॥</p>
+<p>वातरक्तपित्तनिदान</p>
+<p>उवावारूणं सफेनं च तनु रूक्षं च वातकम् ॥ अर्थ-नीला वर्ण, लाल वर्ण, कुछ झागयुक्त, पतला और रूखा ऐसा रक्तापि- त्तवात का जानना ॥</p>
+<p>शालिषष्टिकनीवारचणमुद्धा मसूरकाः ।</p>
+<p>इयामाकाश्च प्रियंगुश्च भोजनं रक्तपित्तजाम् ॥</p>
+<p>अर्थ-सांठी चावल, समा, पसाई, चना, मूंग, मसूर, सामखिया और प्रियंगू इतने धान्य रक्तापत्तवाछे रोगी को भोजन करने को देवे ॥</p>
+<p>रक्तपित्तशास्त्रार्थ</p>
+<p>अतिष्रवृद्धद्वोषस्य पूर्वं लोहितपित्तिनः ।</p>
+<p>अक्षीणबल्णमांसाग्नेः कर्त्तव्यमपतर्पणम् ॥</p>
+<p>अर्थ-जिस के दोष अत्यंत बढे रहे हो, तथा बल्ल, मांस और जठराग्नि क्षीण न हुई हो उस रोगी का यत्न वैद्य को करना चाहिये ॥</p>
+<p>ऊर्ध्वगे रेचनं शस्तमधोगे वमनं हितम् ॥</p>
+<p>अर्थ-ऊपर होके जानेवाले रक्तपित्त में दुस्त कराने और अधोगामी अर्थात् नीचे होकर जानेवाले रक्तपित्त में वुमन करना चाहिये॥</p>
+<p>पित्तास्रं शमयेत्राद्रौ प्रवृत्तं बलिनः सुतम् ।</p>
+<p>हत्पांडुग्रहणीरोगम्रीहगुल्मोदरादिकृत् ॥</p>
+<p>अर्थ-बली पुरुष के रक्तपित्त को प्रथम ही बंद न करे यदि ऐसे मनुष्य का रोग होते ही रुधिर बंदकर दिया जावे तो हृदयरोग, पांडु, संग्रहणी, फ्लीहा, गोला और उदर ( जलंधर ) ये रोग उत्पन्न होवें ॥</p>
+<p>क्षीणमांसवलं वालं वृद्धं शोषानुवंधिनम् ।</p>
+<p>अवाम्यमविरेच्यं च ज्ञामनीयैरुपाचरेत् ॥</p>
+<p>अर्थ-जिस का मांस और बल क्षीण है तथा जो बाल तथा वृद्ध तथा जिस के शोषरोग का उपद्रव होवे तथा जो वमन अथवा विरेचनयोग्य नहीं है ॥</p>
+<p>शालिपर्ण्यादिना सिद्धो पेयो युषस्त्वधोगते ।</p>
+<p>रकातिसारहंता च योज्यो विधिरशेषतः ॥</p>
+<p>अर्थ-अधोगत रक्तापित्तपर सालवण इत्यादि औषधों से सिद्ध करा हुआ मंड पि- लावे रक्तातिसार पर सब उपचार करने चाहिये॥ पयांसि ज्ञीतानि रसाश्च जांगलाः सतीनयूषाश्च सज्ञालिषष्टिकाः । हितानि चैतानि सरकापित्ते चान्यान्यपि स्युः किल पित्तहानि ॥ मंड हितकारी कहा है. तथा जितनी पित्तशांति करनेवाली वस्तु हैं वह सब रक्तपित्त- पर हित करनेवाली जाननी ॥</p>
+<p>मसूरमुद्रचणकाः समकुष्टाढकीफलाः ।</p>
+<p>प्रज्ञास्ताः सूपयूषार्थं कल्किता रक्तपित्तिनाम् ॥</p>
+<p>अर्थ-रक्तापित्तवाळे मनुष्य को मसूर, मूंग, चना, मोंठ और अरहर इन की दाल अथवा इन का मंड बनाने के लिये उत्तम है ॥</p>
+<p>दाडिमामलकं बिल्वानम्लार्थं चापि दापयेत्॥</p>
+<p>अर्थ-रक्तपित्तवाले मनुष्य को खटाई देनी होवे तो अनारदाना, आवले और बेलफल ये देवे ॥</p>
+<p>पटोला निंबवेत्रायप्लक्षवेतसपछवाः ।</p>
+<p>र्शाकार्थ शाककामानां तंडलीयादयो हिताः ॥ अर्थ-रक्तपित्तवाले रोगी को शाक ( तरकारी ) खाने की इच्छा होवे तो परवल, नीम, वेत की कोपछ तथा जलवेतस, पाखर के पत्ते अथवा चोलाई इन की तरकारी हितकारक है ॥</p>
+<p>रक्तपित्तादिकपर कामदेवघृत</p>
+<p>अश्वगंधा तुलैका स्यात्तद्धों गोक्षुरः स्मृतः। बलामृता शालि-</p>
+<p>पर्णी विदारी च ज्ञतावरी ॥ पुनर्नवाश्वत्थञ्चंठी काञ्मर्यास्तु</p>
+<p>फलान्यपि । पद्मबीजं माषबीजं द्याद्द्यापलं पृथक् ॥ चतुद्रौं-</p>
+<p>णांभसा पक्तवा पादुशेषं शृतं नयेत् । जीवनीयगणः कुष्ठं पद्म-</p>
+<p>कं रक्तचंदनम् ॥ पत्रकं पिप्पली द्राक्षा कपिकच्छूफलं तथा ।</p>
+<p>नीलोत्पलं नागपुष्पं सारिवे द्वे बले तथा ॥ पृथक् कर्षसमा</p>
+<p>भागाः शर्करायाः पऌद्रयम् । रसश्च पौंड्रकेक्षूणामाढकैकं समाह-</p>
+<p>रेत्।। घृतस्य चाढकं दृत्त्वा पाचयेन्मृदुनामिना । घृतमेतन्निहंत्या-</p>
+<p>शु रक्तपित्तमुरःक्षतम् ॥ इऌीमकं पांडुरोगं वर्णभेदं स्वरक्षयम् ।</p>
+<p>बातरकं मूत्रकुछं पार्श्वशूळं च कामलाम् ॥ शुकक्षयमुरोदाहं</p>
+<p>काइर्यमोजःक्षयं तथा । स्त्रीणां चैवायजातानां गर्भदं शुकदं नृणाम् ॥ कामदेवघृतं नाम हद्यं बल्यं रसायनम् ॥ विदारीकंद, शतावर, पुनर्नवा, पीपल वृक्ष की मूल, सोंठ, कंभारी के फल, कमल- गट्टा और उडद ये ग्यारह औषध दुश दुश पल लेवे जब कूट करके सब को एकत्र करके इस में कल्क बनाकर डालने की औषध इस प्रकार हैं. मुलहटी, विदारीकंद, असगंध, मुद्रपणीं, माषपणीं यह जीवनीय गण है. कूठ, पद्माख, ठालचं- दन, पत्रज, पीपल, दाख, कोंच के बीज, नीला कमल, नागकेशर, गौरीशर, काली- शर, बला, नागबला ये बीस औषध एक एक कर्ष लेवे सब का कल्क करके काहे में डाल देवे. फिर उस काटे में खांड दो पल डाले. एवं सपेद ईखका रस और घी ये दोनों एक २ आढक मिलाने चाहिये फिर उस काढे को चूल्हे पर चढा- य मंद २ आग्ने से पचायके घृत शेष रखे. इस को छानके उत्तम चीनी अथवा अ- मृतवान आदि उत्तम पात्र में भरके धर रखे. इस घृत के सेवन करने से रक्तपित्त, उरःक्षतरोग, पांडुरोग का भेद हलीमकरोग, स्वरभंग, वातरक्त, मूत्रकुच्छ, पीठ का शूल, नेत्रों में कामला होता है वह, धातुक्षय, उर में जो रोग होता है वह, देह की कुशता, शरीर के तेज का क्षय ये संपूर्ण रोग दूर होवें. यह घी जिस स्ती के संतान नहीं होती उस को संतान देता है. तथा पुरुषों के धातु उत्पन्न करे है. हृद्य को हितकारी है तथा बल देता है. यह कामदेवघृत रसायन है अर्थात् रोग और बुढापे का नाश करनेवाला है ॥</p>
+<p>दूर्वादिघृत</p>
+<p>दूर्वामुत्पर्लाकंजल्कं मंजिष्ठां चैलवालुकम्। शिवां लोधमुशीरं च</p>
+<p>मुस्ताचंदनपद्मकैः ॥ विपचेत्कार्षिकैः कल्कैर्घतप्रस्थं सुखा-</p>
+<p>ग्निना। तंडुलांडुमजाक्षीरं दुत्त्वा चैव चतुर्गुणम्।। तत्पानाद्रमतो</p>
+<p>रक्तं नावनान्नासिकागतम्। कर्णाभ्यां यस्य गच्छेच तस्य कर्णों</p>
+<p>प्रपूरयेत् ॥ चक्षुस्राविणि रक्ते च पूरयेत्तेन चक्षुषी । मेट्रपायुप्र-</p>
+<p>वृत्तेषु बस्तिकर्म प्रकारयेत् ॥ रोमकूपे प्रवृत्ते च तद्भ्यंगे प्रयो-</p>
+<p>जयेत् । सर्वेषु रक्तपित्तेषु तस्माच्छ्रेष्ठमिदं घृतम् ॥</p>
+<p>अर्थ-दूब, कमल की केशर, मजीठ, नेत्रवाला, हरड, लोध पठानी, खस, नागर- मोथा, चंदन और पद्माख ये प्रत्येक तोला २ लेवे इन का कल्क और घी ६४ तोले तथा चावलों का धोवन, बकरी का दूध ये चौगुने डालके मंदाांग्रे से पचन करावे. जब घृत मात्र रोष रहे तब उतारके छान छेवे इस के खाने से रुधिर की उछटी</p>
+<p>, नाक से रुधिर का गिरना, कान से निकलनेवाला रुधिर, नेत्र से गिरनेवाला रुधिर तथा स्त्री की भग, लिंग, गुदा इन से निकलनेवाला रुधिर इन पर तथा समस्त रोमकूपों से जानेवाला रुधिर इन पर इस की मालिस करे. उलटीवाले को पिलावे और कान नाक से जाय तो काननाक में इस को डाले और लिंग-गुदा से जाता होवे तो बस्ति कर्म करावे. यह सर्व रक्तपित्त विकारों पर देना श्रेष्ठ कहा है ॥</p>
+<p>शतावर्यादिपेय</p>
+<p>इातावरी बला रास्ना काइमर्यं सपरूषकम् ।</p>
+<p>पाययेद्रकापित्तन्नं सद्यः शूलहरं परम्॥ अर्थ-शतावरी, बला, रास्ना, कंभारी और फालसे इन का काढा करके पीवे तो रक्तापत्त का नाश करके शूल का भी नाश करे है ॥</p>
+<p>पैत्तिकरक्तपित्तनिदान</p>
+<p>रक्तपित्तं कषायाभं कृष्णं गोमूत्रसन्निभम् ।</p>
+<p>मेचकांगारधूमाभमंजनाभं च पैत्तिकम् ॥ अर्थ-जो रक्तापित्त काढे के रंगसमान हो काला गौ के मूत्रसमान हो अथवा मोर की चन्द्रिका के समान नीलवर्ण होय अर्थात् बेंजनी रंग के सहश होय घर के धू- आं के सुमा के समान होय ये रक्तापित्त के छक्षण हैं. शंका-क्योंजी केवछ पैत्तिक रक्तपित्त नहीं हो सके है कारण इसका यह है कि जैसे कफ के रक्तपित्त का मार्ग कहा है इस प्रकार पित्त के रक्तपित्त का नहीं कहा ? उत्तर-तुम ने कहा सो ठीक है परंतु यह मार्ग जो कहा है सो वातकफ के लक्षण प्रति नहीं कहा है ॥</p>
+<p>त्रिफलादिकाढा</p>
+<p>त्रिफलाकृतमालभवं कथनं सितया मधुना मिलितं हरति ।</p>
+<p>ननु शोणितपित्तरुजं विविधाघनदाइकपित्तशुलहरम् ॥ अर्थ-हरड, बहेडा, आंवला और अमलतास का गृदा इन का काढा कर उस में खांड और सहत मिलायके पीवे तो अनेक प्रकार के रक्तपित्त, दाह और पित्तशू- छ इन को नष्ट करे ॥</p>
+<p>अतस्यादिकाढा</p>
+<p>अतसीकुसुमसमंगा वटप्ररोहास्तृणांभसा पीताः ।</p>
+<p>साधयंति रक्तपित्तं यदि भुंक्ते मुद्रयूषेण ॥ अर्थ-अल्सी के फूल, मजीठ, बड की कोंपल और रोहिसतृण इन का काढा पीवे और इस पर मूंग के यूष के साथ भात खाय तो रक्तापित्त का नाश करे ॥</p>
+<p>वासादिलेह</p>
+<p>वासकस्वरसैः पथ्या सप्तधा परिभाविता।</p>
+<p>कृष्णा वा मधुना छीढा रक्तपित्तं दुतं जयेत्॥</p>
+<p>अर्थ-अडूसे के रस की सात भावना दीनी हुई हरड सेवन करने से रक्तपित्त दूर होवे अथवा पीपछ के चूर्ण को सहत में मिलायके चाटे तो रक्तपित्त का नाश होवे ॥</p>
+<p>कूष्मांडकावलेह रक्तपित्तादिकों पर</p>
+<p>निष्कुरुक्तिकूष्मांडखंडं पल्झतं पचेत्। निक्षिप्य द्वितुलं</p>
+<p>नीरमर्धशिष्टं च गृह्यते ॥ तानि कूष्मांडखंडानि पीडयेत् हढ-</p>
+<p>वाससा । आतपे शोषयेतिंकचिच्छू लाग्नैर्बहुशो व्यधेत् ॥ क्षि-</p>
+<p>हवा ताम्रकटाहे च द्द्यादृष्टपरुं घृतम् । तेन किंचिद्धर्जयित्वा</p>
+<p>पूर्वोंक्तं तज्जरुं क्षिपेत् ॥ खंडापरुं इतं दत्त्वा सर्वमेकत्र पाच-</p>
+<p>येत् । सुपके पिप्पली शुंठी जीरकं द्विपलं पृथक् ॥ पृथक् पला-</p>
+<p>र्धधान्याकं पत्रैलामरिचत्वचम् । चूर्णीकृत्य क्षिपेत्तत्र घृतार्धं क्षा-</p>
+<p>द्रमावहेत् ॥ खादेदग्निबलं दृष्ट्वा रक्तपित्ती क्षयी ज्वरी । शोष-</p>
+<p>स्तृषातमश्छर्दिकासश्वासक्षतातुरः ॥ कूष्मांडकावलेहोयं वाल-</p>
+<p>वृद्धेषु युज्यते । उरःसंधानकृत् वृष्यो यहणीवलकृन्मतः ॥</p>
+<p>अर्थ-पुराने पके हुए पेठे की ऊपर की छिलका छीले फिर वनारके उस के बीज दूर कर टुकडे कर १०० पछ छेवे. इस को प्रथम चूने के पानी में गेरके शुद्ध कर छेवे फिर दो तुछा (२०० पछ) जल में गेरके औटावे जब आधा जल रहे तब उतारके जल को छान लेवे. और उस जल को अलग धर रखे और उन पेठे के कतलान को मजबूत कपडे में बांधके निचोड लेवे. फिर उन टुकडों<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">1</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">2</a></sup> कूष्मांडावलेह कहते हैं यह अवलेह रोगीकी शक्ति और आग्ने का बलाबल विचारके देवे तो रक्तपित्त, क्षय, ज्वर, शोष, प्यास, नेत्रों के सामने अंधेरी का आना, वमन, श्वास, खांसी, उरःक्षत ये रोग दूर हों. यह अवलेह बालकों को तथा वृद्धों को उप- योगी होता है. तथा हृदय में अन्न का रस आता है उस का साधक होता है. तथा स्तीसंग करने की इच्छा उत्पन्न करे. तथा धातुवृद्धि करे और बल देता है ॥</p>
+<p>कफयुक्त रक्तपित्तनिदान</p>
+<p>सांद्रं सपांडु सस्नेहं पिच्छलं च कफान्वितम् ॥</p>
+<p>अर्थ-सघन कुछ पीछा और कुछ चिकना तथा गाढा ऐसा रक्तापित्त कफ- मिश्रित जानना ॥</p>
+<p>अभयाभक्षण</p>
+<p>अभया मधुसंयुक्ता पाचनी दीपनी मता ।</p>
+<p>श्चेष्माणं रक्तापित्तं च इंति शूलातिसारजित् ॥</p>
+<p>अर्थ-हरड का चूर्ण कर सहत के साथ सेवन करने से पाचक, दीपक और कफ, रक्त तथा पित्त इन का नाशक शूल, अतिसार इन के जीतनेवाली है ॥</p>
+<p>कफवायु के संबंध से रक्त का प्रवर्त्तनमार्ग</p>
+<p>ऊर्ध्वगं कफसंसृष्टमधोगं मारुतानुगम्॥</p>
+<p>अर्थ-ऊपर के मार्ग से कफ का और नीचे के मार्ग होकर वात का रक्तपित्त जानना ॥</p>
+<p>आज्यपान</p>
+<p>श्वतेनाज्येन पयसा सुपिष्टं कुंकुमं भवेत्।</p>
+<p>ऊर्ध्वरक्तविनाजाय तेनैवाज्येन भोजनम्॥</p>
+<p>अर्थ-बकरी के दूध में केशर मिलायके पीवे और बकरी के दूध के वा घी के साथ भात भोजन करे तो ऊर्ध्वगत रक्तापत्त बंद होवे ॥</p>
+<p>हीवेरादिजल</p>
+<p>हविरचंदनोशीरं मुस्तपर्पटकैः शृतम्।</p>
+<p>केवलं शृतज्ञीतं वा दद्यात्तोयं पिपासिते ॥</p>
+<p>अर्थ-नेत्रवाला, चंदन, खस, नागरमोथा और पित्तपापडा इन का काढा अथवा इन का चाह के सहश जल उतारके शीतल करके पीने को देवे तो तृषा दूर होवे ॥</p>
+<p>लोहगंधनिभश्वासे डकारे रक्तगंधिनि।</p>
+<p>मद्वीकोषणमात्रात्तु खादेद् द्विगुणहार्कराम् ॥</p>
+<p>अर्थ-जिस रक्तपित्तवाले की श्वास में गरम लोह पर जल छिडकने से जैसी दु- गंध आती है और डकार में रुधिरकीसी दुर्गंध आवे उस पर गोस्तनी दाख, मिरच इन से दुगुनी खांड डालके गोली बनाबे और अक्षण करे तो पूर्वोक्त रक्तापित्त के उपद्रव नहीं होवे ॥</p>
+<p>पारावतादियूष</p>
+<p>पारावतकपोतांश्च छावान् रक्ताक्षवर्तकान् ।</p>
+<p>शशान्कपिंजलानेणान्हरिणान्कालपुच्छकान् ॥</p>
+<p>रक्तपित्तहरान्विद्याद्रसं तेषां प्रयोजयेत्॥</p>
+<p>अर्थ-परेवा, कपोत (पिंडुकिया), छवा, खबूतर तथा बटेर ये पक्षी और ससा, सपेद तीतर, काला हरिण, दुंवा ये पशु रक्तापित्तनाशक हैं इसवास्ते इन के मांस का रस तयार करके पीवे ॥</p>
+<p>घृतसैंधवयोग</p>
+<p>ईषदम्लाननम्लांश्च घृतभ्रष्टान् ससेंधवान् ।</p>
+<p>कफानुगे यूपशाकं द्द्याद्वातानुगे रसम् ॥</p>
+<p>अर्थ-कफजन्य रक्तपित्त पर कुछ खट्टे किंवा मीठे पदार्थ घी में भून सेंधेनिमक मिलायके देवे. किंवा यूष तथा शाक देवे. यादे वातानुबंध होवे तो उस को मांसरस देवे ॥</p>
+<p>पथ्य और जलपान</p>
+<p>पथ्यं सतीनयूषण ससितैर्हाजसन्हुभिः।</p>
+<p>जलं खर्जूरमृद्रीकामधुकैः सपरूषकैः ॥</p>
+<p>अर्थ-मटर का यूष, खील, सत्तू और खांड ये पथ्य में देवे. तथा खजूर, दाख, मुलहटी और फालसे इन का काढा कर छान लेवे और शीतल करके यह जल पीने को देवे॥</p>
+<p>इंद्रजसन्निपातरक्तपित्तनिदान</p>
+<p>संसृष्टलिंगं संसगांत्रिलिंगं सान्निपातिकम्॥ मिलने से द्विदोषज जानना और जिस में तीनों दोषों के लक्षण मिलते हों उस को सन्निपात का रक्तपित्त जानना ॥</p>
+<p>असाध्यरक्तपित्तलक्षण द्विमार्गं कफवाताभ्यामुभाभ्यामनुवर्तते। ऊर्ध्वं साध्यमधो याप्य- मसाध्यं युगपद्धतम् ॥ एकमार्गं बलवतो नातिवेगं नवोत्थितम् । रक्तपित्तं सुखे काळे साध्यं स्यान्निरुपद्रवम्।।एकदोषानुगं साध्यं द्विदोषं याप्यमुच्यते । त्रिदोषजमसाध्यं स्यान्मंदाय्नेरतिवेगितम् ॥ अर्थ-दोनों मार्ग से जो रक्तापत्त निकछे सो वात और पित्त इन दोषों से प्रगट भया जानना. ऊपर के मार्ग से लोही निकले सो साध्य है (क्योंकि कफ से प्रगट है सो कफ के रक्तापित्त में काथ तीखे रस कफ पित्त के हरण कर्त्ता होते हैं ) और नीचे के मार्ग से जिस में रुधिर गिरे सो याप्य ( साध्यासाध्य ) है. [ इस का कारण यह है कि पित्त के हरण में विरेचन मुख्य है और इस पर वातपित्त रामन करनेवाला मधुर रस प्रधाम है वमन देने से विरुद्धमार्गी होय है अर्थात् वेगमात्र का अवरोधक है. परंतु पित्त का हरण करनेवाला नहीं है ] और दोनों मार्ग से गिरनेवाला रक्तापत्त असाध्य है. कारण इस पर विरुद्ध चिकित्सा करनी पडती है. बलवान पुरुष के एक मार्ग ( अर्थात् ऊपर के मार्ग) से जाता होय आति वेग नहीं होवे नवीन प्रगट भया होय और हेमन्त शिशिर काल में प्रगट भया हो और दुर्बलता आदि उपद्रव रहित होय, ऐसा रक्तपित्त साध्य होय है. एक दोष का रक्तपित्त साध्य है द्विदोष का याप्य है और तीनों दोषों का असाध्य है. मन्दाग्नि अतिवेग से होय है ॥</p>
+<p>असाध्यलक्षण</p>
+<p>व्याधिभिः क्षीणदेहस्य वृद्धस्यानश्रतश्च यत् ॥ अर्थ-रोग से क्षीण देहवाले का बूढे मनुष्य के और जिस का आहार थक गया होय ऐसे मनुष्य के रक्तापत्त असाध्य होय है ॥</p>
+<p>रक्तपित्त के उपद्रव दोंर्बल्यं श्वासकासज्वरवमथुमदाः पांडुतादाहमूर्छाभुके घोरो विदाहरूत्वधृतिरपि सदा हृद्यतुल्या च पीडा । तृष्णा कोष्ठरूय भेदः शिरसि च तपनं पुतिनिष्ठीवनत्वं भक्तद्वेषाविपाकौ विक्व- तिरपि भवेद्रक्तपित्तोपसर्गाः ॥ होय ऐसी अवस्था, शरीर का पीछा वर्ण हो जावे, दाह, मूच्छी, अन्न खाने से अत्यंत दाह होय, अधीरजपना, सर्व काल हृदय में विलक्षण पीडा, प्यास, कोष्ठभेद (अ- र्थात् मल पतला होय), मस्तक में पीडा, दुर्गंधयुक्त थूकना, अन्न में अरुचि, आहार का परिपाक न होना, ये रक्तापत्त के उपद्रव हैं और उसी प्रकार उस रक्तपित्त की विकृति भी होय है ॥</p>
+<p>असाध्यलक्षण</p>
+<p>येन चोपहतो रक्तं रक्तपित्तेन मानवः । पर्इयेद्दइयं वियचापि</p>
+<p>तचासाध्यमसंशयम् ॥ लोहितं छर्द्येद्यस्तु बहुशो लोहिते-</p>
+<p>क्षणः । लोहितोद्वारदुर्शी च म्रियते रक्तपैत्तिकः ॥</p>
+<p>अर्थ-जिस रक्तपित्त ने मनुष्य को यस लिया होय वो दृश्य कहिये घटपटादि और अहइय कहिये आकाश इन को रक्तवर्ण का देखे वो रोगी निःसन्देह असाध्य जानना. जो वारंवार रुधिर की वमन करे और जिस के लाल नेत्र होय तथा डकार भी लाल आवे सो रक्तपित्तवाला रोगी मर जावे ॥</p>
+<p>वृषादिस्वरस</p>
+<p>वृषपत्राणि निष्पीिद्य रसं समधुइार्करम् ।</p>
+<p>अनेन प्रशमं याति रक्तपित्तं सुदारुणम् ॥</p>
+<p>अर्थ-अडूसे के स्वरस में सहत और मिश्री मिलायके पीवे तो भयंकर भी रक्तापित्तरोग दूर होवे ॥</p>
+<p>मातुलिंग्यादि पेय</p>
+<p>मूलानि पुष्पाणि च मातुलिंग्याः समं पिवेत्तंदुलधावनेन ।</p>
+<p>घाणप्रवृत्ते जलमाशु देयं संशर्करं नासिकयोः पयो वा ॥</p>
+<p>अर्थ-बिजोरे की जड और फूल को चावल के धोवन में पीसके पीवे. अथवा बिजोरे की जड का वा फूल का रस निकाल उस में मिश्री किंवा दूध डालके नाक में डाले तो नाक से रुधिर का गिरना बंद हो ॥</p>
+<p>उदुंबरादियोग</p>
+<p>उदुंबराणि पकानि गुडेन मधुनापि वा।</p>
+<p>उपभुक्तानि निघ्नंति नासारक्तं नृणां धुवम् ॥ रुधिर का गिरना बंद होय ॥</p>
+<p>अश्वत्थपत्रयोग अश्वत्थपत्राग्ररसात् पडंशो बोलोथ तरुमाद् द्विगुणं मधु स्यात् । रक्तप्रवाहं हृदयस्थितं वा वातो यथाभ्रं हरते तथैव ॥ अर्थ-पीपल के पत्तों के अग्रभाग का रस एक भाग और रक्तबोल छ: भाग इस का दुगना सहत छे सब को एकत्र करके पीवे तो रुधिर का प्रवाह तथा हृद्य में संचित रुधिर को दूर करे जैसे पवन बादलों को नष्ट करे है ॥</p>
+<p>चित्रकचूर्णयोग</p>
+<p>जयेत्रासाश्रितं रक्तं लीढं वा क्षौद्रपावकम् ॥ अर्थ-सहत के साथ चित्रक के चूर्ण को चाटे तो नाक से रुधिर का जाना बंद होवे॥</p>
+<p>गंधकादिप्राज्ञन</p>
+<p>गंधं सूतं माक्षिकं छोइचूर्णं सर्वं घृष्टं त्रैफलेनोदुकेन ।</p>
+<p>लौहे पात्रे गोपयसा च धृत्वा रात्रौ दद्याइक्तपित्तप्रज्ञांत्यै॥ अर्थ-गंधक, पारा, सुवर्णमाक्षिकभस्म, लोहभस्म, सब को एकत्र करके लोहे के पात्र में त्रिफले के काढे से खरल करे तथा गौ के दूध के साथ रात्रि के समय पीवे तो रक्तापत्त दूर होवे ॥</p>
+<p>दुग्धादियोग</p>
+<p>पयः सिताढचं शृतज्ञीतमाज्यं गव्यं पयो वा प्रसमीक्ष्य वह्निम्।</p>
+<p>यष्टीमधूकार्जुनभावनीयं द्राक्षाथ वा गोक्षुरकैः शृतं वा ॥</p>
+<p>द्राक्षया फलिनीमिव विलयान्तागरेण वा।</p>
+<p>श्वदंष्ट्रया शतावर्या रक्तजित्साधितं पयः ॥ अर्थ-गौ का अथवा बकरी का दूध, मुलहटी, महुआ, अथवा कोह इन से किंवा दाख, खिरेटी और गोखरू इन से अथवा दाख और फूलांप्रियंगु इन से अथवा खिरेटी और सोंठ इन से तथा गोखरू और शतावर इन को डालके औटावे फिर शीतल करके देवे तो रक्तपित्त को शमन करे ॥</p>
+<p>वासास्वरस</p>
+<p>वासायां विद्यमानायामाज्ञायां जीवितस्य च।</p>
+<p>अर्थ-पृथ्वी पर अडूसा है इस आशा से जीवनेवाले जो रक्तांपेत्ती, क्षयरोगी और खांसीरोगवाले क्यों व्यर्थ दुःख पाते हैं ? अर्थात् जब अडूसा पृथ्वीपर है तब आप छोग उस को क्यों नहीं सेवन करते कि जिस से तुम्हारा रोग नष्ट हो जावे ॥</p>
+<p>लक्षादियोग</p>
+<p>क्षीरेण लाक्षां मधुमिश्रितेन प्रपीय जीर्णे पयसानुमद्यम् ।</p>
+<p>सद्यो निहन्याद्रुधिरं क्षतोत्थं कांतार्जुनानामथवापि कल्कः ॥</p>
+<p>अर्थ-दूध में लाख और सहत डालके पीवे. जब यह पच जावे तब दूध में मद्य मिलायके पीवे तो तत्काल घाव से निकलनेवाला रुधिर बंदु होवे अथवा कांतलोह की भस्म, कोह वृक्ष की छाल के चूर्ण के साथ मिझायके देवे तो वो निकलते हुए रुधिर को बंद करे॥</p>
+<p>मध्वादिपेय</p>
+<p>मध्वाटरूषकरुसौ यदि तुल्यभागौ कृत्वा नरः</p>
+<p>पिबति पुण्यतरः प्रभाते । तद्रकापित्तमतिदारुण-</p>
+<p>वरुयमाशु यद्वत् प्रशाम्यति जलैरिव वह्निपुंजः ॥</p>
+<p>अर्थ-सहत और अडूसे का रस दोनों को समान भाग लेकर प्रातःकाल यदि पीवे तो दारुण भी रक्तापित्त तत्काल दूर होय. जैसे जल अग्नि के समूह को शांति करता है॥</p>
+<p>मधुकादिकल्क</p>
+<p>कल्कं मधूजत्रिफरार्जुनानां निशि स्थितं रोहमये सुपात्रे ।</p>
+<p>साज्यं विलिह्यानुपिवेत्सुशीतं सशर्करं छागपयः क्षतार्तः ॥</p>
+<p>अर्थ-मुलहरी, हरड, बहेडा, आवला और कोहवृक्ष इन का कल्क रात्रि के समय लोहे के पात्र में धर देवे प्रातःकाल घी मिलायके देवे तथा इन के ऊपर बकरी का दूध औटा हुआ और मिश्री मिला हुआ देवे तौ रक्तपित्त का नाश होवे ॥</p>
+<p>-हीवेरादि काढा</p>
+<p>-हीवेरमुत्पलं धान्यं चंदनं यष्टिकामृता । उज्ञीरं च तृषश्चेषां</p>
+<p>काथः समधुइार्करः ॥ पाययेत्तेन सद्यो हि रक्तपित्तं प्रणञ्यति ।</p>
+<p>रक्तपत्तं जयत्युयं तृष्णां दाहं ज्वरं तथा॥ इन का काढा सहत और मिश्री डालके देवे यह डय रक्तपित्त, तृषा, दाह और ज्वर इन को नाश करे॥</p>
+<p>पझोत्पलादिकाढा।</p>
+<p>पद्मोत्पलानांकिञ्चलकः पृष्ठिपर्णी प्रियंगुका ।</p>
+<p>वासापत्रसमुद्धतो रसः समधुर्श्वार्करः ।</p>
+<p>काथो वा हरते पीतो रक्तपित्तं सुदारुणम् ॥ अर्थ-सफेद कमल और नीला कमल इन की केशर, पृष्ठिपणीं, फूलांप्रियंगु और अहूसे के पत्ते इन का स्वरस अथवा काढा पीवे तो अतिकठिन भी रक्तपित्त नाश होवे॥</p>
+<p>इक्ष्वादिकाढा इक्षूणां मध्यकाण्डानि सकंदं नीलमुत्पलम्। केसरं पुण्डरीकस्य मोचं मधुकपद्मके ॥ वटप्ररोहरांगाश्च द्राक्षा खजूरमेव च । एतानि समभागानि कषायमुपकल्पयेत् ॥ ह्यषितं मधुसंयुक्तं कषायं इार्करान्वितम् । स प्रमेहं रक्तपित्तं क्षिप्रमेतन्नियच्छति ॥ अर्थ-ईख की बीच की पोई, कंदसहित नीलाकमल, सफेद कमल की केशर, मोचरस, मुलहटी, पद्माख, वड की कोपल और बडी की मुहमुदीकली, दाख आर खजूर ये सब समान भाग छेवे सब का काढा करे. फिर उतारके शीतल करे पश्चात् इस में सहत और मिश्री डालके पिलावे तो प्रमेह और रक्तपित्त इन का नाश करे ॥</p>
+<p>चन्दनादिकाढा चंदनेन्द्रयवा पाठा कटुका सुदुरालभा । गुडूची वालकं लोधं पिप्पली क्षौद्रसंयुतम् ॥ कफान्वितं जयेद्रक्तं तृष्णाकासज्वरापहम् ॥ अर्थ-लालचंदन, इन्द्रजो, पाढ, कुटकी, धमासा, गिलोय, नेलवाला, पठानी लोध, और पीपल इन का काढा करके उस में सहत डालके पिलावे तो कफ, रक्त- पित्त, तृषा, खासी और ज्वर इन को दूर करे ॥</p>
+<p>उज्ञीरादिकाढा</p>
+<p>उर्शारं चंदनं पाठा द्राक्षा मधुकपिष्पली ।</p>
+<p>सक्षौद्रं पाययेत् काथं रक्तपित्तहरं धुवम्॥ डालके पीवे तो निश्चय रक्तपित्त को हरण करे॥</p>
+<p>अमृतादिकाढा</p>
+<p>अमृता मधुकं चैव खर्जूरं गजपिप्पली ।</p>
+<p>काथः क्षौद्रयुतो होष रक्तपित्तविकारनुत् ॥</p>
+<p>अर्थ-गिलोय, मुलहटी, खजूर और गजपीपल इन के काढे में सहत डालके पीवे तो रक्तपित्तसंबंधी विकारोंका नाश करे॥</p>
+<p>ह्रीवेरादिकाढा</p>
+<p>हीबेरधान्यकं शुंठी चंदुनं मधुयष्टिका।</p>
+<p>वृषोर्शारयुतः काथः इार्करामधुयोजितः॥</p>
+<p>रक्तपित्तं जयत्युयं तृष्णां दाइज्वरं तथा ॥</p>
+<p>अर्थ-नेत्रवाला, धनिया, सोंठ, लालचंदन, मुलहटी, अडूसे के पत्ते और इन का काढा सहत और मिश्री डालके पीवे तो चोर आतिसार, प्यास, दाह ज्वर इन को दूर करे ॥</p>
+<p>मुद्रादिकाढा</p>
+<p>मुद्गाः सलाजाः सयवाः सकृष्णाः सोर्शारमुस्ताः सह चंदुनेन ।</p>
+<p>बलाजलैः पर्युषितः कषायः स रक्तपित्तं रामयत्युदीर्णम् ॥</p>
+<p>अर्थ-मूंग, खील चावल की, जों, पीपल, खस, नागरमोथा, चंदन और खिरेटी इन सब को जो कूट करके रात्रि के समय कोरे कुल्हडे में भिगो देवे. दूसरे दिन प्रातःकाल काढा करके पीवे तो रक्तापित्त शांत होवे॥</p>
+<p>यष्टचादिकाढा</p>
+<p>यष्टीमधुसमायुक्तं क्षीरं संकाध्य ज्ञीतलम् ।</p>
+<p>इार्करामधुसंमिश्रं रक्तपित्तापहं पिवेत्॥</p>
+<p>अर्थ-मुलहटी और दूध इन का काढा करके शीतल कर लेवे. फिर इस में मिश्री और सहत डालके पीवे तो रक्तपित्त का नाश होय ॥</p>
+<p>पलाज्ञकलक व काढा</p>
+<p>पलाशकलकः काथो वा सुशीतः शर्करान्वितः ।</p>
+<p>पिबेदा मधुसपिंभ्यां गवाश्व शकृतो रसम् ॥ उन फूलों का काढा करके उस में खांड मिलायके पीवे अथवा गौ के गोबर का रस अथवा घोडे की लीद के रस में सहत और घी डालके पीवे तो रक्तापित्त दूर होय ॥</p>
+<p>आटरूषादिकाढा</p>
+<p>आटरूषकनिर्युहः प्रियंगूमृत्तिकांजने ।</p>
+<p>विनीय लोधं सक्षौद्रं रक्तपित्तहरं पिवेत् ॥ अर्थ-अडूसे का रस, फूलप्रियंगू, फिटकरी, रसोत और लोध इन के कांटे में सहत डालके पीवे तो रक्तपित्त का नाश करे ॥</p>
+<p>वासादिकाढा वासाकषायोत्पलमृत्प्रियंगुलोधांजनांभोरुहकेसराणि । पीत्वा सितक्षौद्रयुतानि जह्यात् पित्तासृजो वेगमुदीर्णमाञु ॥ अर्थ-अडूसा, कमल, फिटकरी, फूलप्रियंगू, लोध, रसोत, कमल की केशर इन का काढा सहत डालके और मिश्री मिलायके पीवे तो रक्तवित्त नाश होय ॥</p>
+<p>उज्ञीरादिचूर्ण उज्ञीरकालीयकलोधपद्मकं प्रियंगुकाकट्फलज्ञांखगैरिकम् । पृथकपृथक्चंदनतुल्यभागिकं सहार्करं तंदुलधावनपुतम् ॥ सरक्तपित्तं तमकं पिपासां दाहं च पीतं रामयेदि सद्यः॥ अर्थ-खस, दारु हलदी, लोध, पद्माख, फूलप्रियगू, कायफल, शंख, गेरू ये सब समान भाग छेके चूर्ण करे इस में मिश्री मिछाय चांवलों के धोवन के साथ देवे तो रक्तपित्त, तमकश्वास, प्यास और दाह ये नष्ट हेंग्य ॥</p>
+<p>मुद्रीकादिचूर्ण मुद्दीका चंदनं लोधं प्रियंगुं च विचूर्णयेत् । चूर्णमेतत्पिवेत्शौद्र- वासारससमन्वितम् ॥ नासिकामुखपायुभ्यो योनिमेड्राच्च वेगतः । रक्तपित्तं स्रवद्धंति सिद्धये स प्रयोगराट् ॥ यच रास्त्रक्षतेनैव रकं स्रवति वेगतः । तद्प्यनेन चूर्णेन तिष्ठत्येवावचूर्णितम् ॥ मेड्तोतिप्रवृत्तेस्रे बस्तिरुत्तर इष्यते ॥ अर्थ-दाख, चंदन, लोध पठानी, फूलप्रियंगू इन का चूर्ण करके इस को अडूसे के रस और सहत के साथ पीने तो नाक, मुख, शिश्र, गुदा और योनि इन से गिरने- अथवा शिश्रेन्द्रिय से यदि रुधिर वहने लगे तो इस औषधी से उत्तर बस्ति करे तो रुधिर बंद होवे ॥</p>
+<p>चंदनादिचूर्ण</p>
+<p>चंदनं नऌदं लोधमुशीरं पद्मकेसरम् । नागपुष्पं च बिल्वं च</p>
+<p>भद्रमुस्तं सहार्करम् ॥ हविरं चैव पाठा च कुटजोत्पलमेव च ।</p>
+<p>शृंगवेरं सातिविषा धातकी सरसांजना ॥ आम्रास्थि जंबुसा-</p>
+<p>रास्थि तथा पाचरसोपि च। नीलोत्पलं समंगा च सूक्ष्मेला</p>
+<p>दाडिमत्वचः ॥ चतुर्विंशतिरेतानि समभागानि कारयेत् ।</p>
+<p>तंदुलोद्कसंयुक्तं मधुना सह योजयेत्॥ अतिसारान्तथा छदिं</p>
+<p>स्त्रीणां चापि रजोयहम् । प्रच्युतानां च गर्भाणां स्थापनं परमि-</p>
+<p>ष्यते ॥ अश्विनोः संमतो योगो रक्तपित्तनिवईणः ॥</p>
+<p>अर्थ-चंदन, जटामांसी, छोध, नेत्रवाला, कमल की केशर, नागकेशर, बेलफल, भद्रमोथा, मिश्री, खस, पाढ, कूडे के बीज ( इन्द्रजो ), कमल, सोंठ, अतीस, घाय के फूल, रसोत, आम की गुठली, जामुन की गुठली, पाच, नीले कमल, मजीठ, इला- यची, अनार की छाल, ये वीस पदार्थ समान भाग लेवे सब का चूर्ण कर चावल के धोवन के साथ सहत मिलायके पीवे तो सम्पूर्ण अतिसार, वांति, स्त्रियों का प्रदर इन को नष्ट करे. तथा यह गर्भस्थापन करनेवाला है. यह योग रक्तपित्त नाश करने को अश्विनीकुमार का संमति करा हुआ है ॥</p>
+<p>पत्रकादिचूर्ण</p>
+<p>पत्रत्वगेलानतचंदुनानां इयामाकशुंठीमधुकोत्पलानाम् । स्या-</p>
+<p>द्धात्रिवासाद्रिगुणोत्तराणां चूर्णं सिताक्षोद्रसमन्वितानाम् ॥ खा-</p>
+<p>देज्ज्वरे लोहितरक्तपित्तें कासे क्षये लोहितमूत्रकुच्छे । रक्तेतिनि-</p>
+<p>ष्ठीवति गात्रसादे दाहे च सद्यः स्मृतिविभ्रमे च ॥ देहस्थिते तू-</p>
+<p>र्चंगते च वाते श्वासे सहिकासु हदामयेषु। मनोभितापे सततां-</p>
+<p>गतापे योन्यामये सप्रदरे च रोगे॥ रक्तेतिमात्रं पतिते मुखाभ्यां</p>
+<p>गुदेथ नासामुखमेड्रयोनौ । रक्तस्य पित्तस्य विनाज्ञनार्थं सूक्तं</p>
+<p>च शिष्टेन महद्रद्रमम् ॥ १४, मुलहटी १६ कमल १८, आंवले २० और अडूसा २२ भाग लेवे. तथा इन सब औषधों के द्विगुणोत्तर भाग के अनुसार चूर्ण करे. इस में मिश्री और सहत मि- छायके देवे तो ज्वर, रक्तापत्त, खांसी, क्षय, रक्तकुच्छ, रुधिर की उलटी, देह का रह जाना, स्मृतिनाश ( भूछ का रोग ), ऊर्ध्व वात ( डकारों का बहुत आना), श्वास, खांसी, इद्यरोग, मन का संताप, अंगताप, योनिरोग, प्रदररोग, मुख, गुदा, नाक, शिश्र और योनि इन से अत्यन्त रुधिर का जाना और रक्तपित्त इन सब रोगों का नाश करे॥</p>
+<p>कर्प्रादिचूर्ण</p>
+<p>कर्पूरकं च कंकोलं जातीफलदुलं समम् । लवंगं स्यात्समरिचं</p>
+<p>कृष्णा शुंठी विवृद्धितः ॥ चूर्णं समसितं स्टयं दीपनं वह्नि-</p>
+<p>कारकम् । रक्तपित्तं प्रतिइयायं श्वासं कासमरोचकम् ॥ हद्दोगं</p>
+<p>च जयेच्छ्रीघ्रमिंद्रारिमझनिर्यथा ॥</p>
+<p>अर्थ-कपूर भीमसेनी, कंकोल, जायफल, जावित्री, लौंग काली मिरच, पीपल और सोंठ ये पदार्थ एक, दूसरा दूना इस कम से लेवे सब को एकत्र कर उस चूर्ण के समान मिश्री मिलाय के देवे तो हदय को हितकारी ( दिल को कुवत देनेवाला ). दीपन और अग्रिकारक है. तथा रक्तपित्त, पीनस, श्वास, खांसी, अरुचि तथा हृदय- का रोग इन को नाश करे. जैसे इन्द्र का वज्र शचुओं का नाश करे है॥</p>
+<p>वासापुटपाक</p>
+<p>पिष्टानां वृषपत्राणां पुटपाको रसो हिमः ।</p>
+<p>मधुयुक्तो जयेद्रक्तपित्तकासज्वरक्षयान् ॥</p>
+<p>अर्थ-अडूसे के पत्तों को पीस पुटपाक से उन को भूनके रस निकाल शीतल कर लेवे. फिर इस में सहत डालके पीवे तो रक्तपित्त, खांसी, ज्वर, क्षय इन का नाश करे॥</p>
+<p>एलादिगुटी रक्तपित्तादिकों पर</p>
+<p>एलापत्रत्वचो द्राक्षाः पिप्पल्यर्धपलं तथा। शिलामधुकखर्जूरमृ-</p>
+<p>द्वीकाश्च पलोन्मिताः ॥ संचूर्ण्य मधुना युक्तां गुटिकां संप्रकल्प-</p>
+<p>येत् । अक्षमात्रां ततश्चेकां भक्षयेत्तां दिने तथा ॥ कासश्वासं</p>
+<p>ज्वरं हिकां छदिं मूछां मदं अमम्।रक्तनिष्ठीवनं तृष्णां पार्श्वशूल-</p>
+<p>मरोचकम् ॥ शोषं ध्रीहं मूढवातं स्वरभेदं क्षतक्षयम् । गुटिका</p>
+<p>तर्पणी वृष्या रक्तपित्तं विनाइायेत् ॥</p>
+<p>अर्थ-इलायची, पत्रज, दालचीनी, दाख और पीपल ये प्रत्येक दो दो तोले हेवे; शिलाजीत, मुलहटी, खर्जूर और मुनका दाख ये प्रत्येक चार 8 तोले, लेवे; सब को कूट पीस सहत डालके १ तोले की गोली बनायके इस में से नित्यप्रति एक गोली खाया करे तो खांसी, श्वास, ज्वर, हिचकी, वमन, मद, मूच्छी, अम, मुख से रुधिर का गिरना, प्यास, पार्श्वशूल ( पशली का दुई ) अरुचि, शोष, प्लीहा, (तीछी), मूत्रघात, स्वरभंग, क्षतक्षय और रक्तापत्त इन का नाश करे. तथा वृष्य और तृप्ति का देनेवाला है ॥</p>
+<p>हरीतक्यादिनस्य</p>
+<p>हरीतकीदाडिमपुष्पदूर्वालाक्षारसो नस्यविधानयोगात्।</p>
+<p>निवारयत्येव चिरप्रवृत्तमप्याशु नासांतरशोणितौघम्॥</p>
+<p>अर्थ-हरड, अनार का फूछ, दूब का रस और छाख इन सब के रस को एकत्र कर नाक में डाले तो बहुत दिन का व पडनेवाला नाक से रुधिर बंद होवे॥</p>
+<p>मस्तकलेप</p>
+<p>नासाप्रवृत्तं रुधिरं घृतअष्टं शुरुणपिष्टमामलकम् ।</p>
+<p>सेतुरिव रुधिरवेगं रुणदि मुधि प्रलेपः॥</p>
+<p>अर्थ-आवले को घी में भूनके उस का बारीक चूर्ण करे फिर पानी मिलायके मस्तक पर लेप करे तो यह लेप नाक से रक्तपित्त का जो रुधिर गिरता है उस को बंद करे॥</p>
+<p>कल्क व घृत</p>
+<p>इतिलामलकलकेन इतिधौतघृतेन च।</p>
+<p>मुंडयित्वा शिरो लेपः करणीयः पुनः पुनः ॥</p>
+<p>अर्थ-शीतल आवलों का कल्क तथा सौ वार धुला हुआ घी इन का मस्तक मुंडायके उस पर शीतल २ लेप वारंवार करे ॥</p>
+<p>नस्य के साम के सिंह</p>
+<p>नस्यं दाडिमपुष्पोत्थं रसो दूर्वाभवोऽथ वा । आम्रास्थिनं पर्छा-</p>
+<p>प्रशस्यते॥</p>
+<p>अर्थ-अनार के फूल के रस की अथवा दूब के रस की अथवा आम की गुठली लहसन के रस की अथवा शीतल जल इन की नस्य देवे तो नासिका से रुधिर का गिरना दूर होवे॥</p>
+<p>दूसरा प्रकार</p>
+<p>भृंगीगृहं तु क्षीरेण नारीणां नावनाज्जयेत् ।</p>
+<p>लोहं खदिरसारेण नासिकारक्तनाज्ञनम् ॥</p>
+<p>अर्थ-मंगी (पीछे रंग की मक्खी) के घर को स्त्रियों के दूध में मिछायके नस्य देवे तथा लोहभस्म और कत्था दोनों को मिलायके नस्य देवे तो नाक से रुधिर का गिरना अर्थात् नकशीर बंद होय ॥</p>
+<p>आईकादिनस्य</p>
+<p>शृंगगैरिकयोः कल्कं धातक्या मधुकस्य च।</p>
+<p>घाणसुतेसूजि प्रोक्तं योषित्क्षीरेण नावनम् ॥</p>
+<p>अर्थ-अदरख, गेरू वा फिटकरी, धाय के फूल, मुलहटी इन के चूर्ण को स्त्रियों के दूध में मिलायके नस्य देवे तो नकशीर बंदु होवे ॥</p>
+<p>हरीतक्यादिनस्य</p>
+<p>अभया दाडिमीपुष्पं लांगलीपिष्टमंभसा। नस्यतो हंति नासाया</p>
+<p>रक्तस्रावमतिस्रुतम् ॥ त्रिदिनं शर्कराक्षीरप्छतं गोधूमचूर्णकम् ।</p>
+<p>नासारकं वारयति वेगतो वहमानकम् ॥</p>
+<p>अर्थ-हरड, अनार का फूल, कलयारी इन को जल में पीसके नस्य देवे; अथवा खांड और दूध डालके गेंहू का चून मिलायके नस्य देवे तो नकसीर के जा- ते हुए रुधिर को बंद करे ॥</p>
+<p>कूष्मांडकावलेह</p>
+<p>खंडकामलकभ्यस्तु रसः प्रस्थद्रयोन्मितः । खंडकूष्मांडमेकैकं</p>
+<p>संस्विद्य रसमाहरेत्।।अन्यत्र खंडकूष्मांडे संमतः सकलो रसः।</p>
+<p>पंचाराच पलं स्वित्रं कूष्मांडात्प्रस्थमाज्यतः ॥ पकं पलशतं</p>
+<p>खंडं वासाकाथाटके पचेत्। शिवा धात्रीफलं भार्ङ्गी त्रिसुगंधेश्व</p>
+<p>कार्षिकैः ॥ ताल्लीसविश्वधान्याकमरिचैश्व पलांशकैः । पिप्पली</p>
+<p>कुडवं चैव मधुना संप्रदापयेत् ॥ कासं श्वासं ज्वरं हिकां</p>
+<p>रक्तपित्तं इलीमकम् । हृद्रोगमम्लपित्तं च पीनसं च व्यपोहति॥</p>
+<p>अर्थ-मिश्री और आवलों का रस प्रत्येक १२८ तोले तथा पेठे के टुकडों को भून- के उन का रस २०० तोले, ची गौ का ६४ तोले, पके हुए पेठे के टुकडे ४०० तोले, अडूसे का रस, २५६ तोले लेके काटे में पचावे. जब गाढा हो जावे तब हरड, आंवला, भारंगी, तज, पत्रज और इलायची ये प्रत्येक तोला तोला लेके तथा तालीसपत्र, सोंठ, धनिया, और काली मिरच ये प्रत्येक चार २ तोले लेवे और पीपल १६ तोले तथा सहत ३२ तोळे डालके धर रक्खे. इस में से रोगी का अग्निबल विचारके खाने को देवे तो खांसी, श्वास, ज्वर, हिचकी, रक्तपित्त, हलीमक, हृदयरोग, अम्लापत्त और पीनस इन को दूर करे ॥</p>
+<p>दूसरा प्रकार</p>
+<p>पुराणं पीनमानीय कूष्माण्डस्य फलं हटम्। तद्वीजाधारबीजत्वक्-</p>
+<p>शिराशून्यं च कारयेत् ॥ततस्तस्य च खण्डानि पचेजलतुला-</p>
+<p>द्वये। तस्मित्रीरार्धांशिष्टे तु यततः शीतलीकृते ॥ तानि कू-</p>
+<p>ष्मांडखंडानि पीडयेत् हढवाससा । यत्नतस्तजलं नीत्वा पुनः</p>
+<p>पाकाय धारयेत्॥ कूष्माण्डं शोषयेद्रमें ताम्रपात्रे ततः क्षिपेत् ।</p>
+<p>क्षिप्त्वा तप्तघृतप्रस्थं कूष्माण्डं तेन भर्जयेत् ॥ मधुवर्णं तदा छो-</p>
+<p>क्य तजलं तत्र निःक्षिपेत्। सितायाश्च तुलां तत्र क्षित्वा तल्ले-</p>
+<p>इवेत्पचेत् ॥ सुपके पिप्पलीशुंठीजीराणां द्वे पले पृथक् । पृथक्</p>
+<p>पलाई धान्याकपत्रैलामरिचत्वचा ॥ चूर्णमेषां क्षिपेत्तत्र घृतार्ध</p>
+<p>क्षौड्रमाहरेत्। क्षौद्राधिका सिता केचित्क्षौद्रात्केचित्सितार्धकम्॥</p>
+<p>द्राक्षार्धानि छवंगानि कर्षं कर्प्रकं क्षिपेत्। तद्यथाग्निवलं खादे-</p>
+<p>द्रक्तपित्तक्षतक्षयी ॥ कासश्वासी ततश्छदिंतृष्णाज्वरनिपीडि-</p>
+<p>तः । वृष्यं पुनर्नवकरं बलवर्णप्रसादनम्॥ उरः संधानकरणं बृंहणं</p>
+<p>स्वरबोधनम् । अश्विभ्यां निर्मितं श्रेष्ठं कूष्माण्डकरसायनम् ॥</p>
+<p>अर्थ-पुराना और पका हुआ पेठा लेकर उस के ऊपर का छिलका और भीतर के बीजों को दूर करके छोटे २ कतरा कर छेवे उन टुकडों को ८०० तोछे जल में डालके औटावे जब आधा जल रहे तब उतारके उन पेठे के टुकडों को कपडे में बांधके निचोड लेवे, इस जल को कढाई में डालके फिर चूल्हे पर चढावे. और पेठे के टुकडों को धूप में सुखाय एक तामे की कढाई में चढावे और ६४ तोले घी डालके मंद २ आग्निसे भूने जब लालरंग का हो जावे तब उतार लेवे और पूर्वोक्त पेठे के पानी में देवे. तथा मिश्री ४०० तोले डाले और मंद २ आग्ने से पाक करे. जब अवलेह के समान पाक हो जावे तब इतनी औषध और डाले. पीपल, सोंठ और जीरा ये प्रत्येक ८ तोले लेवे तथा धनिया, पत्रज, इलायची, काली मिरच, दालचीनी इन का चूर्ण दो दो तोले लेवे और सहत ३२ तोले मिलावे और मिश्री किसी के मत से सहत से अधिक और किसी के मत से सहत से आधी डाले तथा १६ तोले दाख, लोंग और कपूर एक एक तोला डाले इस को घी के बरतन में भरके धर रखे. यह कूष्माण्डकरसायन अग्निबल विचारके देवे. यह रक्तपित्त, क्षतक्षय, खांसी, श्वास, वमन, प्यास और ज्वर इन पर देवे यह वृष्य, तथा तारुण्य कारक, बल, वर्ण इन को करनेवाला, उर:क्षत को भरनेवाला, पुष्टिकरता और खर को साफ करे हैं. यह अश्विनीकुमार ने उत्पन्न करा है ॥</p>
+<p>तीसरा प्रकार</p>
+<p>पुराणं पीनमानीय कूष्मांडस्य फलं हटम् । तद्वीजाधारवीज-</p>
+<p>त्वक्शिराशून्यं च कारयेत् ॥ ततोतिसूक्ष्मखंडानि कृत्वा</p>
+<p>तस्य तुलां पचेत्। गोदुग्धस्य तुलायुग्मे मंदायौ चालये-</p>
+<p>च्छनैः॥ इार्करायास्तुलार्धं च गोघृतं प्रस्थमात्रक्रम् । प्रस्थार्ध-</p>
+<p>माक्षिकं चापि कुडवं नारिकेरतः ॥ प्रियालफलमजानां</p>
+<p>द्रिपलं त्रिखुरीपलम् । क्षिपेदेकत्र विपचेछेहयेत्साधु साध-</p>
+<p>येत् ॥ भिषग्भिषक्त्वमालोक्य ज्वलनाद्वतारयेत् । काष्टौ-</p>
+<p>षध्यः क्षिपेदेषां चूर्णं तानि वदाम्यहम् ॥ एकोक्षः शतपुष्पाया</p>
+<p>अथ जीरो यवानिका। गोक्षुरः क्षुरकः पथ्या कपिकच्छू फलानि</p>
+<p>च।। सप्तमी त्वक्च सर्वेषामेषामक्षयुगं पृथक् । धान्यकं पिष्पली</p>
+<p>मुस्तमश्वगंधा ज्ञतावरी।।तालमूली नागबला वालकं पत्रकं ज्ञाठी।</p>
+<p>जातीफलं लवंगं च सूक्ष्मैलाबृहदोलिकान् ॥ शृंगाटकं पर्पटकं</p>
+<p>सर्व पलमितं पृथक्। चंदनं नागरं धात्रीफलं चापि कसेरुकम्॥</p>
+<p>प्रत्येकं पंचकर्षाणि चोत्तार्थितानि निःक्षिपेत् । पऌद्रयमुर्शारस्य</p>
+<p>पलान्यष्टोषणानि च ॥ कूष्मांडस्यावलेहोयं भक्षितः पलमा-</p>
+<p>त्रकः । किंवा यथावह्निबलं मुंजन् रोगान् विनाज्ञायेत् ॥</p>
+<p>रक्तपित्तं शीतपित्तमाम्लपित्तमरोचकम् । वह्निमांद्यं सदाहं च</p>
+<p>तृष्णां प्रदरमेव च ॥ रक्ताओं पित्तजिच्छर्दि पांडुरोगं च का-</p>
+<p>मलाम् । उपदंशं विसर्पं च जीर्णं च विषमज्वरम् ॥ लेहोयं पर-</p>
+<p>मो वृष्यो बृंहणो बलवर्धनः । स्थापनीयो विशेषेण भाजने</p>
+<p>मृन्मये नवे॥</p>
+<p>अर्थ-पका हुआ पुराना पेठा लेकर उस को छील बना रक्खे बीज निकाल डाले और छोटे २ टुकडे कर लेवे उन को ४०० तोले लेय और ८०० तोले दूध में डाल- के मंदाग्रिपर पचन करे. तथा धीरे २ कौचे से हिछाता जावे जब सीज जाय और गाढे होने लगे तब २०० तोले मिश्री डाले, गौ का घी ६४ तोले, सहत ३२ तोले, नारियलकी गिरी कतरी हुई १६ तोले, चिरोंजी ८ तोले और गोखक ४ तोले डा- छके एकजीव कर लेवे जब चाटने योग्य गाढा हो जावे तब उतारके इस में सोंफ १ तोला, तथा जीरा, अजमायन, गोखरू, तालमखाना, हरड,कौछ के बीज, दालचीनी ये प्रत्येक दो दो तोळे छे, और धनिया, पीपछ, नागरमोथा, असगंध, शतावर, मूस- ली, नागबला, नेत्रवाला, पत्रज, कचूर, जायफल, लोंग, इलायची बडी, इलायची छोटी, सिंघाडे, पित्तपापडा, ये प्रत्येक चार २ तोले लेय और चंदन, सोंठ, आवले, नागकेशर ये प्रत्येक पांच २ तोछे छे, खस दो तोछे, काछी मिरच ८ तोछे. इन का चूर्ण करके उस अवलेह को नीचे उतारके डाले यह कूष्माण्डकावलेह चार तोले प्रातःकाल सेवन करे. अथवा अग्निका बलाबल विचारके अधिक अथवा कम मात्र देवे तो रक्तापत्त, शीतपित्त, अम्छपित्त, अरुचि, मंदााग्ने, दाह, तृषा, प्रदर, खूनी बवासीर, पित्तजन्य वमन का होना, पांडुरोग, कामला, उपदंश, विसर्प, जीर्ण- ज्वर और विषमज्वर इन का नाश करे यह अवलेह अत्यन्त वृष्य है, पौष्टिक तथा बल के बढानेवाला है, इस अवलेह को मिट्टीके बरतन में भरके धर रक्खे, अथवा किसी उत्तम चीनी के बासन में भरके धर देवे ॥</p>
+<p>चौथा प्रकार</p>
+<p>कूष्मांडकस्य स्वरसं पलानां शतमात्रकम्। रसतुल्यं गवां क्षीरं</p>
+<p>धात्रीतुल्या सिता योज्या पलार्ध लेहयदेनु ॥ खंडकूष्मांडकं</p>
+<p>ह्येतद्धक्तमभ्यासतो हरेत् । रक्तपित्तं ह्यम्छपित्तं दाहं तृष्णां च</p>
+<p>कामलाम्॥</p>
+<p>अर्थ-पेठे का स्वरस ४०० तोले, गौ का दूव ४०० तोले और आवलों का चूर्ण ३२ तोले इन सब को मंदाग्निपर पक करे जब गोला बंधने लगे तब इस में मिश्री बत्तीस तोछे डालके मिलाय देवे. फिर इस में से दो तोले नित्य प्रातःकाल भक्षण किया करे यह खंडकूष्माण्डकावलेह अभ्यास के साथ सेवन करने से रक्तापत्त, अम्छपित्त, दाह, तृषा और कामला इन को नाश करे॥</p>
+<p>वासाखंड</p>
+<p>तुरुामादाय वासायाः पचेदृष्टगुणे जरुं । तेन पादावशेषेण पा-</p>
+<p>चयेदाढकं भिषक् ॥ चूर्णानामभयानां तु खंडं ज्ञतपलं तथा।</p>
+<p>र्शातीभूते तन्निद्ध्यात्शौद्रस्याष्टौ पलानि च ॥ वंशोद्रवा च</p>
+<p>चत्वारि पिप्पछी द्विपछं तथा। चातुर्जातं पछं त्वेकं चूर्णितं</p>
+<p>तत्र दापयेत् ॥ रक्तपित्तं निहंत्याशु कासश्वासं क्षतक्षयम् ।</p>
+<p>विद्रधिं जाठरं गुल्मं तृष्णाहृद्रोगपीनसान् ॥ पछार्धभोजनं</p>
+<p>चास्य यथेष्टं तत्र भोजनम् ॥</p>
+<p>अर्थ-अडूसा चार सौ तोले लेकर ३२०० बत्तीस सौ तोले जल में डालके औटावे जब चतुर्थांश जल शेष रहे तब उतारके छान लेय इस काढे में हरड का चूर्ण १०२४ तोळे तथा मिश्री ४०० तोळे डालके पचावे जब सिद्ध हो जावे तब उतारके शीतल कर लेवे और ३२ तोले सहत १६ तोले वंशलोचन ८ तोले पीपल और ४ तोले चातुर्जात ले इन सब का चूर्ण करके चासनी में डाल देवे. इस में से दो तोछे यह वासाखंड सेवन करे तो रक्तपित्त, खांसी, श्वास, क्षतक्षय, विद्रधि, उदर, रोग, गोला, प्यास, हृद्यरोग और पीनस इनका नाश करे इस पर यथेष्ट भोजन करे॥</p>
+<p>उज्ञीरासव रक्तपित्तादिकोंपर</p>
+<p>उज्ञीरं वालकं पद्मं कारमरीनीलमुत्पलम् । प्रियंगुपद्मकं लोधं</p>
+<p>मंजिष्ठा धन्वयासकः॥पाठा किराततिकं च न्ययोधोदुंवरं ठाठी।</p>
+<p>पर्पटं पुंडरीकं च पटोळं कोचनारकम् ॥ जंबू शाल्मलिनिर्यासं</p>
+<p>प्रत्येकं पछसंमितान् । भागान्सुचार्णतान्कृत्वा द्राक्षायाः पछ-</p>
+<p>विंशतिः ॥ धातकीं पोडशपलां जलद्रोणद्वये क्षिपेत् । शर्क-</p>
+<p>रायास्तुलां दत्त्वा शौद्रस्यैकतुलां तथा॥ मासं च स्थापयेत्</p>
+<p>भांडे मांसीमरिचधूपिते । उज्ञीरासव इत्येष रक्तपित्तनिवा-</p>
+<p>रणः ॥ पांडुकुष्ठप्रमेहाईाः क्रमिकोशापहरुतथा ॥</p>
+<p>अर्थ-खस, नेत्रवाला, लालकमल, कंभारी, नीला कमल, फूल प्रियंगू, पद्माख, लोध, मजीठ, जवासों, पाढ, चिरायता, कुटकी, वड की छाल, गूलर की छाल, कचूर, पित्तपापडा, सपेद कमल और पटोलपत्र, कचनार की छाल, जामुन की छाल, सेमर का गोंद ये बाइस औषध चाररतोले लेवे तथा दाख २० पल,धाय के फूल १६ पल ले सब का कूट पीसके चूर्ण बनावे इस को दो ट्रोण जल में डाले तथा मिश्री १ तुला डाले. फिर जटामांसी और मिरच इन की धूनी देकर उस बासन में ये सब वस्तु भर देवे उस पात्र का मुख बंदकर मुद्रा देकर १ महिने पर्यंत रक्खा रहने दे बाद महिने के मुद्रा को दूर करके इस को निकास छेवे. इसे उद्यारासव कहते हैं इस आसव के पीने से रक्तापित्त, पांडुरोग, कोढ, प्रमेह, बवासीर, कृमिरोग और शो- ष ( देह का दुबला हो जाना ) इन सब रोगों को यह दूर करे ॥</p>
+<p>वमन</p>
+<p>मुस्तें इयवयष्टचाह्नमदनाहं पयो मधु।</p>
+<p>शिशिरं वमनं योज्यं रक्तपित्तहरं परम् ॥</p>
+<p>अर्थ-नागरमोथा, इन्द्रजो, मुलहटी, मैनफल, दूध और सहत इन को शी- तल करके वमन करने को देवे तो रक्तापेत्त का नाश होय॥</p>
+<p>यष्ट्यादिवमन</p>
+<p>यष्टीमधुकसंयुक्तं सक्षीद्रं वमनं हितम् ॥</p>
+<p>अर्थ-मुलहटी और सहत इन का बमन करना रक्तपित्तवाले को हितकारी है ॥</p>
+<p>आरग्वधादिरेचन</p>
+<p>आरग्वधेन धाऱ्या वा त्रिवृता पथ्ययाऽथवा ।</p>
+<p>विरेचनं प्रयोक्तव्यं इार्करामाक्षिकोत्तरम् ॥</p>
+<p>अर्थ-अमलतास और आंवले अथवा निस्रोत और हरड इन का काटा कर उस में सहत और मिश्री मिछायके पीवे तो दस्त होकर ऊर्ध्वगामी रक्तापत्त बंद होवे॥</p>
+<p>विरेचन</p>
+<p>द्राक्षामधुककाइमर्यः सितायुक्तं विरेचनम्॥ अर्थ-ऊर्ध्वगत रक्तपित्तपर दाख, मुलहटी और कंभारी इन में खांड मिलाय के दुस्त कराने को देवे तो ऊर्ध्वगत रत्तापित्त दूर होवे ॥</p>
+<p>आपतर्पण</p>
+<p>जलं खर्जूरमृद्वीकामधूकैः सपरूषकैः।</p>
+<p>शृतं जलं प्रयोक्तव्यं तर्पणाय सहार्करम् ॥ अर्थ-नेत्रवाला, खिजूर, दाख, मुलहटी और फालसा इन औषधों को काढे में मिश्री मिलायके पीवे तो रक्तापत्त दूर होवे॥</p>
+<p>दूसरा प्रकार</p>
+<p>तर्पणं सघृतक्षौद्रं लाजाचूणेः प्रदापयेत् ।</p>
+<p>ऊर्ध्वगे रक्तापित्ते तत्काले देयं पिपासिते ॥ अर्थ-धान की खीलों का चूर्ण कर उस में घी और सहत ये एकत्र करके ऊर्ध्व- ज रक्तापिक्त में जब प्यास छगे तब पीने को देवे ॥</p>
+<p>पारावतराकुछेह</p>
+<p>सक्षौइं अंथिते रक्ते लिह्यात्पारावतं इाकृत् ॥ अर्थ-यदि देह में रुधिर की गांठ पड गई हो तो सहत के साथ कबूतर की वीट सेवन करे॥</p>
+<p>केशरलेह</p>
+<p>अतिनिःसृतरको वा क्षौद्रेण रुधिरं पिवेत् ॥ अर्थ-जिम के देह से अत्यन्त रुधिर निकछ गया हो वो सहत के साथ केशर पीने ।</p>
+<p>खदिरादिलेह</p>
+<p>खदिरस्य त्रियंगूनां कोविदारस्य ज्ञाल्मलेः ।</p>
+<p>पुष्पचूर्णानि मधुना लिह्याद्वा रक्तापत्तनुत्॥ अर्थ- खैर फूल, प्रियंगू, कोविदार ( कचनार का भेद ), सेमल इन के फूलें के चूर्ण को सहत में मिछायके चाँट तो रक्तपित्त दूर होवे ॥</p>
+<p>उदुंबरादिलेह ।</p>
+<p>पकोडुंबरकाइमर्यपथ्या खर्जूरगोस्तनीः ।</p>
+<p>मधुना घंति संलीढा रक्तपित्तं पृथक् पृथक् ॥ अर्थ-पके हुए गूछर के फल, कंभारी के फल, हरड, खजूर और दाख इन में से किसी एक को सहत के साथ खाय तो रक्तवित्त दूर होवे ॥</p>
+<p>खंडकाद्यवलेह शतावरी मुंडितका बलामृता पलं त्वचः पुष्करमूलभागीं। वृषो बहत्यौ खदिरस्य मुली पृथक् पृथक् पंचपलानि मात्रा॥ पकं जले द्रोणमितेऽष्टमांशं यावद्ववेच्छेषमथैव पूतम् । विमू- छितस्यापि निधाय धीमान्पलानि च द्वादुरा माक्षिकस्य ॥ तथा सुवर्णस्य च छोइनस्य विद्यादितं खंड घृतस्य तुल्यम्। देयं परुं षोडहाकं विधिज्ञो विपाचयेछोछमये कटाहे ॥ गुडेन तुल्यं च यदा भवेत्तदा तुगा विडंगं मगधा च छांठी। द्वे जीरके कर्कटकं फल्टविकं धान्यं मरीचं सकणा सकेसरम्॥ पछेन मात्रा विद्धति तत्पृथक् सुवहितं चूर्णमिदं घृतेन । स्निग्धे कटाहे प्रणिधाय युंज्यात्कर्षप्रमाणं विद्धीत चूर्णम् ॥ प्रभातकाले च सदुग्धपानं गुरूणि चात्रानि च भोजनानि। रक्तं सपित्तं सहसा निहंति रक्तप्रवाहं च सरक्तशूलम् ॥ रक्तातिसारं रुधिरप्रमेहं तथैव बस्तौ विहितं नराणाम् । भगंदरार्शः श्वयथुं निहंति तथाम्छपित्तं किल राजरोगम् ॥ विशेषतः कुष्ठयुजश्च गुल्मान् बलप्रदं वृष्यतमं प्रदिष्टम्। वातरक्तं प्रमेहं च शतिपित्तं वर्मि कुमीन् ॥ श्वयथुं पांडुरोगं च कुष्ठं प्रीहोद्रं तथा । आनाहो मूत्रसंस्रावमम्छपित्तं निहंति च ॥ चक्षुष्यं बृंहणं वृष्यं मांगल्यं प्रीतिवर्द्धनम् । आरोग्यपुत्रदं श्रेष्ठं कामाग्निबलवर्द्धनम् ॥ श्रीकरं लाघवकरं खंडकाद्यं प्रकीतितम् । छागं पारावतं मांसं तित्तिरं कुकराशशम् ॥ कुरंगाः कृष्णसाराश्च मांसमेषां प्रयोजयत् । नारिकेलपयःपानं सुनिषण्णकवास्तुकम्॥ शुष्कमूलकजीवाख्यं पटोलं बृहतीफलम् । फलं वातौकपकाम्रं खर्जूरं स्वादु दाडि-</p>
+<p>खंडकाद्यं समश्रता॥</p>
+<p>अर्थ-सतावर, गोरखमुंडी, खिरेटी और गिलोय ये औषधा चार चार तोले, दालचीनी, पोहकरमूल, भारंगी, अडूसा, कटेरी, बडी कटेरी, खैर की जड ये प्रत्येक तीस २ तोले ले इन को १०२४ तोले जल में डालके अष्टावरोष काछा करे फिर छानके जल अलग निकास लेवे. इस में ४८ तोले स्वर्णमाक्षिक की भस्म ४८ तोले सुवर्ण की भस्म, १६ तोळे छोह भस्म और मिश्री तथा ६४ तोळे घी इस प्रकार सब को एकत्र कर छोहे की कढाई में पाक करे. जब गुड के समान पाक हो जावे तब इस में वंशलोचन, वायविडंग, पपिल, सोंठ, जीरा, काला जीरा, काकडी के बीज, हरड, बहेडा, आमला,धानिया,काली मिरच, पीपल, नागकेशर ये प्रत्येक चार चार तोले ले सब का चूर्ण करके चासनी में मिलाय एकजीव कर देवे. इस खंडका चवलेइ को घी के शुद्ध चिकने बासन में भरके घर रखे और नित्य १ तोला खाय उपर से दूध पीवे तथा भारी अझ भोजन करे तो रक्तपित्त, रक्त का प्रवाह, रक्तशूल, रक्तातिसार, रक्तप्रमेह, भगंदर, बवासीर, सूजन, अम्लपित्त, क्षय, कोढ, गोला, वातररुह, प्रमेह, शीतपित्त, वमन, कृमिरोग, पांडुरोग, फ्लीहा, उदररोग, अफरा, मूत्र का रोग और अम्छपित्त इन सब रोगों को दूर करे तथा नेत्रों को हितकारी, पौष्टिक, मांगल्य, प्रीति को बढावे, आरोग्य तथा पुत्र देनेवाला और कामदेव, जठरााग्ने, बल, श्री और लाघव इन को करे. इस के ऊपर बकरा, कबूतर, तीतर, कृकिर, ससा, हांग्रेण, काला हरिण इन का मांस भक्षण करे और नारियल, दूध, चौपतिया, बथुआ, सुखी मूली, जीवंती, परवल, कटेरी के फल, बेंगन, पका आम, खजूर, मीठे अनार, ककारपंचक, आनूपदेश का मांस ये संपूर्ण पदार्थ खंडकाखवलेह सेवन करनेवाले को खाना जिषेध है॥</p>
+<p>रक्तांपेत्तकुठाररस</p>
+<p>शुद्धपारदबलिप्रवालकं हेममाक्षिकभुजंगरंगकम्। मारितं सक-</p>
+<p>लमेतदुत्तमं भावयेच विततं द्वेस्त्रिज्ञाः ॥चंदनस्य कमलस्य मा-</p>
+<p>छतीकोरकस्य वृषपछवस्य च । धान्यवारणकणाज्ञतावरीज्ञा-</p>
+<p>ल्मलीवटजटामृतस्य च॥ रक्तपित्तकुलंकडनाभिधो जायते रस-</p>
+<p>वरोस्रपित्तिनाम्। प्राणदो मधुवृषद्वैरयं सेवितस्तु वसुकृष्णलो-</p>
+<p>मतः ॥ नारुत्यनेन सममत्र भूतले भेषजं किमपि रक्तपित्तिनाम्॥</p>
+<p>अर्थ-शुद्धपारा, गंधक, मूंगा, सुवर्णमाक्षिक, शीसा, रांगा इन सब की शुद्ध भस्म समान भाग लेवे. सहा को एकत्र करे फिर चंदन, कमल, मालती ( चमेली ) के फूल, अडूसा, धनिया, गजपीपल, सतावर, सेमर और वड की कोपल, गिलोय इन प्रत्येक के रसों की तीन २ भावना देवे. यह रक्त पित्तकुलकुठार रस एक मासे को अडूसे का रस और सहत इन के साथ देवे तो रक्तपित्त का नाश करे॥</p>
+<p>वासासुत</p>
+<p>आटरू पनवपछवद्वं पालिकारसकभस्मवछकम् ।</p>
+<p>कर्षसंमितमधुप्रयोजितं प्राइय नइयति च रक्तपित्तकम् ॥</p>
+<p>अर्थ-अडूसे के कोमल पत्तों का रस चार तोले, तथा पारे की भस्म इन को ए- कत्र कर सहत मिलायके एक तोले की मात्रा खाने को दे तो रक्तपित्त का नाश होवे॥</p>
+<p>बोल्रपर्पटीरस</p>
+<p>स्रतगंधकसुकजलिकायाः पर्पर्टीसमयुतासमभागम् । बोलचू-</p>
+<p>र्णविहितं प्रतिवाप्यं स्याद्रसोयमसृगामयहारी ॥ वळ्युग्मयुगरुं</p>
+<p>प्रति देयं शर्करामधुयुतः किल दत्तः । रक्तपित्तगुदुजस्रुतियो-</p>
+<p>निम्नावमाद्यु विनिवारयती इाः ॥</p>
+<p>अर्थ-शुद्धपारा, गंधक दोनों की कजली करके फिर इस कजली के बराबर बोल का चूर्ण छे इन को एकत्र करके छोह के पात्र में तपायके गोबरपर केले का पत्ता बिछाय देवे उसपर उस को ढाल देना चाहिये और ऊपर से केले का पत्ता गोबर से दाब देवे तो यह रक्तरोग नाश करनेवाली बोलपर्पटी बने. इसमें से ६ रत्ती पर्पटी और मिश्री तथा सहत इन में मिलायके देवे तो रक्तापित्त, बवासीर, रक्त का वहना और योनिस्नाव इन को नाश करे॥</p>
+<p>सुधानिधिरस</p>
+<p>गंधुं सूतं माक्षिकं लोह्चूर्णं सर्वे घृष्टं त्रैफलेनोट्केन ।</p>
+<p>छौंहे पात्रे गोलिका सा च कृत्वा रात्रौ दद्याद्रक्तपित्तप्रज्ञान्त्ये॥</p>
+<p>अर्थ-गंधक, पारा, सुवर्णमाक्षिक की भस्म और लोह भस्म ये समान भाग ले इन को छोह के खरछ में डाछके त्रिफले के काढे से खरल करके गोली बनाय ले यह रक्तपित्त दूर करने के वास्ते देवे ॥</p>
+<p>आटरूपाद्यके</p>
+<p>आटरूषकमृद्वीका पथ्यार्कश्च सहार्करः । वृषाकों वा समधुको</p>
+<p>वासायाः क्षौद्रसंयुक्त ऊर्ध्वाधो रक्तपित्तहत् ॥ अर्कों दाडिमपु-</p>
+<p>ष्पोत्थो मुद्रीकासंभवोपि वा । पानात्तस्य हरेन्नासारक्तमाम्रा-</p>
+<p>स्थिजोपि वा॥</p>
+<p>अर्थ-अडूसा, दाख और हरड इन के अर्क में मिश्री मिलायके देवे अथवा अडूसा और मुछहटी का अर्क देवे. अथवा लेध, फूल प्रियंगू, दाख और चंदन इन के अर्क में अडूसे का रस और सहत मिलाकर देवे. अथवा अनार के फूल और दाख इन का अर्क देवे. किंवा आम के गुठली का अर्क देवे तो रक्तपित्त दूर होवे ॥</p>
+<p>शतावरीघृत</p>
+<p>शतावरी दाडिमतिंतिडीकं कांकोलिकं वा मधुकं विदारी।</p>
+<p>पिड्वा च मूळं फलपूरकस्य पचेत्घृतं क्षीरचतुर्गुणं तत्॥</p>
+<p>कासज्वरोन्मादविबंधशूळं तद्रक्तपित्तं विविधं निहंति॥</p>
+<p>अर्थ-सतावर, अनार, इमली, कंकोल, मुलहटी, विदारीकंद और बिजोरे का पंचांग छेकर उन का कल्क करके उस में चौगुना दूध डाले. फिर गौ का वी डालके अप्रिपर सिद्ध करे यह ज्ञातावरीघृत खांसी, ज्वर, उन्मत्तता, विबंध, शूल और अनेक प्रकार के रक्तपित्त का नाश करे ॥</p>
+<p>दूर्वादितेल</p>
+<p>दूर्वामधुकमंजिष्ठाद्राक्षेक्षुरसचंदुनैः । सारिवाचननकाह्वैस्तैलप्र-</p>
+<p>रूथं विपाचयेत् ॥ क्षीरं चतुर्गुणं दत्त्वा सिद्धमभ्यंजने हितम् ।</p>
+<p>रकापित्तहरं ह्येतद्वल्यं वातन्नमुत्तमम् ॥ दूर्वातैलमिति ख्यातं</p>
+<p>स्वर्णकरणं महत् ॥</p>
+<p>अर्थ-दूब, मुलहटी, मजीठ, दाख, ईख का रस, चंदन, सारिवा, नागरमोथा और हलदी ये समान भाग लेवे. १ सेर तेल और 8 सेर दूध डालके यी बनावे इस की देह में मालिस करना हितकारी है, रक्तपित्त को नाश करे, बल बढावे थे उत्तम वातनाशक है यह दूर्वातेल देह की उत्तम कांती करे है ॥</p>
+<p>दूसरा प्रकार</p>
+<p>दूर्वा भव्यफलं माषकुलित्थौ वंशपत्रिका । जलस्थलोद्भवौ</p>
+<p>कर्णमोचको खरमंजरी ॥ दंडोत्पलस्य मूलं तु निःकाथ्याष्ट-</p>
+<p>गुणेंभसि । तत्पादुशेषितं तैलं तुल्यं कृत्वा विपाचयेत् ॥तत्तैलं</p>
+<p>प्रतिघर्षेण आनाहारूयं गदं जयेत् ॥</p>
+<p>अर्थ-दूब, नीम के फल, उडद, कुलथी, वंशपत्रिका (बांस जाति की एक धास), जल और स्थल में उत्पन्न होनेवाला केला, ओंगा और सहदेई की जड ये सब समान भाग छेवे औषधों से आठ गुना जल ले चतुर्थांश काढा करके छान छेवे इस काढे में बराबर का तेल मिलाय फिर पाक करे इस तेल की देह में मालिस करने से आनाहाख्य रोग को दूर करे है॥</p>
+<p>रक्तपित्तपर पथ्य</p>
+<p>अधोगते छर्दनमूर्ध्वनिर्गमे विरेचनं स्यादुभयत्र लंघनम् ।</p>
+<p>पुरातनाः षष्टिकज्ञालिकोद्भवा प्रियंगुनीवारयवप्रसादकाः॥</p>
+<p>मुद्रा मसूराश्चणकास्तुवयों मकुष्टकश्चागडुवर्मिमत्स्याः । ज्ञ-</p>
+<p>ज्ञः कपोतो हरिणेणलावः ज्ञरारिपारावतवर्तिकाश्च ॥ वका</p>
+<p>उरभ्राश्च सकालपुच्छाः कपिंजलाश्चापि कषायवर्गाः । गवाम-</p>
+<p>जायाश्व पयो घृतं च घृतं महिष्याः पनसं प्रियालम् ॥ रंभाफलं</p>
+<p>कंचनतंदुलीयपटोलवेत्रायमहाईकाणि । पुराणकूष्मांडफलं च</p>
+<p>पथ्यं तालानि तद्वीजजलानि वासा ॥ स्वादूनि चिछानि च</p>
+<p>दाडिमानि खर्जूरधात्रीमिशिनारिकेरम् । कसेरुशृंगाटकपौ-</p>
+<p>ष्कराणि कपित्थञाऌकपरूषकाणि ॥ भूनिंबज्ञाकं पिचुमं-</p>
+<p>दंपत्रं तुंबी कलिंगानि च लाजसक्तु । द्राक्षा सिता माक्षिकमिक्ष-</p>
+<p>वश्व ज्ञीतोदकं चोद्भिदवारि चापि ॥ सेकावगाहः ज्ञतधौतस-</p>
+<p>पिंरभ्यंगयोगः शिशिरः प्रदेशः । हिमानिरुश्चंदनमिंदुपादाः</p>
+<p>कथा विचित्राश्च मनोनुकूलाः ॥ धारागृहं भूमिगृहं सुशीतं वैडू-</p>
+<p>र्यमुक्तामणिधारणं च । रक्तोत्पलांभोरुहपत्रज्ञाय्या क्षोमांवरं</p>
+<p>चोपवनं सुशीतम् ॥ प्रियंगुकाचंदनरूषिकांतामालिगितं चापि</p>
+<p>वरांगनानाम्।पद्माकराणां सरितोद्गतानां चंद्रोदयानां हिमञ्जीक-</p>
+<p>नानि। प्रतीरनीरं हिमवालुकानि मित्रं नृणां शोणितपित्तरोगे॥</p>
+<p>अर्थ-अधोगत ( गुदालिंगेद्री दारा रुधिर जानेवाले) रक्तपित्त रोगी को वमन करावे, तथा ऊर्द्रगत रक्तपित्त में जुलाब देवे, और ऊपर नीचे दोनों मार्ग से रुधिर जानेवाले को लंघन कराना चाहिये। एवं पुराने सांठी चावल, कोदों, कांगनी, समा पसाई, जों, तीनी, मूंग, मसूर, चना, अरहर तथा मोठ, ये धान्य. तथा गडजाति और वमीं जात की मछली (जो सूप के आकार होती हैं) तथा ससा, कपोत ( पिंडुकिया ), हरिण, काला हरिण, लवा, बगला, कबूतर, बटेर, ( वनका चिडा ), (मुरगा वा बगला), मेंढा, दुंबा, सपेद तीतर और कषेले वर्ग तथा गौ का और बक- री का घी, और दूध, भैंस का घी,पनस (कटहर), चिरोंजी, केला की गहर,जलचो- लाई, चौलाई, पटोल (परवर), वेत की कोंपल, अदरख, पुराना पेठा, ताडफल, ताडफल के बीज, ताडीरस, अडूसा,स्वादु चिल्ली का साग (स्वादिष्ट तथा तीखे रस), अनार, खजूर (छहारा), आमले, सोंफ, नारियल, कसेरू, सिंघाडे, पुहकरमूल, कैथ, भसीडा, फालसे, चिरायता ( साग ), नीमके पत्ते, सपेद तुंबी, तरमूज वा इंद्रजो. चावल की खील, सतुआ ( सतू ), दाख, मिश्री, सहत, ईख, शीतल जल, झरने का पानी, जल का सींचन (छिरकना), जल में गोता मारना, सौवार का धुला हुआ घी. तेल की मालिस, शीतल वस्तु का उवटना, शीतल पवन, चंदन लगाना, चंद्राकेरण ( चांदनी ), विचित्र और मनोनुकूल ( मनोहर ) कथा कहानी, फब्बारेदार घर भामगृह ( तहखान ), वैदूर्य, मोती और हीरा, पन्ना आदि माणियों का धारण, छाछ कमल, (केला के भीतर के नम्र पत्ते ), कमल के पत्ते, इन से रचित शय्या (सेज), रेशमी कपडे, शीतल वनबाग, प्रियंगु, चंदनचर्चित उत्तम स्त्रियों का आलिंगन, जि- न में कमल फूल रहें ऐसा सरोवर अथवा नदी, चंद्रोदय, हिम ( बरफ ) की फुहार. (वा पर्वत के झरने), अत्यंत सुंदर गान, नदीतट का जल, शीतल वालू (रेत) अथवा कपूर ये संपूर्ण वस्तु रक्तापित्ता रोगपर पथ्य कारक हैं ॥</p>
+<p>रकापेत्तपर अपथ्य</p>
+<p>व्यायामाध्वनिषेवणं रविकरास्तीक्षणानि कर्माणि च। स्रोतो-</p>
+<p>वेगविधारणं चपलता हरूत्यश्वयानानि च॥ स्वेदांबुप्रतिधूमपा-</p>
+<p>नसुरतकोधः खलु स्याद्वुडो । वार्ताकीतिलमाषसर्षपदधिक्षी-</p>
+<p>राणि कौपं पयः॥तांबू छं छछदंबु मद्यछशुनं शिम्बी विरुद्धाश-</p>
+<p>नम् । कटुम्छं छवणं विदाहि च गणस्त्याज्योस्रपित्ते नृणाम् ॥</p>
+<p>अर्थ-व्यायाम ( दंड कसरत ), मार्ग का चलना, सूर्यकिरण, उग्रकर्म ( क्षोभ ), मलमुत्रादि वेगों का धारण, चपलता, हाथी तथा घोडेपर बैठना, पसीने निकालने, धूपमान, मैथुन करना, जोध करना, कुलथी, गुड, बैंगन, तिल, उडद, सरसों, दही, क्षार, कूएका जल, तांबूल (बीडा), खस, दारू, लहसन, फली (सेम), विरुद्ध भोजन, चरपरे, खट्टे, निमकीन और दाहकारी पदार्थ ये संपूर्ण वस्तु मनुष्यों को रक्तपित्त रोग में त्याज्य हैं अर्थात् उक्त वस्तुओं का सेवन न करे॥</p>
+<p>क्षयकर्मविपाकः।</p>
+<p>ब्रह्महा क्षयरोगी स्यात्क्षयी स्यात्क्षेत्रमारणे ॥</p>
+<p>अर्थ-पूर्वजन्म में ब्रह्महत्या करने से अथवा पराई पृथ्वी के हरण करने से यह प्राणी इस जन्म में क्षई ( खई ) रोगवाला होता है ॥</p>
+<p>कदुछीदान</p>
+<p>कारयेत्कद्लीं दिव्यां पत्रैः सर्वत्र संयुताम् । फलपूगेन संयुक्तां</p>
+<p>सुवर्णस्य परुन तु॥ यथाविभवतः कुर्याद्रस्रेणावेष्टच सूत्रकैः ।</p>
+<p>ब्राह्मणान्भोजयेचापि भक्ष्यैर्नानाविधैः शुभैः॥होमं च कारयेत्तत्र</p>
+<p>पूर्ववद्वाह्मणेन च। तस्मै तां कदुर्छा दद्याद्वस्त्रालंकारपूर्विकाम्॥</p>
+<p>पुजिताय दुरिद्राय वतस्थायात्मवेदिने । धर्मज्ञायातिदांताय</p>
+<p>मंत्रेणानेन तां क्षयी ॥ हिरण्यगर्भपुरुष परात्पर जगन्मय ।</p>
+<p>रंभादानेन देवेज्ञ क्षयं क्षपय में प्रभो ॥ पुण्याहवाचनं कार्यं</p>
+<p>ब्राह्मणैर्वेंदुपारगैः । शिष्टेरिष्टेर्वधभिश्व सह भोजनमाचरेत् ॥</p>
+<p>अर्थ-क्षय रोगवाला रोगी अपनी सामर्थ्यानुसार सुवर्ण की फल पत्र करके युक्त कदली (केला) बनावे उस को वस्त्र उढाय डोरे से बांध देवे तथा अनेक प्रकार पकान्न करके ब्राह्मणोंको भोजन करावे और होम करे फिर अलंकार पूर्वक उस केला का दरिद्री, वतस्थ, आत्मा का जाननेवाला, धर्मज्ञ तथा शांत ऐसे ब्राह्मण को दान देवे और “हिरण्यगर्भपुरुष परात्पर” इस मंत्र से पूजनादिक करे तथा पुण्याहवाचन करे तथा उत्तम ब्राह्मण, इष्टमित्र, बांधव इन के साथ बैठके भोजन करे॥</p>
+<p><em>Scan pages 155–188 of the <a href="https://archive.org/details/b30094884_0006">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p162-1">
+<p>को किंचित धूप देकर छेदने के कांटे से खूब छेद छेवे. फिर तांबे के कछईदार पात्र में&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>पछ घी डालके उन टुकडों को डाल आंच पर रखके भून लेवे फिर पूर्वोक्त पेठे से निकाले हुए जल को कढाई में चढायके मिश्री २०० पल गेरके दुतारी चासनी करे. फिर इस में चूर्ण डाइने की औषध इस प्रकार छेवे. पीपल, सोंठ, जीरा ये ती- नों औषध दो दो पल तथा धनियां, पत्रज, इलायची, काली ामेरच, दालचीनी ये पांच औषध दो दो तोले लेवे सब को एकत्र चूर्ण कर प्रथम पेठे के टुकडे डाले फिर इस&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. कामलाकर्मविपाकः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. क्षयकर्मविपाकः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

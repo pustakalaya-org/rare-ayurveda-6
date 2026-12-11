@@ -1,0 +1,890 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0006-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. श्वासकर्मविपाकः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ब्रह्न्ननिघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बृहन्निघण्टुरत्नाकरपंचमभागविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अजीर्ण रोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मूर्च्छादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पानात्ययादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. दाहकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. उन्मादरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अपस्मारकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. वातव्याधिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. वातरक्तकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: श्वासकर्मविपाकः<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 श्वासकर्मविपाकः<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>तीसरा प्रकार</p>
+<p>पिशुनो नरकस्यांते जायते श्वासकासवान् ।</p>
+<p>घृतं तेन प्रदातव्यं सहस्रपलसंख्यया ॥</p>
+<p>अर्थ-पिशुन ( चुगलखोर ) मनुष्य प्रथम नरकों को भोगे पश्चात् नरक भोगने के श्वास और खांसीवाला होवे. उस के दूर करने को इस प्राणी को १००० पल अर्थात् चार सौ तोले घी का दान करे ॥</p>
+<p>श्वासनिदान</p>
+<p>महोर्ध्वच्छिन्नतमकक्षुद्रभेदैस्तु पंचधा।</p>
+<p>भिद्यते स महाव्याधिः श्वास एको विशेषतः ॥</p>
+<p>अर्थ-हिका श्वास का एक हेतु होने से हिका के अनन्तर श्वासरोग को कहते हैं. महाश्वास, ऊर्ध्वश्वास, छिन्नश्वास, तमकश्वास और क्षुद्रश्वास इन भेदों से एक श्वासरोग पांच प्रकार का है ॥</p>
+<p>प्रायूप</p>
+<p>प्रायूपं तस्य हृत्पीडा शूलमाध्मानमेव च।</p>
+<p>आनाहो वऋवैरस्यं इांखनिस्तोदु एव च ॥</p>
+<p>अर्थ-हृदय दूखे, शूल होय, अफरा होय, पेट तनासा होय, कनपटी दूखे, मुख में रस का स्वाद आवे नहीं यह इवासरोग का पूर्वरूप है ॥</p>
+<p>संप्राप्ति</p>
+<p>यदा स्रोतांसि संरूध्य मारुतः कफपूर्वकः ।</p>
+<p>विष्वग्वजति संरुद्धस्तदा श्वासं करोति सः॥</p>
+<p>अर्थ-सर्व देह में विचरनेवाला पवन जब कफ से मिलकर प्राण, अन्न, उदक वहनेवाछी सब नसों के मार्ग को रोक देवे तब पवन फिरने से रुककर श्वासरोग को प्रकट करे॥</p>
+<p>सामान्यांचांकेत्सा</p>
+<p>यर्तिकचित्कफवातन्नमुष्णं वातानुलोमनम् । भेषजं पानमन्नं</p>
+<p>वा हिकाश्वासेषु तद्धितम् ॥ हिकाइवासातुरे पूर्व तैलाके स्वेद</p>
+<p>इष्यते । ऊर्ध्वाधः शोधनं वह्नेर्दुर्बले शमनं मतम् ॥</p>
+<p>अर्थ-जो कुछ कफ वादी के नाशक, गरम, वादी को अनुलोमन करनेवाले औषध, पान और अन्न है वह सब हिचकी और इवास रोग पर देवे अथवा हिचकी और श्वास ये रोग जिस के हैं उस के प्रथम देह में तेल की मालिस करके पसीने निकाले और वमन तथा अग्निदीपनकत्रीं किया करे ॥</p>
+<p>दूसरा प्रकार</p>
+<p>स्नेहबस्तिमृते केचिदूर्ध्वं चाधश्व शोधनम् । मृदुप्राणवतां श्रेष्ठं</p>
+<p>इवासिनामादिशांति हि ॥ सर्वेषु इवासरोगेषु वातश्चेष्मनिबई-</p>
+<p>णम् । विद्धीत विधिं विद्वानादौ स्वेदं मृदुं तथा ॥</p>
+<p>अर्थ-स्नेहन और बस्तिकर्म इन के विना ऊर्ध्वाध अर्थात ऊपर नीचे शोधन करना अल्पप्राणवाछे ( निर्बछों ) को उत्तम है. संपूर्ण श्वासरोगों में वात और कफ के नाशक यत्न करने चाहिये तथा प्रथम विद्वान् वैद्य को उचित है कि मृदु स्वेदन कर्म करे॥</p>
+<p>महाइवासलक्षण</p>
+<p>उदूयमानवातो यः इाब्दवदुःखितो नरः । उच्चैः श्वसिति संरुद्धो</p>
+<p>मत्तर्षभ इवानिशम् ॥ प्रनष्टज्ञानविज्ञानस्तथा विभ्रांतलोच-</p>
+<p>नः। निवृत्ताक्ष्याननो बद्धमूत्रवर्चाविज्ञीर्णवाक् ॥ दुर्घि प्रश्वसितं</p>
+<p>चास्य दूराद्विज्ञायते भृज्ञम् । महाश्वासोपसृष्टस्तु क्षिप्रमेव</p>
+<p>विपद्यते॥</p>
+<p>अर्थ-जिस का वायु ऊपर को जायके प्राप्त हो ऐसा मनुष्य दुःखित होकर मु- ख से शब्दयुक्त श्वास को निकाले, ऊंचे स्वर से अथवा जैसे मतवाला बैल शब्द करे उस प्रकार रात्रिदिन श्वास से पीडित होय उस का ज्ञान विज्ञान जाते रहे, नेत्र चंचल होय और जिस का श्वास लेने में नेत्र और मुख फट जाय, मल मूत्र बन्द हो जाय, बोला जाय नहीं अथवा बोले तौ मन्द बोले, मन खिन्न होय और जिस का श्वास दूर से सुनाई देय यह महाश्वास जिस पुरुष को होय वह तत्काल मरण को प्राप्त होय ॥</p>
+<p>शृंग्यादि चूर्ण</p>
+<p>शृंगी कटुत्रिकफलत्रयकंटकारी भार्ङ्गी च पुष्करजटालवणानि</p>
+<p>पच। चूर्ण पिबेद्शिशिरेण जलेन हिकाश्वासोर्ध्ववातकसनाह-</p>
+<p>चिषु प्रशस्तम्॥</p>
+<p>अर्थ-कांकडासिंगी, सोंठ, मिरच, पीपछ, हरड, बहेडा, आंवछा, कटेरी, भारंगी, पुहकरमूल, जटामांसी, सेंधानिमक, संचरनिमक, बिडनिमक, कचियानिमक और सामुद्रानिमक इन का चूर्ण करके गरम जल से पीवे तो हिचकी, श्वास, ऊर्ध्ववात, खांसी और अरुचि इन को नाश करे ॥</p>
+<p>शुंव्यादि चूर्ण</p>
+<p>शुंठीकणामरिचनागदुलं त्वगेलाचूर्णं कृतं कमविवर्धितमूर्ध्व-</p>
+<p>मंत्यात् । खादेदिदं समसितं गुदजामिमांद्यकासारुचिश्वसनकं-</p>
+<p>ठहृदामयेषु॥</p>
+<p>अर्थ-सोंठ, पीपल, काली मिरच ४, पान ३, तज २, इलायची १ कम से लेवे सब का चूर्ण करके बराबर की मिश्री मिलावे इस के भक्षण करने से बवासीर, मंदाग्रि, खांसी, अरुचि, श्वास, कंठरोग और हृदयरोग ये दूर हों ॥</p>
+<p>मर्कटीचूर्ण</p>
+<p>मर्कटीनां तु बीजानां चूर्णं माक्षिकसर्पिषा।</p>
+<p>प्रलिह्यात्प्रातरुत्थाय श्वासार्तः स्वास्थ्यमाप्रुयात् ॥</p>
+<p>अर्थ-कौंच के बीजों के चूर्ण को सहत और घी में मिलायके प्रातःकाल सेवन करे तो श्वास से पीडित प्राणी सुखी होय ॥</p>
+<p>श्राव्यादि चूर्ण</p>
+<p>राठी भार्ङ्गी वचा व्योषपथ्यारुचककट्फलम्।</p>
+<p>तेजोह्वा पौष्करं शृंगी सक्षौद्रं श्वासकासहत् ॥</p>
+<p>अर्थ-कचूर, भारंगी, वच, सोंठ, मिरच, पीपछ, हरड छोटी, संचर निमक, कायफल, तेजबल, पुहकरमूल और कांकडासिंगी इन के चूर्ण के सहत में मिला- यके चाटे तो पचास खांसी का नाश होय ॥</p>
+<p>गुडादि लेह</p>
+<p>गुडोषणा निज्ञा रारुना द्राक्षा मागधिकाः समाः ।</p>
+<p>तैलेन चूर्णिता लीढास्तीव्रश्वासनुदः स्मृताः ॥</p>
+<p>अर्थ-गुड, काली मिरच, हलदी, रास्ना, मुनका दाख और पीपल इन सब को समान भाग छेकर चूर्ण करे इस को तेल में मिलायके सेवन करे तो तीव श्वास का नाश करे॥</p>
+<p>भाङ्गर्चादि चूर्ण</p>
+<p>आर्ङीनागरयोइचूर्णे लीढमाईकवारिणा।</p>
+<p>श्वासं निहंति दुर्धर्षे पंचानन इव द्विपम् ॥</p>
+<p>अर्थ-भारंगी और सोंठ इन दोनों के चूर्ण को अदरख के रस से सेवन करे तो घोर दुर्घर भी श्वासरोग का नाश करे. जैसे सिंह हाथी को नष्ट करता है ॥</p>
+<p>ऊर्ध्वंश्वासानिदान</p>
+<p>ऊर्ध्वं श्वसिति योत्यर्थं नच प्रत्याहरत्यधः । श्लोष्मावृतमुख-</p>
+<p>श्रोताः कुद्धगंधवहार्दितः ॥ ऊर्ध्वदृष्टिर्विपरुयंश्च विश्रांताक्ष</p>
+<p>इतस्ततः । प्रमुग्नन्वेदनार्तश्च शुष्कास्योरतिपीडितः ॥</p>
+<p>अर्थ-बहुत देर पर्यंत ऊंचा इवास छेय नीचे आवे नहीं, कफ से मुख भर जाय तथा और सब नाडी के मार्ग कफ से बन्द हो जांय, कुपित वायु से पीडित होय, ऊपर को नेत्र कर चंचल दाष्टि से चारों ओर देखे, मूर्छा से और पीडा से अत्यंत पीडित होय, मुख सूखे तथा बेहोश होय यह ऊर्ध्वश्वास के छक्षण हैं ॥</p>
+<p>इवास नीचे न ओन का कारण</p>
+<p>ऊर्ध्वःश्वासे प्रकुपिते ह्यधःश्वासो निरुध्यते ।</p>
+<p>मुह्यतस्ताम्यतश्चोर्ध्वं श्वासस्तस्यैव इंत्यसून्॥</p>
+<p>अर्थ-ऊपर का श्वास कुपित होने से नीचे का श्वास बन्द होय अर्थात हृदय में रुक जाय अथवा इवास कहिये वायु सो खाली नीचे नहीं उतरे तब मनुष्य को मोह होय, ग्लानि होय ऐसे पुरुष के ऊर्ध्वञ्वास प्राण का हरण करे ॥</p>
+<p>दुल्हरीचूर्ण</p>
+<p>दुल्हरी सैधवं मांसी लवणं च सुवर्चलम् । त्रिकटु ब्रह्मदंडी च</p>
+<p>त्रिफलैरण्डमुलिका ॥ पीतमुष्णांभसा कासमुर्ध्वञ्वासं निवार-</p>
+<p>येत् । बिडादिलवणं सर्वे मासं श्लक्षणं विचूर्णितम् ॥</p>
+<p>अर्थ-दुल्हरी, सैंधानिमक, जटामांसी, निमक, संचरानिमक, सोंठ, मिरच, पीपल, ब्रह्मदंडी, हरड, बहेडा, आंवला और अंड की जड इन के चूर्ण को गरम जल के साथ पीवे तो ऊर्ध्वश्वास को दूर करे अथवा बिडादि संपूर्ण छवणों को एक महिने पर्यंत बारीक पीसके गरम जल के साथ सेवन करे तो उक्त रोग दूर हो ॥</p>
+<p>शुंख्यादि चूर्ण</p>
+<p>शुंठीदारुकणाचूर्णं पीतमुष्णांभसा समम् ।</p>
+<p>ऊर्ध्वश्वासहरं किंवा शुंठीपिप्पलिचूर्णकम् ॥</p>
+<p>अर्थ-सोंठ, देवदारु, पीपल इन के अथवा सोंठ और पीपल इन के चूर्ण को गरम जल के साथ पीवे तो ऊर्ध्वश्वास को दूर करे॥</p>
+<p>शिलाद्यवलेह</p>
+<p>शिलाहिंगुविडंगं च मरिचं कुष्ठसैंधवम् ।</p>
+<p>मध्वाज्याभ्यां लिहेत्कर्षं श्वासकासकफापहम् ॥</p>
+<p>अर्थ-शिलाजीत, हींग, वायविडंग, काली मिरच, कूठ और सेंधानिमक इन के चूर्ण को सहत और घी में मिछाय एक कर्ष सेवन करे तो श्वास, खांसी और कफ इन को नाश करे ॥</p>
+<p>विडंगादि चूर्ण</p>
+<p>विडंगं पिप्पछी चैछा त्वचं च प्रतिकर्षकम् । द्विकर्षमरिचं चूर्णं</p>
+<p>नागरं च चतुः पल्लम् ॥ सर्वेंस्तुल्या सिता योज्या कर्षमात्रं च</p>
+<p>भक्षयेत् । श्वासकासज्वरप्रीहपांडुरोगज्वरापहम् ॥</p>
+<p>अर्थ-वायविडंग, पीपल, इलायची और दालचीनी प्रत्येक तोले तोले भर,काली मिरचर तोले और सोंठ १६ तोले सब का चूर्ण करे और सब चूर्ण की बराबर मिश्री मिछावे वो एक तोछे नित्यप्रति खाय तो इवास, खांसी, ज्वर, श्लीहा और पांडुरोग इन को नाश करे॥</p>
+<p>दुाडिमादिचूर्ण</p>
+<p>दाडिमं नागरं हिंगु कृष्णा च ऌवणं समम्।</p>
+<p>आम्छवेतससंयुक्तं श्वासत्हद्रोगजिद्भवेत् ॥</p>
+<p>अर्थ-अनारदाना, सोंठ, हींग,पीपर, निमक और अमलवेत ये सब औषध समान भाग छेवे इन का चूर्ण करके खाय तो इवास, खांसी और हृदयरोग इन का नाश करे॥</p>
+<p>विडंगादिचूणें</p>
+<p>विडंगं पिष्पर्छा हिंगु साजिसैंधवनागरम् । रास्नया च समं चूर्ण</p>
+<p>कर्षमद्याद्धृतमु ॥ कफश्वासहरं ख्यातं विडंगादि च नामकम् ॥</p>
+<p>अर्थ-वायविडंग, पीपछ, हींग, अजमायन, सेंधानिमक, सोंठ और रास्ना इन का समान भाग चूर्ण कर १ तोछे की मात्रा घी में मिछायके देवे तो कफ और इवास इन का नाश करे इस को विडंगादि चूर्ण कहते हैं॥</p>
+<p>आईकस्वरस</p>
+<p>एक एवाईकरसः समधु श्वासकासजित्।</p>
+<p>रतिवछभचांपेयचापचारुकलेवरे ॥</p>
+<p>अर्थ-हे रतिवळ्ळभचांपेयचापचारुकलेवरे ! एक ही अदरख का रस सहत डालके पीने से इवास और खांसी का नाश करे ॥</p>
+<p>अक्षकवल</p>
+<p>रावणस्य सुतो हन्यान्मुखवारिजधारितः ।</p>
+<p>श्वसनं कसनं वापि तमिवानिलनंदनः ॥</p>
+<p>अर्थ-रावण का सुत ( अक्ष अर्थात् बहेडा ) मुख में रखने से इवास और खांसी को नाश करे जैसे तं ( अक्षकुमारं ) अर्थात् अक्षकुमारको अनिलनंदन हनुमान् नाश करते भये ॥</p>
+<p>आटरूषरस</p>
+<p>आटरूपरसो गव्यनवनीतेन पाचितः।</p>
+<p>तेन त्रिफलजं चूर्णं भक्षितं श्वासवारकम् ॥</p>
+<p>अर्थ-अडूसे के रस को गों के मक्खन में मिलायके औटावे जब रस जलके केवछ घृतमात्र रहे तब उतारके इस में त्रिफले का चूर्ण मिलायके सेवन करे तो इवास को दूर करे ॥</p>
+<p>छिन्नश्वासनिदान</p>
+<p>यस्तु श्वसिति विच्छिन्नं सर्वप्राणैर्निपीडितः । न वा श्वसिति</p>
+<p>दुःखातों मर्मभेद्रुजार्द्तिः ॥ आनाहस्वेदुमूर्छातों दुह्यमानेन</p>
+<p>बस्तिना । विषुताक्षः परिक्षीणः श्वसन् रक्तैकछोचनः॥विचेताः</p>
+<p>परिशुष्कास्यो विवर्णः प्रलपन्नरः । छिन्नश्वासेन विच्छिन्नः</p>
+<p>स शीघं विजहात्यसून् ॥ अर्थ-जो पुरुष ठहर ठहर कर जितनी शक्ती उतनी शक्ति से श्वास को त्याग करे, अथवा छेश को प्राप्त हो, श्वास को नहीं छोडे और मर्म कहिये हृद्यवस्ती ( मूत्रस्थान ) और नाडियों को मानों कोई छेदन करे ऐसी पीडा होय, पेट का नेत्र चलायमान होय, अथवा नेत्र आंसुओं से भरे होय, श्वास लेते लेते थक जाय, तथा श्वास छेते छेते एक नेत्र छाछ हो जाय, ( यह व्याधी के प्रभाव से होय है दोष के प्रभाव से होय तौ दोनों हो जाय ) उद्वित्र चित्त हो जाय, मुख सूखे, देह का वर्ण पऌट जाय, बकवाद करे, संधि के सब बंध शिथिल हो जाय, इस छिन्न- श्वास करके मनुष्य शीघ्र प्राण का त्याग करे ॥</p>
+<p>तमकश्वासके लक्षण</p>
+<p>प्रतिलोमं यदा वायुः स्रोतांसि प्रतिपद्यते । श्रीवां शिरश्च संगृह्य</p>
+<p>शेष्माणं समुद्रीयं च ॥ करोति पीनसं तेन रुद्धो घुर्घुरकं तथा ।</p>
+<p>अतीव तीव्रवेगेन श्वासं प्राणप्रपीडकम् ॥ प्रताम्यति स वेगेन</p>
+<p>त्रस्यते सत्निरुध्द्यते । प्रमोहं कासमानश्च स गच्छति मुहुर्मुहुः॥</p>
+<p>श्रेष्मणा मुच्यमानेन भृशं भवति दुःखितः । तरुयैव च विमो-</p>
+<p>क्षांते मुहूर्त रुभते सुखम् ॥ तथास्योद्वंसते कंठः कुच्छाच्छ-</p>
+<p>कोति भाषितम्। न चापि निद्रां छभते ज्ञयानः श्वासपीडितः॥</p>
+<p>पार्श्वे तस्यावगृहाति ज्ञयानस्य समीरणः । आसीनो लभते</p>
+<p>सौख्यमुष्णं चैवाभिनंदति॥ उच्छिताक्षो छलाटेन स्विद्यता</p>
+<p>भृशमार्तिमान् । विशुष्कास्यो बहुश्वासो मुहुश्वेवावधम्यते ॥</p>
+<p>मेघांबुज्ञीतप्राग्वातैः श्रेष्मलैश्च विवर्धते ॥ स याप्यस्तमक-</p>
+<p>इवासः साध्यो वा स्यान्नवोत्थितः ॥</p>
+<p>अर्थ-जिस काल में शरीर की पवन उलटी गति से नाडियों के छिद्र में प्राप्त है।कर मस्तक तथा कंठ का आश्रय कर कफसंयुक्त होय, तब कफ से रुककर अति- वेगपूर्वक कंठ में घुर घुर शब्द करे और मस्तक में पीनसरोग करे और अत्यन्त तीववेग से हृदय को पीडा का करनेवाला ऐसा श्वास को उत्पन्न करे, उस इवास के वेग से मूर्चिंछत होय, त्रास को प्राप्त होय, चेष्टारहित होय और खांसी के उठने से बडे मोह को वारंवार प्राप्त होय और जब कफ छूटे तब दुःख होय और कफ छूटने के बाद दो घडी पर्यन्त सुख पावे, कंठ में खुजली चले, बडे कष्ट से बोले, इवास की पीडा से नींद न आवे, सोवे तौ वायु से पसवाडों में पीडा होय, बैठे ही चैन पडे और गरमी के पदार्थ से खुश होय, नेत्रों में सूजन होय, छछाट में पसीना आवे, अत्यन्त पीडा होय, मुख सूखे, वारंवार इवास और वारंवार हाथीपर बैठने के सहश सर्व देह चलायमान होवे, यह श्वास मेघ के वर्षने से, शीत से, पूरव की पवन से और कफकारक पदार्थ इन के सेवन करने से बढे है यह तमकइवास याप्य है. यदि नया प्रगट भया होय तौ साध्य होय है ॥</p>
+<p>प्रतमकनिदान</p>
+<p>ज्वरमूच्छांपरीतस्य विद्यात्प्रतमकं तु तम् । उदावर्त्तरजोजीर्ण-</p>
+<p>किन्नकायनिरोधनः ॥ तमसा वर्धतेऽत्यर्थं ज्ञीतैश्वाज्यु प्रज्ञाम्य-</p>
+<p>ति । मजनस्तमसीवास्य विद्यात्प्रतमकं तु तम् ॥</p>
+<p>अर्थ-इस तमकश्वास में श्वास, ज्वर और मूच्छी ये दोनों लक्षण होने से इस को प्रतमक श्वास कहते हैं. उदावर्त, घूछ, आमादि, अजीर्ण, विदग्धान्न, मछ, मूत्रादि वेग के रोकने से अथवा किन्नकाय कहिये वृद्ध मनुष्य और निरोध कहिये वेगरोध इन कारणों से प्रगट भई जो इवास सो अंधकार से अथवा तमोगुण से अत्यन्त बढे और शीतल उपचार से शीघ्र शांति हो जाय, इस श्वास के योग से रोगी को अन्धकार में बुडासदृश मालूम होय, इस को प्रतमकर्वास ऐसे कहते हैं ॥</p>
+<p>सव्यादि चूर्ण</p>
+<p>सठी पुष्करजीवंती त्वङ्मुस्तं पुष्कराह्यम्। सुरसातामलक्ये-</p>
+<p>लापिपल्यागरुनागरम् ॥ वालुकं च समं चूर्णं कुत्वा द्विगुणज्ञ-</p>
+<p>र्करम् । सर्वथा तमकश्वासे हिकायां च प्रयोजयेत् ॥</p>
+<p>अर्थ-कचूर, कमलकंद, गिलोय, दालचिनी, नागरमोथा, पुहकरमूल, तुलसी, भूयआंवला, इलायची, पीपल, काली अगर, सोंठ और भीमसेनी कपूर इन को समान भाग छे चूर्ण करे और सब चूर्ण से दूनी मिश्री मिछावे. यह चूर्ण प्राय: तमक- इवास और हिचकी इनपर देवे ॥</p>
+<p>व्यात्रीजीरकादिगुटिका</p>
+<p>व्यात्रीजीरकधात्रीणां चूर्णं मधुयुतं छिहेत् ।</p>
+<p>ऊर्घ्ववातमहाश्वासतमकेमुंच्यते क्षणात् ॥</p>
+<p>अर्थ-कटेरी, जीरा और आंवला इन तीन औषधों का चूर्ण करके सहत में मिला- यके चाटे तो ऊर्ध्ववायु, महाइवास और तमकइवास ये रोग क्षणमात्र में दूर हो ॥</p>
+<p>क्षुद्रावलंह</p>
+<p>व्यात्रीज्ञतं स्यादभयाज्ञतं च द्रोणे जलस्य प्रपचेत्कषायम्।</p>
+<p>तु लाप्रमाणेन गुडेन युक्तं पक्त्वाभयाभिः सह ताभिरत्र ॥ शीते</p>
+<p>क्षिपेत्षण्मधुनः पलानि पलानि च त्रीणि कटुत्रयस्य । त्वक्-</p>
+<p>पत्रकैलाकरिकेसराणां चूर्णात्पलं चोति विदेहदृष्टः ॥ क्षुद्रावले-</p>
+<p>हः कफजान्विकारान्सश्वासञ्चोपानपि पंच कासान्। हिकामुरो-</p>
+<p>रोगमपस्मृतिं च इत्वा विवृद्धिं कुरुतेऽनलस्य ॥</p>
+<p>अर्थ-कटेरी और हरड प्रत्येक सौ सौ तोले लेवे इन को १०२४ तोले जल में डालके काढा बनावे फिर इस को छानके उस में ४०० तोले गुड मिलायके पक करी हुई हरड मिलायके फिर पक करे जब शीतल हो जावे तब २४ तोले सहत और सोंठ, मिरच, पीपछ ये प्रत्येक चार २ तोछे, दाछचीनी, पत्रज, इछायची, नागकेशर ये प्रत्येक एक २ तोले मिलायके अवलेह बनावे इस को क्षुद्रावलेह कहते हैं यह विदेह नामक आचार्य ने प्रथम देखा है. यह कफविकार, इवास, शोष, खांसी, हिचकी, छाती का रोग तथा अपस्मार ( मृगी का रोग )इन का नाशक और आग्ने को दीपन करे है।</p>
+<p>कंटकार्यावलेह इवासकासोंपर</p>
+<p>कंटकारीतुलां नीरद्रोणे पक्तवा कषायकम् । पाद्ञोपं गृहीत्वा</p>
+<p>च तस्मिञ्चूर्णानि दापयेत् ॥ पृथक् पलानि चैतानि गुडूची-</p>
+<p>चव्यचित्रकाः । मुस्तं कर्कटश्रंगी च व्यूषणं धन्वयासकः ॥</p>
+<p>भार्ङ्गी रास्ना सठी चैव शर्करा पछविंशतिः । प्रत्येकं च पछा-</p>
+<p>न्यष्टौं प्रद्याद्वृततैलयोः ॥ पक्त्वा लेहत्वमानीय ज्ञीते मधुप-</p>
+<p>लाष्ट्रकम् । चतुःपलं तुगाक्षीर्याः पिप्पलीनां चतुःपलम् ॥ क्षि-</p>
+<p>हवा निद्यात्सुदृढे मृन्मये भाजने शुभे । छेहोयं हंति हिकार्ति-</p>
+<p>इवासकासानझोषतः ॥</p>
+<p>अर्थ-कटेरी ४०० तोले ले जब कूट करके २०२४ तोले जल में डालके औटावे जब चतुर्थांश जल रहे तब उतारके कपडे से छान लेवे. फिर गिलोय, चव्य, चित्रक, नागरमोथा, काकडासिंगी, सोंठ, मिरच, पीपल, धमासा, भारंगी, रास्ना और कचूर ये बारह औषध एक एक पछ छेवे; सब का चूर्ण करके उस काढे में डाछ देवे. और मिश्री २० पछ मिछावे. वी ८ पछ और सरसों का तेछ आठ पछ इन सब को काढे में मिलायके फिर औटायके अवलेह बनांय लेवे फिर शीतल होने पर सहत ८ पछ मिछावे. इस को दृढ चीनी के अथवा ईभ्रतवान् आदि उत्तम पात्र में भरके धर रखे चार पछ इन का चूर्ण भी उसी अवलेह में मिलाय देवे फिर वंशलो- चन ४ पल पीपल इस में से बलाबल विचारके रोगी नित्यमति सेवन करे तो हिचकी तथा सर्व प्रकार के इवास रोग और खांसी ये दूर हो ॥</p>
+<p>क्षुद्रुश्वासनिदान</p>
+<p>रूक्षायासोद्भवः कोष्ठे क्षुद्रो वातमुदीरयेत् । क्षुद्रश्वासेन सो-</p>
+<p>ऽत्यर्थ दुःखेनांगप्रवाधकः ॥ हिनस्ति न स गात्राणि न च</p>
+<p>दुःखं यथेतरे। न च भोजनपानानि निरुणद्वचुचितां गतिम्॥</p>
+<p>नेंद्रियाणां व्यथां चापि कांचिदापादयेद्रुजम् । स साध्य उक्तो</p>
+<p>बलिनः सर्वे चाव्यक्तलक्षणाः ॥ क्षुद्रः साध्यतमस्तेषां तमकः</p>
+<p>क्षद्र उच्यते॥</p>
+<p>अर्थ-रूखा पदार्थ खाने से, अम के करने से, प्रगट भई जो क्षुट्र इवास सो पवन को ऊपर छे जाय यह क्षुद्रश्वास अत्यन्त दुःखदायक नहीं है. तथा अंगों को कुछ विकार नहीं करे, जैसे ऊर्ध्व श्वासादिक दुःखदायक है ऐसे यह नहीं है और भोजन- पानादिकों की उचित गति को बन्द नहीं करे और इन्द्रीन को भी पीडा नहीं करे और कोई रोग को भी नहीं प्रगट करे. यह क्षुद्रश्वास साध्य कहा है. बलवान् पुरुष के सब महाइवासादिकों के लक्षण प्रगट न होय तौ साध्य है, तिन में भी क्षुद्र इवास अत्यंत साध्य है, और तमक को क्षुद्र कहते हैं अथवा "तमकः क्षुद्र उच्यते" इस ज- गह “ तमक: कुच्छ उच्यते ” ऐसा भी पाठ कोई कहते हैं. उस का अर्थ यह है कि तमक कुच्छ्रसाध्य है महान्, ऊर्ध्व और छिन्न ॥</p>
+<p>असाध्यऌक्षण</p>
+<p>त्रयः श्वासा न सिध्यांति तमको दुर्बछस्य च । कामं प्राण-</p>
+<p>हरा रोगा बहवो न तु ते तथा ॥ यथा श्वासश्च हिका च हरतः</p>
+<p>प्राणमाशु च ॥</p>
+<p>अर्थ-ये तीन इवास सम्पूर्ण लक्षणयुक्त साध्य नहीं है और निर्बल पुरुष के तमकर्वास भी साध्य नहीं होय. प्राण हरण करनेवाळे ऐसे सन्निपात ज्वराद्कि रोग बहुत से हैं सो ठीक है. परंतु इवास और हिचकी ये जैसे जल्दी प्राण हरण करते हैं ऐसे और ज्वरादिक नहीं करे ॥</p>
+<p>सामान्य उपचार</p>
+<p>श्वासहिकातुरं प्रायः स्निग्धैः स्वेदेरुपाचरेत् । युक्तैर्छवणतैला-</p>
+<p>भ्यां तैरस्य यथितः कफः ॥ इवासो विख्यमायाति मारुतश्चो-</p>
+<p>पञाम्यति । स्निग्धं ज्ञात्वा ततश्चैनं भोजयेच रसौदनम् ॥</p>
+<p>अर्थ- इवास और हिचकी इन से आतुर प्राणी को सेंधव, निमक और तेल इन से स्निग्ध ऐसा पसीने निकालने का उपचार करे इस प्रकार करने से उस मनुष्य का गाठदार जो कफ हो गया है वो पतछा होकर इवास का नाइा करे और वादी को शमन करे फिर वह मनुष्य स्निग्ध हुआ जानके इस को मांसरस और भात भोजन करावे॥</p>
+<p>शृंगवेररस</p>
+<p>स्वरसं शृंगबेरस्य माक्षिकेण समन्वितम् ।</p>
+<p>पाययेच्छासकासन्नं प्रतिइयायकफापहम्॥</p>
+<p>अर्थ-अद्रख का स्वरस सहत डालके पिलावे तो इवास, खांसी, पीनस और कफ इन को नाश करे॥</p>
+<p>बिभीतकावलेह</p>
+<p>प्रस्थं विभीतकानामस्थि विना साधयदेजामूत्रे ।</p>
+<p>अयमेव लेहो लीढो मधुसहितः श्वासकासघ्रः ॥</p>
+<p>अर्थ-एक सेर भिलावे की छाल को बकरी की मूत्र में पचावे जब सिद्ध हो जावे तब इस में सहत डालके चाटे तो इवास और खांसी ये दूर हो ॥</p>
+<p>द्राक्षाद्यवलेह</p>
+<p>दाक्षां हरीतकीं मुस्तां कर्कटाख्यां दुरालभाम् ।</p>
+<p>सर्पिर्मधुभ्यां विलिहन् श्वासान् हांते सुदारुणान् ॥</p>
+<p>अर्थ-दाख, हरड, नागरमोथा, कांकडासिंगी और धमासा इन की अवलेह सहत और घी डालके बनावे इस को भक्षण करने से घोर भयंकर रवास दूर हो ॥</p>
+<p>दर्शमूला यवागू</p>
+<p>दुशमुलीसठीरास्नापिप्पलीविश्वपौष्करैः । शृंगी तामलकी</p>
+<p>भार्ङ्गी गुडूचीनागरामिभिः ॥ यवाग्रं विधिना सिद्धां कषायं</p>
+<p>वा पिबेन्नरः । इवासत्हद्र महपाइर्वातिहिकाकासप्रज्ञांतये ॥</p>
+<p>अर्थ-द्रामूल, कचूर, रास्ना, पीपल, सोंठ, अंड की जड, काकडासिंगी, भय- आंवला, भारंगी, गिलोय, सोंठ और चित्रक इन औषधों से करी हुई कांजी को पीवे अथवा काढा करके पीवे तो इवास, त्टद्यव्यथा, पसली की पीडा, हिचकी और खांसी इन की शांति होय ॥</p>
+<p>दुशमूलकाढा</p>
+<p>दुरामूलस्य वा काथः पौष्करेणावचूर्णितः ।</p>
+<p>श्वासकासप्रज्ञामनः पाइर्वज्ञूलविनाज्ञनः ॥</p>
+<p>अर्थ-दरामूल का काढा करके उस में पुहकरमूल का ( अथवा अंड की जड का ) चूर्ण डालके पीवे तो श्वास, खांसी और पसली की पीडा ये नष्ट होवे ॥</p>
+<p>रंभादिकुसुमपान</p>
+<p>रंभाकुंदशिरीषाणां कुसुमं पिप्पलीयुतम्।</p>
+<p>पिष्टा तंदुलतोयेन पील्वा श्वासमपोइति ॥</p>
+<p>अर्थ-केला का फूल और कुंद का फूल तथा शिरस का फूल इन तीनों पुष्पों में पीपल मिलायके चावलों के धोवन से पीसके पीवे तो इवास नष्ट होवे ॥</p>
+<p>कटुतैलेन संयुक्तो गुडो यावन्न सेवितः ।</p>
+<p>तावन्न र्यति किं श्वासः पीयूषमधुराधरे ॥</p>
+<p>अर्थ-जबतक सरसों का तेल और गुड को यह प्राणी सेवन नहीं करता है पीयूषमधुराधरे ! क्या इस का श्वासरोग नष्ट होता है कदापि नहीं ॥</p>
+<p>शृंग्यादिचूर्ण</p>
+<p>शृंगीमहौषधकणाचनपुष्कराणां चूर्णं इाठीमरिचयोश्च सितावि-</p>
+<p>मिश्रम्। क्राथेन पीतममृतावृषपंचमूल्याः श्वासं ज्यहेण विनि-</p>
+<p>हांती हि घोररूपम् ॥</p>
+<p>अर्थ-काकडासिंगी, सोंठ, पीपछ, नागरमोथा, पुहकरमूछ, कचूर और काली मिरच इन का चूर्ण समान भाग लेकर करे. फिर गिलोय, अडूसा और पंचमूल इन का काढा करके चूर्ण मिलाय तथा मिश्री डालके पीवे तो बडा भारी घोररूप</p>
+<p>श्वास तीन दिन में नष्ट होय ॥</p>
+<p>शुंच्यादिकाढा</p>
+<p>अयि प्राणप्रिये जातिफऌछोहितछोचने ।</p>
+<p>शुंठीभार्ङ्गीकृतः काथः श्वासत्रासाय पाययेत् ॥ भारंगी इन का काढा करके पीवे ॥</p>
+<p>पंचमूलीयोग</p>
+<p>पंचमूली तु सामान्या पित्ते योज्या कनीयसी ।</p>
+<p>महती मारुते देया सैव देया कफाधिके ॥</p>
+<p>अर्थ-सामान्यता करके पित्त की श्वास में छघुपंचमूछ देवे और वातश्वास तथा कफश्वास पर बृहत्पंचमूछ देना चाहिये ॥</p>
+<p>कृष्मांडजिफाचूर्ण</p>
+<p>कूष्मांडकशिफाचूर्ण पीतं कोष्णेन वारिणा।</p>
+<p>र्शात्रं शमयति श्वासं कासं चापि सुदारूणम् ॥</p>
+<p>अर्थ-पेठे की जड के चूर्ण को गरम जल के साथ पीवे तो घोर दारुण इवास और खांसी शीघ्र शमन होवे ॥</p>
+<p>हरिद्राद्यवलेह</p>
+<p>हरिद्रामरिचं द्राक्षां कणां रास्नां इठीं गुडम् ।</p>
+<p>कटुतैलं लिहन्हन्याच्छासान्प्राणहरानपि॥</p>
+<p>अर्थ-हरदी, मिरच, दाख, पीपल, रास्ना, कचूर और गुड इन का चूर्ण सरसों के तेल में मिलायके चाटे तो प्राणों के नाश करनेवाली भी इवास का नाश होवे ॥</p>
+<p>भाङ्गीगुड</p>
+<p>शंतं संगृह्य भाङ्गचांस्तु द्शमुल्यास्तथा शतम् । शतं हरीत-</p>
+<p>कीनां च पचेत्तीये चतुर्गुणे ॥ पादावज्ञोषे तस्मिस्तु रसे वस्त्र-</p>
+<p>निपीडिते । आलोद्य च तुलां पूतां गुडस्याप्यभयां पुनः॥पुनः</p>
+<p>पचेतु मुद्रमौ यावछेहत्वमेति तत्। ज्ञीते च मधुनस्तत्र पट् प-</p>
+<p>लानि विनिःक्षिपेत॥ त्रिकटुत्रिसुगंधं च पलमात्रं पृथक् पृथक्।</p>
+<p>यवक्षारं कर्षयुग्मं संचूर्ण्यं प्रक्षिपेत्ततः ॥ भक्षयेदुभयामेकां छे-</p>
+<p>हस्यार्धपछं तथा। श्वासं सुदारुणं हांति कासं पंचविधं तथा॥</p>
+<p>अर्शास्यरोचकं गुल्मं शकुद्रेदं क्षयं तथा । स्वरवर्णप्रदो होष</p>
+<p>जठराम्रेः प्रद्रीपनः ॥ नाम्ना भार्ङ्गीगुडः ख्यातो भिषग्भिः सक-</p>
+<p>र्ल्हमतः॥ जल में डालके औटावे जब चतुर्थांश रहे तब उतारके कपडे में छान लेवे फिर इस में ४०० तोले गुड डालके तथा औटाई हुई हरडों को डाल फिर मंदााग्रिपर रस को पचावे जब गाढी अवछेह हो जावें तब उतारके इस को शीतल कर लेवे और शीतल होने पर २४ तोले सहत और सोंठ, काली मिरच, पीपल, दाल- चीनी, इलायची तथा पत्रज ये प्रत्येक चार २ तोले ले जवाखार २ तोले इन सब का चूर्ण करके अवलेह में मिलाय देवे और कडछी से मिलायके एक कर देवे. तो यह अवलेह सिद्ध होवे. इस में से दो तोले अवलेह और उस में से १ हरड नित्य प्रातःकाल खाय तो बडा भारी भयंकर इवास, पांच प्रकार की खांसी, बवासीर, अरुचि, गोला, अतिसार और क्षय इन को नारा करे तथा स्वर और देह का वर्ण को उत्तम करनेवाला और अग्निदीपक ऐसा है. इस को भांगींगुड ऐसा कहते हैं यह सर्ववैद्यों को माननीय है ॥</p>
+<p>द्राक्षादिकाढा</p>
+<p>द्राक्षामृता नागरमुष्णतोयं कृष्णविपाकं बहुरोगनिन्नम् ।</p>
+<p>र्वासं च शूलं कसनं च मांद्यं जीर्णज्वरं चैव जयेच तृष्णाम् ॥</p>
+<p>अर्थ-दाख, गिलोय और सोंठ, इन के काढे में पीपल का चूर्ण डालके पीवे तो श्वास, शूल, खांसी, मंदाग्नि, अजीर्ण और प्यास इन को दूर करे ॥</p>
+<p>कुलित्थादिकाढा</p>
+<p>कुलित्थनागरख्यात्रीवासाभिः कथितं जलम्।</p>
+<p>पीतं पौष्करसंयुक्तं इवासकासनिवारणम् ॥</p>
+<p>अर्थ-कुल्थी, सोंठ, कटेरी, अडूसा और पुहकरमूल इन के काढे को पीवे तो इवास, खांसी इन को दूर करे॥</p>
+<p>देवदार्व्यादिकाढा</p>
+<p>देवदारुवचाव्यात्रीविरुवकट्फलपौष्करैः ।</p>
+<p>कृतः काथो जयत्याशु श्वासकासावशेषतः ॥</p>
+<p>अर्थ-देवदारु, वच, कटेरी, सोंठ, कायफल और पुहकरमूल इन का काढा करके देवे तो इवास और खांसी इन का शीघ्र निवारण करे ॥</p>
+<p>सिद्यादिकाढा</p>
+<p>सिंही निज्ञा सिंहमुखी गुडूची विश्वोपकुल्याभृगुजाघनानाम्।</p>
+<p>कृष्णामरीचैर्मिलितः कषायः इवासाटवीदुाह्पयोदु एषः ॥ इन का काढा कर उस में पीपछ और काली मिरच इन का चूर्ण डालके पीवे तो यह र्वासरूप वन के दहन करते अग्नि को मेघ के समान है ॥</p>
+<p>वासादिकाढा</p>
+<p>वासा हरिद्रा मगधा गुडूची भार्ङ्गी घना नागररिङ्गणीनाम् ।</p>
+<p>काथेन मारिच्यकणान्वितेन इवासः इामं याति न कस्य पुंसः॥</p>
+<p>अर्थ-अडूसा, हरदी, पीपल, गिलोय, भारंगी, नागरमोथा, सोंठ और कटेरी इन के काढे में काली मिरच और पीपल का चूर्ण डालके पीवे तो इस से किस मनुष्य की श्वास दूर नहीं हो ॥</p>
+<p>भाङ्गर्चादिलेह</p>
+<p>प्रलिह्यान्मधुसर्पिभ्यां भार्ङ्गी मधुकसंयुताम् ।</p>
+<p>पथ्यां तिक्ताकणाव्योषयुक्तां वा श्वासनाज्ञनीम् ॥</p>
+<p>अर्थ-भारंगी की जड, ज्येष्ठमध, हरीतकी, पीपल, कुटकी, सोंठ, काली मिरच, पीपल इन का चूर्ण सहत और घी डालके देवे तो श्वास का नाश करता है ॥</p>
+<p>गुडाद्यवलेह</p>
+<p>गुडदाडिममृद्वीकापिष्पर्छाविइवभेषजैः ।</p>
+<p>मातुलिंगरसं क्षौद्रं लीढं इवासनिवईणम् ॥</p>
+<p>अर्थ-गुड, अनारदाना, दाख, पीपल और सोंठ इन का चूर्ण बिजोरें के रस में देवे तो श्वासरोग को दूर करे ॥</p>
+<p>वासाद्यवलेह</p>
+<p>वासातुरुामष्टगुणे च नीरे विपाच्य तां पादजरेन साकम्। क्षु-</p>
+<p>ण्णाढकं तद्विपचेच्छिवानां खंडा प्रयोज्या सकलस्य तुल्या।।ततः</p>
+<p>समुत्तार्य पलानि चाष्टौ क्षौद्रस्य च द्वे किल वंज्ञाजायाः । क्षि-</p>
+<p>पेत्तथा मागधिकापलार्धं पलं चतुर्जातभवं प्रयोज्यम् ॥ योज्यं</p>
+<p>पलार्धं श्वसने च कासे क्षयेस्रपित्ते कफपीनसे च । हद्रोगका-</p>
+<p>इयें किल बिद्रधौ च उरःक्षते झोणितवांतिकोपे॥ अर्ध-अडूसा ४०० तोळे छे इस को कुछ कूटके ३२०० तोले जल में गेरके काढा करे जब जल चतुर्थांश रहे तब उतारके छान ले फिर इस में २७६ तोले हरड का चूर्ण डालके फिर पचावे जब गाढा हो जावे तब उतारके शीतल करे और इर तोछे सहत, वंशछोचन ८ तोछे, पीपछ २ तोछे तथा चातुर्जात ४ तोछे इन सब का चूर्ण करके मिछाय देवे फिर इस में से दो तोछे सेवन करे तो श्वास, खांसी, क्षय, रक्तापित्त, कफ, पीनस, हृद्यरोग, कुशता, विद्रधि रोग, उर:क्षत और रुधिर की वांति इन का नाश करे ॥</p>
+<p>सितादिचूर्ण</p>
+<p>सिताद्राक्षाकणाचूर्णं समांज्ञं तैरुपाचितम् ।</p>
+<p>अक्षितं दारुणं श्वासं निवर्तयति वेगतः ॥</p>
+<p>अर्थ-मिश्री, दाख और पीपल का चूर्ण इन को समान भाग ले चूर्ण को तेल में पचावे फिर इस के भक्षण करने से अतिदारुण श्वास के वेग को नाश करे ॥</p>
+<p>शिलाद्यवलेह</p>
+<p>शिलाव्योषभयाहिंगुमणिमंथविडंगकैः ।</p>
+<p>छेहः साज्यमधुः कासहिकाश्वासेषु इास्यते॥</p>
+<p>अर्थ-मनसिल, सोंठ, मिरच, पीपल, हरड, हींग, सेंधानिमक और वायविडंग इन का छेह सहत और घी इन के साथ देवे. यह श्वास, खांसी और हिचकी इन पर उत्तम है॥</p>
+<p>राजिकादिगुर्टी</p>
+<p>राजिकाक्षीरकंदश्च चपछा च रसोनकम् । ऊषणातिविषा देव-</p>
+<p>कुसुमं च विचूर्णितम् ॥ मार्कवार्ककुमारीभिर्निग्रुंडीमुंडिचि-</p>
+<p>त्रकैः । भावयित्वा पृथक्सर्वैः श्वासकासनिकंतनम् ॥</p>
+<p>अर्थ-राई, सपेद विदारीकंद, पांपछ, छहसन, काली मिरच, अतीस और लौंग इन का चूर्ण करके उस को भांगरे के रस, आंक का दूध, घीगुवार, निग्रुंडी, मुंडी और चित्रक इन प्रत्येक की भावना देवे फिर गोली बनाय ले यह गोली श्वास और खांसी इन का नाश करे ॥</p>
+<p>सूर्यावतरस</p>
+<p>सूतार्धं बलिमेकयाममाभितः कृत्वा रसैर्भर्द्येत्तद्वंद्वेन समं तु</p>
+<p>शुल्बजलदं लिहवा वटीयंत्रकैः । पक्त्वैकाहमथाहरन्निगदितो</p>
+<p>वछोन्मितः श्वासाजित्सूर्यावर्तरसोथ गंधमरिचैः साज्यः कफ-</p>
+<p>श्वासजित् ॥ खूब घोटे फिर इन दोनों की बराबर बहुत बारीक ताम्रपत्र छे उन पर छेप करके सं- पुट में रख घटीयंत्र से एक दिन पचावे फिर निकालके एक वछ गंधक, काली मिरच और वी इन के साथ देवे तो कफ, रुवास इन को नाश करे॥</p>
+<p>अमृतार्णवरस</p>
+<p>पारदं गंधकं शुद्धं मृतं छोहं च टंकणम् । रास्ना विडंगत्रि-</p>
+<p>फलादेवदारुकटुत्रयम् ॥ अमृता पद्मकं क्षौद्रं विषं तुल्यं सचू-</p>
+<p>णितम् । त्रिगुंजं श्वासकासात्तं सेवयेदमृतार्णवम् ॥</p>
+<p>अर्थ-पारा, गंधक, लोहभस्म, सुहागा, राख्ना, वायविडंग, त्रिफला, देवदारु, सोंठ, मिरच, पीपल, गिलोय, पद्माख, सहत, विष इन को समान भाग लेके चूर्ण करे इस को ३ रत्ती श्वास और खांसीरोगवाला सेवन करे इसे अमृतार्णव रस कहते हैं ॥</p>
+<p>श्वासहमाद्रिरस</p>
+<p>आच्छादितां शिलां ताम्रे द्रिगुणं वालुकाह्वये । पक्त्वा संचूर्ण्य</p>
+<p>गंधेशौ दिनार्ध तां पुनः पचेत् ॥ श्वासहेमाइिनामायं महाइवास-</p>
+<p>विनाजनः । वर्णवृद्धिकरो ह्येष सौवर्ण्यश्च न संज्ञयः ॥</p>
+<p>अर्थ-मनसिल को तामे की डिबी में भरके वालुकायंत्र में पचावे फिर उस डिबी के साथ चूर्ण करके उस में पारा, गंधक इन की कजली डालके फिर आधे दिन पचावे यह श्वासहेमाद्रिनामक रस महाश्वास को नाश करे इस में संदेह नहीं है॥</p>
+<p>उदयभास्कर</p>
+<p>धान्याश्रं सूतकं गंधं इवेतापामार्गजद्वैः । तुल्यांशं मर्द्येचायः-</p>
+<p>पात्रे पाचनकं पचेत् ॥ ऊर्ध्वलग्नं ततो शाह्यं रसो त्युद्यभा-</p>
+<p>स्करः । इवासं पंचविधं इंति गुंजाद्रयानुपानतः ॥ निष्केकं</p>
+<p>लेहयेचानु क्षौद्रेण कटुरोहिणीम् ॥</p>
+<p>अर्थ-धान्याम्रक लेके उस में पारा और गंधक अभ्रक के बराबर मिलायके सपेद ओंगा के रस से उस को खरल करके फिर डमरूयंत्र में भरके अग्नि देवे. फिर ऊपर के लगे हुए पारे को निकाल लेवे इस को उद्यभास्कर सूत कहते हैं यह २ रत्ती अनुपान के साथ देवे और ऊपर से सहत और कुटकी का चूर्ण चटावे तो पांच प्रकार के श्वासों को नष्ट करे ॥</p>
+<p>इवासकालेइवर</p>
+<p>मृतं वंगं मृतं छोहं मृतांकी मृतमश्रकम् । शुद्धसूतं तथा गंधं</p>
+<p>माक्षिकं हिंगुलं विषम् ॥ जातीफलं लवंगं च त्वगेलानागके-</p>
+<p>सरम्। उन्मत्तकस्य बीजानि जैपालं रात्रिदुर्लभम् ॥ एतानि स-</p>
+<p>मभागानि मरिचं हरनेत्रयोः । संव तब्याक्षिपेत्खल्वे लोहदुंडेन</p>
+<p>मर्द्येत् ॥ तावचूर्णीकृतं धीमान् यावत्सूतो न दृइयते । शुका-</p>
+<p>सनस्य स्वरसैर्भावना एकविंशतिः ॥ द्विगुंजा उत्तमा मात्रा</p>
+<p>आईकस्वरसैर्युता । तदर्धं बालवृद्धेषु पथ्यं देयं तदुच्यते ॥</p>
+<p>पंच श्वासान् क्षयं कासं राजयक्ष्मनिवारणम् । श्वासकालेश्वरो</p>
+<p>नांम लोकानामपि दुर्ऌभः ॥</p>
+<p>अर्थ-वंग की भस्म, लोहभस्म, ताम्रभस्म, अभ्रकभस्म, पारा, गंधक, सुवर्णमा- क्षिक की भस्म, हींगळू, विष, जायफल, लैंग, दालचीनी, इलायची, नागकेशर, धतूरे के बीज, जमालगोटा, हलदी, कचूर ये सब समान भाग लेवे और काली मिरच तीन भाग छे सब को खरछ में डाछके छोहे के मूसछ से खरछ करे कि जबतक पारा दीखने से न बंद होवे. फिर इस को भांग के स्वरस की २१ भावना देवे इस में से २ रत्ती की उत्तम मात्रा को अदरख के रस से देवे. और बालक वृद्ध होवे उन को आधी मात्रा देनी चाहिये और पथ्य से रहे तो ' प्रकार के इवास, क्षय, खांसी, राजय- क्मा इन को नाश करे यह श्वासकालेश्वर रस देवताओं को भी दुर्लभ है।</p>
+<p>पारदादिगुरी</p>
+<p>पारदं गंधकं नागं ताम्रं व्योषानलैः समम् । सर्जीरसेन संचूर्ण्य</p>
+<p>प्रदेया भावना दुइा ॥ पुनः पत्ररसे सम्यक् चाईकस्य रसेस्त-</p>
+<p>था। मिरिप्रमाणा कफजित् कार्या सा गुटिकोत्तमा ॥ मंदा-</p>
+<p>मिकफरोगेषु श्वासकासे विशेषतः । आध्मानप्रतिपन्नार्तप्र-</p>
+<p>देया सुखकारिणी ॥</p>
+<p>अर्थ-पारा, गंधक, शीशे की भस्म, ताम्रभस्म, सोंठ, मिरच, पीपल, चित्रक और राल ये समान भाग लेकर चूर्ण करे और नागरवेल के पत्तों के रस की १० भावना देवे. और अदरख के रस की १० भावना देवे. फिर मिरच के समान गोली बनावे. यह मंदाग्रि, कफरोग, श्वास, खांसी और पेट का फूलना इन पर देवे तो सुखदायक होय॥</p>
+<p>लवंगादिगुर्टी</p>
+<p>लवंगमरिचे तुल्ये त्रिफलारसभाविते ।</p>
+<p>बब्बू छत्वचया कार्या गुटी श्वासकफापहा॥</p>
+<p>अर्थ-लौंग, काली मिरच और त्रिफला ( हरड, बहेडा, आवला) का चूर्ण समान भाग छे उस को बबूछ के छाछ के काढे की भावना देकर गोछी बनावे. यह श्वास और कफ इन को नाश करे ॥</p>
+<p>दूसरा प्रकार</p>
+<p>लवंगत्रिकटूनागभृंगीक्षुद्राबिभीतकैः ।</p>
+<p>कन्यारसेन गुटिका कार्या श्वासनिवारिणी ॥</p>
+<p>अर्थ-लौंग, सोंठ, काली मिरच, पीपछ, सिंगिया विष, भांगरा, कटेरी और बहेडा इन का समान भाग चूर्ण कर घीगुवार के रस में घोटके गोली बनाय ले इस में से एक २ गोली खाने को देय तो यह इवासरोंग को नष्ट करे ॥</p>
+<p>त्रिकटुकवटी</p>
+<p>त्रिकटूटंकणं नागपत्रेण कियते वर्टा ।</p>
+<p>मिरीप्रमाणा कफजिन्नामा त्रिपुरभैरवी ॥</p>
+<p>अर्थ-सोंठ, मिरच, पीपल और सुहागा इन को एकत्र चूर्ण करके नागरवेल के पानों के रस में घोटके गोली मिरच के समान बनावे इस के खाने से कफ नष्ट होय इसे त्रिपुरभैरवी गुटी कहते हैं॥</p>
+<p>फलत्रयगुरो</p>
+<p>फलत्रयं नागरदारुकृष्णाविषानपावेछसुवर्णबीजैः ।</p>
+<p>दिनत्रयं भृंगरसैर्विमर्द्य कार्या गुटी श्वासकफापहारिणी॥</p>
+<p>अर्थ-त्रिफला ( हरड, बहेडा, आंवला ), सोंठ, देवदारु, पीपल, सिंगिया विष, नेत्रवाला, काली मिरच और धतूरे के बीज इन सब को तीन दिन भांगरे के रस में खरल कर गोली बनावे यह श्वास और कफ को दूर करे ॥</p>
+<p>सुहीदुग्धयोग</p>
+<p>वछयुग्मं सुहीदुग्धं गुडयुक्तनिषेवणात् ।</p>
+<p>कासः श्वासः क्षयरोगो हद्रोगश्च प्रणइयति ॥</p>
+<p>अर्थ-दो वछ ( ४रत्ती ) शूहर के दूध को गुड में मिलायके सेवन करे तो इवास, खांसी, क्षयरोग और हृदयरोग नष्ट होवे ॥</p>
+<p>श्वासकुठार</p>
+<p>रसो गंधो विषं चापि टंकणं च मनः झिला । एतानि कर्षमा-</p>
+<p>त्राणि मरिचं चाष्टकर्षकम् ॥ कटुत्रयं कर्षयुग्मं पृथगत्र विनिः-</p>
+<p>क्षिपेत् । रसः श्वासकुठारोयं सर्वश्वासनिवारणः ॥</p>
+<p>अर्थ-पारा, गंधक, सिंगिया विष, सुहागा और मनसिल इन को एक २ तोले ले सोंठ, मिरच, पीपल ये एक तोले लेकर चूर्ण करे. इस के सेवन करने से यह श्वासकुठाररस संपूर्ण रोगों को नाश करे ॥</p>
+<p>दूसरा प्रकार</p>
+<p>रसं गंधं विषं चैव टंकणं च मनःशिला । एतानि टंकमात्राणि</p>
+<p>मरिचं चाष्टटंककम् ॥ एकैकं मरिचं दत्त्वा खल्वे सूक्ष्मं विम-</p>
+<p>ईयेत् । त्रिकटुं टंकपट्कं च दत्त्वा पश्चादिचूर्णयेत् ॥ सर्वमेकत्र</p>
+<p>संयोज्य काचकृष्यां विनिःक्षिपेत् । श्वासे कासे च मंदायौ वा-</p>
+<p>तश्चेष्मामयेषु च ॥ गुंजामात्रं प्रदातव्यं पर्णखंडेन धीमता। स-</p>
+<p>त्रिपाते च मूर्छायामपरुमारे तथा पुनः ॥ आतिमोहत्वमापन्ने</p>
+<p>नस्यं दद्याद्विचक्षणः । रसः श्वासकुठारोयं सर्वश्वासगदप्रणुत् ॥</p>
+<p>अर्थ-पारा, गंधक, विष, सुहागा और मनासिल ये एक २ तोले ले काली मिरच ८ तोले और सोंठ, मिरच, पीपल ये प्रत्येक दो दो तोले लेवे. फिर एक एक मिरच डालके पीसे फिर सब औषधों को डालके बारीक चूर्ण कर और कपडे से छान लेवे फिर इस को काच की शीशी में भरके धर रखे और इवास, खांसी, मंदाग्रि, वात, कफसंबंधी रोग इन में पान के बीडा में रखके १ रत्ती खाय तथा सन्निपात अपस्मार और अतिमोहवाछे रोगी को इस रस की नास देवे यह श्वासकुठाररस संपूर्ण इवाससंबंधी रोगों को दूर करे ॥</p>
+<p>मरीच्यादिगुटिका कासादिकोंपर</p>
+<p>मरिचं कर्षमात्रं स्यात्पिपछी कर्षसंमिता। अर्धकर्षां यवक्षारः</p>
+<p>कर्षयुग्मं च दाडिमम् ॥ एतच्चूर्णीकृतं युंज्यादृष्टकर्षगुडेन हि।</p>
+<p>शाणप्रमाणां गुटिकां कृत्वा वक्रे विधारयेत् ॥ अस्याः प्रभा-</p>
+<p>वात्सवेंपि कासा यांत्येव संक्षयम्॥</p>
+<p>अर्थ-काली मिरच १ तोला, पीपल १ तोला, जवाखार छः मासे, अनार का छि- लका २ तोले इन चार औषधों का चूर्ण कर आठ तोले गुड में कूट पीसके चार २ मासे की गोली बनाय लेवे इस गोली को मुख में रखे तो सर्व प्रकार की खांसी और श्वास दूर हो इस में संदेह नहीं है ॥</p>
+<p>श्वासे पथ्य</p>
+<p>विरेचनं स्वेदनधूम्रपानप्रच्छईनानि स्वपनं दिवा च। पुरातनाः</p>
+<p>षष्टिकरक्तज्ञालिकुलित्थगोधूमयवाः प्रज्ञास्ताः ॥ ज्ञाहिभुक्ति-</p>
+<p>त्तिरिलावदृक्षः शुकादयो धन्वमृगा दिजाश्च। पुरातनं सर्पि-</p>
+<p>रजाप्रभूतं पयो घृतं वापि सुरा मधूनि ॥ पटोल्ठवार्त्ताकरसोन-</p>
+<p>विंवीजंबीरतंदूळियवास्तुकं च । द्राक्षा उटिः पौष्करमुष्णवारि</p>
+<p>कटुत्रयं गोजनितं च मूत्रम् ॥ अन्नानि पानानि च भेषजानि</p>
+<p>श्चेष्मानिलुन्नानि च पथ्यवर्गः ॥</p>
+<p>अर्थ-विरेचन, स्वेदन, धूमपान, वमन, दिन में सोना, पुराने सांठी चावछ और लाल चावल, कुलथी, गेहूं, जौ ये सब अन्न पुराने पथ्य हैं. ससे, मोर, तीतर, लवा, मुरगा, तोता आदि शब्द से मैना कोयल, मरुभूमि के मृग और पक्षी, पुराना बकरी का घी, दूध, मद्य, सहत, पटोल, बेंगन, लहसन, केंदूरी, जंभीरी, बथुए का साग ( कटेरी का साग, डोडी का साग, मूली, पिंडुकिया ), दाख, [ हरड ] इला- यची, पोहकर मूल, गरम जल, त्रिकुटा ( सोंठ, मिरच, पीपल ), गौ का मूत्र तथा कफवातनाशक अन्न पान तथा औषधी ये पथ्य हैं ॥</p>
+<p>अपथ्य</p>
+<p>रक्तस्रावं पूर्ववातान्नपानं मेषीसर्पिर्दुग्धमंभोपि दुष्टम् । मत्स्याः</p>
+<p>कंदाः सर्पपाश्चान्नपानं रूक्षं शीतं गुर्वपि श्वासि वर्ज्यम् ॥ मू-</p>
+<p>त्रोद्वारश्च्छदितृट्कामरोधो नस्यं बस्तिर्दतकाष्ठं अमं च ॥</p>
+<p>अर्थ-रुधिर का निकालना, पूर्व दिशा की पवन, बहुत जल का पीना, भेड का वी और दूध; खराब जल, मछली, कंद, सरसों तथा रूखे शीतल और भारी ऐसे अन्न, पान, मूत्र, डकार, वमन, प्यास, कामदेव इन की बाधा को रोकना, नास लेना, बस्तिकर्म, दांतन, परिश्रम श्वासरोग को वर्जित हैं ॥</p>
+<p>दंभ</p>
+<p>वक्षःप्रदेशादपि पार्श्वयुग्मे करस्थयोर्मध्यमयोर्धयोश्च । प्रदीत-</p>
+<p>लोहेन च कंठकूपे दाहोपि च श्वासिनि दंभ उक्तः ॥</p>
+<p>अर्थ-वक्षस्थल ( छाती ) के दोनों तरफ, दोनों हाथों के बीच की अंगुलियों में तथा कंठ में गरम लोहे से जलाना इत्यादि अन्य जो कर्म हैं वह सब श्वासरोगी का दम्भ है॥</p>
+<p>इति बृहान्निषंदुरताकरें श्वासरोगस्य निदानचिकित्सा समाप्ता ।</p>
+<p>अथ स्वरभेदनिदानम्।</p>
+<p>&gt;&#36;9934&lt;</p>
+<p>अत्युचभाषणविषाध्ययनाभिघातसंदूषणैः प्रकु-</p>
+<p>पिताः पवनादयस्तु । स्रोतःसु ते स्वरवहेषु गताः</p>
+<p>प्रतिष्ठां हुन्युः स्वरं भवति चापि हि षडिधः सः ॥</p>
+<p>अर्थ-बहुत जोर के बोलने से, विष के खाने से, ऊंचे स्वर के पाठ करने से अर्थात् वेदादि पाठ करने से, कंठ में छकडी काष्ठ आदि की चोट छगने से, कोप को प्राप्त हुए जो वात, कफ, पित्त सो कंठ में स्वर के वहनेवाली चार नसें हैं उन में प्राप्त हो अथवा उन में वृद्धि को प्राप्त स्वर को नावा करे यह स्वरभेद रोग वात, पित्त, कफ, सन्निपात, क्षय और भेद इन भेदों से छ: प्रकार का है ॥</p>
+<p>चिकित्साप्रक्रिया</p>
+<p>वाते सलवणं तैलं पित्ते सर्पिः समाक्षिकम् ।</p>
+<p>कफे सक्षारकटुकं क्षौद्रं केवलमिष्यते ॥</p>
+<p>अर्थ-वादी के स्वरभेद पर क्षार और तेल तथा पित्त के स्वरभेद पर वी और सहत एवं कफ के स्वरभेद पर क्षार और मरिचादिक तीखे रस तथा सहत इत्यादिक उपचार करने चाहिये ॥</p>
+<p>गले तालुनि जिह्वायां दंतमूलेषु चाश्रितः ।</p>
+<p>तेन निष्क्रमते लेष्मा स्वरश्चाशु प्रसीदति॥</p>
+<p>अर्थ-ऊपर कहे हुए कर्म के करने से गला, तालू, जीभ, दांतों की जड इन का आश्रय करके रहनेवाला कफ निकलकर गिर जाने से स्वर स्वच्छ होवे ॥</p>
+<p><em>Scan pages 323–344 of the <a href="https://archive.org/details/b30094884_0006">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. हिकाकर्मविपाकः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. स्वरभेदकर्मविपाकः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,886 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0006-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. पांडुरोगकर्मविपाकः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ब्रह्न्ननिघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बृहन्निघण्टुरत्नाकरपंचमभागविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अजीर्ण रोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मूर्च्छादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पानात्ययादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. दाहकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. उन्मादरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अपस्मारकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. वातव्याधिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. वातरक्तकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: पांडुरोगकर्मविपाकः<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 पांडुरोगकर्मविपाकः<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>करना, धूमपान, कफनाशक पदार्थ, देह का शोधन, बहुत दिन के बांस के बीज, (बा सांठी चावल ) लाल चावल, परबल, वेत के अग्रभाग, लहसन, बथुआ, चीता, मं- दार ( आक ) के पत्ते, सरसो, नवीन केला, कटेरी के फल, कडुए पदार्थ, नाली के फल ( वा तालीसपत्र ), मूंसे का मांस, उडद, वायविडंग, नीम के पत्ते ( हरड ) तिल और सरसों का तेल, कांजी, दही का तोड, तुषोदक, सहत, पचेलिम, चांदी के वर्क- मिलाए, गोमूत्र, पान का बीडा, मदिरा, कस्तूरी, ऊँट का मूत्र, घी और दूध, होंग, क्षार,अजमोद, खैरसार,कूडा की छाल, जभीरी नीबू का रस, सुपवी ( कलौजी ), अ- जमायन, देवदारु, अगर और सीसों का खार, कडुए और कषेछे तथा चरपरे सब रसयह संपूर्णवर्ग कृमिरोगहरणकारी जानना ॥</p>
+<p>अपथ्य छदिं च तद्रेगविधारणं च विरुद्धपानाज्ञानमह्ति निद्राम् । द्रवं च पिष्टान्नमजीर्णभोजनं घृतानि माषान्दधिपत्रज्ञाकम् ॥ मांसं पयोम्लं मधुरं रसञ्च कुमीन् जिघांसुः परिवर्जयेतु ॥ अर्थ-वमन करना, तथा वमन के वेग को रोकना,विरुद्ध अन्न पान,दिन में निद्रा, द्रवपदार्थ, पिष्टान्न ( मेंदा चून ), अजीर्ण में भोजन करना, घी, उडद,दही, पत्तों का साग,मांस,दूध, खटाई और मीठारस ये कृमिनाशकत्ती प्राणी को त्याग करने योग्य हैं॥</p>
+<p>दूसरा प्रकार</p>
+<p>शीतांबु मधुरक्षीरं दुधिक्षीरघृतादिकम् ।</p>
+<p>सौवीरं शाकपत्रांश्च वर्जयत्क्रमिवान्नरः ॥ अर्थ-शीतल जल, मीठा दही, दही दूध और घृतादिक, कांजी, पत्तेके साक इनको कृमिरोगवाछा त्याग देवे॥ इति श्रीआयुर्वेदोद्धारे बृहत्रिघंटुरत्नाकरे कृमिरोगस्य निदानचिकित्सा समाप्ता ।</p>
+<p>पांडुरोगकर्मविपाकः।</p>
+<p>देवदिजद्रव्यहारी पांडुरोगी भवेन्नरः ।</p>
+<p>कुच्छातिकुच्छे कुर्याच चांद्रायणमतंद्रितः॥</p>
+<p>कुर्यात्कूष्माण्डहोमं च स्वर्णचंद्रेण वाससी ।</p>
+<p>ब्राह्मणेभ्यो यथाशक्ति पांडुरोगस्य शांतये ॥ गी होता है, इस पाप के प्रायश्चित्त करने को कुच्छ और अतिकुच्छ चांद्रायण वत करे अथवा कृष्मांडहोम अथवा सुवर्ण का चंद्रमा और वस्त्र दान करे तथा यथाशक्ति द्रव्य देवे तो यह प्राणी पांडुरोग से छूट जावे ॥</p>
+<p>शिरोवेदनासहित पांडुरोगहरण</p>
+<p>अग्निष्टोमादिकर्माणि प्रकम्य न समापयेत्।</p>
+<p>स पांडुरोगी भवति झिरोवेदनवांस्तथा ॥</p>
+<p>कुच्छातिकुच्छ्रं कुर्याच चांद्रायणमतंद्रितः ।</p>
+<p>शतं च भोजयेद्विप्रान्मिष्टान्नेन यथेप्सितम् ॥</p>
+<p>अर्थ-जो अग्निष्टोमादि कर्म का प्रारंभ करके समाप्ति नहीं करे वह मस्तकपीडावा- ला पांडुरोगी होता है उस को कृच्छ अतिकृच्छ चांद्रायण व्रत करना चाहिये अथवा सौ बाह्मणों को मिठाई से तथा इच्छित भोजन करावे तो यह प्राणी का पांडुरोग जाता रहे॥</p>
+<p>पांडुरोगनिदान</p>
+<p>पांडुरोगाः स्मृताः पंच वातपित्तकफेस्त्रयः ।</p>
+<p>चतुर्थः सन्निपातेन पंचमो भक्षणान्मृदः॥</p>
+<p>अर्थ-मल से प्रगट कृमिरोग-पांडु( पीलिया ) रोग को प्रगट करे है इसी कारण कृमिरोग के अनन्तर पांडुरोग का निदान कहे हैं तहां प्रथम पांडुरोग की संख्यारूप सम्प्राप्ति कहते हैं १ वात का, २ पित्त का, ३ कफ का, 8 सन्निपात का और ५ माटी के खाने से ऐसे पाण्डुरोग पांच प्रकार का कहा है ॥</p>
+<p>निदानपूर्वकसंप्राप्ति</p>
+<p>व्यवायमम्छं छवणानि मद्यं मृदं दिवास्वप्रमतीव तीक्ष्णम्।</p>
+<p>निषेव्यमाणस्य विदूष्य रक्तं कुर्वति दोषास्त्वचि पांडुभावम् ॥</p>
+<p>अर्थ-आते मैथुन,खट्टे पदार्थ का भोजन, नोन का पदार्थ खाने से,बहुत मद्य पीने से, मिट्टी खाने से,दिन में सोने से,अत्यंत तीखा पदार्थ खाने से इन कारणों से तीनों दोष रुधिर को बिगाड देह की त्वचा को पीछे रंग की कर देते हैं इस जगह रुधिर का तौ उपलक्षणमात्र है रक्त के कहने से त्वचा, मांस इन को दूषित करते हैं ॥</p>
+<p>त्वक्रफोटनिष्ठीवनगात्रसादोमृद्रक्षणप्रेक्षणकूटज्ञोथाः ।</p>
+<p>विण्मूत्रपीतत्वमथाविपाको भविष्यतस्तस्य पुरःसराणि ॥</p>
+<p>अर्थ-त्वचा का फटना,मुख से वारंवार थूकना, अंगों का जिकडना,माटी खाने की इच्छा, नेत्रोंपर सूजन, मलमूत्र पीले हों, अन्न का परिपाक न होय ये लक्षण पांडु- रोग प्रगट होनेवाला होय है तब होते हैं ॥</p>
+<p>पांडुरोगचिकित्सा</p>
+<p>साध्यं च पांड्वामयिनं समीक्ष्य सिग्धं घृतेनोर्ध्वमधुश्च शुद्धम् ।</p>
+<p>संपादयेत्क्षोद्रघृतप्रगाढेईरीतकीचूर्णमयप्रयोगैः ॥ पिबेत्घृतं वा-</p>
+<p>रजनीविपकं यस्त्रैफलं तैल्वकमेकमेव। विरेचनं द्रव्यकृतं पिबेद्वा</p>
+<p>योगांश्व वै रेचनिकान्घृतेन ॥ विधिः स्निग्धोत्र वातोत्थे तिक्तः</p>
+<p>र्जातश्व पैत्तिके । श्रेष्मिके कटुरूक्षोण्णः कार्यों मिश्रस्तु मिश्रजे ॥</p>
+<p>अर्थ-यदि पांडुरोगी साध्य होवे तो उस को घी पिछायके स्निग्ध करे तथा रेच- न और वमन कराकर उस को शुद्ध करे फिर सहत, घी और हरड ये जिस चूर्ण में अधिक होवे ऐसी औषधों का उपचार करे, तथा हलदी डालके औटाए हुए घी को पीवे किंवा त्रिफला और इन से सिद्ध करा हुआ घी पिलावे अथवा किसी एक औष- ध से द्रत लानेवाली औषध सिद्ध करके पीवे अथवा रेचक औषध घृत के साथ पी- वे । अब सामान्य उपचार कहते हैं कि वात पांडुरोग पर स्निग्ध, पित्त पांडुरोग पर कडुए और शीतल तथा कफपांडुरोग पर तीक्ष्ण रूक्ष और उप्ण, द्वंद्रज अतिसार पर मिश्रित यत्न करे इस प्रकार यत्न करने चाहिये॥</p>
+<p>वातपांडुनिदान</p>
+<p>त्वङ्मूत्रनयनादीनां रूक्षकृष्णारुणात्मता ।</p>
+<p>वातपांड्रामये कंपतोदानाहभ्रमादयः॥</p>
+<p>अर्थ-वात के पांडुरोग में त्वचा, मूत्र, नेत्र इन में रूखापना, कालापना और लाली होय है तथा कंप सुई छेदने का सा चभका, अफरा, अम, आदि शब्द से भेद और शूलादिक भी होते हैं।।</p>
+<p>मंडूराद्यरिष्ट</p>
+<p>मंडूरस्य तु शुद्धस्य तुलाईं परिकीर्तितम् । तद्वल्लोहस्य पत्राणि</p>
+<p>तिलोत्सेधप्रमाणतः ॥ पुराणगुडपंचाज्ञत्कोलप्रस्थत्रयं तथा ।</p>
+<p>निकुंभचित्रकाभ्यां च पछे द्वे द्वे सुच्रार्णिते ॥ पिप्पछीनां विडंगा-</p>
+<p>नां कुडवं च पृथकपृथक् । त्रींश्वापि त्रिफलाप्रस्थाअलद्रोणे स-</p>
+<p>मावपत् ॥ अर्धमासस्थितो धान्ये पेयोरिष्टप्रमाणतः । दोषानु-</p>
+<p>भयतः स्नाव्यपांडुरोगं नियच्छति ॥ कुमीनर्शांसि कुष्ठं च</p>
+<p>कासं श्वासकफामयान् । एषोरिष्टस्तु मंडूरः सर्वपांड्वामयापहः॥</p>
+<p>अर्थ-शुद्ध मंडूर २०० तोले, तिल के बराबर मोटे लोहे के पत्र २०० तोले, पु- राना गुड २९२ तोले, जलवेत और चित्रक का चूर्ण प्रत्येक ८ तोले, पीपल और वायविडंग प्रत्येक १६ तोले, हरड ६४ तोले, बहेडे ६४ तोले, आवला ६४ तोले छे इन सब औषधों को १०२४ तोछे पानी में डाछके पंद्रह दिन धान की राशि में धर रक्खे फिर जिस प्रकार अरिष्ट देने का प्रमाण लिखा है उस प्रकार देवे तो यह दोनों मार्गों से दोषों को निकाल पांडुरोग का नाश करे उसी प्रकार कृमिरोग, बवासी- र,कोट, खांसी, श्वास और कफरोग इन को यह नाश करे। इस को आरिष्टमंडूर कहते हैं यह सर्व प्रकार के पांडुरोगों का नाशक है ॥</p>
+<p>पित्तपांडुनिदान</p>
+<p>पीतमूत्रसकुन्नेत्रो दाहतृष्णाज्वरान्वितः ।</p>
+<p>भिन्नविद्कोतिपतिाभः पित्पांड्वामयी नरः॥</p>
+<p>अर्थ-पित्तपांडुरोगी के ये लक्षण होते हैं मल मूत्र और नेत्र पीले हों, दाह, प्यास, ज्वर इन से पीडित हो मल पतला हो और उस रोगी के देह की कांति अत्यंत पीली होती है ॥</p>
+<p>आमलक्यवलंह</p>
+<p>रसमामलकानां तु संशुद्धं यंत्रपीडित्तम् । द्रोणं पचेच मृद्र मौ</p>
+<p>तत्रेमानि प्रदापयेत् ॥ चूणितं पिप्पलीप्रस्थं मधुकं द्विपलं तथा।</p>
+<p>प्रस्थं गोस्तनिकायाश्च द्राक्षायाः कल्कपेषितम् ॥ शृंगवेरपले</p>
+<p>दे तुतुगाक्षीयाः फलद्रयम् । तुलाधं शकरायाश्च घनीभूतं समु-</p>
+<p>द्धरेत् ॥ मधु प्रस्थसमायुक्तं लेहयेत्पलसंमितम् । हलीमकं का-</p>
+<p>मलां च पांडुत्वं चापकर्षति॥</p>
+<p>अर्थ-आमलों का रस गुद्ध १०२४ तोले लेके अग्नि पर चढावे उस में पीपल का चूर्ण ६४ तोले, मुलहटी ८ तोले, काली मुनका दाख बीज निकाली हुई और पीसी हुई ६४ तोले, सोंठ और वंशलोचन ८ तोले तथा खांड २०० तोले इतने पदार्थ डाछके गाढा करे जब गाढा हो जावे तब उतार लेवे इस में ६४ तोले सहत डालके धर देवे चार तोले के प्रमाण नित्य खावे तो हलीमक, कामला और पांडुरोग ये दूर हों ॥</p>
+<p>दुग्धयोग</p>
+<p>छोइपात्रस्थितं क्षीरं सप्ताहं पथ्यभोजनम् ।</p>
+<p>पिबेत्पाण्ड्वामयी शोषी ग्रहणीदोषपीडितः॥</p>
+<p>अर्थ-लोहे के पात्र में औटाए हुए धरे हुए दूध को सात दिन पीवे और पथ्य करे तो पांडुरोग, क्षय और संग्रहणी ये रोग दूर होवें ॥</p>
+<p>कफपांडुनिदान</p>
+<p>कफप्रसेकइवयथुस्तंद्रालस्यातिगौरवैः ।</p>
+<p>पांडुरोगी कफाच्छुक्केरत्वङ्मूत्रनयनाननैः ॥</p>
+<p>अर्थ-मुख से कफ का गिरना, सूजन,तन्द्रा, आउस्य,शरीर का भारी होना, त्वचा, मूत्र,नेत्र,मुख इन का सफेद होना इन छक्षणों से कफ का पांडुरोग जानना ॥</p>
+<p>दुशमूलादिकाढा</p>
+<p>द्रिपंचमूलीकथितं सविश्वं कफात्मके पांडुगदे पिवेत्तत्।</p>
+<p>ज्वरोतिसारे श्वयथौ यहण्यां कासेऽरुचौ कंठहदामयेषु॥</p>
+<p>अर्थ-दशमूल और सोंठ इन का काढा कफयुक्त पांडुरोग, ज्वर अतिसार, सूजन, संग्रहणी,खांसी अरुचि, कंठरोग और हृद्यरोग इन को नाश करने को पिछाने ॥</p>
+<p>नागरादियाग</p>
+<p>नागरं छोहचूर्णं वा कृष्णां पथ्यामयोष्मजाम्।</p>
+<p>गुग्गुलं वाथ मुत्रेण कफपांड्रामयी नरः ॥</p>
+<p>अर्थ-सोंठ और लोहभस्म अथवा पीपल, हरड और लोहभस्म, शिलाजीत अथवा गूगल, गोमूत्र ये सब योग कफ पांडुरोग के नाशक हैं ॥</p>
+<p>लोहभरमयोग</p>
+<p>अतिशुद्धमयोभस्म सर्पिः शौद्रयुतं छिहेत्।</p>
+<p>पांडुरोगस्य नाज्ञाय कामलानां च सर्वज्ञः ॥</p>
+<p>अर्थ-अत्युत्तम लोहभस्म-सहत और घी इन के साथ देवे तो पांडुरोग और कमला इन का नाश करे ॥</p>
+<p>मधुमंडूर</p>
+<p>गृहीत्वा भिषकप्रस्थमंडूरभागं शृते त्रैफले मर्द्यित्वा च यामम्।</p>
+<p>पुटे पाचयेद्यामयुग्मं कुज्ञानौ पुटानीह देयानि चंद्राक्षिवारम् ॥</p>
+<p>तथा धेनुमूत्रे कुमारीरसेच विधेयश्च पंचामृते योगराजः । भवे-</p>
+<p>त्सिंधनागैः पुटैः सिद्धिदोयमचिंत्यप्रभावश्च मंडूर एषः॥मधुमं-</p>
+<p>डूरक एष कणामधुना चिरपांडुगदुं नजु हे गदिनः । जनको</p>
+<p>रुधिरस्य निहांति परं विविधार्तिंहरस्त्वनुपानवलेः ॥</p>
+<p>अर्थ-६४ तोले लोह की कीट का चूर्ण त्रिफले के काढे में डालके प्रहरभर खरल करे फिर सराव संपुट में रखके दो प्रहर आग्रिपुट देवे । इस प्रकार इक्रीस पुट देवे फिर गोमूत्र ग्वारपट्ठे का रस और पंचामृत इन के काढे की प्रत्येक की इक्रीस २ पुट देवे अर्थात् ८४ पुट देने से सर्व सिद्धि देनेवाला अचिंत्यप्रभाव ऐसा यह मंडूर सिद्ध होवे इस प्रकार सिद्ध हुआ मधुमंडूर पीपल और सहत इन के साथ छः रत्ती सेवन करने से पांडुरोग को तत्काछ नष्ट करे तथा देह में रुधिर उत्पन्न करे है और भी अनुपानभेदों करके अनेक प्रकार के रोग दूर करे ॥</p>
+<p>मंड्रवटक</p>
+<p>सुराब्ददार्वीकटुषट्कताप्यं वेछं वरा चेति समांज्ञचूर्णम् । मंडूर-</p>
+<p>भागद्रयमष्टमूत्रे पक्त्वा गवां तक्रसमं च देयम् ॥ कामलापां-</p>
+<p>डुमेहार्शः शोफकुष्ठकफामयान् । ऊरुस्तंभमजीर्णं च धीहानां</p>
+<p>नाज्ञयोद्धे च ॥</p>
+<p>अर्थ-देवदारु, नागरमोथा, दारुहलदी, सोंठ, मिरच, पीपल, चव्य, चित्रक, पीपरामूल, सुवर्णमाक्षिक की भस्म, वायविडंग और त्रिफला ये सब औषध एक एक<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">1</a></sup> भाग छेवे और मंडूरभस्म २ भाग छे सब का चूर्ण एकत्र करके अष्ट प्रकार के मूत्रों में अथवा गौ की छाछ में मिछायके पीवे तो कामछा, पांडुरोग, प्रमेह, बवासीर, सूजन, कोढ, कफरोग, ऊरुस्तंभ, अजीर्ण, प्लीहा इन का नाश होवे ॥</p>
+<p>मंड्रलवण</p>
+<p>कृत्वाग्निवणे मलमायसंतु मूत्रेभिषिचेद्रहुशो गवां च।</p>
+<p>तत्रैव सिंधूत्थसमं विपाच्यं निरुद्धधूमं च बिभीतकामौ॥</p>
+<p>तकेण पीतं मधुनाथवापि बिभीतकाख्यं छवणं प्रयुक्तम् ।</p>
+<p>पांडुमयिभ्यो हितमेतदुस्मात्पांडुामयम्नं नहि किंचिदुन्यत् ॥</p>
+<p>अर्थ-लोहे की कीटी को आग्ने में अग्नि के समान लाल करके गोमूत्र में भिगो देवे इस प्रकार अनेक वार करे फिर सैंधानिमक और वह लोहकीट को गोमूत्र में डालके भूंआ न निकले इस प्रकार भिलाए की आग्ने से पचावे इस को बिभीतकाख्यल- वण कहते हैं इसे छाछ के साथ अथवा सहत के साथ पीवे यह पांडुरोग पर हित- कारी है इस के समान पांडुनाशक दूसरी औषध नहीं है ॥</p>
+<p>सन्निपातपांडुनिदान</p>
+<p>सर्वान्नसेविनः सर्वे दुष्टा दोषास्त्रिदोषजम् ।</p>
+<p>लिंगेः कुर्वंति दोषाणां पांडुरोगं सुदारुणम् ॥</p>
+<p>अर्थ-जो प्राणी सर्व प्रकारके (खट्टे चरपरे आदि) रसोंका सेवन करता है उसके तीनों दोष कुपित हो त्रिदोषके लक्षणवाले ऐसे त्रिदेाषज पांडुरोगको करे है ॥</p>
+<p>पांडु का असाध्य लक्षण</p>
+<p>ज्वरारोचकह्छासच्छर्दितृष्णाक्रमान्वितः ।</p>
+<p>पांडरोगी त्रिभिदोंषैरुत्याज्यः क्षीणो हतेंद्रियः ॥</p>
+<p>अर्थ-ज्वर, अरुचि, ओकारी, प्यास और क्रम तथा वमन इतने उपद्रवयुक्त जो त्रिदोषजन्य पांडुरोगी और क्षीण हो गया हो और जिस रोगी के इन्द्रियों की अपने अपने विषय यहण करने की शक्ति जाती रही हो ऐसे रोगी को वैद्य त्याग दे॥</p>
+<p>असाध्यलक्षण</p>
+<p>शूनाक्षिकूटगंडभूः शूनपत्राभिमेहनः । कृमिकोष्ठोतिसार्येत मलं</p>
+<p>चासृक्रफान्वितम् ॥ पांडुरोगश्चिरोत्पन्नः खरीभूतो न सिध्यति ।<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">2</a></sup></p>
+<p>रितं सकफं योतिसार्यते । दीनः श्वेतादिदिग्धांगच्छर्दिमूर्छा-</p>
+<p>तृडदितः॥</p>
+<p>अर्थ-नेत्र, कपोल, भृकुटी, पैर, नाभि और लिंग इन में सूजन हो और कोठे में कृमि पड जाय तथा रुधिर और कफ मिला दस्त उतरे. सब पांडुरोगों में जब पेट में कृमि पड जाय है तब ये पूर्वोंक्त लक्षण होते हैं यह (जैज्जट आचारीका मत है और कोई कहता है ये मृत्तिकाजन्य पांडुरोग के छक्षण हैं क्योंकि मृत्तिकाजन्य पांडुरोग लक्षण के अनंतर लिखें हैं परंतु विदेहने तो ये मृत्तिकाजन्य पांडुरोग के लक्षण स्पष्ट कहे हैं ) बहुत दिन का पांडुरोग-काल बहुत बीतने से पुराना हो जाय है सो अच्छा नहीं होय । अथवा-सब देह में सूजन आ गई होवे और उस को पदार्थ पीछे दीखें सो भी असाध्य है । अथवा-जिस मनुष्य का बंधा हुआ मल थोडा हरे रंग का कफमिश्रित उतरे सो भी असाध्य है । अथवा-जो पुरुष दीन कहिये ग्ला- नियुक्त हो और जिस की देह का श्वेत वर्ण हो और वमन, मूच्छी, प्यास इन से पीडित होवे सो पांडुरोगी नष्ट होवे ॥</p>
+<p>दूसरा प्रकार</p>
+<p>सनास्त्यसग्क्षयादींश्च पांडुश्वेतत्वमाप्रयात् । पांडुद्ंतनखो यस्तु</p>
+<p>पांडुनेत्रश्च यो भवेत्॥पांडुसंघातदुर्शी च पांडुरोगी विनरुयति॥</p>
+<p>अर्थ-जो रुधिरक्षय होने से पांडुरोग उत्पन्न होय सोभी असाध्य है जिस के दांत, नख और नेत्र पीछे होय वो रोगी असाध्य है। जिस को सब पदार्थ पीछे ही षीछे दीखे वो रोगी मरे। हाथ, पैर,शिर इन में सूजन हो और जिस का मध्य पतछा होय ऐसा पांडुरोगी असाध्य है-या से विपरीत साध्य है ॥</p>
+<p>तीसरा प्रकार</p>
+<p>अंतेषु शूनं परिहीनमध्यं म्लानं तथांतेषु च मध्यशूनम् । गु-</p>
+<p>दे च शेफस्यथ मुष्कयोश्च शूनं प्रताम्यं तमसंज्ञकल्पम् ॥ वि-</p>
+<p>वर्ज्जयेत्पांडुकिनं यशोर्थां तथातिसारज्वरपीडितं च ॥</p>
+<p>अर्थ-जिस रोगी के देह के मध्य में सूजन हो ओर हाथ,पग, शिर ये सूख जाय तथा गुदा,छिंग इन में सूजन होय तथा मरे के समान हो गया होय ऐसे पांडुरोगी को जिस वैद्य को यश की इच्छा हो सो त्याग दे । उसी प्रकार अतिसार और ज्वर इन से पीडित रोगी को वैद्य त्याग देवे॥</p>
+<p>त्रिफलादिलेह</p>
+<p>त्रिफलायास्त्रयो भागास्त्रयस्त्रिकटुकस्य च। भागश्चित्रकमुलस्य</p>
+<p>विडंगानां तथैव च ॥ पंचाइमजतुनो भागास्तथा रूप्यमलस्य</p>
+<p>च। शुद्धलोहस्य रजसो भागाश्चाष्टो प्रकल्पयेत् ॥ अष्टौ भा-</p>
+<p>गाः सतापस्तु तत्सर्वं मधुसंयुतम् । श्रक्षणचूर्णं सुसंस्थाप्यमा-</p>
+<p>यसे भाजने शुभे ॥ उदुंबरसमां मात्रां ततः खादेदयथाग्निना ।</p>
+<p>दिने दिने प्रयोक्तव्यं जीर्णभोज्यं यथोचितम् ॥ वर्जयित्वा कुलि-</p>
+<p>त्थांस्तु काकमाचीकपोतकान् । पांडुरोगं विषं कासं यक्ष्माणं</p>
+<p>विषमज्वरम् ॥ कुष्ठानि जठरं मेहं श्वासं ज्ञोफमरोचकम् । विज्ञे-</p>
+<p>षाच ह्यपस्मारं कामलागुदजानि च॥</p>
+<p>अर्थ-हरड, बहेडा, आमला, सोंठ, मिरच, पीपल, चीते की छाल, वायविडंग ये सब औषध एक २ भाग लेवे तथा शिलाजीत, रूपे की भरम और मंडूर ये पांच २ भाग लेवे, शुद्ध लोह की भस्म और सुवर्णमाक्षिक ये प्रत्येक आठ२भाग लेवे इन सब का चूर्ण सहत डालके सब को लोहे के पात्र में भर देवे फिर इस में से अग्निबल विचारके एक तोछे पर्यंत की मात्रा प्रतिदिन देवे, जब पच जावे तब यथायोग्य पथ्य देवे परंतु कुलथी, मकोय, कबूतर ये खाना वर्जित है यह पांडुरोग, विष, खांसी, राजरोग, विषमज्वर, कोढ, जलंधर, प्रमेह, श्वास, सूजन, अरुचि, मृगी, कामला और बवासीर ये रोग नाज्ञ करे॥</p>
+<p>फलत्रिकादिकाढा</p>
+<p>फल्जिकामृता वासा तिक्ता भूनिवनिवजः।</p>
+<p>काथः क्षौद्रयुतो हन्यात्पांडुरोगं सकामलम् ॥</p>
+<p>अर्थ-हरड, बहेडा, आमला, गिलोय, अडूसा, कुटकी, चिरायता, नीम के पत्ते इन सब के काढे में सहत डालके पीवे तो पांडुरोग और कामला इन का नाश करे॥</p>
+<p>पुनर्नवादिकाढा</p>
+<p>पुनर्नवानिबपटोल छांठी तिकामृता दाव्यंभयाकषायः ।</p>
+<p>सवांगशोफोद्रपांडुरोगं स्थोल्यप्रसेकोर्ध्वकफामयेषु ॥</p>
+<p>अर्थ-सांठी की जड, नीम की छाल, पटोलपत्र, सोंठ, कुटकी, गिलोय, दारुहल- दी और हरड इन का काढा सवांग की सूजन, जलंधर, पांडुरोग, स्थूछता, मुख से पानी का गिरना और कफरोग इन का नाश करे॥</p>
+<p>वासादिकाढा</p>
+<p>वासामृतानिंबकिरातकद्वीकषायकोयं समधुनिंपीतः ।</p>
+<p>सकामलं पांडुमयास्रपित्तं हन्याद्वलीमं च कफादिकान् गदान्॥</p>
+<p>अर्थ-अडूसा, गिलोय, नीम की छाल, चिरायता और कुटकी इन का काढा, सहत और घी डालके देवे तो कामला, पांडुरोग, रक्तपित्त, हलीमक और कफादिक व्याधि इन को नाश करे ॥</p>
+<p>दार्व्यादिवटक</p>
+<p>दार्वीत्वङ्रमाक्षिको धातुग्रंथिको देवदारु च। एषां द्विदुलिका-</p>
+<p>न्भागान्कृत्वा चूर्णं पृथक् पृथक् ॥ मंडूरं द्विगुणं चूर्णं शुद्धमंज-</p>
+<p>नसन्निभम् । मूत्रे चाष्टगुणे पक्त्वा तस्मिस्तत्प्रक्षिपेन्नरः॥ उदुं-</p>
+<p>बरसमान्कृत्वा वटकांस्तान्यथामि च । उपयुंजीत तक्रेण जीर्ण-</p>
+<p>सात्म्यं च भोजनम् ॥ मंडूरवटका ह्येते प्राणदाः पांडुरोगिणः ।</p>
+<p>कुष्ठानि प्रवरं शोथमूरुस्तंभं कफामयान् ॥ अर्शासि कामलामेहं</p>
+<p>ष्ठीहानं शमयंति च॥</p>
+<p>अर्थ-दारुहलदी, दालचीनी, सोनामक्खी की भरम, पीपरामूल, देवदारु ये औ- षध आठ २ तोले ले और मंडूर १६ तोले इन सब को एकत्र करके आठ गुणे गो- मूत्र में पचाके इस में से एक २ तोछे की गोछी करे इस को रोगी का बछाबछ विचारके देवे इस के ऊपर पुराने और आत्मा को हितकारी ऐसे पदार्थ पथ्यमें देवे यह मंडूरवटक पांडुरोगी को प्राणदायक है तथा कोट, सूजन, ऊरुस्तंभ, कफरोग, ववासीर, कामला, प्रमेह और प्रीहा इन की शांति करे ॥</p>
+<p>किरातादिमंडूर</p>
+<p>किराततिक्तं सुरदारुदार्वी सुस्तागु डूची कटुकापटोलम् । दुरा-</p>
+<p>लभापर्पटकं सनिंवा कटुत्रिकं वन्हिफलत्रिकं च ॥ फलं विडंगस्य</p>
+<p>समांज्ञकानि सर्वैः समं चूर्णमथायसं च ॥ सर्पिर्मधुभ्यां वटिका</p>
+<p>विधेया तत्रानुपानाद्भिपजा प्रयोज्या ॥ निहांति पांडुं च हलीम-</p>
+<p>कं च शोथं प्रमेहं यहणीरुजं च। श्वासं च कासं च सरक्तपित्त-</p>
+<p>मर्ज्ञांस्यथोर्वोर्ग्रहमामवातम् ॥ त्रणांश्च गुल्मान् कफविद्रधीश्च</p>
+<p>हिवत्रं च कुष्ठं सततप्रयोगात् ॥</p>
+<p>अर्थ-चिरायता, देवदारु, दारुहलदी, नागरमोथा, गिलोय, कुटकी, पटोलपत्र, धमासा, पित्तपापडा, नीम की छाल, सोंठ, मिरच, पीपल, चित्रक, हरड, बहेडा, आमला और वायविडंग ये सब समान भाग छे लोहभस्म सब चूर्ण के समान लेके उस की सहत और घी के साथ गोली बनावे इस को अनुपान के साथ देवे तो पां- डुरोग, हलीमक, सूजन, प्रमेह, संग्रहणी, श्वास, खांसी, रक्तपित्त, बवासीर, ऊरुग्रह, आमवात, वण, गोला, कफरोग, विद्राधि और सपेद कोढ इन सब को नष्ट करे ॥</p>
+<p>अभयादिमोदक</p>
+<p>अयस्तिल्ज्यूषणकोलभागैः सर्वैः समं माक्षिकधातुचूर्णम् ।</p>
+<p>तैर्मोदकः क्षौद्रयुतो हि भक्तः पांड्वामये दूरगतोपि शस्तः॥</p>
+<p>अर्थ-होहभस्म, तिल, सोंठ, मिरच, पीपल और बेर के फल की छाल ये स- मान भाग लेवे इन सब की बराबर सुवर्णमाक्षिक की भस्म डालके गोली वनावे इस को सहत में मिलायके खावे तो असाध्य भी पांडुरोग नष्ट होवे ॥</p>
+<p>पण्डुरिरस</p>
+<p>रसगंधाम्रलोहेक्यं पांडुरिः पुटितं त्रिधा।</p>
+<p>कुमार्यास्तु चतुर्वछं पांडूकामलपूर्वहत् ॥</p>
+<p>अर्थ-पारा, गंधक, अभ्रकभस्म, लोहभस्म ये समान भाग ले इन को वीगुवार के रस की तीन भावना देवे तो यह पांड्वरिरस सिद्ध होय इस को चार वछ ( १२ रति ) के प्रमाण सेवन करने से कामला और पांडु इन का नाश करे ॥</p>
+<p>पुनर्नवादिवटक</p>
+<p>पुनर्नवात्रिवृद्योपविडंगं दारुचित्रकम् । कुष्टं हरिद्रे त्रिफला दं-</p>
+<p>ती चव्यं कलिंगकम् ॥ कटुकापिप्पलीमूलं मुस्तं शृंगी च का-</p>
+<p>रवी। यवानी कट्फलं चेति पृथक्पलमितं मतम्॥ मंडूरं द्विगु-</p>
+<p>णं चूर्णं गोमूत्रेष्टगुणे पचेत् । गुडवद्रटकान्कुत्वा तकेणालोड्य</p>
+<p>तान्पिवेत् ॥ पुनर्नवादिमंडूरवटोश्विभ्यां विनिर्मितः । पांडुरो-</p>
+<p>गं पुराणं च कामलां च हलीमकम् ॥ श्वासं कासं च यक्ष्माणं</p>
+<p>वातरकं च कुष्ठं च सेवनात्राशयेद्रध्रवम्॥</p>
+<p>अर्थ-पुनर्नवा ( सांठ ), निसोथ, सोंठ, मिरच, पीपल, वायविडंग, देवदारु, चि- त्रक, कूट, हलदी, दारुहलदी, हरड, बहेडा, आमला, दंति, चव्य, इन्द्रजो, कुटकी, पीपलमूल, नागरमोथा, काकडासिंगी, बडीसोफ (मगरेला), अजमायन, कायफल, ये प्रत्येक चार २ तोले लेवे और मंडूर ८ तोले ले सब को एकत्र करके आठ गुने गोमूत्र में पचावे जब गुड के समान पाक हो जावे तब उस की गोली बनायके इस को छाछ के साथ देवे यह पुनर्नवादि मंडूर अश्विनीकुमार ने पुराने पांडुरोग, हली- मक, श्वास, खांसी, क्षय, ज्वर, सूजन, जर्छधर, शूल, श्लीहोद्र, अफरा, बवासीर, संग्रहणी, कृमि, वातरक्त और कोढ इन के नाश करने को उत्पन्न करा है इस के सेवन करने से पूर्वीक्त सर्व व्याधि नष्ट होवे ॥</p>
+<p>लोहासव पांडरोगादिकों पर</p>
+<p>लोहचूणें त्रिकटुकं त्रिफलां च यवानिकाम् । विडंगं मुस्तकं</p>
+<p>चित्रं चतुःसंख्यापलान् पृथक् ॥ धातकीकुसुमानां तु प्रक्षिपेत्प-</p>
+<p>लविंशतिः । चूर्णीकृत्वा ततः क्षौद्रं चतुःषष्टिपलं क्षिपेत् ॥ दु-</p>
+<p>द्यात् गुडे तुलां तत्र जलद्रोणद्रयं तथा। घृतभांडे विनिक्षिप्य</p>
+<p>निद्ध्यान्मासमात्रकम् ॥ लोहासवममुं मर्त्यः पिबेदुग्निकरं परम्।</p>
+<p>पांडुअ पृथुगुल्मानि जठराण्यर्शसां रुजम् ॥ कुष्ठं धीहामयं कंडूं</p>
+<p>कासश्वासभगंदुरम् । अरोचकं च ग्रहणीं हद्रोगं च विनाज्ञयेत् ॥</p>
+<p>अर्थ-लोहभस्म, सोंठ, मिरच, पीपल, हरड, बहेडा, आंवला, अजमायन, वाय- विडंग, नागरमोथा और चीते की छाल ये ग्यारह औषधी चार चार पल लेवे तथा धाय के फूछ २० पछ छे सब का चूर्ण करके ६४ पछ सहत और १ तुछा गुड छे इस में पूर्वोक्त चूर्ण मिलायके दो द्रोण जल डाले फिर सब को घी के चिकने वासन में भरके और मुख पर मुद्रा देकर एकांत में धर देवे इस प्रकार एक महीने तक घरा रहने देवे फिर मुद्रा को दूर करे इस को लोहासव कहते हैं यह आसव पीवे तो जठ- राग्नि प्रदीप्त होवे तथा पांडुरोग, सूजन, पेट के गोले का रोग, बवासीर, कोढ, भ्री- हा ( पिछही ), खुजली, खांसी, आस, भगंद्र, अरुचि, संग्रहणी, हृद्य का रोग इन सब रोगों को यह लोहासव दूर करे है ॥</p>
+<p>गोमूत्रलोह</p>
+<p>सप्तरात्रं गवां मूत्रं भावितं चायसो रजः ।</p>
+<p>पांडुरोगप्रज्ञांत्यर्थं पयसा प्रपिबेन्नरः ॥ अर्थ-गौ के मूत्र में लोहे को सात रात दिन भीगने देवे फिर इस मूत्र को दूध के साथ मिलायके पांडुरोगी मनुष्यको पिलावे तो पांडुरोग दूर हो ॥</p>
+<p>गोमूत्रसिद्धमंडूर</p>
+<p>गोमूत्रसिद्धमंडूरचूर्णं सगुडमिश्रितम् ।</p>
+<p>पांडुरोगः क्षयं याति पंक्तिशूलं च दारुणम् ॥</p>
+<p>अर्थ-गोमूत्र में मंडूर को पचायके उस को गुड में मिलायके पांडुरोगी को खिलावे तो पांडुरोग पक्तिशूल ( परिणाम शूल ) नष्ट होवे ॥</p>
+<p>नवायसादिचूर्ण पांडुरोगादिकों पर</p>
+<p>चित्रकं त्रिफला मुस्तं विडंगं ज्यूषणानि च। समभागानि कार्या-</p>
+<p>णि नव भागा इतायसः ॥ एतदेकीकृतं चूर्णं मधुसर्पिर्युतं लिहे-</p>
+<p>त् । गोमूत्रमथवा तक्रमनुपाने प्रज्ञस्यते ॥ पांडुरोगं जयत्युग्रं</p>
+<p>त्रिदोषं च भगंदरम् । शोथकुष्ठोदराशांसि मंदाग्निमरुचिं कुमीन् ॥</p>
+<p>अर्थ-चीते की छाल, हरड, बहेडा, आमला, नागरमोथा, वायविडंग, सोंठ, मिरच, पीपल ये नौ औषध समान भाग लेकर चूर्ण करे इस चूर्ण के समान लोह भस्म ले उस चूर्ण में मिलाय देवे फिर यह चूर्ण सहत और घी मिलाके सेवन करे अथवा गौमूत्र में किंवा गौ की छाछ के साथ सेवन करे तो घोर पांडुरोग दूर होवे तथा त्रिदोष, भगं- दर, सूजन, कोढ, उद्ररोग बवासीर, मंदाग्नि और कुमिरोग ये सब रोग दूर होवें ॥</p>
+<p>दूसरा नवायसचूर्ण</p>
+<p>ज्यूषणं त्रिफला मुस्ता विडंगं चित्रकं समम्। नवायोरजसो भा-</p>
+<p>गास्तच्णं मधुसर्पिषा॥ अक्षयेत्पांडुहद्रोगकुष्टार्शःकामलापहम् ।</p>
+<p>गोमूत्रेण पिबेद्वातपांडुरोगं च नाशयत् ॥ शोथत्दद्रोगमुद्रं क्र-</p>
+<p>मिकुष्ठं भगंदरम्। नाज्ञायेदुग्निमांद्यं च दुर्नामकमरोचकम् ॥ आ-</p>
+<p>ईकस्य रसेनापि लिह्यात्कफसमृद्धिमान् । गुंजामेकां समारभ्य</p>
+<p>यावत्स्युर्नव रक्तिका॥प्रलिह्यान्मधुसपिभ्यां पिवेत्तकेण वा सह॥</p>
+<p>अर्थ-सोंठ, मिरच, पीपछ, हरड, बहेडा, आमला, नागरमोथा, वायविडंग और चित्रक ये समान भाग लेवे तथा लोहभस्म ९ भाग, सब को एकत्र करके इसे सहत और घी में मिलायके पांडुरोग, हृदयरोग, कोट, बवासीर, कामला इन पर देवे यदि गोमूत्र के साथ इस को देवे तो वादी का पांडुरोग, सूजन, हृदयरोग, जलंधर, कृमिरोग, कोढ, भगंदर, मंदाग्नि, बवासीर और अरुचि ये रोग नष्ट होवे तथा अद्रख के रस से दिया जाय तो कफरोग नष्ट हो यह चूर्ण एक रत्ती से लेकर नौ रत्ती पर्यंत देना चाहिये अथवा अठारह रत्ती पर्यंत बलाबल विचारके सहत घी अथवा छाछ के साथ देवे ॥</p>
+<p>लोहादिचूर्ण जीर्णपांडु पर</p>
+<p>लोहं कटुत्रिकंकोलं तिलं वा चूर्णंसमं कीलकमाक्षिक-</p>
+<p>संयुक्तं श्लोइयुतं च सतकमेव हि जीर्णतरे खलु पांडुगदेपि॥</p>
+<p>अर्थ लोह की भस्म, सोंठ, मिरच, पीपल, कंकोल, तिल, सुवर्णमाक्षिक की भस्म इन का चूर्ण १ तोले को सहत अथवा छाछ इन के साथ देवे तो बहुत दिन क पांडुरोग नष्ट होवे ॥</p>
+<p>शिलाजितादियोग</p>
+<p>शिरुजितुक्षौद्रविडंगसर्पिर्छेंहोभयाशर्करया समक्षम् ।</p>
+<p>आपूर्यते दुर्बलदेहधारी त्रिपंचरात्रेण यथा शशांकः ॥</p>
+<p>अर्थ-शिलाजीत, सहत, वायविडंग, घी, हरड और खांड इन सब का समान भाग चूर्ण करके देवे तो पंद्रह दिन में देह बलवान् होवे जैसे चंद्रमा परिपूर्ण होता है॥</p>
+<p>मंडूरवजवटक</p>
+<p>पंचकोल्टमरिचं देवदारुफलविकम्। विडंगमुस्तायुक्ताश्च भागा-</p>
+<p>स्त्रिफलसंमिताः ॥ यावंत्येतानि चूर्णानि मंडूरं द्विगुणं ततः ।</p>
+<p>पक्त्वाष्टगुणिते मूत्रे तद्दनीभूतमुद्धरेत् ॥ ततोक्षमात्रान् वटका-</p>
+<p>न् पिवेत्तकेण तकभुक् । पांडुरोगं जयेत्तद्रन्मंदाग्नित्वमरोचक-</p>
+<p>म् ॥ मंडूरवज्रवटको रोगानीकप्रभेदतः । अर्शासि यहणशिो-</p>
+<p>फमूरुस्तंभं इलीमकम् ॥ कुमिम्रीहानमुद्रं गलरोगं च नाज्ञयेत् ॥</p>
+<p>अर्थ-पीपर, पीपरामूल, चव्य, चित्रक, सोंठ, काली मिरच, देवदारु, हरड, ब- हेडा, आवला, वायविडंग और नागरमोथा ये सब औषध समान भाग ले सब से दूना मंडूर लेवे सब से आठ गुने गोमूत्र में डालके पचावे जब गाढा हो जावे तब उता- रके एक २ तोले की गोली बनायके एक गोली छाछ के साथ देवे तथा छाछ भात पथ्य में देवे तो पांडुरोग, मदांग्नि, अरुचि, बवासीर, संग्रहणी, सूजन, ऊरुस्तंभ, ह- लीमक, कृमिरोग, प्लीहा, उद्ररोग, गलरोग तथा यह अनेक रोगों को नाश करे है ॥</p>
+<p>हंसमंडूर</p>
+<p>मंडूरं चूर्णयेत् शुक्ष्णं गोमूत्रेष्टगणे पचेत् । पंचकोलं देवदारुमु-</p>
+<p>स्तव्योषफलत्रयं॥विडंगं स्यात्प्रतिपलं पाकांते चूर्णितं क्षिपेत्।</p>
+<p>भक्षयेत्कर्षमात्रं च तके तकं च भोजने ॥ पांडु शोफंह छीमं च</p>
+<p>ऊरुस्तंभं च कामलां । अर्ज्ञासि हंति नो चित्रं हंसमंडूर उच्यते ॥</p>
+<p>अर्थ-मंडूर में आठ गुना गोमूत्र डालके पचावे जब गाढा हो जावे तब उस में पीपल, पीपरामूल, चव्य, चित्रक, सोंठ, देवदारु, नागरमोथा, सोंठ, मिरच, पीपल, हरड, बहेडा, आवला और वायविडंग इन प्रत्येक को चार २ तोले लेके सब का चूर्ण करके उस अवलेह में मिलाय एक २ तोले की गोली बनावे इस को छाछ के साथ देवे तथा पथ्य में छाछ भात देवे तो पांडुरोग, सूजन, हलीमक, ऊरुस्तंभ, कामला और बवासीर इन को नाश करे इस को हंसमंडूर कहते हैं ॥</p>
+<p>सिद्धमंडूर</p>
+<p>मंडूरस्य पलान्यष्टौ गोमूत्रेष्टगुणे पचेत् । पुनर्नवात्रिवृञ्यूषं वि-</p>
+<p>डंगं देवदारुकम् ॥ द्विनिशा पुष्करं वह्निंद्ती चव्यं फलत्रिकम् ।</p>
+<p>कुटजस्य फरुं तिक्ता पिप्पर्छीमूलमुस्तकम् ॥ विषं च प्रतिक-</p>
+<p>र्षस्य चूर्णं कृत्वा विमिश्रयेत् । मंडूरस्य च पाकांते अक्षमात्रं</p>
+<p>वटीकृतम् ॥ पांडुशोफोद्रानाहशू उसत्कृमिगुल्मनुत् । इत्येवं</p>
+<p>सिद्धमंडूरः सर्वरोगविनाज्ञकृत् ॥</p>
+<p>अर्थ-मंडूर ३२ तोले और गोमूत्र २७६ तोले दोनों को एकत्र कर अग्नि पर रखके पचन करे जब गाढा हो जावे तब इस में पुनर्नवा, निशोथ, सोंट, मिरच, पी- पल, वायविडंग, देवदारु, हलदी, दारुहलदी, पुहकरमूल, चीते की छाल, दंती, च- व्य, हरड, बहेडा, आवला, इन्द्रजो, कुटकी, पीपरामूल, नागरमोथा, अतीस इन प्रत्येक का तोले २ चूर्ण उस में मिलावे जब पाक हो जावे तब एक एक तोले की गोली बांधे यह सिद्धमंडूरवटक पांडुरोग, सूजन, उदर, अफरा, शूल, कृमि और गोला तथा सर्व रोगों का नाश करे है ॥</p>
+<p>अमृतहरीतकी</p>
+<p>र्शतावरीभृंगराजपुनर्नवकुरंटकैः। प्रतिसप्तपढं चूर्णं जले काथ्यं</p>
+<p>चतुर्गुणे ॥ पादुशेषं कषायं तु वस्त्रपूतं समाहरेत् । हरीतकीपऌं</p>
+<p>तस्मिन् षष्ठं चाधिशतत्रयम् ॥ पाचयद्धिधिवचैव त्रिंशहुग्ध-</p>
+<p>परुं पचेत् । भित्वा निवारयेदुंडं तद्रभें सर्वमौषधम् ॥ षट्परुं</p>
+<p>रसगंधों च शुद्धे पात्रे क्षणं पचेत्। उत्तार्यं चालयेत्तावद्यावत्क-</p>
+<p>ठिनतां व्रजेत् ॥ चूर्णयित्वामृतासर्वं परुं सप्त विमिश्रयेत् । म-</p>
+<p>धुना वटिका कार्या षष्टचाधिकज्ञतत्रयम्। एकैका ह्यमया गर्भें</p>
+<p>क्षित्वा सूत्रेण बंधयेत् । मधुभांडे क्षिपेत्पश्चादुकैकां भक्षयेद्वि-</p>
+<p>जम् ॥ शुष्कपांडुहरं सम्यगमृताया हरीतकी ॥</p>
+<p>अर्थ-शतावर, भांगरा, पुनर्नवा और पियावांसा ये प्रत्येक अठाईस र तोले लेवे इन को चौगुने जल में चढाय काढा करके उतार लेवे, फिर काढे को छान के इस में हरड १४४० तोले डालके १२० तोले गौ का दूध डाले फिर चूल्हे पर चढायके हरडों को सिजावे जब नरम हो जावें तब उन को फोडके गुठली निकालके फैंक देवें और पारा २४ तोले, गंधक २४ तोले दोनों को एक पात्र में चढायके पचन करावे जब दोनों सघन हो जावें तब उन का चूर्ण कर उस में गिलोय का सत्व २८ तोले मिलायके सहत से ३६० गोली बनावे इन को गुठली निकाली हुई हरडों में भरे और सूत से लपेट देवे फिर इन को सहत के वासन में गेर देवे इस में से नित्य प्रति एक हरड खाय तो यह अमृतहरीतकी शुष्क पांडुरोग का नाश करे॥</p>
+<p>पंचकोलघृत</p>
+<p>पंचकोलं यवायं च क्षीरं दुधा घृतं पुनः । समांज्ञानि तु यो-</p>
+<p>ज्यानि भागीं कुष्ठं च पौष्करम् ॥ इतं तत्र हरीतक्या जलेनैव</p>
+<p>चतुर्गुणम् । काथं नैकत्र योज्यांते काथयेन्मृदुवन्हिना॥ मृदु-</p>
+<p>पाकघृतं सिद्धं पाने नस्ये च बस्तिषु । गुणाधिक्यं भवेत्रॄणां</p>
+<p>पांडुरोगे हलीमके ॥ क्षये च राजयक्ष्मे च शास्तमुक्तं भिषग्वरैः॥</p>
+<p>अर्थ-पीपल, पीपलामूल, चव्य, चित्रक, सोंठ, जों के अग्रभाग ( अर्थात् जों के तुस ), दूघ, दही, घी, भारंगी, कूठ, पुहकरमूल ये समान भाग लेवे और ३०० सौ जवाहरड छे इन सब के काढे में घी मिलायके मंद २ अग्निपर पचावे; इस घी के पीने से नस्य और बस्ति इन में देवे यह मनुष्य को उत्तम गुणकारक है, यह पांडु- रोग, हलीमक, क्षय और राजरोग इन रोगों में देना वैद्यों ने उत्तम कहा है ॥</p>
+<p>साधारणयोग</p>
+<p>वन्हिचूर्णनिज्ञाभाव्यं धात्रीफलकषायकेः ।</p>
+<p>गव्येनाज्येन दातव्यं निशायां पांडुरोगिणाम् ॥</p>
+<p>अर्थ-चित्रक को चूर्ण के आंवले को काढे में तीन भावना देवे फिर गो के घी में मिलायके पांडुरोगवाले को रात्रि के समय देवे तो पांडुरोग नष्ट होय ॥</p>
+<p>देवदालीयोग</p>
+<p>देवदाल्यास्तु पंचांगचूर्ण क्षीरेथ वा जले ।</p>
+<p>निष्कमात्रं पिबेन्नित्यं मासात्पांडुगदापहम् ॥अर्थ-देवदाही (वंदाह वा घघरवेह ) के पंचांग के चूर्ण को दूध अथवा जह के साथ ४ मासे एक महीने पर्यंत देवे तो पांडुरोग को नाश करे ॥</p>
+<p>गोमूत्रहरीतकीयोग</p>
+<p>त्रिःसप्ताहं गवां मुत्रैरभयां च विभावयेत्।</p>
+<p>एकेका भक्षिता नित्यं पांडुरोगविनाज्ञिनी ॥</p>
+<p>हस्तिकण्याः समूखायाङ्चूर्णपानेन पांडुजित् ॥</p>
+<p>अर्थ-हरडों को २१ दिन पर्यंत गोमूत्र में भीगने देवे फिर इस में से एक एक नित्य भक्षण करे तो पांडुरोग का नाश करे। अथवा समूछ हस्तिकर्ण (कासालू) छेकर चूर्ण करके देवे तो पांडुरोग का नाश होय ॥</p>
+<p>भूनिवादिगुर्टी</p>
+<p>भूनिंबाब्दपटोलनिंवकटुकादार्वीविडंगामृतावासाक्षामलकाभया-</p>
+<p>मरकणाविश्वोषधेइचूर्णितैः । तुल्यैः पर्पटचूर्णितैः सदुहुनैः सछो-</p>
+<p>इच्चर्णाईकैः कर्तव्या मधुसंयुता च गुटिका पांड्रामययाहहा ॥</p>
+<p>अर्थ-चिरायता, नागरमोथा, पटोछपत्र, नीम की छाल, कुटकी, दारुहलदी, वाय- विडंग, गिलोय, धमासा, बहेडा, आमले, हरड, पीपल, सोंठ, पित्तपापडा, चीते की छाल, लोहे की भस्म इन सब को समान भाग ले चूर्ण करे फिर इस की अद्रख के रस में गोली बनावे इस को सहत के साथ खाने को देवे तो घोर पांडुरोग का नाश करे॥</p>
+<p>मद्भसिंहसूत</p>
+<p>रसगंधवराताम्रशंखविषनंगाभ्रकांतीक्ष्णमुंडं। अथा हिंगुरुं टंकणं</p>
+<p>समांशं सकलतस्त्रिगुणं पुराणकिहं ॥ पशुमुत्रविशोधितं तु भू-</p>
+<p>भ्वा त्रिफलाभृंगतथाईकोत्थनीरैः । सुविज्ञोध्य नरामृतालिवा-</p>
+<p>सास्वरसैरष्टगुणैः पुनर्नवोत्थैः ॥ पृथगाग्निघृतं विपाच्यं गुटिका</p>
+<p>गुंजमिता निजानुपानैः । ज्वरपांडुतृषास्नपैत्त्यगुल्मक्षयकासस्व-</p>
+<p>रमग्निसादमुर्छाः ॥ पवनादिषु दुस्तराष्टरोगान् सकलं पित्तहरे-</p>
+<p>मदावृतं च । बहुना किमयं यथार्थनामा सकलव्याधिहरो मदे-</p>
+<p>भसिंहः ॥</p>
+<p>अर्थ-पारा, गंधक, हरड, बहेडा, आंवला, तामे की भस्म, शंखभस्म, सिंगिया- विष, अश्रक, कांतीलोह, तीक्ष्णलोह, मुंडलोह इन की भस्म और हींगलू तथा सुहा- गा ये सब समान भाग लेवे इन सब से तिगुना मंडूर ले सब को गोमूत्र में शोधन कर भूनके निकाल लेवे फिर हरड, बहेडा, आंवला, भांगरा और अदरख इन के रस में खरल करके सुखाय ले फिर त्रिफला, गिलोय इन के अठगुने रसों की भावना देकर फिर पुनर्नवा के स्वरस को डालके आग्नेपर रखके पचावे जब गाढा हो जावे तब एक २ रत्ती की गोली बनावे इस को रोग २ के अनुपान से देवे तो ज्वर, पांडु- रोग, तृषा, रक्तपित्त, गोछा, क्षय, खांसी, स्वरभेद, मंदाग्रि, मूच्छा, वातव्याधि आदि आठ असाध्य रोग, पित्तव्याधि इन को नाश करे यह संपूर्ण व्याधिरूप हाथी के मारने को सिंहरूप है ॥</p>
+<p>त्रैलोक्यनाथरस</p>
+<p>पलानि चत्वारि रसस्य पंच गंधस्य सत्वस्य गुडूचिकायाः ।</p>
+<p>व्योषस्य चूर्णस्य सतालमूल्याः सज्ञाल्मलस्येह पलत्रयं स्यात् ॥</p>
+<p>पृथक् पृथक् षड् गगनस्य चाष्टौ लोइस्य सर्व त्रिफलाजलेन ।</p>
+<p>घृष्टं चतुःषष्टिमितं तद्र्धाः स्युर्भावनायाईकजद्रवस्य ॥</p>
+<p>शियूत्थनीरेण च षोडशाष्ट्री तथानलोत्था गृहकन्यकायाः ।</p>
+<p>आईद्रवस्येति रसोयमुक्तो पांडुक्षयश्वासगदार्तिहंता ॥</p>
+<p>क्षौद्रेण वै इार्करया घृतेन कर्षार्धमेतस्य भजेत्प्रयुंजात् ॥</p>
+<p>अर्थ-पारा १६ तोले, गंधक २० तोले, गिलोय का सत्व, सोंठ, मिरच, पीपल, मूसली और सेमर का गोंद ये प्रत्येक १२ तोले लेवे. अञ्चक २४ तोले, लोहभस्म ३२ तोले, सब को एकत्र करके चूर्ण करके त्रिफला के काढे की ६४ भावना देवे, अद- रख के रस की ३२ भावना सहजने के रस की १६, चित्रक के रस की ८, चीगुवार- के रस की ८, फिर अदरख के रस की ८ इस प्रकार देकर उस में से सहत खांड और घी इन के साथ छः मासे देवे तो पांडुरोग, क्षय, श्वास इन सब रोगों को नाश करे ॥</p>
+<p>उदयभास्कर</p>
+<p>भागैकं रसगंधकं द्विगुणितं शुल्वं च भागाष्टकं शैलेयास्त्रयता-</p>
+<p>लकद्रयमिदं शुद्धं च खल्वे कृतं । अर्धं व्योषजवेदुभागसहितं</p>
+<p>भागद्रयं चामृतं निर्गुण्डचाईकभृंगराजसहितं भाव्यं जयंतीरसेः॥</p>
+<p>प्रत्येकं दिनसप्तकं तु सुदृढं शोष्यं च सूर्यातपे योज्यं गुंजमितं</p>
+<p>रसाईसहितं व्योषेण संमिश्रितं । पांडूकामलरोगज्ञोकदहनं स-</p>
+<p>न्ने त्रिदोषे ज्वरे मेहप्रीहजछोद्रं यहणिका कुष्ठं धनुर्वातजं॥ पथ्यं</p>
+<p>षष्टिकतंदुलं नवनितं तकं च ज्ञाल्योदनं देयश्चोद्यभारकरः</p>
+<p>क्षितितले संबंधिकाराच् जयेत् ॥</p>
+<p>अर्थ-पारा १, गंधक २, तामे की भस्म ८, शिलाजीत ३, हरताल २, सोंठ, मिरच, पीपछ तीनों ४ तथा सिंगियाविष २ भाग छेवे इन सब को एकत्र करके निगुँडी, अदरख, भांगरा और अरनी इन के रस की पृथक् २ सात २ भावना देवे अर्थात् खरछ करे और धूप में सुखाय छेवे. इस में से १ रत्ती यह रस अदरख के रस और त्रिकुटा इन के साथ देवे तो पांडुरोग, कामला, सूजन, मंदामि, त्रिदो- षज्वर, प्रमेह, प्रीहा, जलंधर, संग्रहणी, कोढ, धनुवात इन का नाश करे इस पर पथ्य में सांठी चावळ का भात, छाछ और शाल्योदन ( पुराने चावलों का भात ), यह उदयभास्कर संपूर्ण रोगरूप अंधकार को नाज करे है इसी से इस की उद्य- आस्कर संज्ञा है ॥</p>
+<p>कामेश्वररस</p>
+<p>पछं सूतं पछं गंधं बन्हिपथ्यात्रयं त्रयं। मुस्तैछापत्रकानां च</p>
+<p>मितं चार्धपछं पलम् ॥ ज्यूषणं पिष्पलीमूलं विषं चैव पलं</p>
+<p>पलम् । नागकेसरकपैंकं रेणुकार्धपलं तथा ॥ पुरातनगुडेनैव</p>
+<p>तुरुधिंन प्रपाचयेत् । मर्दुयेचाईकद्रावैर्यामैकं तद्घृतेन च ॥</p>
+<p>गुटिका बदुराकारा कारयेद्रक्षयेत्सदा। ज्ञोफपांडुहरः सोयं</p>
+<p>रसः कामेश्वरो ह्ययम्॥</p>
+<p>अर्थ-पारा, गंधक दोनों चार २ भाग, चीते की छाल और हरड हर एक बारह २ भाग, नागरमोथा, इलायची और पत्रज ये दो दो भाग और त्रिकुटा (सोंठ, मिरच, पीपछ ), पीपरामूछ और सिंगियाबिष हर एक चार २ भाग, नागकेशर १ तथा रेणुकबीज २ तोले ले इस प्रकार सब औषध लेकर चूर्ण कर लेवे; इस में पुराना, गुड २०० तोछे मिछाकर पचावे अर्थात पक करे फिर शीतल करके अदरख के रस में १ प्रहर तथा गौ के वी में १ प्रहर मर्दन करके बेर के बराबर गोली बनावे एक गोली नित्य सेवन करे तो सूजन, पांडुरोग इन को नाश करे इस को कामश्वर रस कहते हैं ॥</p>
+<p>कालविष्वंसकरस</p>
+<p>शुद्धसूतं हेमतारं ताम्रं तुल्यं विमर्द्येत् । जंबीरनीरसंयुक्तमा-</p>
+<p>तपे शोषयेदिनम्॥ सर्वतुल्यं पुनः सूतं क्षिप्त्वा पिष्टिं प्रकल्प-</p>
+<p>येत् । आदाय बंधयेद्रस्ने इष्टिकायंत्रगं पचेत् ॥ जंबीरेंर्गधकं<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">3</a></sup> फिर पारा छेवे सब की कजली करे और कपडे में पोटली बांध लेवे पश्चात् जंभीरी के रस में गंधक घोटकर उस पोटली के ऊपर नीचे देकर इष्टिकायंत्र में धरके पचावे इस प्रकार समान गंधक दे देकर षड् गुण गंधक जारण करे फिर निकालके चूर्ण कर छेवे इस चूर्ण के समान लोहभस्म डालके कटेरी, वडी कटेरी और नीम इन के रस में एक एक दिन खरल करे और पांच उपलों में रख २ के फ़ूंकता जावे इस प्रकार प्रत्येक की तीन २ पुट देवे ऐसे नौ पुट हुई, फिर चित्रक, आंक और कंजा इन की दो दो भावना देवे परंतु प्रत्येक भावना में अंधमूषासंपुट में रख२ के अग्नि में पचाता जावे फिर इस का चूर्ण करके इस का दशमांश शुद्ध सिंगिया विष मिलावे तो यह रस सिद्ध होवे. इस में से १ रत्ती की मात्रा देवे तो यह कालविध्वंसकरस पां- डुरोग का नाश करे॥</p>
+<p>पांडुरि</p>
+<p>रसगंधकलोहैकं पांडुरिः पुटितस्त्रिधा।</p>
+<p>कुमार्याक्तश्चतुर्वछपांडुकामलपूर्ववत् ॥ अर्थ-पारा, गंधक, लोहभस्म ये समान भाग लेवे सब का चूर्ण करके घीगुवार के रस की तीन भावना देकर प्रत्येक भावना में गजपुट में रखके फूंकता जावे तो यह तैयार हो. इस पांड्वारिरस चार वछ रोगी को देवे तो पांडुरोग और कामछा इन का नाश करे ॥</p>
+<p>पांडुसूदन</p>
+<p>रसं गंधं मृतं ताम्रं जयपालं च गुग्गुलम् ।</p>
+<p>समांज्ञमाज्यसंयुक्तं गुटिकां कारयेन्मिताम् ॥</p>
+<p>एकैकां प्रदुदेद्वैद्यः शोथपांडूपजुत्तये।</p>
+<p>शीतलं च जलं चाम्लं वर्जयेत्पांड्सूदुने॥</p>
+<p>अर्थ-पारा, गंधक, तामे की भस्म, जमालगोटा और गूगल ये समान भाग ले- कर इस की घी में गोली बनावे यह बलाबल विचारके एक एक देवे या न्यूनाधिक दे तो सूजन, पांडुरोग इन का नाश करे इस पर शीतलजल और खट्टा रस खाना वर्जित है॥</p>
+<p>वंगेश्वर</p>
+<p>वंगसूतकयोः कृत्वा सारणं कन्यकाइवैः । संमर्घ वटिकाः कृ-</p>
+<p>त्वा पाचयेत्काचभाजने ॥ यावचंद्रनिभः शुभ्रो वंगेश्वरसमो</p>
+<p>गुणैः । पांडुप्रमेहद्दीर्बल्यकामलांतकनाज्ञनः ॥</p>
+<p>अर्थ-वंग (रांगा) और पारा दोनों को घीगुवार के रस में खरल करके कांचकी आतसी शीशी में पचन करे तो यह चंद्रमा के तुल्य सुंदर वर्ण तथा गुणों में वंगेश्वर की समान और पांडुरोग, प्रमेह, दुर्बछता, कामछा इन का नाश करनेवाला यह दूसरा वंगेश्वर है॥</p>
+<p>पांडुनिग्रहरस</p>
+<p>अभ्रभस्म रसभस्म गंधकं लोहभस्म मुसलीविमर्दितम् ।</p>
+<p>ज्ञाल्मलीरसततो गुडूचिकाकाथकेश्व परिमर्दितं दिनम् ॥</p>
+<p>भावयेत्रिफलयाईकन्यकावन्हिशियुजरसैश्च सप्तधा।</p>
+<p>जायते हि भवजो विवर्जनं शोथपांडुनिवृत्तिदायकम्॥</p>
+<p>वछयुग्मपरिमाणतस्त्वमं छेहयेच घृतमाक्षिकान्वितम् ।</p>
+<p>पथ्यमात्रपरिभाषितं पुरा एतदेव परिवर्जितं हितम्॥</p>
+<p>शोथपांडुविनिवृत्तिदायकः सेवितस्तु यवचिंचिकाद्रवैः ।</p>
+<p>नागरामिजयपालकेस्तु वा वर्ज्यदुग्धपरिपकसर्पिषा ॥</p>
+<p>तकभक्तमिइ भोजयेद्तिस्निग्धमन्नमतिनूतनं त्यजेत् ॥</p>
+<p>अर्थ-अभ्रकभस्म, पारे की भस्म, गंधक, छोहभस्म और मूसली का चूर्ण ये स- मान भाग छे सब को एकत्र करके सेमर के रस से तथा गिलोय के काढे से एक एक दिन खरल करके फिर त्रिफले का काढा, अद्रख, घीगुवार, चीता, सहजने का रस इन सब की पृथक् २ सात २ भावना देवे तो यह पांडुनिग्रह रस बने. इस में से दो वछ ( छः रत्ती ) रस सहत और घी के साथ देवे तो सूजन, पांडुरोग इन का नाश करे इस पर जों, इमली, सोंठ, चित्रक, जमालगोटा और दूघ इन को औटाय- के तथा उस में ची डाला हुआ ये तथा अतिस्निग्धान और नूतनान ये वर्जित हैं- पथ्य में छाछ भात देवे॥</p>
+<p>आनंऌरस</p>
+<p>ताम्रभस्म रसभस्म गंधकं वत्सनाभमपि तुल्यभागिकम् ।</p>
+<p>वन्हितोयपरिमर्दितं पचेद्यामपादमथ मंदुवन्हिना ॥</p>
+<p>रक्तिकायुगलमानतोनिलः शोथपांडुघनपंकशोषिता ॥</p>
+<p>अर्थ-ताम्रभस्म, पारे की भस्म, गंधक, सिंगियाविष ये सब समान भाग छेवे इन सब को चित्रक के रस में मंदाग्रिपर रखके दो घडी पर्यंत घोटे फिर दो २ रत्ती की गोछी बनावे सेवन करने से यह अनिलरस सूजन और पांडुरोग तथा देह के भीतर की कीच अर्थात् तरी को सुखाय देता है॥</p>
+<p>लोहसुंदुररस</p>
+<p>सूतभस्म मृतलोइगंधकौ भागवर्धितमिदं विनिक्षिपेत् ।</p>
+<p>दीर्घनालटटकूपिकोदरे मृत्स्रया च परिवेषितां क्षिपेत्॥</p>
+<p>चुछिकोपरि सुकूपिकामुखे प्रक्षिपेच वरझाल्मलिइवं।</p>
+<p>त्रैफलं वसुगुडूचिकारसं पाचयेच मृदुवन्हिना दिनं ॥</p>
+<p>स्वांगइतिलमिदं प्रगृह्य च ज्यूषणाईकरसेन भावयेत्।</p>
+<p>लोइसुंदररसोयमीरितः शुष्कपांडुविनिवृत्तिदुः परः॥</p>
+<p>अर्थ-पारे की भस्म १, लोहभस्म २, तथा गंधक ३ भाग इस प्रकार लेकर ख- रल करे और उस कजली को कांच की आतसी शीशी में भरके मुख बंद करे ऊपर कपड- मिही करके वालुकायंत्र में रखके एक दिन मंदायि से पचन करे और उसी चूल्हे पर उस शीशी के मुख में सेमर का रस, त्रिफले का काढा, वसु का काढा और गिलोय का रस ये डाले जब पचन होकर तैयार हो जावे तब सांग शीतल होने पर उता- रके उस में त्रिकुटा और अदरख के रस की भावना देवे यह लोहसुंद्ररस शुष्क षांडुरोग का नाश करे ॥</p>
+<p>चंदुनादितेल ।</p>
+<p>चंदनं सरलं दारु यष्ट्रचेला वालकं सठी । नखशौलेयकं पक्त्वा</p>
+<p>पद्मकं घनकेसरं ॥ कंकोलकं मुरा मांसी शैलेये द्वे हरीतकी ।</p>
+<p>त्वगरेण्डका किरातं च सारिवा तिक्तका गुरुः ॥ नलिकावालकं</p>
+<p>द्राक्षाकषायं सुपरिश्वतं।तैलमस्तु तथा लाक्षारसेन समभागिकं।।</p>
+<p>मंदाय्रौ पाचयेत्तैलं सिद्धं पानेषु बास्तिषु । नस्ये चाभ्यंजने</p>
+<p>चैव योजयेच भिषग्वरः ॥ हंति पांडुं क्षयं कासं यहामि बलवर्ण-</p>
+<p>कृत् । मंदुज्वरमपरमारं कुष्ठपामाहरं पुनः॥करोति बलपुष्टचो-</p>
+<p>जोमेधाप्रज्ञाविवर्धनं । रूपसौभाग्यदं प्रोक्तं सर्वभूतवज्ञीकरं ॥</p>
+<p>अर्थ-चंदन, सरल, देवदारु, मुलहटी, इलायची, नेत्रवाला, कचूर, नखद्रव्य, शिलाजित, पद्माख, नागरमोथा, नागकेशर, कंकोल, मुरा, जटामांसी, पत्थर का फूल, नलिका सुगंध द्रव्य, सुगंधवाला और दाख इन का काढा करके इस में मीठी तिली का तेल, दही का तोड, लाख का सीरा, ये समानभाग डालके मंदात्रि पर रखके तेल सिद्ध करे. इस के पीने, बस्तिकर्म, नस्य, तथा देह में मालिस करना इन कमौँ में काम छावे तो पांडुरोग, क्षय, खांसी, यहबाधा, मंदुज्वर, मृगी, कोढ तथा खुजछी इन को नाश करे. तथा बल, वर्ण, पुष्टि, तेज, बुद्धि, स्मृति, रूप, सौभाग्य इन को देवे. तथा सर्व प्राणियों को वशीकरण करनेवाला तेल है ॥</p>
+<p>मृत्तिकाभक्षणजपांडुनिदान</p>
+<p>मत्तिकादन शीलस्य कुप्यत्यन्यतमोमलः । कषया मारुतं पि-</p>
+<p>त्तमुपरामधुराकफं॥कोपयेन्मृद्रसादश्चि रौक्षाद्रकं च रूक्षयेत्।</p>
+<p>पूरयत्यविपकेश्व स्रोतांसि निरुणद्वचपि ॥ इंद्रियाणां वऌं हत्वा</p>
+<p>तेजो वीयौंजसी तथा । पांडुरोगं करोत्याशु वऌवर्णामिनाशनं ॥</p>
+<p>अर्थ-मिट्टी खाने का जिस मनुष्य को अभ्यास पड जाय उस के वातादिक दो कुपित होवे कषेछी माटी से वात कुपित होय खारी माटी से पित्त और मीठी माटी से कफ कुपित होवे फिर वही मिट्टी पेट में जायकर रसादिक धातुओं को रूखा करे. जब रौक्ष्य गुण प्रगट हो जाय तब जो अन्न खाय सो रूखा हो जाय। फिर वहीं मिट्टी पेट में विना पके रस को रस वहनेवाली नसों में प्राप्त कर उन के मार्ग को रोक दे रसके वहनेवाली नसों का मार्ग जब रुक जाय तब इन्द्रियों का बल अर्थात् अपने अपने विषय यहण करने की शक्ति नाश होय शरीर की कांति तेज और ओज कहिये सब धातुओं का सार ( हृद्य में रहता है सो ) क्षीण होकर पांडुरोग प्रगट कर उस में बल, वर्ण और अग्नि इन का नाश होता है ॥</p>
+<p>केशरादिकाढा ।</p>
+<p>तद्वत्केसरयष्ट्यार्धापप्पलीसुरसाह्वयैः ।</p>
+<p>मृद्रेषणाय तछोल्ये वितरेद्रावितां मृदुं ॥</p>
+<p>अर्थ-नागकेशर, मुछहटी, पीपछ और निसोथ इन का काढा करके इस की भा- वना चिकनी सफेद मिट्टी में देवे, फिर इस मिट्टी को खवावे तो वह खाई हुई मिट्टी दुस्तों की राह निकलकर विकार को दूर कर देवे ।।</p>
+<p>घृत</p>
+<p>व्योषबिल्बद्धिरजनीत्रिफला द्विपुनर्नवा। मुस्ता चायोरजः पाठा</p>
+<p><em>Scan pages 121–144 of the <a href="https://archive.org/details/b30094884_0006">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p126-1">
+<p>सोंठ, संपेद मूसली, गिलोय, शतावर और गोखरू इन पांच औषधों की पश्चामृत संज्ञा है॥&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>गौ, भैंस, बकरी, भेड,गधा, घोडा, ऊंट और हाथी इनके मूत्रों की अष्टमूत्र संज्ञा है।&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>पिड्वा अधश्वीर्ध्वं च द्रापयेत् । तुल्यं तुल्यं पुनर्देयं रुध्वा रुघु- पुटे पचेत् ॥ षड्गुणैर्गधके जीणें तदुद्धत्य विचूर्णयेत् । लोह- भरम समांशं च दत्त्वामर्ध द्वेदिनम् ॥ कंटकार्या बहत्या च तथाग्निधमनद्रवेः । प्रतिद्रावेदिनं मर्द्य पचेत्पंचाभिरुत्परुः॥ एवं नवपुटं देयं द्रवद्रावैस्त्रिधा त्रिधा । वन्ह्यकं चिरविल्वानां इावैर्द्धिः पुटे पचेत् ॥ अंधमूषागतं पाच्यमादायाचूर्णयेत्पुनः । दर्शांशेन विषं योज्यं गुंजामात्रं प्रयोजयेत् ॥ कालविध्वंसको नाम रसः पांड्रामयापहः ॥ अर्थ- शुद्धपारा और सुवर्ण, चांदी, ताम्र इन की भरम समान भाग हेवे सब को जंभोरी के रस में एक दिन घूप में रखके खरछ करे तथा इन खब की बराबर&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. कृमिरोगाधिकारः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. कामलाकर्मविपाकः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

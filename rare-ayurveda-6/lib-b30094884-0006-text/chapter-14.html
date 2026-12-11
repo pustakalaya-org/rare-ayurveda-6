@@ -1,0 +1,770 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0006-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. छर्दिंरोगकर्मविपाकः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ब्रह्न्ननिघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बृहन्निघण्टुरत्नाकरपंचमभागविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अजीर्ण रोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कृमिरोगाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. पांडुरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कामलाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. रक्तपित्तिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. क्षयकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिकाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. श्वासकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. स्वरभेदकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मूर्च्छादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पानात्ययादिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. दाहकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. उन्मादरोगकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अपस्मारकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. वातव्याधिकर्मविपाकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. वातरक्तकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 छर्दिंरोगकर्मविपाकः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: छर्दिंरोगकर्मविपाकः<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 छर्दिंरोगकर्मविपाकः<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>अर्थ-प्यास, डकार, भूंख और रुदन इन के वेग को रोकना, अप्रिय अन्न का भोजन, फस्त खोलना, क्रोध, लोभ, भय, शोक, दुर्गंध और कुरूप पदार्थों का देख- ना ये अरुचि रोगवाले को सेवन नहीं करने चाहिये ॥</p>
+<p>इति श्रीबृहन्निषंटुरत्नाकरे अरुचिरोगस्य निदानचिकित्सा समाप्ता ।</p>
+<p>छदिंरोगकर्मविपाकः।</p>
+<p>यो त्राह्मणाय केशकीटकाकसारमेयाद्यपहतमन्नं</p>
+<p>जानन्नेव प्रमादात्प्रयच्छति स च्छर्दिमानन्यजन्मनि ॥</p>
+<p>अर्थ-जो प्राणी ब्राह्मण के अर्थ बाल, कीट, कौआ और कुत्ता इन से बिगडे हुए अन्न को अर्थात् निषिद्ध अन्न को उन्मत्तपने से जान कर जो देता है वह दूसरे जन्म में वमन रोग करके पीडित होय ॥</p>
+<p>अन्यच</p>
+<p>विश्वासघातकी च्छर्दियुक्तो भवति तदुपज्ञांतये</p>
+<p>पंचाहाद्वाह्मणभोजनं कारयेत् । अन्नदानं च यथा-</p>
+<p>शक्तया आज्ययुक्तं च कुर्यात् । तेनोपशांतिभवति ॥</p>
+<p>अर्थ-जो प्राणी विश्वासघात करे है वह वमनरोग से पीडित होता है उस को उस दोष के दूर करने को पचास ब्राह्मणों को भोजन करावे और घृतयुक्त अन्न का दान करे तो यह रोग झांत होय ॥</p>
+<p>ज्योतिषशास्त्राभिप्राय</p>
+<p>रिपुस्थाने यदा स्यातां चंद्रशुकों ततो भवेत् । छर्दिमान्मनु-</p>
+<p>जस्तृष्णापक्षं वा इव लोकिते ॥ क्षीणचंद्रावलोकी तु षष्ठरूथान-</p>
+<p>स्थितो बुधः ॥ शुक्रवाधोपशांतये बुधस्य पूर्वोक्तमेव सकलं</p>
+<p>जपादि विदध्यात् ॥</p>
+<p>अर्थ-जन्म के समय छठे स्थान में चंद्रमा और शुक्र पडे होवें अथवा इन की दृष्टि होवे तो वह वमनरोगी होय अथवा तृष्णा ( प्यास ) रोगी होवे अथवा छठे स्थान में बुध पडा होवे और उस को क्षीणचंद्रमा पूर्ण दृष्टिसे देखता होय तो वांति अथवा तृष्णारोगी होय उस को शुक और बुध इन की शांति करने को पूर्वोक्त जपा- दिक संपूर्ण करे ॥</p>
+<p>छर्दिनिदान संप्राप्ति व लक्षण</p>
+<p>दुष्टेदोंपेः पृथक् सर्वेंबींभत्सालोकनादिभिः । छर्दयः पंच वि-</p>
+<p>ज्ञेयास्तासां लक्षणमुच्यते ॥ अतिद्वेरतिस्निग्धेरहृद्यैर्छवणै-</p>
+<p>रपि। अकाले चातिमात्रैश्च तथा सात्म्यैश्च भोजनैः ॥ श्रमा-</p>
+<p>द्रयात्तथोद्रेगादजीर्णात्क्रमिद्रोषतः । नार्याश्चापन्नसत्वायास्त-</p>
+<p>थातिद्वतमश्रतः॥ बीभत्सैईंतुभिश्चान्यैर्द्वतमुत्क्वेशितो बलात्।</p>
+<p>छाद्यत्राननं वेगैरर्द्यत्रङ्गभञ्जनैः ॥ निरुच्यते छर्दिशिति दोषो</p>
+<p>वकं प्रधावति॥</p>
+<p>अर्थ-दुष्ट हुए पृथक् और सब दोषों करके तथा दुष्ट वस्तुके देखने से आदिशब्द- करके दुष्ट गंध के सूंघने से पांच प्रकार की छदिं जाननी अर्थात् जिस को रद्द वमन, उलटी कहते हैं उस के लक्षण आगे कहते हैं. अत्यन्त पतले अथवा चिकने अह्य (अप्रिय) वस्तु, खार के पदार्थ, इन के सेवन करने से, कुसमय भोजन करने से, अथवा अत्यन्त भोजन करने से, अथवा जो न पचे ऐसे भोजन करने से, श्रम, भय, उद्रेग, अजीर्ण, कृमिदोष इन कारणों से गर्भिणी स्त्री के गर्भ की पीडा से तथा जल्दी जल्दी भोजन करने से और बीभत्स (खोटे) कारणों से जैसे विष्ठा, राध, आदि का देखना इन से तीनों दोष कुपित हो बल से मुख को आच्छादन करे और अंगों को पीडा कर मुखद्वारा भोजन हुआ सब निकाल देय इस को (छर्दि) उलटी ऐसे मनुष्य कहते हैं. इस जगह उदान वायु वमन कराती है ॥</p>
+<p>पूर्वरूप</p>
+<p>हछासोद्वारसंरोधेः प्रसंको छवणस्तनुः ।</p>
+<p>द्वेषोन्नपाने च भृशं वमीनां पूर्वछक्षणम् ॥</p>
+<p>अर्थ-हृदय से खारा, खट्टा, प्रथमही निकले अथवा सूखी रद्द होय, डकार आवे नहीं, लार गिरे, खारी मुख हो जाय, अन्न और पानी से अत्यन्त अरुचि होय ये छदि (छाट) के पूर्वरूप हैं॥</p>
+<p>वातछदिँऌक्षण</p>
+<p>हत्पार्श्वपीडामुखशोषशीर्षनाभ्यतिकासस्वरभेदतोदैः । उद्रा-</p>
+<p>रहाब्दं प्रबलं सफेनं विभिन्नकृष्णं तनुकं कषायम् ॥ कुच्छ्रेण</p>
+<p>चाल्पं महता च वेगेनाऽतोंऽनिलाच्छर्द्यतीह दुःखम् ॥</p>
+<p>अर्थ-हृदय और पसवाडे में पीडा होय, मुखशोष, मस्तक और नाभि इन में शूल होय, खांसी, स्वरभेद, सुई चुभने की सी पीडा होय, डकार का शब्द प्रबल होय, वमन में झाग आवे, ठहर २ कर वमन होय, तथा थोडी होय, वमन का रंग काला होय पतली और कसेली होय, वमन का वेग बहुत होय, परंतु वमन थोडा होय और वेग के प्रभाव से दुःख बहुत होय ये छक्षण वायु की छर्दि के हैं ॥</p>
+<p>सेंधवयोग</p>
+<p>सेंधवं सर्पिषा पीतं वातच्छदिनिवारणम् ॥</p>
+<p>अर्थ-घी में सेंधा निमक डालके पीवे तो वादी की छार्दि रोग दूर हो ॥</p>
+<p>लवणत्रययोग</p>
+<p>लवणत्रयसंयुक्तं संयुक्तं लवणेन वा।</p>
+<p>हन्यात्क्षीरोदकं पीतं छदिं पवनसंभवाम् ॥</p>
+<p>अर्थ-संधानिमक, बिडनिमक, कचियानिमक इन के साथ अथवा केवल निमक को दूध और जल में मिलायके पीवे तो वादी से प्रगट हुई छर्दि को नष्ट करे ॥</p>
+<p>धान्याकयूष</p>
+<p>धान्याकविश्वदुशमूलकषायसिद्धान् यूषान् रसान् पवनवम्य-</p>
+<p>रुचिप्रज्ञांत्ये । पीत्वा सुखानि लभते मधुमिश्रितं वा ज्ञांखाह्व-</p>
+<p>यास्वरसमूषणचूणंयुक्तम् ॥</p>
+<p>अर्थ-धनिया, सोंठ और दशमूल इन के काढे, मंड अथवा रस ये वादी की छदिं तथा वादी की अरुचि इन की शांति करने को छेय तो सुख होय अथवा शंखाहूछी के रस में सहत और काली मिरचों का चूर्ण डालके देवे तो सुख होय ॥</p>
+<p>पित्तच्छर्दिलक्षण</p>
+<p>मूर्छापिपासामुखशोषमूर्धताल्वक्षिसंतापतमोभ्रमार्तः ।</p>
+<p>पीतं भृशोण्णं हरितं सतिकं धूम्रं स पित्तेन वमेत्सदाहम् ॥</p>
+<p>अर्थ-मूच्छां, प्यास, मुखशोष, मस्तक, तलुआ, नेत्र इन में सन्ताप अर्थात् तपायमान रहें, अंधेरा आवे, चकर आवे, रोगी पीछा गरम हारा कडुआ धूआं के रंग का और दाहयुक्त ऐसा पित्त को वमन करे यह पित्त की छार्दि का लक्षण है ॥</p>
+<p>तंदुलजलपान</p>
+<p>पित्तछर्दिर्वजेदूर्वातंदु छोदकदानतः ।</p>
+<p>धात्रीरसेन वा पीताः सितालाजाश्च घंति ताम्॥ अर्थ-चावल के घोवन के जल में दूब का रस डालके पीवे तो अथवा आवले का रस, मिश्री और खीछ इन को एकत्र करके सेवन करे तो पित्त की छाँद दूर हो॥</p>
+<p>लाजादियूष लाजामसूरयवमुद्रकृता यवागू इछद्यां हिता मधुयुता बहुपि- त्तजायाम् । यूषाः सुगंधिमधुतिक्तरसाः प्रयुक्ता मृदृष्टलो- ष्टभवमंबु हितं तृषायाम् ॥ अर्थ-खील, मसूर, जो और मूंग इन की यवागू बनाय उस में सहत डालके पीवे तो अत्यंत पित्त से जो छदि होती है वह दूर होय अथवा सुगंधित पदार्थ, सहत और कडुए रस इन करके युक्त जो मंड वह भी उत्तम है तथा मिट्टी के डेले को आग्ने में डाल करके जल में बुझाय देवे यह जल प्यास में उत्तम है ॥</p>
+<p>पर्पटादिकाढा</p>
+<p>काथः पर्पटजः पीतः सक्षौद्रः शिशिशिकतः ।</p>
+<p>पित्तच्छर्दिशिरस्तापचक्षुर्दाहानपोहति॥ अर्थ-पित्तपापडे के काढे को शीतल कर सहत डालके पीवे तो पित्त की छदि, मस्तक की गरमी, नेत्रों का दाह इन को दूर करे ॥</p>
+<p>मक्षिकाविडवलेह</p>
+<p>सिताचंदनमध्वात्वं विलिहेन्मक्षिका ज्ञाकृत् ।</p>
+<p>सोपद्रवा पित्तभवा च्छर्दिरेतेन ज्ञाम्यति ॥ अर्थ-मिश्री, चंदन और सहत इन के बराबर मक्खी की वीट छेवे सब को एकत्र करके चाटे तो उपद्रवयुक्त भी पित्त की छार्दि शांत होवे ॥</p>
+<p>गुडूच्यादिकाढा</p>
+<p>गुडूचीत्रिफलारिष्टपटोलैः कथितं जलम्।</p>
+<p>क्षौद्रयुक्तं निहंत्याशु च्छर्दिं पित्तसमुद्भवाम् ॥ अर्थ-गिलोय, त्रिफला, नीम की छाल और पटोलपत्र इन के काढे में सहत डालके पीवे तो पित्त की छदिं का नाश होवे ॥</p>
+<p>छाजसकुपान</p>
+<p>सपिंः क्षौद्रसितोपेतान् लाजसकत्न् लिहेततः ।</p>
+<p>पित्तच्छर्दिश्च तेनाशु प्रशाम्यति सुदुस्तरा॥ तो घोर दुस्तर पित्त की छदिं शांत होवे ॥</p>
+<p>कफछदिंलक्षण</p>
+<p>तंद्रास्यमाधुर्यकफप्रसेकं संतोषनिद्राऽरुचिगौरवार्त्तः ।</p>
+<p>स्निग्धं घनं स्वादु कफाद्विशुद्धं सरोमहर्षोऽल्परुजं वमेत्तु ॥</p>
+<p>अर्थ-तन्द्रा, मुख में मिठास, कफ का पडना, संतोष, अन्न में अरुचि, निद्रा, अरुचि, भारीपना इन से पीडित हो. चिकना, गाढा, मीठा, सफेद ऐसे कफ को वमन करे. जब रद करे तब पीडा थोडी होय, रोमांच होय ये कफ की छार्दि के छक्षण हैं॥</p>
+<p>सामान्यचिकित्सा</p>
+<p>छद्यां कफोद्रवायां तु वमनं कारयेद्भिषक् । तोयैः सर्पपसिंधू-</p>
+<p>त्थराठनिंबकणायुत्तैः ॥ इारुयंते झालिगोधूमयवमुद्रमकुष्ठकाः ।</p>
+<p>षष्टिकास्तत्र यूषश्च पटोल्याद्याश्च भोजनम् ॥</p>
+<p>अर्थ-कफ से उत्पन्न हुई छर्दिरोगपर सरसों, सेंधानिमक, मैनफल, नीम की छाल और पीपछ इन के काढे से वमन करावे और आलिचावल, गेहूं, जौ, मूंग, मोठ और साठी चावल इन के बने पदार्थ और मंड, परवल इत्यादिक भोजन में देवे ॥</p>
+<p>शालिभक्त</p>
+<p>आरक्तज्ञालिभक्तं गोद्धिज्ञर्कराविमिश्रं च।</p>
+<p>कुर्याद्वोजनमेतत्कफच्छर्दिच्छिदं जंतोः॥</p>
+<p>अर्थ-लाल चावलों का भात, गौ का दही और मिश्री इन का भोजन करे तो उपद्रवयुक्त कफ की छाईं शांत होवे ॥</p>
+<p>विडंगादिचूर्ण</p>
+<p>विडंगत्रिफलाव्योषचूर्णं मधुयुतं लिहेत्।</p>
+<p>ज्ञाम्यत्यनेन कफजा छहिः सोपद्रवा नृणाम् ॥</p>
+<p>अर्थ-वायविडंग, हरड, बहेडा, आंवला, सोंठ, मिरच, पीपल इन के चूर्ण को सहत में मिलायके चाटे तो उपद्रवयुक्त भी कफ की छर्दि शांत होवे ॥</p>
+<p>जांबवादियोग</p>
+<p>सजांबवं बादरचूणमम्छं मुस्तायुतं कर्कटकं सश्टंगि।</p>
+<p>दुरालभा वा मधुना च युक्ता लिह्यात्कफच्छदिंविनि यहार्थम् ॥ यके देवे अथवा काकडासिंगी और धमासा इन का चूर्ण सहत में मिलायके चाटे तो कफ की छदिं को बंद करे ॥</p>
+<p>सन्निपातच्छर्दिलक्षण शूलाविपाकारुचिदाहृतृष्णाश्वासप्रमोहप्रवलाप्रसक्तम् । छर्दिस्त्रिद्रोषाछवणाम्छनीछं सांद्रोष्णरक्तं वमतां नृणां स्यात् ॥ अर्थ-शूल, अजीर्ण, अरुचि, दाह, प्यास, श्वास, मोह इन लक्षणों से प्रबल हुई जो वमन सो सन्निपात से होय है. रद्द करनेवाले की वमन खारी, खट्टी, नीली, संघट ( जिस को देशवारी मनुष्य जाडी कहे हैं ), गरम, छाछ ऐसी होय है ॥</p>
+<p>बिल्वादिकाढा</p>
+<p>बिल्वत्वचो गुडूच्या वा काथः क्षौद्रेण संयुतः।</p>
+<p>जयेत्रिदोषजां छदिं पर्पटः पित्तजां तथा॥ अर्थ-बेल की छाल का अथवा गिलोय का काढा सहत डालके पीवे तो त्रिदोष की छदिं को नाश करे अथवा पित्तपापडे के काढे को पीवे तो पित्त की छदिं दूर हो॥</p>
+<p>कोलाद्यवलेह</p>
+<p>कोलामलकमजानौ मक्षिकाविट्र सिता मधु।</p>
+<p>सकृष्णातंदुलो लेहइच्छर्दिमाशु व्यपोहति॥ अर्थ-बेर और आंवछा इन की मज्जा ( गुठली ), मक्खी की विष्ठा, मिश्री, सहत, पीपछ, चांवलों का धोवन इन की बनी हुई अवलेह छार्दि को तत्काल दूर करे॥</p>
+<p>सुरसापान</p>
+<p>सुरसास्वरसैर्युक्तं तृटिका मर्दिता भृशम् ।</p>
+<p>वांतिं ज्ञमयाति क्षिप्रं वातपित्तकफोद्भवाम्॥ अर्थ-तुलसी के स्वरस में छोटी इलायची का चूर्ण डालके पीवे तो इस प्राणी की वातपित्तकफ की वांति शमन होवे॥</p>
+<p>मनःशिलादियोग</p>
+<p>मनः शिलामागधिकोषणानां चूर्णं कपित्थाम्लरसेन युक्तम्।</p>
+<p>छाजैः समांशैर्मधुनावछीढं छदिं प्रसक्तामसकूत्रिहंति॥ ३ भाग खीडों का चूर्ण छे सब को एकत्र कर कैथ के और बिजौरे के रस में सहत मिछायके चाटे तो तत्काछ छार्दि को बंद कर देवे ॥</p>
+<p>अश्वत्थवल्कलादियोग</p>
+<p>अश्वत्थवल्कलं ग्रुष्कं दुग्धं निर्वापितं जले।</p>
+<p>तजलं पानमात्रेण छदिं जयति दुर्जयाम् ॥</p>
+<p>अर्थ-पीपल की छाल को जलाय के भरम कर लेवे. फिर इस राख को जल में गेर नितारके छान लेवे. इस जल के पीते ही दुर्जय छदि भी नष्ट होय ॥</p>
+<p>लाजादियोगत्रय</p>
+<p>लाजाकपित्थमधुमागधिकोषणानां क्षौद्राभयात्रिकटुधान्यकजी-</p>
+<p>रकाणाम् । पथ्यामृतामरिचमाक्षिकपिप्पलीनां लेहास्त्रयः स-</p>
+<p>कलवम्यरुचिप्रज्ञांत्ये॥</p>
+<p>अर्थ-खील, कैथ, सहत, पीपल और काली मिरच इन का अवलेह उसी प्रकार सहत, हरड, त्रिकुटा, धनिया और जीरा इन का अवलेह तथा हरड, गिलोय, काली मिरच, सहत और पीपछ इन का अवलेह ये तीन योग सर्व प्रकार की वमन और अरुचि इन को शांत करनेवाले हैं ॥</p>
+<p>धात्रीफलपान</p>
+<p>पिष्टा धात्रीफलं दाक्षां शर्करां च पलोन्मिताम् । दत्त्वा मधु-</p>
+<p>पछं चैव कुडवं सलिलस्य च ॥ वाससा गालितं पीतं हंति</p>
+<p>छदिं त्रिदोषजाम्॥</p>
+<p>अर्थ-आंवले, दाख, मिश्री और सहत ये प्रत्येक चार २ तोले लेवे. इन को ६४ तोछे जल में डालके खूब मसलके कपडे में छान ले फिर इस को पीवे तो त्रिदोष की छर्दि दूर होवे ॥</p>
+<p>मसूरसकु</p>
+<p>मसूरसक्तवः शौद्रमर्दिता दाडिमांभसा ।</p>
+<p>पीता निवारयंत्याञ्च छदिं दोषत्रयोद्भवाम् ॥</p>
+<p>अर्थ-मसूर और सत्तु तथा सहत इन को अनार के रस में मिलायके देवे तो त्रिदोष की छाईं को निवारण करे ॥ and the second second second second second second second second second second second second second second second</p>
+<p>एलाद्यचूर्ण एलालवंगगजकेसरकोलमजालाजाप्रियंगुघनचंदनपिप्पलीनाम्। चूर्णं सितामधुयुतं मनुजो विलिह्य छदिं निहंति कफमारुत- पित्तजाताम् ॥ अर्थ-इलायची, लौंग, नागकेशर, बेर की गुठली, खील, फूलप्रियंगु, नागरमोथा, चंदन और पीपछ इन के चूर्ण में मिश्री और सहत मिछायके चाटे तो कफ, वादी और पित्तकी छाईं को दूर करे ॥</p>
+<p>पद्मकादिघृत</p>
+<p>पद्मकामृतनिंबानां धान्यचंदनयोः पचेत्।</p>
+<p>कल्के काथे च हविषः प्रस्थं छर्दिनिवारणम् ॥ अर्थ-पद्माख, गिलोय, नीम की छाल, धनिया और चंदन इन के काढे में अथवा कल्क में ६४ तोछे घी मिलायके सिद्ध करे तो यह घी छाईं को दूर करे ॥</p>
+<p>चंदनादिपान</p>
+<p>चंदनं च मृणालं च वालकं नागरं वृषम्।</p>
+<p>सतंदुलोदकक्षौद्रैः पीतः कल्को वर्मि जयेत् ॥ अर्थ-चंदन, कमलकंद, नेत्रवाला, नागरमोथा और अदूसा इन को चावलों के जल में पीसके और उस में सहत डालके पीवे तो छाई ( उल्लटी ) का होना दूर होवे ॥</p>
+<p>उदीच्यजल</p>
+<p>सोदीच्यगैरिकं देयं सेव्यं वा तंदुलांबुना । जातीपत्र-</p>
+<p>रसं कृष्णा मरिचं इार्करान्वितम् ॥ एतानि मधुयुक्तानि</p>
+<p>घ्रंति छर्दिं चिरोद्धवाम् ॥ अर्थ-नेत्रवाला और गेरू इन को चावल के धोशन में पीस सहत डालके पीवे अथवा चमेली के पत्तों के रस में पीपल, मिरच इन का चूर्ण, सहत और मिश्री डालके पीवे तो बहुत दिन की छर्दि दूर होवे ॥</p>
+<p>चंदनपान</p>
+<p>चंदने ह्यक्षमात्रे च संयोज्यामलकीरसम्।</p>
+<p>पिबेन्माक्षिकसंयुक्तं छर्दिंस्तेन निवार्यते ॥ पीवे तो यह होती हुई वमन को बंद कर देवे ॥</p>
+<p>मुद्रकाढा</p>
+<p>कषायो भृष्टमुद्रानां सलाजमधुइार्करः।</p>
+<p>छर्द्यतीसारदाह्वो ज्वरघ्नः संप्रकाशितः ॥</p>
+<p>अर्थ-भूने हुए मूंगों का काढा, खील और सहत तथा मिश्री मिलायके पीवे तो वमन, अतिसार, दाह और ज्वर इन को दूर करे ॥</p>
+<p>कोलमजा</p>
+<p>कोलमजाकणाबहिंपक्षभरुम संज्ञकरम् ।</p>
+<p>मधुना लेहयेच्छर्दिहिकाकोपस्य ज्ञांतये॥</p>
+<p>अर्थ-बेर की गुठली की मिंगी, पीपल, मोर के पंख की राख, मिश्री, सहत इन सब को एकत्र करके चाटे तो वमन का होना और हिचकी इन के कोप को शांत करे॥</p>
+<p>बीजपूरादिपुटपाक</p>
+<p>बीजपूराम्रजंबूनां पछवानि जटाः पृथक् । विपचेत्पुट-</p>
+<p>पाकेन सौद्रयुक्तश्च तद्रसः ॥ छदिं निवारयेत्सद्यः सर्व-</p>
+<p>दोषसमुद्भवाम् ॥</p>
+<p>अर्थ-बिजौरा, आम, जामुन इन के पत्ते अथवा इन की जड को पुटपाक विधि से पक करके इन का रस सहतयुक्त सन्निपात की छाईं को शीघ निवारण करे ॥</p>
+<p>हरीतकीचूर्ण</p>
+<p>इरीतकीनां चूर्णे तु लिह्यान्माक्षिकसंयुतम् ।</p>
+<p>अधोभागीकृते दोषे छर्दिस्तेन निवार्यते ॥</p>
+<p>अर्थ-हरड के चूर्ण को सहत में मिलायके चाटे तो दोष ( वात कफ ) के अधोभाग जाने से वमन का होना बंद होय ॥</p>
+<p>मृङ्घ छोष्टप्रभवं सुझीतं सलिलं पिवेत् ॥</p>
+<p>अथे-मिट्टी के डेले को आग में तपायके जल में बुझावे जब वह जल शीतल हो जावे तब पीवे तो छदिं बंद होय ॥</p>
+<p>जंन्वाम्रपछवरस</p>
+<p>जंब्वाम्रपछवोशीरवटशृंगावरोहजः । काथः क्षौद्रयुतः</p>
+<p>इतिः पीतो वा विनियच्छति ॥ छर्दिं ज्वरमतीसारं</p>
+<p>मूच्छां तृष्णां च दुर्जयाम् ॥</p>
+<p>अर्थ-जामुन, आम इन के नवीन पछव (पत्ते), खस, वड की कली, अथवा पछव इन का काढा करे जब शीतल हो जावे तब शीतल करके सहत मिलायके पीवे तो वमन, ज्वर, आतिसार, मूच्छी और तृषा ये दुर्जय होय तो भी इन का नाश होय ॥</p>
+<p>हिंग्वादिपान</p>
+<p>हिंगुना सारिवामूलं सर्ववांतिहरं परम्।</p>
+<p>जातीफलं वमौ ज्ञोषे जागरे विप्रयोजयेत् ॥</p>
+<p>अर्थ-सारिवा की जड को हींग में मिलायके पीसे इस के सेवन से सर्व प्रकार की वमन नाश करे अथवा जायफल वमन, शोष और जागरण इन पर उत्तम है ॥</p>
+<p>उत्रगंधादियोग</p>
+<p>उग्रगंधारनालेन पीता छदिं निवारयेत् ॥</p>
+<p>अर्थ-वच को पीसके कांजी में मिछायके पीवे तो छर्दि को बंद करे ॥</p>
+<p>सामान्यचिकित्सा</p>
+<p>आमाजयोत्केज्ञभवा हि सर्वाः स्युङ्छर्द्यो छंघनमेव तस्मात् ।</p>
+<p>प्रकारयेन्मारुतजां विनातु संशोधनं वा कफपित्तहारि॥</p>
+<p>अर्थ-आमाशय के उत्क्वेशित होने से संपूर्ण वांति उत्पन्न होती है; इस वास्ते छंघन करे. परंतु वातजन्य वांती के विना छंघन करे अथवा वमन विरेचन द्वारा देह को शुद्ध करे तो यह कफ और पित्त का नाश करे॥</p>
+<p>हितं न छंघनं पुरा वमीषु मारुताभिधे ।</p>
+<p>अथापि वामयेदमुं विरेचयेद्यथाईतः ॥</p>
+<p>अर्थ-वादी की वमन पर प्रथम छंघन नहीं करने. किंतु उस रोगी को उछटी करानेवाली और दुस्त लानेवाली औषध देवे ॥</p>
+<p>जातीपत्रचूर्ण</p>
+<p>जातीपत्ररसं कृष्णा मरिचं शर्करान्वितम् ।</p>
+<p>एतानि मधुयुक्तानि घ्रंति छईिं चिरोद्रवाम् ॥ एकत्र करके देवे तो बहुत दिन की भी वांति का नाश होय ॥</p>
+<p>असाध्यच्छदिंऌक्षण</p>
+<p>विट्स्वेदमूत्रांबुवहानि वायुः स्रोतांसि संरुद्धच यदोर्ध्वमीति ।</p>
+<p>उत्पन्नदोषस्य समाचितं तं दोषं समुदूय नरस्य कोष्ठात् ॥ वि-</p>
+<p>ण्मूत्रयोस्तत्समगन्धवर्णं तृट्श्वासकासार्तियतं प्रसक्तम् । प्रच्छ-</p>
+<p>र्दयेदुष्टमिहातिवेगात्तयार्दितश्चाशु विनाज्ञमेति॥</p>
+<p>अर्थ-जिस समय यह वायु पुरीष, पसीना, मूत्र और जल इन के वहनेवाली नाडी के मार्ग को रोककर ऊपर आवे तब ऊपर आनेवाला दोष ( मलमूत्रादि ) को कोठे से बाहर निकाल वमन करावे, उस वमन में मलमूत्र की सी दुर्गंध आवे तथा वर्ण भी मलमूत्र के सहश होय, प्यास, श्वास, खांसी और शूल ये होय और यह वमन वारंवार बडे वेग से होय हैं इस वमन से पीडित मनुष्य थोडे काल में नाश को प्राप्त हो, यह भी सन्निपात की है ऐसे कोई आचार्य कहते हैं और अन्य आचार्य कहते हैं कि सब छदि प्रबल हैं परंतु ऐसी छदि असाध्य है ॥</p>
+<p>आगंतुकच्छर्दिलक्षण</p>
+<p>बीभत्सजा दोह्दंदजाऽमजा च याऽसात्म्यजा वा क्रमिजा च या</p>
+<p>हि। सा पंचमी ताश्च विभावयेतु दोषोच्छ्रयेणैव यथोक्तमादौँ॥</p>
+<p>ग्रुलहछासबहुला कुमिजा च विशेषतः । कुमिहद्रोगतुल्येन</p>
+<p>लक्षणेन च लक्षिता॥</p>
+<p>अर्थ-बीभत्स पदार्थ कहिये मल, राध, रुधिर आदि अपवित्र वस्तु के देखने से, गंध से, स्वाद से, स्त्री के गर्भ रहने से, आम से, असमान भोजन से अथवा कृमि- रोग से इन कारणों से प्रगट भई, आगंतुज पांचवीं छार्दि होय है. उस में पूर्वोक्त लक्षणों में से जिस दोष के अधिक लक्षण मिलें उसी दोष को प्रबल जाने. कृमि की छादिं में ग्रूल, खाली रद्द ये विशेष होते हैं और बहुधा कृमि और हद्यरोग इन के लक्षण सहश लक्षण जानने. जैसे पिछाडी कह आये हैं. ‘‘ उत्क्वेद्: छीवनं तोदः शूलं हुछासकस्तमः । अरुचिः इयावनेत्रत्वं शोषश्च कृमिजे भवेत्॥”</p>
+<p>असाध्यलक्षण</p>
+<p>क्षीणस्य या च्छाईरतिप्रसक्ता सोपद्रवा शोणितपूययुक्ता ।</p>
+<p>सचंद्रिकां तां प्रवदेदसाध्यां साध्यां चिकित्सेन्निरुपद्रवां च ॥ और रुधिर राध मिली मोरचंद्रिका के समान ऐसी छर्दि असाध्य है और जो उपद्र- वराहित हो उस को साध्य समझकर उपाय करे ॥</p>
+<p>उपद्रव</p>
+<p>कासश्वासौ ज्वरो हिका तृष्णा वैचित्यमेव च।</p>
+<p>हद्रोगस्तमकश्चैव ज्ञेयाश्चछर्देरूपद्रवाः ॥ अर्थ-खांसी, श्वास, ज्वर, हिचकी, प्यास, बेचेत, हृदयरोग, अंधेरा आना ये छदिरोग के उपद्रव हैं ॥</p>
+<p>सामान्यचिकित्सा</p>
+<p>बीभत्सजामबभित्सैईंतुभिः संहरेद्रमिम् ।</p>
+<p>दोर्हिदोत्थां वर्मि हद्यैः कांक्षितैर्वस्तुभिर्नयेत् ॥ अर्थ-प्राणियों को घिनाने से अथवा दुष्ट पदार्थ के देखने से अथवा दुर्गंध के संघने से जो वमन होती होय उस को उत्तम स्वच्छता और पवित्रता आदि कारणों से दूर करनी चाहिये और खियों के जो दौईद के कारण होती है उस को उत्तम हदय को प्रिय सुंदर ऐसे पदार्थों के देने करके जीते ॥</p>
+<p>लंघनैर्वमनैर्वापि सात्म्यैर्वासात्म्यसंभवाम् ।</p>
+<p>कुमित्दद्रोगवचापि साधयेत्कुमिजां वमिम् ॥ अर्थ-जो वस्तु आप्रिय अर्थात् न रुचे उस से हुए छर्दिरोगको छंघन, वमन और अपनी प्रकृति को रुचे ऐसे पदार्थों करके जीते तथा कृमिरोग होने से जो छर्दि होवे वह कृमि और हृद्यरोग इन के ऊपर जो उपचार कहे हैं उन उपचारों से बंद करे॥</p>
+<p>यथादोषं च विचरेच्छस्तं विधिमनंतरम् ।</p>
+<p>पवनन्नी चिरोत्थासु प्रयोज्या छर्दिषु किया ॥ अर्थ-कहे हुए उपचार जैसे २ दोष होवे उसी २ के अनुसार विचारपूर्वक यत करे और जो बहुत दिनों का छर्दिरोग है उसपर वातनाशक उपचार करने चाहिये॥</p>
+<p>आम्रास्थिकाढा</p>
+<p>आम्रास्थिबिल्वनिर्व्यूहः पीतः समधुशर्करः ।</p>
+<p>निहंति च्छर्द्यतीसारं वैश्वानर इवाहुतिम् ॥</p>
+<p>अर्थ-आम की गुठली और बेलगिरी इन के काढे में सहत और मिश्री डालके देवे तो छाईं, आतिसार इन को नष्ट करे जैसे आग्ने होमी हुई आहुति को नष्ट करे ॥</p>
+<p>जबूपछवादिकाढा</p>
+<p>जंब्वाम्रपछव्यातं क्षौद्रं दुत्त्वा सुर्शातलं तोयम्।</p>
+<p>लाजैरवचूण्यं पिबेच्छर्यतिसारे परं सिद्धम् ॥</p>
+<p>अर्थ-जामुन और आम इन दोनों के सौ कोमल २ पत्ते लेवे उन का काढा कर उस में खीलों का चूर्ण और सहत डालके पीवे तो वमन और अतिसार इन पर हितकारी होय ॥</p>
+<p>मयूरपक्षभस्मावलेह</p>
+<p>मयूरपक्षं निर्दुग्ध्वा तद्भरम मधुमिश्रितम् ।</p>
+<p>लीढं निवारयत्याञ्च च्छदिं सोपद्रवामपि ॥ अर्थ-मोर की पांख जलायके भस्म करे इस भस्म को सहत में मिलाय कर चाटे तो उपद्रवयुक्त भी छार्दिं नष्ट होवे॥</p>
+<p>गोण्याद्यभरूमयोग</p>
+<p>पुराणगोणिभस्मांभो मधुयुक्तं निपीय तु।</p>
+<p>छर्दिं छिनत्ति मनुजस्तृणान्येव हुताशनः ॥</p>
+<p>अर्थ-पुरानी टाट की गोन ( थैली ) को जलाय ले इस भस्म को जल में मिलायके छान ले फिर सहत डालके पीवे तो छाईि को नाश करे जैसे आग्ने तृणों को नाश करे॥</p>
+<p>परोलाद्यघृत</p>
+<p>पटोऌशुंठ्योः कल्काभ्यां केवलं कुलकेन वा।</p>
+<p>घृतप्रस्थं विपक्तव्यं कफपित्तवमिं हरेत् ॥</p>
+<p>अर्थ-परवल और सोंठ इन के कल्क के साथ अथवा केवल परवल के कल्क के साथ ६४ तोछे घी को औटावे जब कल्क जलकर केवल घी मात्र रोष रहे तब उतारके पीवे तो कफपित्त से प्रगट हुई वांति बंद होवे ॥</p>
+<p>दुधित्थरसादिलेह</p>
+<p>द्धित्थरससंयुक्तं पिप्पलीमाक्षिकं तथा।</p>
+<p>मुहुर्मुहुर्नरो लिह्याच्छार्दुभ्यः प्रतिमुच्यते ॥ जावे॥</p>
+<p>रंभाकंदयोग</p>
+<p>रंभाकंद्रसो वापि मधुना छर्दिनाज्ञकृत् ॥ अर्थ-केले के कंद के रस में सहत डालके पीवे तो यह छदिनाशक है ॥</p>
+<p>करंजादिलेह</p>
+<p>कोमलकरंजपत्रं सलवणमम्लेन संयुक्तम् ।</p>
+<p>यः खादाति दीनवदनो च्छर्दिकफौ तस्य कुत्रेह ॥ अर्थ-करंज के कोमल २ पत्ते, बिजोरा और सैंधा निमक इन का कल्क करके खाय तो जो उल्लटी करते २ दीनवदन हो गया हो उस के छाईं और कफ कदाचित् नहीं रहे ॥</p>
+<p>करंजबीजादियोग</p>
+<p>ईषत् भृष्टं करंजस्य बीजं खंडीकृतं पुनः ।</p>
+<p>मुहुर्मुहुर्नरो मुक्तवा छर्दिं जयति दुस्तराम् ॥ अर्थ-करंज के बीजों को कुछ भूनके टुकडे २ करके वारंवार खाय तो दुस्तर छाईं को निवारण करे॥</p>
+<p>शंखपुष्पीरसादिपान</p>
+<p>ज्ञांखपुष्पीरसं टंकद्रयं समरिचं मुहुः ।</p>
+<p>सक्षौद्रं मनुजः पीत्वा छर्दिभ्यः किल मुच्यते ॥ अर्थ-संखाहूली का रस दो तोले सहत और काली मिरच का चूरा डालके पीवे तो छर्दिरोग से निश्चय मुक्त होवे ॥</p>
+<p>जीरकादिधूप</p>
+<p>जीरान्वितं पट्टवस्त्रं वर्तिं कृत्वाथ धूपयेत् ।</p>
+<p>आघाणाद्विलयं यांति सर्वाइछर्द्धशिदवाः ॥ अर्थ-पट्टवस्त्र (पीतांबर) में जीरा बांधके बत्ती बनावे फिर इस की धूनी देवे इस धूनी के सूंघते ही बहुत दिन की भी सर्व प्रकार की छर्दि नष्ट होवे ॥</p>
+<p>वांतिहृद्रस अयः शंखवली सूतः खल्वे तुल्यं विमर्द्येत् । कन्याकनकचांगेरी-</p>
+<p>रसैगोंहं विधाय च॥ तप्तमृत्कर्पटौर्छेध्वा पुटितो वांतिहृद्रसः।</p>
+<p>द्विवृङः कुमिरोगेपि साजमोदुः सवेछकः ॥ वांतिहारेण मुनिना</p>
+<p>प्रोक्तोयं मधुना युतः । पिप्पऌक्षारपानीयं पाययेद्वांतिहद्भिषक्।।</p>
+<p>अर्थ-लोहचूर्ण, शंख का चूर्ण, गंधक, पारा ये सब समान भाग लेवे खरल में डाल घीगुवार के रस में धतूरा और चूका इन के रस में पृथक् २ खरल करके गोला बनावे उस गोले के चारों तरफ सात कपडमिट्टी करके गजपुट में रखके फूंक देवे तो यह वांतिहारस बने इस में से 8 रत्ती रस अजमोदा और वायविडंग इन के साथ कृमिरोग में और सहत के साथ वांति पर देवे तथा पीपछ वृक्ष के खार का पानी ऊपर से पिछावे तो वांति को नष्ट करे यह रस वांतिहार नामक ऋषि ने कहा है ॥</p>
+<p>जातीरसयान</p>
+<p>जात्या रसः कपित्थस्य पिप्पलीमरिचान्वितः ।</p>
+<p>क्षौद्रेण युक्तः ज्ञमयेछेहोयं छर्दिमुल्वणाम्॥</p>
+<p>अथ-चमेली का रस, कैथ का रस, पीपल और काली मिरच इन का अवलेह भीतर सहत डालके देवे तो घोर उग्रवांति को नाश करे ॥</p>
+<p>यष्टचादिपान</p>
+<p>यष्टचाह्वा चंदनोपेतं सम्यक् क्षीरेण पेषितम् ।</p>
+<p>तेनैवालोड्य पातव्यं रुधिरच्छार्दिनाज्ञनम् ॥</p>
+<p>अर्थ-मुलहटी और चंदन इन दोनों को दूध में पीसे और दूध में ही मिलायके पी जावे तो रुधिर की उल्लटी होना बंदु होवे ॥</p>
+<p>गुडूच्यादिहिम</p>
+<p>गुडूच्यारचितं हांते हिमं मधुसमन्वितम् ।</p>
+<p>दुर्निवारामपि च्छदिं त्रिदोषजनितां बलात् ॥</p>
+<p>अर्थ-गिलोय का हिम करके उस में सहत डालके देवे तो दुर्निवार वांति का नाश होवे॥</p>
+<p>पारदादिचूर्ण</p>
+<p>रसवलिघनसारकोलमजामरकुसुमांबुधरप्रियंगुलाजाः । मल-</p>
+<p>यजमगधात्वगेलपत्रं दलितमिदं परिभाव्य चंदनाद्भिः ॥ मधु-</p>
+<p>मरिचयुतं रजोस्य मापं जयति वमिं प्रवलां विलिह्य मर्त्यः ॥ अर्थ-पारा, गंधक, कपूर, बेर की गुठली, लौंग, नागरमोथा, फूलप्रियंगु, खील, काली अगर, पीपल, दालचीनी, इलायची और तमालपत्र इन के चूर्ण को चंदन के काढे में भावना देकर फिर सहत और काली मिरचों का चूर्ण डालके १ मासा नित्य सेवन करे तो घोर प्रबल वमन का नाश होवे ॥</p>
+<p>जीरकादिरस</p>
+<p>अजाजीधान्यपथ्याभिः सक्षौद्रैः सकटुत्रिकैः ।</p>
+<p>एतैः सार्धं सूतभस्म सद्यो वांतिं विनाशयेत् ॥ अर्थ-जीरा, धनिया, हरड और त्रिकुटा ( सोंठ, मिरच, पीपल ) इन का चूर्ण और सहत इन के साथ पारे की भस्म सेवन करे तो तत्काल रद्द होने की बंद कर देवे॥</p>
+<p>वमनामृतयोग गंधकः कमलाक्षश्च यष्टी मधु शिलाजतु । रुद्राक्षो टंकणश्चेव सारंगस्य च शृंगकम् ॥ चंदुनं च तवक्षीरी गोरोचनमिदं स- मम् । बिल्वमूलकषायेण मईयेद्याममात्रकम् ॥ मात्रां चैव प्रकु- वींत वछस्यैव प्रमाणतः । नानाविधानुपानेन च्छर्दि हंति त्रिदो- षजाम् ॥ वमनामृतयोगोयं कमलाकरभाषितः ॥ अर्थ-गंधक, कमलाक्ष, मुलहटी, शिलाजीत, रुद्राक्ष, सुहागा, हिरन का सींग, चंदन, तवाखीर और गोरोचन ये सब समान भाग छेके चूर्ण करे फिर बेछ की जड के काढे में एक प्रहर खरल करे पश्चात् २ रत्ती की मात्रा अनेक प्रकार के अनुपानों के साथ देवे तो त्रिदोष की छाईं नष्ट होय. इस को वमनामृत योग कहते हैं. यह योग कमलाकर नामक आचार्य ने कहा है ॥</p>
+<p>छदिंपथ्य विरेचनं छईनलंघनानि स्नानं जपो लाजकृतश्च मंडः । पुरात- ना शालिकपष्टिमुद्रा कलायगोधूमयवा मधूनि ॥ शशाहिभु- कित्तिरिलावकाद्या मृगद्विजा जांगलसंज्ञिताश्च । मनोज्ञनानार- सगंधरूपा रसाश्च यूषा अपि खांडवाश्च ॥ गवां जलं कांबलि- काः सुरा च वेत्रायकुस्तुंबरिनारिकेरम् । जंबीरधात्रीसहकार- कोल्ड दाक्षाकपित्थानि पचेलिमानि॥ इरीतकी दाडिमबीजपूरं जा-</p>
+<p>तीफलं बालकनिववासा । शिताशताह्वाकरिकेशराणि अक्ष्या</p>
+<p>मनःप्रीतिकरा हिताश्च॥ भुक्तस्य वक्रे शिशिरांबुसेकः कस्तू-</p>
+<p>रिकाचंदनमिंदुपादाः । मनोज्ञगंधान्यनुरुपनानि पानानि पु-</p>
+<p>ष्पाणि फलानि चापि ॥ रूपाणि शब्दाश्च रसाश्च गंधाः रूप-</p>
+<p>शांश्व योज्याः स्वमनोनुकूलाः । दाहश्च नाभेस्त्रिकपार्श्वपृष्ठे श-</p>
+<p>स्तं हि पथ्यं वमनातुरस्य ॥</p>
+<p>अर्थ-विरेचन ( जुल्लाब ), वमन, लंघन, स्नान, जप, खीलों का मंड तथा पुराने सांठी चावल और लाल चावल, मूंग, मटर, गेहूँ, जौ ये सब पुराने, सहत, शशा, मोर, तीतर, छदा इत्यादि, जंगली जीवोंमें मृग और पक्षी इन का मांस तथा उत्तम २ अनेक प्रकार के रस तथा सुगंधित रस, यूष, रागखांडव, गोमूत्र और कांबलिक ( मूल और फल की पेज बनायके उस में समान भाग तिल के फूलों की खटाई डाले वह ), मद्य, वांस की कोपल, धनिया, नारियल, जंभीरी, आमले, आंम, बेर, दाख, पका हुआ कैथ, हरड, अनार, बिजौरा, जायफल, नेत्रवाला, नीम, अडूसा, खांड, सोंफ, नागकेशर और मन को मीति करता पदार्थ तथा हितकारी पदार्थ सेवन करे. भोजन करने के उपरांत मुख में शीतल जल का भरना, कस्तूरी, चंदन, चांदनी, उत्तम अतर आदि की सुगंध तथा मन को अनुलोमन करता पान और फल, फूल, मन को प्रिय ऐसे शब्द, स्पर्श, रूप, रस, गंध ये देवे तथा नाभी, त्रिकस्थान, पसवाडे और पीठ में दाहकर्म करना ये संपूर्ण वस्तु वांतिरोगवाले को पथ्य कही हैं ॥</p>
+<p>अपथ्य</p>
+<p>नस्यं बस्तिस्वेदनं स्नेहपानं रक्तस्रावं दंतकाष्ठं द्रवान्नम् । बी-</p>
+<p>भत्सेच्छाभीतिमुद्रेगमुण्णं स्निग्धासात्म्यं हृदयवैरोचकान्नम् ॥</p>
+<p>रम्भा [ छंबा ] बिंबीकोशवत्यौ मधूकं चित्रामलीसर्षपदेवदा-</p>
+<p>ली । व्यायामं वा सात्म्यदुष्टान्नपानं छद्यां सद्यो वर्जयेदुप्रमत्तः ॥</p>
+<p>अर्थ-नस्य, बस्तिकर्म, पसीने निकालना, स्नेहपान, रक्तस्राव, दांतन करना, पतला अन्न, बीभत्स पदार्थ को देखना, भय, उद्वेग, गरम, स्निग्ध, असात्म्य, अ- प्रिय, अरुचिकारी ऐसे अन्न, केला, घीया कंदूरी, तोरई, मुलहटी वा महुआ, मजीठ, इलायची, सरसों, बंदाल, दंड कसरत, अहित तथा दुष्ट अन्न जल का सेवन इन सब को छदिंरोग में प्रमादरहित होके त्याग कर देवें ॥</p>
+<p>इति श्रीबृहनिषंदुरताकरे छाईरोगस्य निदानचिकिरसा समाप्ता ।</p>
+<p><em>Scan pages 370–386 of the <a href="https://archive.org/details/b30094884_0006">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. अरुचिकर्मविपाकः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. अरुचिकर्मविपाकः
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. तृष्णाकर्मविपाकः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. तृष्णाकर्मविपाकः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

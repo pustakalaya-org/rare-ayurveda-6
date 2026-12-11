@@ -1,0 +1,1587 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-ashtangahrdaya-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>सूचिपत्रं प्रथमम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ashtangahrdaya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTANGAHRIDAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थालोकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृदयस्य षष्ठावृत्तेः प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+वाग्भटविमर्शः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+दितीयावत्तिप्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृदुयस्य विषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. श्रीमद्राग्भटविरचिते अष्टाङ्गहृद्दये सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अध्यायः १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अध्यायः २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अध्यायः ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अध्यायः ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अध्यायः ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अध्यायः ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अध्यायः ७
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">सूचिपत्रं प्रथमम्<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">सूचिपत्रं प्रथमम्<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>अष्टाङ्गहृदये वाग्भटेन निर्दिष्टानां ग्रन्थानां ग्रन्थकाराणां मुनीनां चाकारादिक्रमेण सचिपत्रम् ।</p>
+<p>नामानि । नामानि ।</p>
+<p>स्थाननामान्यध्याय छोकाङ्काश्च ।</p>
+<p>स्थाननामान्यध्यायश्ठोकाङ्काश्च । अगस्ताः--चि अ ३।१३२, चि अ ६।५५</p>
+<p>जिनः—उ अ ३७१४</p>
+<p>द्रक्षः---नि अ २।१</p>
+<p>उ अ ४०।६२</p>
+<p>धन्वन्तरिः--- शा अ २।५२, शा अ ३।१६, शा अ ३।५०, अथवीः विदः - चि अ ५।८३, उ अ ३९।५३</p>
+<p>चि अ १०।६३, चि अ १२।२४, चि अ १७।१४ अन्ये-सू अ १३।२६, सू अ ९।१७, सू अ १९।४३,</p>
+<p>निमिः--- उअ १११२७, उअ १३११६, उअ. १३११००,</p>
+<p>सू अ १९।६०, सू अ १९।६१, सू अ २३।१८,</p>
+<p>उ अ ३०।३१</p>
+<p>शा अ ४।४५, नि अ १५।४०, चि अ १।४२,</p>
+<p>परे--- शा अ ३१६५</p>
+<p>चि अ १३।५०, चि अ १३।५१, उ अ २।७०,</p>
+<p>पुनर्वसुः-- उ अ ४०।६२</p>
+<p>उ अ २९।२८, उ. अ ३७।४५, उ. अ. ३०।४६,</p>
+<p>प्रजापतिः---सू अ १।३</p>
+<p>उ अ ३९।२२, उ अ ४०।८३</p>
+<p>व्रह्मजः-उ अ ४०।८६ अपरे--- शा अ ३।६५, नि अ २।७२, नि अ १२।३६,</p>
+<p>ब्रह्मा-स् अ १।३, चि अ ६।५५, उ अ ३९।२२,</p>
+<p>नि अ १५।३७, नि अ १५।५१, चि. अ १२।३६,</p>
+<p>उ अ. ४०।८६</p>
+<p>उ अ २३।२६, उ अ ३०।३२</p>
+<p>भागवः-चि. अ २२।६६ अश्विनौ-सू अ १।३, चि अ ३।११८</p>
+<p>मेडः--चि अ २१।७२, उ अ. ४०।५९, उ अ ४०।८८ अष्टाङ्गवैद्यकम्—उ अ ४०।८०</p>
+<p>माणिभद्रो यक्षः--चि अ १९।३२ अष्टाङ्गसङ्गहः--- उ अ ४०१८०</p>
+<p>मुनिः---क अ ६।११ आत्रेयः---सू अ १ गयसूत्र २, शा अ ३।४९, शा.</p>
+<p>वसिष्ठः-चि अ ३।१४०</p>
+<p>अ ५।१२८, उ अ. ३४।५०, उ. अ ४०।५९</p>
+<p>वालखिल्या --- उ अ ३९।२२ अत्रिपुत्रः-सू अ १।३</p>
+<p>विदेहपतिः--- उ अ १३।२७ अत्रिनन्दनः----शा अ ३।१७</p>
+<p>विदेहाधिपतिः--- अ २२।८३ आद्यं वैद्यकम्—उ अ ४०।८५ पको-सू अ ९।१२, सू अ १९।८७, उ. अ २६।४३,</p>
+<p>वृद्धकाइयपः- उ अ २।४३</p>
+<p>उ. अ २९।२२, उ अ ३७।४५</p>
+<p>वृद्धवैद्याः-उ. अ ४०।६० काइयपः—उ अ ३७२४, उ अ ३७२८</p>
+<p>वैखानसाः--- ज अ ३९।२२ केचित-सूअ १९।२१, ज्ञा अ ३।६५, ज्ञा अ ५।३,</p>
+<p>रोोनकः--- क अ ६१९५</p>
+<p>नि अ १५।३७, चि अ. १।४२, उ अ २।७०,</p>
+<p>सङ्ग्रहः--- ज ४०१७९, ज अ ४०१८३</p>
+<p>उ अ २५१५६</p>
+<p>सहस्राक्षः-सू अ १।३ चरकः---सू अ ९।१३, उ अ. ४०।८४, उ अ ४०।८८</p>
+<p>सुश्रुतः--- उ अ ३०।३१, उअ ४०।८४, उस ४०।८८ च्यवनः- उ अ. ३९।३९</p>
+<p>हारीतः--- नि अ २।६२</p>
+<p>सूचिपत्रं द्वितीयम् ।</p>
+<p>अष्टाङ्गहृदयसंहितायां वाग्भटेनोपनिबद्धानां वृत्तानामकारादिक्रमेण स्रचिपत्रम् । नामानि ।</p>
+<p>स्थाननामान्यध्यायश्लोकाङ्काश्च ।</p>
+<p>नामानि ।</p>
+<p>स्थाननामान्यध्यायश्लोकाद्वाश्व । अनुष्टुप्---स् अ १।२ इलादौ</p>
+<p>पुष्पितात्रा-सू अ १५।३ इ आर्या-सू अ १५।८ इ</p>
+<p>पृथ्वी---चि अ ३।५८ इ आर्यागीतिः—सूअ १५।३३ इ</p>
+<p>प्रहर्षिणी-सु अ १२१७८ इ आयां जघनचपला-चि अ १९।७४ इ</p>
+<p>भद्रा--चि अ ८१९५३ इ आर्या विपुला-चि अ १९।४३ इ</p>
+<p>मत्तमयूरम्-चि अ १९१४० इ इन्द्रवज्रा-सु अ १५१८० इ</p>
+<p>मन्दाक्रान्ता-चि अ १९१४१ इ उद्गीतिरार्या-उ अ ४०१४५ इ</p>
+<p>मात्रासमकम्---स् अ १५।१५ इ</p>
+<p>मालिनी—सू अ ७७७ इ उपचित्रा—सू अ १५।१२ इ उपजातिः-सू अ १।१ इ</p>
+<p>मुखचपला--- ज अ २९।७३ इ उपेन्द्रवज्रा-चि अ १९।३१ इ</p>
+<p>रथोद्धता-चि अ ७८१ इ औपच्छन्द्सिकम्-शा ३।८७ इ</p>
+<p>वसन्ततिलकम्—सू अ ७७६ इ</p>
+<p>वंशस्थम्--चि अ १९।४२ इ कुसुमितलता—चि अ १७४२ इ</p>
+<p>विपुला-चि अ ७८५ इ गीतिः--चि अ ८१९५९ इ</p>
+<p>वैतालीयम्-चि अ १७४० इ गीति समुखचपला--- अ १६१५ इ तोटकम्-चि अ ८१९६१ इ</p>
+<p>वैश्वदेवी-सू अ १५।४ इ</p>
+<p>शार्दूलविकीडितम्-स् अ १५।४३ इ दण्डकोऽर्णाख्यः—उ अ ५।१९ इ दण्डको व्यालाख्यः — उ अ ५।२० इ</p>
+<p>शालिनी----स् अ १५।६ इ दोधकम्-चि अ १।१७७ इ</p>
+<p>शुद्धविराट्-सू अ १५।३८ इ. द्रुतविलम्बितम्-सू अ १५।२१ इ</p>
+<p>स्रग्धरा—सू अ १५।४५ इ</p>
+<p>स्वागता---सू अ १०।४४ इ धीरललिता---सू अ ८१५५ इ नर्कुटकम्-चि अ. ७८८ इ</p>
+<p>हरिणी-चि. अ ७८७ इ</p>
+<p>0000000</p>
+<p>सूचिपत्रं तृतीयम् । सर्वाङ्गसुन्दरायामरुणदत्तेन सम्रुल्लिखितानां ग्रन्थानां ग्रन्थकाराणां चाकारादिक्रमेण सचिपत्रम् । नामानि ।</p>
+<p>पृष्ठाङ्का ।</p>
+<p>नामानि ।</p>
+<p>प्रष्ठाद्वा ।</p>
+<p>ग्रन्थकत्—१।६।७।२१७।२२८।५०१।५०४।५०५। अग्निवेशः--४१५ अन्यत्र---४५१८११६५९१६६९</p>
+<p>4491464</p>
+<p>ग्रन्थान्तरम्—७६</p>
+<p>२८३।३७८।३८९।३९३।३९६।४२१।४२५।५४९।५५०।</p>
+<p>चरकः---१।२।१२।५०।७२।८५।८७।९८।१०४।११०।११३।</p>
+<p>५७०१५९०१६६४१९३३१९४९</p>
+<p>११४।२६०।२६३।३६२।३६९।४०२।४२५।४४०।६५९ अपरे--- ३७।७६।९३।३९२।५४८</p>
+<p>चरकमुनि,—३।६।३९९ अष्टाङ्गसङ्ग्रहः—३९।५०।६०।६१।६७।८२।३९९।४३४।</p>
+<p>जनकः—५</p>
+<p>जयादित्यः—३</p>
+<p>840 अष्टाङ्गावतारः—५४।७०६</p>
+<p>जातूकर्णः—४ आगमः—-१३।१६।१८।१९४।३६६।४४५।५१२</p>
+<p>तन्त्रकारः—१।२।४।६।५६।७६।१३४।३६३।३९५।५४६। आचार्यः—७१४११५११६१२३१२४१८४११३५११६८११७३।</p>
+<p>446140619801940</p>
+<p>२७८।३२९।५१६।५५३।७००</p>
+<p>तन्त्रकृत्—६११३४११४२११६५१२६५१२७४१२७८१४४५। आत्रेयमुनिः---३।४।६।९३५</p>
+<p>४४८।४६६।४७२।५५०।५५१।५६५।५९८।७०६।७२६। आयुवेंदावतारः—७८।३८६</p>
+<p>७३९।७९३।८७८।९४७ उद्भटः—४३</p>
+<p>तन्त्रान्तरम्---६१४५१७५१८११८७१८९१९०१९११९२१ एके—३७।९३३।९४९</p>
+<p>१०८११०९११११११९८११६०११७२१२०६१२२३१२४८ कर्णाटः—१६३</p>
+<p>२७८।२९१।३०५।३०६।३२२।३३२।३४७।३७०।३७८। काणादाः—९</p>
+<p>રે&amp;ેબાઝઌ૰ાઝૡઙાઝદઽ૦ાઝ૮૬ાઝઙઙાૡ૧૧ાૡઝૡાબઝઙા कालिदासः---७२२</p>
+<p>५२२।५६६।५७९।६२२।६४९।६५६।६८६।७०६।७३७। काव्यालङ्कारः---२।४३</p>
+<p>8801840 काइयपः-४१७८९</p>
+<p>दारकः दारुको वा-४०२ कृष्णात्रेयः--- ६३१८५१८८१११८१४१७</p>
+<p>दारुवाहिः-- ६८।३६३ केचित्—३।३३।३७४२।४५।६३।६६।६८।७२।७६।९६।</p>
+<p>ददबलः ( चरकसहिताया )—३९९</p>
+<p>११५।१३८।१६९।२०७।२२७।२९५।३६३।३६७।३८६।</p>
+<p>धन्वन्तरिः—४।११८।२५४।२७५।४०३</p>
+<p>४१७।४२९।४३६।४४८।४५३।४५७।५००।५३२।५४८।</p>
+<p>धान्वन्तरम्—७५</p>
+<p>५५०।५५८।५९८।६४५।६६४।६६६।६७३।७०६।७३८।</p>
+<p>नग्नजित्—३९९</p>
+<p>७६७।७९३।८२१।८४४</p>
+<p>नागानन्द्नाटकम्—४१८ श्वारपाणिः—४।२२३</p>
+<p>निघण्टुः—१०६।११३</p>
+<p>निमिः—४ खरनादः---६२।६९।७०।७४।११०।११३।११७।१५६।</p>
+<p>१५७१९५९।२०८।२६५।२७२।२७३।२८४।४५८।५१०।</p>
+<p>पराश्वरः---४१८५१४००१५७०</p>
+<p>पानकः दानको वा—७८</p>
+<p>५२५।५४७।५५९।७०६।९३३।९३४ खारणादिः—८५।४६४।५४९।५७४।५९९।६८१</p>
+<p>वाणः--१६३</p>
+<p>बालादि्त्यः--२८ ग्रन्थः---१७१९८१९१२०१२१३१४६७</p>
+<p>बोद्धतन्त्रम्-९५१ ग्रन्थकारः--७६।३२९।४६६</p>
+<p>नामानि । नामानि ।</p>
+<p>पृष्ठाद्धा ।</p>
+<p>प्रष्ठाद्वा । ब्रह्मा-६ भट्टारकहरिश्च(च)न्द्रः--३</p>
+<p>राखिकारः-५९११४२१७९३ भाष्यकारः--- ५४१४१९१५०८१६६६</p>
+<p>रास्त्रिकृत्-८७१२४११४२१९४० भेडः-४१४२०</p>
+<p>सङ्ग्रहः---४।५।१४।१६।६१।६३।६४।६५।६६।६९।७३।७४।</p>
+<p>७६१७८१७९१८११८३१८६१८७१८८१८९१९४१९७१९ मनुः--२०७ माधः--३०</p>
+<p>१०३।१०४।१०७।१०८।१०९।१११।११२।११४।१२०। मीमांसा-१४७</p>
+<p>१३३।१३४।१३५।१४५।१५२।१५३।१५५।१७७।२८९।</p>
+<p>२०२।२१७।२२७।२४७।२४८।२५०।२५४।२५६।२६२। मुनिः—२ा४ा६ा२८ा३१ा४९ा६१ा६३ा६८ा६९ा७१ा७८ा८९।</p>
+<p>२७२।२७५।२८९।२९०।२९१।२९२।३०२।३०३।३२०।</p>
+<p>१०२।१०३।१०४।१०९।११०।११४।११७।५७।१६३।</p>
+<p>३२१।३३५।३३६।३४१।३४४।३४५।३४७।३५६।३५८।</p>
+<p>१६४।१६५।१६८।१७०।१७३।१७४।१७५।१८१।१८८।</p>
+<p>३६३।३६४।३६५।३६७।३६९।३७१।३७२।३७३।३७४।</p>
+<p>१८९।२०९।२११।२२५।२२८।२४६।२४७।२६५।२७३।</p>
+<p>३७५।३७६।३७७।३७८।३८०।३८१।३८३।३८७।३८९।</p>
+<p>२८४।२८६।२९६।३९८।४०५।४०७।४१७।४३९।४४२।</p>
+<p>३९२।४०१।४०५।४०७।४०८।४१३।४१५।४३१।४३४।</p>
+<p>४४७।४५८।४६६।४७७।४७८।४८५।४८६।५०५।५११।</p>
+<p>४३५१४४२१४६११४६३१४६५१४७११५१०१५६८१५७०।</p>
+<p>५४३१५४७७५४८१५५११५५९१५६०१५६११५९५१५९८।</p>
+<p>५९२।६४३।६८०।७०९।७२३।७२५।७३५।७७६।७८९।</p>
+<p>इरदाद३३।६३६।६४४।६५६।६८६।७०६।७७९।</p>
+<p>८४०।९०२।९३४।९३५</p>
+<p>९३३।९३५।९४५।९५१</p>
+<p>साक्व्यकारिका—३९७ रविगुप्तः-- ६९</p>
+<p>सिद्धसारः—५।६९।९४।१३७ रुद्र -- ७१२९ लोकः---३।२५</p>
+<p>सुश्रुतः—५।२४।४५।४७५४।६२।६३।६४।६६।७०।७२।</p>
+<p>७४१८५१८६१८९११०३११०४११०५११०७११११११४ वाचाटाः—३ वास्मिकिः—४२८</p>
+<p>११८११५०११५५११५८१२४०१२४८१२८८१२९०१३३२।</p>
+<p>३४०।३६२।३८६।३८९।४१७।४४७।४४८।५१२।५२५। वाग्भटः—९३५</p>
+<p>५२६१५३११५७०१७५७१७५८१८४० वृद्धवाग्भटः--९०९।९१०।९१६।९२२।९२४।९३२ वृद्धवैद्याः---२७५।२९४।६४७।७९७</p>
+<p>हरिश्च(च)न्द्रः-६९ वैशेषिकाः-- ३।१६५</p>
+<p>हारीतः-- ४।९८।४६५</p>
+<p>Vaay</p>
+<p>सूचिपत्रं चतुर्थम् । आयुर्वेदरसायने हेमाद्रिणा सम्रुल्लिखितानां ग्रन्थानां ग्रन्थकाराणां चाकारादिक्रमेण स्रचिपत्रम् ।</p>
+<p>नामानि ।</p>
+<p>प्रष्ठाद्धा । नामानि ।</p>
+<p>पृष्ठाङ्का ।</p>
+<p>धन्वन्तरीयाः—२७५ अग्निवेशः—५</p>
+<p>धन्वन्तरीयनिघण्टुः-- ११२ अन्यत्र-9३६</p>
+<p>धर्मशास्त्रम्--२४ अन्ये--१२।३८।२०३</p>
+<p>पराशरः-१६९।२१४ अपरे---२९४</p>
+<p>बाष्पचन्द्रः वाप्यचन्द्रो वा-४१।१०९।१११ अरुणद्त्तः--१३६</p>
+<p>बृहत्संहिता-६३ अश्विनौ-६००।६१४</p>
+<p>बृहस्पतिः—१३१ अष्टाङ्गसङ्ग्रहः—२</p>
+<p>ब्रह्मदेवः—१३६ अष्टाङ्गहृद्यम्—२</p>
+<p>भद्वारकहरिचन्द्रः—१३९ आचायेः—५७१४०</p>
+<p>भृगुः-६०१ आत्रेयः-६१४</p>
+<p>भेडः---१४१।१४३।१४४।१५४ आयुर्वेद्प्रकाशः—१०८।१७६।५४६</p>
+<p>मनुः--२५ इन्दुः--१३६</p>
+<p>माधवकरः- १५४ एके-- ७७५</p>
+<p>माधवकारः--१०२।१०३।१०६।१०७।१९४।१९९।१३६ कपिलः-- ११</p>
+<p>योगरत्नम्-५८८१५९११५९२१५९३१६००१६०११६०३१ काश्यपः—३८।६३ केचित्—५९ा६ण८१।१०५।१६ण१९४।६१६</p>
+<p>६१२।६१७।६२१।६२४।६२९।६३०।६४२</p>
+<p>रसायुर्वेदः—१४५ केशवपण्डितः—१०८ खारणादिः—८।३८।४०।४२।४३।६३।६५।६७।६९।७०।</p>
+<p>रामराजा-२</p>
+<p>रुग्विनिश्चयः—४४१।४५७।४६१।४६४।४६९।४८९</p>
+<p>७४१७९१८४१८५१८८१९८१९९११००११०२११०४१</p>
+<p>वङ्गसेनः—१५४।४५२।४७८।४८३।४८४।५४३।५४६।</p>
+<p>१०६११०७११२१११४१११६१११७१८११९६११३३।</p>
+<p>७४७१५५३१५५४१५५५१५५६१५५७१५६२१५६३</p>
+<p>१३८।१४१।१४३।१४८।१५०।१५१।१५३।१५४।१५५।</p>
+<p>946194519661965</p>
+<p>પદ્દાપદ્દદાયતે આપે સ્વાયત્ર આપે સ્વાયદ્વાય સાય જે આ ગામ સાય સાય જે આ ગામ સાય સાય સાય સાય સાય સાય સાય સાય સાય સ गौतमः—१३२</p>
+<p>५८६१५८८१५८९१५९३१५९३१६००१६०११६०५१ चतुर्वर्गचिन्तामणिः---२</p>
+<p>६०८।६०९।६१२।६१३।६१६।६२२।६२३।६२५।६२६। चन्द्रनन्द्नः—१३६</p>
+<p>६२८।६२९।६३०।६३१।६४१ चरकः---रा१रा१३ार५ार९ा३१ा३८ा४९ा४८ा४९ा५०।</p>
+<p>वाग्भटाचार्यः---२।३८।८५।१०२</p>
+<p>विदेहाधिपः-१३१</p>
+<p>६४।६७।६९।७०।७७।८५।८७।९७।१००।१०२।१०३।</p>
+<p>विश्वामित्रः-६४</p>
+<p>१०६११०८१११०१११४१११७१९११३६११३८११४२।</p>
+<p>वृद्धवैद्याः—५९६१७७३</p>
+<p>१५०११५४११५६११५७१७२११८८११८९११९० चिकित्साकलिका—११९।२४३</p>
+<p>वृन्द्ः---८२।२७९।४५७।७४४।७५०।७७४ जेज्जटः---२।२७।१०२।१०६।१३६।१५४</p>
+<p>वेद्वादि्नः—१४६ ज्योतिःशास्त्रम्—३८।६३</p>
+<p>शार्ङ्गघरः—८२ डल्हणः-१३६</p>
+<p>श्रीनकः—४४६ तन्त्रान्तरम्—२।७४।१०२।११८।११९।१३९।१८९।२९४।</p>
+<p>सद्घरः---५।८।९।१०।१३।१५।१७।२०।२४।२५।२६।२७।</p>
+<p>७६२।७७२।७७३</p>
+<p>૨૯૧૮૬૧૨૨૧૬૯૧૨૯૧૬૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯૯</p>
+<p>नामानि ।</p>
+<p>पृष्ठाद्धा ।</p>
+<p>नामानि ।</p>
+<p>प्रष्ठाद्वा ।</p>
+<p>५७८१५७९१५८०१५८३१५८४१५८५१५८८१५८९१५९०१</p>
+<p>६०।६२।६३।६५।६७।५९।७४।७७।७८।७९।८०।८३।</p>
+<p>५९१।५९२।५९३।५९४।५९५।५९६।६०१।६०२।६०५।</p>
+<p>૮૫઼ા૮૬ા૮૭ા૮૮ા૬ ૦ા૬ ૧ા૬ ૨ા૬૪ા૬૫ઙ૬ા૬૬ા૬૬ા</p>
+<p>६०७।६०८।६१०।६११।६१२।६१३।६१५।६१७।६१८।</p>
+<p>१००११०२११०३११०४११०६११०७११०८११०९१११०।</p>
+<p>६१९।६२१।६२२।६२४।६२८।६३४।७३५।७३६।७३७।</p>
+<p>१११।११२।११४।११७।१९।१२१।१२९।१३३।१३४।</p>
+<p>७३८।७३९।७४०।७४९।७४२।७४४।७४५।७४६।७४७।</p>
+<p>१३५।१३६।१३८।१४१।१४२।१४३।१४५।१५१।१५३।</p>
+<p>७४८।७४९।७५०।७५१।७५३।७५५।७५६।७५७।७५९।</p>
+<p>१५४११५८११५९११६०११६३११६५११६७११६९११७०।</p>
+<p>७६१।७६२।७६३।७६४।७६५।७६६।७६८।७६९।७७०।</p>
+<p>१७११९७२११७५११७७१९८११८२११८८११८९११</p>
+<p>७७११७७२१७७४१७७५१७७६</p>
+<p>१९४।१९६।१९९।२०२।२०५।२१०।२१४।२१९।२२१।</p>
+<p>सिन्दयोगः---५४६१५४८१५५३१५५५१५५६१५५७१५८१</p>
+<p>२२६।२२८।२२९।२३०।२३१।२३२।२३३।२४१।२४३।</p>
+<p>५६११५६३१५७३१५८२१६१०१६२२</p>
+<p>૨૪૪</p>
+<p>सुश्चतः—२।८।९।१३।२५।२६।२७।३२।३७।३८।४०।५०।</p>
+<p>२६०।२६१।२६२।२६३।२६४।२६६।२६७।२६८।२६९।</p>
+<p>५११५७१६२१६४१६७१६९१७०१७४१७६१७७१४८१</p>
+<p>२७०।२७१।२७२।२७३।२७४।२७५।२७६।२७७।२७८।</p>
+<p>७९।८०।८१।८४।८५।८६।८८।९०।९२।९८।९९।१००।</p>
+<p>२७९।२८०।२८२।२८४।२८७।२८८।२८९।२९०।२९१।</p>
+<p>१०१११०२११०४११०५११०६११०७११०८११०९१</p>
+<p>२९२।२९३।२९४।२९५।२९६।२९७।२९८।२९९।३००।</p>
+<p>१९०।१११।११२।११३।११४।११६।११८।१९९।१२०।</p>
+<p>३०२।३०३।३०४।३०६।३०८।३१०।३१४।३१६।३१७।</p>
+<p>१३४।१४२।१४८।१४९।१५१।१५४।१५६।१५८।१५९।</p>
+<p>३२२।३२५।३२६।३२७।३२८।३२९।३३१।३३२।३३४।</p>
+<p>१६०।१६७।१६९।१७०।१७८।१८९।१९०।१९४।२१४।</p>
+<p>३३७।३४२।३४४।३४५।३४६।३४७।३४८।३५०।३५३।</p>
+<p>२३०।२४०।२५४।२७८।२७९।५८७</p>
+<p>३७४।३५६।३५७।३५८।३५९।३६०।४३९।४४१।४४३।</p>
+<p>सौगताः—१४६</p>
+<p>४४५।४४६।४५६।४५९।४६१।४६२।४६३।४६४।४६९।</p>
+<p>हरिचन्द्रः--२११०२</p>
+<p>૪૮૨૧૫૪૬૧૫૬૫૦૧૬૫૬૨૧૫૬૨૧૫૬૨</p>
+<p>५६४१५६०१५६९१५००१५७११५७३१५७४१५७५१५७७ । हारीतः-२१९८११०२ sim and sim and sim and sim and sim and sim and sim</p>
+<p>सूचिपत्रं पञ्चमम् ।</p>
+<p>टिप्पणीषु सम्रुह्लिखितानां ग्रन्थानां ग्रन्थकाराणां चाकारादिक्रमेण सचिपत्रम् ।</p>
+<p>नामानि । नामानि ।</p>
+<p>দৃষ্ঠান্ধা ।</p>
+<p>पृष्ठाद्धा । अनूपविवेकः---३५</p>
+<p>गयी-८७२ अन्ये-9३८१२३०१३५३१३९७१३९८१५२८१५४३१५६०१</p>
+<p>ग्रन्थः---१५८</p>
+<p>६४२।६५८।६६३।६६४।६६६।६७३।६७४।६७५।७८०।</p>
+<p>ग्रन्थकारः--९०२</p>
+<p>७८१।८८६।८९१ इलादौ ।</p>
+<p>ग्रन्थकत्—६४५</p>
+<p>ग्रन्थान्तरम्—७९७</p>
+<p>गूटपद्भद्गः ( सुश्रुतटीका )-9३१।८८६ अभिधानम्-६२१ अमरकोद्याः----३१।४३।५४।९५।१३०।१६३।१९४।२२१।</p>
+<p>गौडपादभाष्यम्—३९७</p>
+<p>२५५।२८३।३१४।३१९।३२०।३४७।३५३।३७१।३७४।</p>
+<p>गौतमः-४४६।४६५</p>
+<p>३७५।३८७।४०६।४१५।६४५।८७८ इ</p>
+<p>चकद्त्तः ( ग्रन्थकार )- ६६१७२१५९७६०११६१३। अरुणद्त्तः---३२।३३।४४।५५।१०९।२२७।३१८।३१९।</p>
+<p>६१६।६२१।६२६।६२८।६२९।६५४।६६२।६६६।६६८।</p>
+<p>४४६१५६६१५७०१५७५१५९७१६०३१६६३ इ</p>
+<p>इइ९ाइ७५ाइ७९ाइ८८ा७२३ा८६३ा९०० इ अष्टाङ्गसद्घहः---२३।३७।३८।५२।६०।८३।१२४।१४७।</p>
+<p>चक्रपाणिदत्तः---३२।४९।५७।९४।९५।९६।१०१।२३२।</p>
+<p>१६२ाँ१७४।१८२।१९२।२११।२२२।२२९।२४३।२५३।</p>
+<p>३६७४७५१५०६१५२५१५९७१६६२१६६८१८६३ इ.</p>
+<p>२६०।२७०।२८७।२९४ इ</p>
+<p>चन्द्रः---१८३।२०१।२१४।२१५।२४८।२५८।२६२।२७८। आगमः----४।१८।५३।८१।४४४।७७७</p>
+<p>३४१।४२३।४४४।४४६।४५१।४५५।४६४।४७० इ. आचार्यः--१७६</p>
+<p>चन्द्रनन्द्नः --- २९।३१।३४।४४।४६।५३।५७१६५।६६।६८। आढमछः—६६३।६६४</p>
+<p>७७८९१८२१९०९१२२७१२४६१४१०१५७५ इ. आतद्भद्रपेणम्—४४२</p>
+<p>चन्द्रिका---५७६।८३६।८४८ आयुर्वेददीपिका—४४२</p>
+<p>चरकः---२३१२५१३७४४४४७५२१५३१५५१६०१८३१९०।</p>
+<p>११७।१२४।१४७।३९७४७५।६६२।७४१ इ इन्दुः---८ा९ा२९।३५।२०६।२१०।२४१।३६६।३७८।४४६।</p>
+<p>४५१।४५५।५७५।५७८।६१६१६२० इ</p>
+<p>चरकद्वयम्---२४१।२४२ ईशानः---५०२</p>
+<p>चरकुमूलम् --- २४९।४०७</p>
+<p>चरकोपस्कारः-- ७१७ उशनाः--१३१</p>
+<p>चिकित्साकलिका-२४३ एके---२३०१७८१ कार्तिकः—८५९</p>
+<p>जिनदासः---८६८ कातिंककुण्डः—६३०।६७३</p>
+<p>जेज्जटः---६२१।६३५।७२९।८६७।८६८।८८६१९००।९०१। काशिरामः—६६४ केचित्---२७१३८।२६५।३५३।३६३।३९७।६१६।६७३।</p>
+<p>९१३।९३०।९३६।९४० इ</p>
+<p>७०९।७२०।७६१।७९६ इ.</p>
+<p>डल्हणः—३२।५८।९२।९४।९५।९६।९७११०१।१०६।१०७</p>
+<p>190८199919२९19३919३४1२३०1२३५१४५३। केरळी—७९६।७९७</p>
+<p>५२५ इ केशवस्तामी--८४९</p>
+<p>तद्रथः--२० कोषः—४६।१०३ क्षारपाणिः—५१०</p>
+<p>तन्त्रान्तरम्—४५१७३११८९१३९८१४५६१६१६ क्षीरस्वामी---९१९</p>
+<p>तोडरः--- ४४४।४४५।४४६।४४८।४४९।४५०।४५९।४५२। क्षेमकुतूहलम्—९२</p>
+<p>૪५૨૧૪५૪૧૪५५१४५६१४५७१४५८१४५९१४६४ क्षेमरामो—७२।९२</p>
+<p>४७०।५०९ इ. खरनादः—४४४</p>
+<p>त्रिकाण्डरोषः—४६ गणनाथः---३१५</p>
+<p>त्रिविक्रमः—९५ गद्निग्रहः—८८६।८८७।८९७।९१३।९२१।९२३।९२९।</p>
+<p>दर्पणटीका—८४९</p>
+<p>९३०।९३१।९३२</p>
+<p>दर्शनाङ्करः---३६१ गन्धशास्त्रम्—७२८</p>
+<p>दारुवाहिः--३६३।७७८</p>
+<p>अष्टाङ्ग भू 7</p>
+<p>नामानि । नामानि ।</p>
+<p>पृष्ठाद्धा ।</p>
+<p>पृष्ठाद्धा ।</p>
+<p>वृन्दः---२७९१६१६१६६८१६७५१६७९१७०८१७०९७२०। द्रव्यगुणसङ्ग्रहः—७७</p>
+<p>७२१।७२२।७२३।७२९।७४४।७७४।८६३।९०० इ द्रव्यावली—६२१</p>
+<p>वैद्यकशब्दसिन्धुः—७८० धन्वतरीयनिघण्दुः-- ११८।२३२।२३४।२३५।२३६।</p>
+<p>२३७1६५३1६७४1६९५१७१२१७२६१७३६ इ</p>
+<p>वैद्यप्रसारक,—८६३ निघण्टरत्नाकरः---६८१७३१५९११८६३</p>
+<p>व्यासः—२३ निघण्टुः---७१२</p>
+<p>शाङ्करभाष्यम्—३८६ पदार्थचन्द्रिका---३२८।५७६।६०२।८४८</p>
+<p>शाङ्गंधरः--८१।६६३।६६४ पराशरः-६५७१६५८</p>
+<p>शिवदासः— ७७१५।९६।३९८।५९७।६१६।६२८।६४२। पाराशरः-५६०</p>
+<p>६५४।६६२।६६३।६६८।६९०।६९६।८६३।८६८।</p>
+<p>८९१।८९९।९००।९४० इ पाठ्यकारः-- ७९७ पितामहः---२४</p>
+<p>शौनकः-४६५ भावप्रकारा-- ६८</p>
+<p>श्रीकण्ठद्त्तः--- ५०२।५०३।५०९।५२५१५५६।५६०। भावप्रकाराटीका—५६०</p>
+<p>५६६।६१६।६२१।६२८।६४२।६५४।८६३।८६८। भेडसंहिता-१४४।४२०</p>
+<p>९०० इ</p>
+<p>सङ्ग्रहमूलम्---३५।३६।६७७९।९९।९५।९६।१००।१०१। भोजः---६९०१८५९१८७७</p>
+<p>१०२।१०३।१०५।१०६।११०।१२० इ मद्नपालः—४५।८३।११८।३९८</p>
+<p>सङ्ग्रहद्वयम्---२७।३२।४२।४७।४९।५२।५६।५७।६४। मधुकोद्याः---४४२।४५७।५०५।५२७</p>
+<p>६६।६९।७६।७७।७८।९१।९४।१०७।११२२। महिनाथः--- ८४९</p>
+<p>५७० इ महेश्वरः--९५</p>
+<p>सटीकचरकः-१६८।२४१।२४२।२५५।२५६।२६५।२६८। माधवनिदानम्—४५६।४५७।४६४।४८९।४९७।४९९।</p>
+<p>२७०।२७३।२८४।२८५।२८६।३६२।३७५।३८९। ५०४।५०७।५०८।५२४।५२५।५२८।५२९।५३४।८५९ इ</p>
+<p>३९६।३९८।३९९।४००।४०७।४०८।४२३।४२९। मुनिः—३।६।१९।१३९।७२६</p>
+<p>४३५।४५६ मेदिनी—१।३१।३६।४४।१२९।१६८।१९४।२१२।२५५।</p>
+<p>सटीकसद्घहः---२५।३६।३७।५९।५६।६३।६७७९।८४।</p>
+<p>४०६१४१०१४३११४३२१४४५१८७७ इ</p>
+<p>९५।९६।१९४।२८३।८७८ इ योगरत्नाकरः—५३७५९७८६३।९००</p>
+<p>सर्वद्र्शनसङ्घहः—३६१ योगीन्द्रनाथसेनः-- ७१७</p>
+<p>सारकृत्—८९६ रघुवंशः--८४९</p>
+<p>सिद्धयोगः---५५३।५५५।५५७।५५८।५६१।५६३।५७३। रतिरहस्यम्—८९५</p>
+<p>५९१।६२१।६२२।६२६।६२८।६२९।६५४।६६६ इ रत्नपरीक्षाशास्त्रम्---७२३</p>
+<p>सिद्धान्तकौमुदी—६७३।७५२ रांजनिघण्टुः--- ११८।२३०।२३५।२३६।२३७।२३८।६७४।</p>
+<p>सुगतटीका—१०५</p>
+<p>६९५।७१२।७२१।८६८ इ ।</p>
+<p>सुश्चतः---३।८।९।१३।२३।२८।३७।५१।५२।५५।६०।८३।</p>
+<p>९०।९३।९४।१०६।११८।१२४।१३४।३९७।५२६ इ</p>
+<p>५६३।५६७।५६८।५७३।५८०।५८२।६००।८६३।</p>
+<p>सूपशास्त्रम्—४५</p>
+<p>९०० इ ।</p>
+<p>स्मृतिः—३६७ वाग्भटः---४५६१६६२१६६३१८१११८३०</p>
+<p>हलायुधः—४३३।९१९ वाग्भटार्थकौमुदी---३१३।३१४।३१८।३१९।३२०</p>
+<p>हस्त्यायुर्वेदः--४४७ वाचस्पतिः—४५३।४८९।४९७।५०९।५१३।५२०।५२२।</p>
+<p>५३६१५३७</p>
+<p>हाराणचन्द्रः--३१५।३५३ वाप्यचन्द्रः--५०३</p>
+<p>हारीतः-६४।७३।३९७।४४६।६१६।९४० विजयरक्षितः-४४६।४५६।४९७</p>
+<p>हृद्दीपकः—७३७</p>
+<p>हेमाद्रिः—५।२४।४०।१४१।४५४।४६३।५४९।५५३।५७० विश्वप्रकाशः---३३।४४।६६।१९४।२१२।९१९ वृत्तरताकरः----२३५।२३६।४०३</p>
+<p>1409140416961626 इ</p>
+<p>हेमाद्रिः ( दर्पणटीकाकार )—८४९ वृद्धवाग्भटः—७७८ वृद्धवैद्याः—८४</p>
+<p>हैमः-- २।३।३९३</p>
+<p>सूचिपत्रं षष्ठम् । टीकाटिप्पणीषूपयोजितानां संक्षिप्तचिन्हानां तज्झेयानां नाम्नां चाकारादिक्रमेण सूचिपत्रम् ।</p>
+<p>–ईस्तलिखितपुस्तकसंज्ञा । अ.--- अध्यायः । अ.—हस्तलिखितपुस्तकसज्ञा ।</p>
+<p>–हैस्तलिखितपुस्तकसज्ञा ।</p>
+<p>– हैस्तलिखितपुस्तकसज्ञा । अमरः---अमरकोशः ।</p>
+<p>-हेस्तलिखितपुस्तकसज्ञा । अरुण --- अरुणदत्तः ।</p>
+<p>–हैस्तलिखितपुस्तकसज्ञा । आ —हैस्तलिखितपुस्तकसज्ञा ।</p>
+<p>ड.—हैस्तलिखितपुस्तकसज्ञा । आ० र०---आयुर्वेदरसायनम् ।</p>
+<p>ढ.—हैस्तलिखितपुस्तकसंज्ञा। इ ----इन्द्रियस्थानम् ।</p>
+<p>ण.---हैस्तलिखितपुस्तकसज्ञा । इ ---हैस्तलिखितपुस्तकसज्ञा ।</p>
+<p>त ----हैस्तलिखितपुस्तकसंज्ञा। ई - हैस्तलिखितपुस्तकसज्ञा। उ.---हैस्तलिखितपुस्तकसज्ञा ।</p>
+<p>तोडरमझः ।</p>
+<p>तोडरः उ,--- उत्तरस्थानम् ।</p>
+<p>थ.--हस्तलिखितपुस्तकसंज्ञा। ऊ ---- हैस्तलिखितपुस्तकसज्ञा । क - कल्पश्चानम् ।</p>
+<p>द् ----हैस्तलिखितपुस्तकसज्ञा । क ---हैस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>ध.---हंस्तलिखितपुस्तकसज्ञा । ख ---हैस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>ध नि.-धन्तन्तरीयनिघण्दुः । ग ---हैस्तलिखितपुस्तकसंज्ञा।</p>
+<p>न ----हंस्तलिखितपुस्तकसज्ञा । गदनि ----गदनिग्रहः ।</p>
+<p>नि .---- निदानस्थानम् । घ.—हैसलिखितपुस्तकसंज्ञा ।</p>
+<p>नि र.--- निघण्टरत्नाकरः । ड.---हंस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>प.---हंसलिखितपुस्तकसज्ञा । च ---हैस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>प० चं०----पदार्थचन्द्रिका । च,---चरकः ।</p>
+<p>पात यो सू --- पातञ्जलयोगसूत्रम् । चक ---चक्रपाणिद्तः।</p>
+<p>फ.--हैस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>बृ स.---बृहत्संहिता। चन्द्र.</p>
+<p>-चन्द्रनन्द्नः ।</p>
+<p>भा. प्र.---भावप्रकाशः । चन्द्रः</p>
+<p>भे. सं.--भेडसंहिता।</p>
+<p>म — मध्यमखण्डम् । च. द्र.---चरकद्वयम् । च. मू.--चरकमूलम् ।</p>
+<p>मदन नि. — मदनपालनिघण्टुः । चि ---चिकित्सितस्थानम् ।</p>
+<p>मा. नि ---माधवनिदानम् । छ ----हैस्तलिखितपुस्तकसज्ञा ।</p>
+<p>य.—हेस्तलिखितपुस्तकसंज्ञा ।</p>
+<p>१ कृपया ससम सूचीपन्नमवलोकनीयम् ।</p>
+<p>स सु.---सटीकसुश्रुतः । योग.</p>
+<p>योगरत्नाकरः । यो. र.</p>
+<p>स ----सङ्गहः, अष्टाङ्गसङ्ग्रहः । रा नि --- राजनिघण्टुः ।</p>
+<p>सं. द्व</p>
+<p>सङ्गहद्रयम् । वङ्ग.--वङ्गसेनः। वा. को ---वाग्भटार्थकौमुदी। वाच.- वाचस्पतिः ।</p>
+<p>सां. का.---साङ्ख्यकारिका । वि.--विमानस्थानम् ।</p>
+<p>सि.---सिद्धिस्थानम् । वृं.---वृन्दुः ।</p>
+<p>सि. कौ -- सिद्धान्तकौमुदी । वृत्त. र.---वृत्तरत्नाकरः ।</p>
+<p>सि. यो.--सिद्धयोगः ।</p>
+<p>सि सा.--सिद्धसारः।</p>
+<p>- शाईभिरसंहिता ।</p>
+<p>सु ---- सुश्रुतसहिता । शा. स.</p>
+<p>सु टी.---सुश्रुतटीका । स०----सर्वाङ्गसुन्दरा ।</p>
+<p>सू.---सूत्रस्थानम् । स. च.--सटीकचरकः । स. चि. क.-सटीकचिकित्साकलिका।</p>
+<p>ह.-हद्यम्, अष्टाङ्गहृद्यम्।</p>
+<p>हे --हेमाद्रिः । स. सं.--- सटीकसङ्घद्दः ।</p>
+<p>सूचिपत्रं सप्तमम् । अष्टाङ्गहृदयस्य तथा तद्वीकाद्रयस्य संशोधनार्थं समानीतानां हस्तलिखितपुस्तकानां</p>
+<p>अकारादिसंज्ञादर्शकं संक्षिप्तवृत्तदर्शकं च सचिपत्रम् । कमाङ्क. । संज्ञा</p>
+<p>हस्तलिखितपुस्तकविषयक सक्षिप्त वृत्तम् ।</p>
+<p>मूलमात्रम् । सूत्रस्थानशारीरस्थानचिकित्सितस्थानकल्पसिद्धिस्थानात्मकम् । सूत्रस्थानस्य प्रष्ठानि १-१४०, शारीरस्थानस्य पृ १-२६, चिकित्सितस्थानस्य पृ १-९८, कल्पसिद्धि- स्थानस्य पृ. १-१५। नासिकवासिना कै० भिषग्वर 'गणेशशास्त्री तटें' महाभागानामिदं पुस्तक तन्नप्तृणा ‘गोपाळशास्त्री तर्टे वैद्य’ महोदयाना सकाशात् उपलब्धम् । चिकित्सित- स्थानस्थान्ते अय लेखः— ‘‘इति श्रीवैद्यपतिसिंहगुप्तसूनोर्वाग्भटविरचिताया अष्टाङ्गहृदयसहिताया चिकित्सास्थाने वातशोणितचिकित्सित नाम द्वाविंशतितमोऽध्यायः । शके १७७१ सौम्यनाम- सवत्सरे लिखितम्।” इति।</p>
+<p>मूलमात्रम् । सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । सूत्रस्थानस्य पृष्ठानि १-४६, कल्पसिद्धि- स्थानस्य पृ १-१२। नासिकवासिना ‘गणेश वासुदेव निरन्तर वैद्य’ महाभागानामिदं पुस्तकम् । सूत्रस्थानस्यान्ते अय लेखः----- अविद्यपतिसिंहगुप्तस्य सूनोर्वाग्भटस्य कृतावष्टा- ङ्गहृदयसहिताया सूत्रस्थान प्रथम समाप्तम् । शके १५९२ साधारणनामसवत्सरान्तर्गताश्विन- कृष्णप्रतिपदि समाप्तमिद स्थान बापूदेवेन लिखित खार्थ परार्थ च । बापूदेवस्येदं पुस्तकम् ।” इति ।</p>
+<p>मुलमात्रम् । सूत्रस्थानस्य पञ्चदरामध्यायमारभ्य उत्तरस्थानान्तम् । पृष्ठानि ३८-३१० । बागळँकोटनिवासिना ‘वैद्य मध्वाचार्य बुर्लिं’ महाभागानामिद पुस्तकम् । पुस्तकस्यान्ते अयं लेख ---- ‘‘इति श्रीवैद्यपतिसिंहगुप्तसूनोर्वाग्भटस्य कृतायामष्टाङ्गदृदयसहिताया षष्ठमुत्तरस्थानं समाप्तम् । संवत् १९१५ ना शा. १७८० ना भाइपद शुक्त ६ भगुवासरे । लि० व्यास सोमेश्वर शीवलालं खभातवास्तन्य ली० बडोदरामध्ये ठे० लिमडीचौकमा कमानपोलमध्ये। श्रीरस्त ।” इति । मूलमात्रम् । सम्पूर्ण षट्स्थानात्मकम् । पृष्ठानि १-३३६ । पुण्यपत्तनस्थस्य ‘भाण्डारकर- प्राच्यसंशोधनमन्दिर'स्येद पुस्तकम् । पुस्तकजमाङ्गः न्द्रिक्द । उत्तरस्थानस्यान्ते अयं लेख .---- ‘‘इति श्रीवैद्यपतिसिंह गुप्तस्य सूनोर्वाग्भटस्य कृतावष्टाङ्ग हृदयसहिताया उत्तरस्थान सम्पू- र्णम् । वाग्भटः सम्पूर्णः । शुभमस्तु । संवत् १५६९ समये फाल्गुन” इति । मूलमात्रम् । उत्तरस्थानात्मकम् । नासिकवासिना कै० ‘गणेशशास्त्री तर्टे’ महाभागानामिद पुस्तकम् । पृष्ठानि १-१६६ । पुस्तकस्यान्ते अय लेखः---“इत्युत्तरे चलारिंशोऽध्यायः । श्रोवाग्सटग्रन्थसम्पूर्णः । अन्तापुरग्रामे श्रीकोटेश्वरसन्निधौ श्रावणमासे शुक्लपक्षे याम्यायने वर्षा- कमाडू:</p>
+<p>हस्तलिखितपुस्तकविषयक सक्षिप्त वृत्तम् । सद्या ऋतौ बुधवासरे अनुराधानक्षत्रे तदिने स्ठेषेणा(१)त्मपठनार्थ लिखितः । श्रीमद्भार्गव वश…… गजीवैद्यम्याय प्रन्थ । शुभमस्तु सर्वजगतः । शुभमस्तु । श्रीराक्षसनामसवत्सरे या पुस्तक लिखित।” इति । अत्र सवत्सरदर्शकः सवदद्भः शकाद्भो वा न दृश्यते । मूलमात्रम् । शारीरस्थानस्य द्वितीयाध्यायादारभ्य किञ्चिदूनषष्ठाध्यायपर्यन्तम् । पृष्ठानि ন্য, १००-१२२ । तथा उत्तरस्थानस्यैकादशाध्यायादारभ्य त्रयोविशत्यध्यायपर्यन्तम् । पृष्ठानि</p>
+<p>‘भाण्डारकरप्राच्यसंशोधनमन्दिर’स्येद पुस्तकम् । २७१-२०५ । पुण्यपत्तनस्थस्य पुस्तककुमाङ्क. ३६३ । अस्य पुस्तकस्यान्तिमपृष्ठानामभावात् लेखनकाल्टदर्शको लेखो न दृझ्यते । मूलं हेमाद्रिटीकासहितम् । सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । पृष्ठानि १-२१७ । ना- सिकवासिना के० ‘गणेशशास्त्री तटें’ महाभागानामिद पुस्तकम् । पुस्तकस्यान्ते अय लेख---- “इति हेमादिटीकायामायुर्वेदरसायने । क्षाराग्निकर्मजाध्याय सामस्त्रेन निरूपितः ॥ इति सूत्र- स्थान समाप्त । ६२५ ॥” इति । अस्य पुस्तकस्यान्ते लेखनकालसूचको लेखो न दृश्यते । मूलं हेमाद्रिटीकासंयुतम् । सूत्रस्थानस्य आदितः एकोनविशतितमाध्यायपर्यन्तम् । पृष्ठानि १-६९८। तथा कल्पसिद्धिस्थानस्य केवल पष्ठोऽध्यायः। पृ १-१४।मुम्बापुरीस्थाना ‘वैद्यवर्य गोपाळशास्त्री गोडबोले’ महाभागाना पुस्तकमिदम् । अस्य पुस्तकस्यापूर्णत्वात् लेखनकालो न दृश्यते।</p>
+<p>मूलं हेमाड्रिटीकायुतम् । सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । प्रष्ठानि १--२३७ । मुम्बापु- रीस्थाना आयुर्वेदमार्तण्डाना 'याद्वजी त्रिकमजी आचार्य' महोदयानामिद पुस्तकम् । प्रन्थ- स्यान्ते अय लेखः—“संवत् १७९० माघ शुक्र १ गुरौ लिखित खेन । प्रन्थसंख्या ८००० । हेमाद्रिटीकापुस्तक हृदयरामेण लिखित खार्थं परार्थ च।’’ इति।</p>
+<p>मूलं हेमाद्रिटीकासहितम् । सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । अस्पत्सद्वहालयस्थमिद पुस्तकम् । बहुजीर्णपत्रक पुरातन च । अस्य पुस्तकस्यान्ते लेखनकालो न दृश्यते ।</p>
+<p>मूलं हेमाद्रिटीकासहितम् । सूत्रस्थानस्य मूल्सहितायाः सर्वे अध्यायाः । आदितस्तृतीया- ध्यायपर्यन्तमेव हेमादिटीका । प्रष्ठानि १-१६० । पुण्यपत्तनस्थस्य ‘भाण्डारकरप्राच्यसंश्लो- धनमन्दि्र’स्पेद पुस्तकम् । पुस्तकज्ञमाङ्कः А१८८३-८४ । अस्मिन् पुस्तके यत्रयत्र खकारो भवितु युक्तस्तत्रतत्र षकारः, यत्रयत्र च षकारोऽपेक्षितस्तत्रतत्र च खकारो लिखितो दृश्यते । पुस्तकस्यापूर्णत्वात् लेखनकालो न दृश्यते, किन्तु बहुपुरातनमिद पुस्तकम् ।</p>
+<p>मूलं हेमाद्रिटीकासहितम् । कल्पसिद्धिस्थानस्य तृतीयाध्यायादारभ्य सूत्रस्थानस्य २६ तमाध्यायपर्यन्तम् । पृष्ठानि २३२-२७८ । पुण्यपत्तनस्थस्य 'भाण्डारकरप्राच्यसंशोधन- मन्दिर'स्येद पुस्तकम् । पुस्तकक्रमाङ्कः न् ३६६१ अस्मिन् पुस्तकेऽपि यत्रयत्र खकारो भवितु युक्तस्तत्रतत्र षकारः, यत्रयत्र च षकारोऽपेक्षितस्तत्रतत्र च खकारो लिखितो दृश्यते । तथा च यत्रयत्र यकारोऽपेक्षितस्तत्रतत्र जकारो लिखितो दृश्यते । पुस्तकस्यास्य पृष्ठमात्रालिपिः । पुस्तक- स्याप्र्णत्वात् लेखनकालो न दृज्यते । कमाइ सज्ञा</p>
+<p>हस्तलिखितपुस्तकविषयकं संक्षिप्त वृत्तम् । हेमाद्रिटीका । सूत्रस्थानस्य एकादराद्वादशाध्यायात्मका । पृष्ठानि १-१४ । पुण्यपत्तन- स्थस्य 'भाण्डारकरप्राच्यसंशोधनमन्दिर'स्येदं पुस्तकम् । पुस्तकक्रमाङ्ग. 💦 २८२३-८४ । पुस्तकान्ते लेखनकालो न विद्यते । मूलं हेमाद्रिटीकायुतम् । सूत्रस्थानस्य आदितः पञ्चमाध्यायपर्यन्तम् । पृष्ठानि १-८७ ।</p>
+<p>'भाण्डारकरप्राच्यसंशोधनमन्दिर'स्येद पुस्तकम् । पुस्तकक्रमाङ्कः पुण्यपत्तनस्थस्य २९८ । अस्य पुस्तकस्यापूर्णत्वात् प्रन्थलेखनकालो नोपलभ्यते । मूलं हेमाद्रिटीकासहितम् । सूत्रस्थानस्यादितः पञ्चदशाध्यायपर्यन्तम् । करवीरनिवासिनां ‘वैद्यवर्य हणमन्तज्ञास्त्री पाध्ये’महोदयानामिद पुस्तक आकोलावासि आयुर्वेदतीर्थ माधव- शास्त्री पण्डितद्वारा प्राप्तम् । पुस्तकस्यापूर्णत्वात् लेखनकालो न दृश्यते । मूलं हेमाद्रिटीकासहितम्। सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । पृष्ठानि १--२०५ । पुण्य- पत्तनस्थस्य 'आनन्दाश्रम'स्येद पुस्तकम् । पुस्तकक्रमाङ्ग. ८२३० । पुस्तकस्यान्ते अय लेखः--- "राके १७६१ विकारीनामसवत्सरे उदगयने फाल्गुने मासे कृष्णपक्षे सप्तम्या तिथौ सौम्यवासरे मूळनक्षत्रे तद्दिने इद पुस्तक जोगळेकरोपनामगणेशभद्टात्मजकाशीनाथेन लिखित खार्थ परोपका- रार्थे च । श्रीवाईक्षेत्रे पुस्तक समाप्तम् । श्रीकृष्णाभागीरथ्यै नमः । ‘भग्नपृष्टकटिग्रीव. स्तब्धद्द- ष्टिरधोमुखम् । कष्टेन लिखित ग्रन्थं यत्नेन परिपाल्येत् ॥’ श्रीयोगेश्वर्यें नमः । ‘तैलाद्रक्षेजलाद- क्षेद्रक्षेच्छिथिल्बन्धनात् । मूर्खहर्स्ते न दातव्य एव वदति पुस्तकम् ॥” इति । अरुणदत्तरीका सम्पूर्णा षट्स्थानात्मका । सूत्रस्थानस्य पृष्ठानि १-१९९, शारीरस्था- नस्य पृ १-६९, निदानस्थानस्य पृ १-८१; चिकित्सास्थानस्य पृ १-१०४, कल्पसिद्धि- स्थानस्य पृ १-१६; उत्तरस्थानस्य पृ १-१०९, सागलीनिवासिना 'श्रीपाददत्तात्रय- शास्त्रीदेवधर' महोदयानामिदं पुस्तकम् । सूत्रस्थानस्यान्ते अय लेखः---- “यतः नवात्सहस्ननव- राताधिक च मिति सूत्रित । ९९०० । संवत् १८५५ कार्तिकमासे छुमे छुक्के पक्षे सप्तम्याया बुधवासरान्यु (रयु)ताया समाप्तम् । श्री शके १७२० समाप्तिमगमत् ।” इति ।</p>
+<p>अरुणदत्तटीका सूत्रस्थानात्मका पृष्ठानि २-३४१ पुण्यपत्तनस्थस्य ‘भाण्डारकर- प्राच्यसंशोधनमन्दिर'स्येद पुस्तकम् । पुस्तकक्रमाङ्गः प्रहेते । पुस्तकस्यान्ते अयं लेख.—‘‘सूत्रस्थान समाप्तमिति । श्रीरस्तु कल्याणमस्तु । भद्दवेणीमाधवस्येद पुस्तकम् । पुसतक मीश्रजी नारायणकीच्छा मोललीई मथुराजीमें। प्रथ ८०००।’’ इति। अत्र लेखनकालो न वर्तते।</p>
+<p>अरुणदत्तटीका । षट्स्थानात्मका । प्रष्ठानि १-५६६ । पुण्यपत्तनस्थस्य 'आनन्दाश्रम'- स्येद पुस्तक खण्डितबहुपत्रम् । पुस्तकजमाङ्कः १३०५ । सूत्रस्थानस्यान्ते—“ग्रन्थाग्र ६१२५” इति, शारीरस्थानस्यान्ते---- ‘‘ग्रन्थ: ३५०० श्री.’’ इति, निदानस्थानस्यान्ते--- ‘‘ग्रन्थ: ३०००” इति, चिकित्सितस्थानस्यान्ते—‘‘श्रीः । ‘यादृश पुस्तके दृष्ट तादृश लिखित मया । यदि ग्रुद्ध- मज्ञुद्ध वा मम दोषो न दीयताम् ॥' संवत् १५०२ वर्षे फागुणमासे ग्रुक्लपक्षे चतुर्थ्या कमाइ.</p>
+<p>हस्तलिखितपुस्तकविषयकं सक्षिप्तं वृत्तम् । सद्या तिथौ सोमवासरे श्रीस्तम्भतीर्थमध्ये पुस्तकं लिखितम् । वायडज्ञातीयमन्रीश्वरदेवराज्य(ज)गृहे उप- विष्टः सन् आचार्यवेदासुतमाधवेन लिखितम् । ग्रन्थः कृतः ४०००” इति च लेखो दश्यते । अस्मिन् पुस्तके कल्पसिद्धिस्थानोत्तरस्थानयोरन्तिमप्टष्ठानामभावात् तत्रत्सौ लेखौ नोपलभ्येते ।</p>
+<p>मूलं अरुणद्त्तटीकायुतम् । शारीरस्थानस्य आदितस्तृतीयाध्यायस्य ७० तमश्लोकपर्यन्तम् । पृष्ठानि १-६३। नासिकवासिना 'के. गणेशशास्त्री तर्टे' महाभागानामिदं पुस्तकम् । पुस्तक- स्यापूर्णत्वात् लेखनकालो नोपलभ्यते ।</p>
+<p>मूलं अरुणदत्तटीकायुतम् । शारीरनिदानोत्तरस्थानात्मकम् । शारीरस्थानस्य पृष्ठानि १-१००, निदानस्थानस्य पृ १-१०६, उत्तरस्थानस्य पृ १-२०२ । मुम्बापुरीस्थाना आयुर्वेदमार्तण्डानां यादवजीमहोदयानामिद पुस्तकम् । शारीरस्थानस्यान्ते अय लेखः---- ‘‘इति श्रीमृगाइ, दत्तपुत्रश्रीमदरुणदत्तविरचितायामष्टाङ्गहृदयटीकाया सर्वाङ्गसुन्दराख्याया द्वितीय शारीरस्थान समाप्तम् । शारीरेषु षष्ठोऽ याय· । संवत् १८४० शके १७०६ प्र. उत्तरायणे श्रीसूर्ये माघमासे शुद्धपक्षे ५ ग्रन्थः समाप्तः । श्रीरस्तु कल्याणमस्तु । शुभ भवतु ।” इति । मूलं अरुणदत्तटीकायुतम् । शारीरस्थानस्य द्वितीयाध्यादारभ्य षष्ठाध्यायपर्यन्त तथा उत्तर- स्थानस्य एकादशाध्यायादारभ्य उत्तरस्थानस्यान्तपर्यन्तम् । शारीरस्थानस्य प्रष्ठानि २६-१०५; उत्तरस्थानस्य पृ २७-१८४ । पुण्यपत्तनस्थस्य 'भाण्डारकरप्राच्यसंशोधनमन्दिर'स्पेद पुस्तकम् । पुस्तकऋमाङ्कः न्व्यक्त्रे । पुस्तकस्यान्तेऽय लेखः—“इति श्रीमृगाङ्कदत्तपुत्रश्रीम- दरुणदत्तविरचितायामष्टाङ्गदृदयटीकाया सर्वाङ्गसुन्दराख्यायामुत्तरस्थाने वाजीकरणाध्यायश्वत्वारिं- शत्तमः । इति षष्ठमुत्तरतन्न समाप्तम् । समाप्तोऽय अरुणदत्तः । शिवमस्तु सर्वजगतः ।” इति । अत्र लेखनकालो न दृश्यते । अस्मिन् पुस्तके पृष्ठमात्रालिपिः दृश्यते । अरुणदत्तटीका । निदानस्थानात्मका । पृष्ठानि १-६९ । मुम्बापुरीस्थानां आयुर्वेदमार्त- ण्डानां याद्वजीमहोद्यानामिद पुस्तकम् । पुस्तकस्यान्ते अय लेख ---- ‘‘इति श्रीमृगाङ्कदत्त- भुत्रश्रीमदरुणदत्तविरचितायामष्टाङ्गहृद्दयटीकाया सर्वाङ्गसुन्दराख्याया निदानस्थाने षोडशोऽध्यायः ॥१६॥ इति निदानस्थान समाप्तम्। ..... भ्यादृश पुस्तक दृष्ट तादृश लिखित मया। यदि ग्रुद्धमग्रुद्ध वा मम दोषो न दीयते ॥’ शिवमस्तु कल्याणमस्तु श्रीरस्तु । एव प्रन्थसत्त्व्या २७०० ।</p>
+<p>कालदर्शको लेखोऽत्र न दृश्यते । अस्मिन् पुस्तके पृष्ठमात्रा लिपिः विद्यते । छई।”इति मूलं अरुणदत्तटीकासहितम् । निदानस्थानात्मकम् । पृष्ठानि १-९२ । मुम्बापुरीस्थ ‘रॉयलेएशिएटिकसोसायटी’स्थमिदं पुस्तकम् । पुस्तकक्रमाङ्गः 🔧 । अस्य पुस्तकस्यान्ते अय लेखः------ ''खस्ति श्रीसंवत् १८११ वर्षे कार्तिकसुदि प्रतिपदाया बुधवासरे । शुभमस्तु ।</p>
+<p>दरपत्र ३८ कुल स्रोंक ३४९६ ग्रंथ ३४९६ ।” इति। प्रन्थः अरुणद्त्तटीका । चिकित्सितस्थानस्य आद्याश्वत्वार एवाध्यायाः । पृष्ठानि १-४१ । मुम्बा- पुरीस्थानामायुर्वेदमार्तण्डानां याद्वजीमहोद्यानामिद पुस्तकम् । पुस्तकस्यापूर्णत्वात् लेखन- कालदर्शको लेखो न दृझ्यते। कमाङ्क सत्ता</p>
+<p>हस्तलिखितपुस्तकविषयक सक्षिप्त वृत्तम् ।</p>
+<p>मूलं अरुणद्त्तटीकायुतम् । कल्पसिद्धिस्थानात्मकम्। ष्टष्ठानि १-१९। मुम्बापुरीस्थानामा- युर्वेदमार्तण्डाना याद्वजीमहोद्यानामिद पुस्तकम् । पुस्तकस्यान्ते अयं लेखः--- ‘‘इति श्रीमृ- गाङ्कदत्तपुत्रश्रीमदरुणदत्तविरचिताया अष्टाङ्गहृदयटीकाया सर्वाङ्गसुन्दराख्याया कल्पम्थाने द्रव्य- कल्पो नाम षष्ठोऽध्यायः । पञ्चम स्थान समाप्तम् । ज्ञुम भवतु । कल्याण भवतु ।” इति । अस्मिन् पुस्तके लेखनकालो न वर्तते । मूलं हेमाद्रिटीकायुतम् । सूत्रस्थानकल्पसिद्धिस्थानात्मकम् । वागलकोटवासिना ‘वैद्य मध्वा- चार्य बुर्लिं महाभागानामिद पुस्तकम् । पृष्ठानि १-४८० । पुस्तकस्यान्ते अय लेख---- “ग्रन्थसख्या ८००० अष्टौ सहस्राणि । हेमाद्रिभाष्ये सूत्रस्थानकल्पयोर सन्ति । ‘अदृष्टभावा मनसो भ्रमत्वात् पदार्थहीन लिखित मया यत् । तत्सर्वमार्यै परिशोधनीय दोष न दद्यात् खलु लेखकस्य'।'' इति । लेखनकालदर्शको लेखोऽत्र न वर्तते । मूलं हेमाद्रिटीकायुतम्। निदानस्थानस्य आदितः षडध्यायाः, चिकित्सितस्थानस्य च सप्ता- ध्याया । पृष्ठानि १-३७२। असमत्सद्वहस्थमिद पुस्तकम्। ‘महैसूरप्राच्यसंशोधनमन्दिर’स्थादा- दर्शपुस्तकाछिपिकारहस्तेन प्रतिलिपि कारयित्वा आनीतमेतदस्माभिः । पुस्तकस्यान्तेऽयं लेखः— “इति हेमाद्रिटीकायामायुर्वेदरसायने । मदमूच्छीयसन्न्यासा सामस्लेन निरूपिताः ॥ ७॥ अथार्श प्रकरणम्।” इति । पुस्तकस्यापूर्णत्वात् अस्यादर्शपुस्तकेऽपि लेखनकालो नोपलभ्यते । मूलं अरुणदत्तटीकायुतम् । उत्तरस्थानस्य आदितः षष्ठाध्यायपर्यन्तम् । पृष्ठानि १-२४ । मुम्बापुरीनिवासिना आयुर्वेदमार्तण्डाना यादवजीमहोदयानामिदं पुस्तकम् । पुस्तकस्यापूर्णत्वात् लेखनकालो नोपलभ्यते । मूलं चन्द्रनन्दनटीकायुतम् । स्त्रस्थानस्य त्रयोदशाध्यायादारभ्य उत्तरस्थानीयचलारिंशद- ३० चन्द्र. ध्यायस्य ६४ तमश्लोकपर्यन्तम् । पृष्ठानि---१३७-७८१ । पुण्यपत्तनस्थस्य भाण्डारकरप्रा- च्यसंशोधनमन्दिर1स्येद पुस्तकम् । पुस्तककमाङ्गः म्वर्ट्ट व्याप्तके प्रसिन् पुस्तके प्रसम्याया- न्ते- ‘‘इति श्रीचन्द्रनन्दनविरचिताया पदार्थचन्द्रिकामिधानटीकाया अष्टाङ्गहृदयविवृतौ **** * *</p>
+<p>····अम्याय: ।’’ इति लेख: । अत्र पृष्ठमात्रालिपि: । अस्य पुस्तकस्यान्तिमाना केषा- स्थाने ब्रित् पृष्ठाना खण्डितत्वात् लेखनकालो नोपलभ्यते । मूलं चन्द्रनन्दनटीकासहितम् । सूत्रस्थानस्य आदितः षोडशाध्यायपर्यन्तम् । पृष्ठानि ३१ चन्द्र. १-१६१ । बडोदानगरस्थस्य ‘प्राच्यसंशोधनमन्दिर’स्येदं पुस्तकम् । पुस्तकजमाङ्कः- न. ११३५ । पुस्तकस्यापूर्णत्वात् लेखनकाल्टदर्शको लेखो नोपलभ्यते ।</p>
+<p>मूलं तोडरमछटीकायुतम् । निदानस्थानात्मकम् । पृष्ठानि ११७–१५६।पुण्यपत्तनस्थस्य<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">1</a></sup> क्रमाइ संज्ञा</p>
+<p>हस्तलिखितपुस्तकविषयक सक्षिप्त वृत्तम् । नस्थाने ' '' अध्यायः ।" तथाच निदानस्थानान्ते अय लेखः--- "इति श्रीवातशोणितनिदाने षोडशमोऽध्यायः ॥ १६ ॥ इति श्रीमहावैद्यपतिश्रीसिहगुप्तस्य सूनोर्वाग्भटस्य कृतावष्टाङ्गहृदयसहि- ताया निदानस्थान तृतीय समाप्त सम्पूर्णमेतत् । इति श्रीमहावैद्यवेईदेवप्रभुसुतवैद्यतोडरमछवैद्य- कान्हप्रभुः अमु प्रन्थ शुद्धं कृतवान् । 'सामाबिकाख्या सुषुवे सुत यं बेईददेवश्व भिषक् श्रुतज्ञ. । टीका मनोज्ञा लघुवाग्भटस्य काह्रप्रभुः सोऽकृत कीर्तिहेतो ' ॥" इति । पुस्तकस्यापूर्णत्वादत्र काल- दर्शको लेखो न दरयते, किन्तु बहुपुरातनमिद पुस्तकम्। अस्मिन् पुस्तके पृष्ठमात्रालिपिः विद्यते । वाग्भटखण्डनमण्डनम् । भट्टनरहरिकृत सम्पूर्णम् । पृष्ठानि १-१८२ । अस्मत्सद्वहस्थमिदं ३३ वा.मं. पुस्तकम् । ‘म्हेसरप्राच्यसंशोधनमन्दिर’स्थादादर्शपुस्तकात् लिपिकारहस्तेन प्रतिलिपिं कार- यित्त्वा आनीतमेतदस्माभिः । पुस्तकस्यान्तेऽय लेख.—“इति श्रीतार्किकतान्निकचऋचूडामणिराम- कवीश्वरशिष्य-भट्टसुदेवतनय-पण्डितभट्टनरहरिविरचित वाग्भटमण्डन समाप्तम् । श्रीः ।” इति । अस्यादर्शपुस्तकेऽपि नोपलभ्यते लेखनकालः ।</p>
+<p>सूचिपत्रं अष्टमम् । अष्टाङ्गहृदयस्य तद्दीकाद्रयस्य च संशोधनार्थं तथा वाग्भटविमर्शार्थमुपयोजितानां</p>
+<p>मुद्रितपुस्तकानां अकारादिक्रमेण सुचिपत्रम् । फ्रमाहू</p>
+<p>प्रकाशकनाम कालश्च ।</p>
+<p>पुस्तकनाम ।</p>
+<p>डिपार्टमेन्ट ऑफ पब्लिकइन्स्ट्रक्शन मुनई इ. स. १८८६ अमरकोद्यः सटीकः ।</p>
+<p>के गणेशशास्त्री तर्टे नाशिक शके १८१० अष्टाङ्गसङ्ग्रहः मूलम् ।</p>
+<p>मङ्गलोदयम् कपनी त्रिचूर. इ स. १९२६ अष्टाङ्गसङ्घहः सटीकः ।</p>
+<p>आयुर्वेदमार्तण्ड यादवजीत्रिकमजीआचार्य मुंबई. इ. स. १९२४ आयुर्वेदप्रकाशः ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई. इ. स. १९१५ काव्यानुशासनं सटीकम् ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई. इ. स. १९२८ काव्यालङ्कारः ( रुद्रटकृतः )।</p>
+<p>निर्णयसागरमुद्रणालय मुबई इ स. १९१५ काव्यालङ्कारसङ्चहः (उद्भटकृतः )।</p>
+<p>श्री यादवजी त्रिकमजी आचार्य मुंबई. इ. स. १९३८ काञ्यपसंहिता ।</p>
+<p>१९२० क्षेमकुतृहलम् ।</p>
+<p>2924 गदनिग्रहः ।</p>
+<p>पण्डित भरतचन्द्र शिरोमणि कलकत्ता सवत् १९३४ चतुर्वर्गचिन्तामणिः ।</p>
+<p>निर्णयसागरमुद्रणालय मुबई. प्रथमावृत्ति । चरकसंहिता मूलम् ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई प्रथमावृत्तिर्द्वितीयावृत्तिश्च । चरकसंहिता सटीका ।</p>
+<p>मेहेरचन्द्र लक्ष्मणदास लाहोर इ स १९२८ चक्रदत्तः सटीकः ।</p>
+<p>मित्र आयुर्वेदफार्मसी लाहोर. सवत् १९८३ चिकित्साकलिका सटीका ।</p>
+<p>ज्ञानदर्पणमुद्रणालय मुबई इ. स. १७७६ त्रिकाण्डरोषः ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई इ स १९०५ द्रव्यगुणसङ्चहः सटीकः । धन्वन्तरीयनिघण्डुः ।</p>
+<p>आनन्दाश्रमसस्था पुणे. इ स. १८९६</p>
+<p>स्टॅण्डर्ड पब्लिहीग कपनी गिरगाव मुंबई इ स. १९१९ नागानन्दनाटकं सटीकम् । निघण्टरत्नाकरः ।</p>
+<p>विष्णु वासुदेव गोडबोले मुबई. इ स १८६७ निर्णयसिन्धुः ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई इ. स. १९३५ प्रत्यक्षशारीरम् ।</p>
+<p>महामहोपाध्याय गणनाथसेन कलकत्ता. इ. स. १९१३ प्राकृतपिङ्गलस्त्राणि सटीकानि ।</p>
+<p>निर्णयसागरमुद्रणाल्रय मुबई. इ स. १८९४ રષ્ઠ बृहत्संहिता ।</p>
+<p>रॉयऌएशिॲटीक सोसायटी ऑफ् बगाल कलकत्ता. इ.स. १८६५ भारतवर्षीय चरित्रकोश ।</p>
+<p>श्री. सिद्धेश्वरशास्त्री चित्राव पुणे. इ स. १९३७ भावप्रकाशः सटीकः ।</p>
+<p>जगदीश्वरमुद्रणालय मुबई राके १८०९ मेडसंहिता ।</p>
+<p>कलकत्तायुनिव्हर्सिटीमुद्रणालय. इ. स. १९२१ फ्रमाइ</p>
+<p>प्रकाशकनाम कालश्च ।</p>
+<p>पुस्तकनाम ।</p>
+<p>पण्डितश्रीनित्यबोधविद्यारतमद्दाचार्यं कलकत्ता. इ. स. १९०२ मदनपालनिघण्टुः ।</p>
+<p>जनार्दन महादेव गुर्जर इ स १८७७ मनुस्मृतिः ।</p>
+<p>महाराष्ट्रीय ज्ञानकोश मडळ पुणे इ स १९२२ महाराष्ट्रीय ज्ञानकोश (पञ्चमविभाग)। माधवनिदानं टीकाद्रयोपेतम् ।</p>
+<p>निर्णयसागरमुद्रणालय मुबई. इ स १९२८</p>
+<p>ज्ञानदर्पणसुद्रणालय सुबई इ स. १७७६ मेदिनीकोशः ।</p>
+<p>निर्णयसागरमुद्रणाल्य मुबई. इ. स १९२६ योगरताकरः ।</p>
+<p>राधाबाई आत्माराम सगुण मुबई इ स. १८९७ रघुवंशः सटीकः । (नदुर्गिकर)</p>
+<p>वैद्यपण्डित हरिप्रपन्नजी मुबई. इ स. १९२७ રૂષ रसयोगसागरः । રૂદ્</p>
+<p>आनन्दाश्रमसस्था पुणे राके १८१२ रसरत्सम्रचयः ।</p>
+<p>श्री यादवजी त्रिकमजी आचार्य मुबई. सवत् १९६७ रसहृदयतत्रं सटीकम् ।</p>
+<p>आनन्दाश्रमसस्था पुणे इ स १८९६ राजनिघण्डुः ।</p>
+<p>वेकटेश्वरमुद्रणालय मुबई सवत् १९८१ वङ्गसेनः ।</p>
+<p>निर्णयसागरमुद्रणाल्लय मुबई. इ स. १९२८ वाग्भटालड्कारः सटीकः ।</p>
+<p>( लेखीपुस्तक ) कै गणेशशास्त्री तर्टे नाशिक. सवत् १७४१ विश्वप्रकाशः ।</p>
+<p>निर्णयसागरमुद्रणाऌय मुबई इ. स १९१३ वृत्तरताकरः सटीकः ।</p>
+<p>आनन्दाश्रमसस्था पुणे इ स १८९४ वृन्दः (सिद्धयोगः) सटीकः ।</p>
+<p>कविराज नगेन्द्रनाथसेन कलकत्ता. इ स १९१४ वैद्यकशब्दसिन्धुः ।</p>
+<p>निर्णयसागरमुद्रणालय मुबई इ स १९२० शार्ङ्गधरसंहिता टीकाद्रयोपेता ।</p>
+<p>निर्णयसागरमुद्रणालय मुबई इ स १८८८ शिशुपालवधः (माघः) सटीकः । ୧୪୭</p>
+<p>भाण्डारकरप्राच्यसशोवनमन्दिर पुणे इ. स. १९२४ सर्वदर्शनसङ्घहः सटीकः ।</p>
+<p>कै. विष्णुशास्त्री बापट. पुणे इ स १९०९ सांख्यकारिका ।</p>
+<p>निर्णयसागरमुद्रणाल्लय मुबई. इ स. १९२९ सिद्धान्तकौम्रुदी सटीका ।</p>
+<p>निर्णयसागरमुद्रणालय मुंबई. प्रथमावृत्तिर्द्वितीयावृत्तिश्च सुश्रतसंहिता सटीका ।</p>
+<p>श्री यज्ञेश्वर गोपाळ दीक्षित पुणे. इ स. १९३४ सुश्रुतसंहिता ( सार्थ ) ।</p>
+<p>आनन्दाश्रमसस्था पुणे इ. स. १८९४ हरत्यायुर्वेदः ।</p>
+<p>श्री. केशव आप्पा पाध्ये ॲडव्होकेट मुबई. इ. स. १९३१ हेमाद्रिचरितम् । Catalogus Catalogorum</p>
+<p>Theodor Aufrecht Studies in the Medicine of</p>
+<p>A. F Rudolf Hoernle C. I E Oxford 1907 A. D.</p>
+<p>Ancient India</p>
+<p>सूचिपत्रं नवमम् । अष्टाङ्गहृदयस्यास्यां षष्ठावृत्तौ प्रत्यध्यायं श्लोकस्ंख्यायास्तथा पूर्वावृत्तितो न्यूनाधिकश्लोक-</p>
+<p>संख्यायाश्च दर्शकं सूचिपत्रम् ।</p>
+<p>पूर्वाद्वत्तित</p>
+<p>पूर्वाटत्तित</p>
+<p>श्लोकसख्या</p>
+<p>श्लोकसख्या</p>
+<p>अध्याया । अध्यायाः ।</p>
+<p>न्यून- अधिक</p>
+<p>अधिक-</p>
+<p>न्यून</p>
+<p>श्लोका</p>
+<p>श्लोका</p>
+<p>श्लोका</p>
+<p>श्लोका</p>
+<p>शारीरस्थानस- सत्रस्थानस—</p>
+<p>8८글</p>
+<p>प्रथमोऽध्यायः । प्रथमोऽध्यायः ।</p>
+<p>१००३ द्वितीयोऽध्यायः ।</p>
+<p>द्वितीयोऽध्यायः ।</p>
+<p>५८३ तृतीयोऽध्यायः ।</p>
+<p>तृतीयोऽध्यायः ।</p>
+<p>१२०</p>
+<p>રૂદ્ चतुर्थोऽध्यायः ।</p>
+<p>चतुर्थोऽध्यायः । पञ्चमोऽध्यायः ।</p>
+<p>पञ्चमोऽध्यायः ।</p>
+<p>१३२</p>
+<p>१७२ षष्ठोऽध्यायः ।</p>
+<p>षष्ठोऽध्यायः ।</p>
+<p>હરૂર્</p>
+<p>مإند مإند</p>
+<p>୧୦୧୦ सप्तमोऽध्यायः ।</p>
+<p>لولوع अष्टमोऽध्यायः ।</p>
+<p>सम्पूर्ण शारीरस्थानम् । नवमोऽध्यायः।</p>
+<p>ર૮ક</p>
+<p>446</p>
+<p>مالح द्रामोऽध्यायः । एकाद्शोऽध्यायः ।</p>
+<p>निदानस्थानस्य----</p>
+<p>୦८୫ द्वादशोऽध्यायः । त्रयोद्शोऽध्यायः ।</p>
+<p>प्रथमोऽध्यायः ।</p>
+<p>२३३ चतुर्दशोऽध्यायः ।</p>
+<p>୧୦୪</p>
+<p>द्वितीयोऽध्यायः । पुञ्चद्शोऽध्यायः ।</p>
+<p>ଅନ୍ଟ षोडशोऽध्यायः ।</p>
+<p>तृतीयोऽभ्यायः ।</p>
+<p>રરક सप्तद्शोऽध्यायः ।</p>
+<p>चतुर्थोऽध्यायः ।</p>
+<p>૬૦કુ अष्टाद्शोऽध्यायः ।</p>
+<p>৫৩ই</p>
+<p>पञ्चमोऽध्यायः । एकोनविशोऽध्यायः।</p>
+<p>षष्ठोऽध्यायः । विशोऽध्यायः ।</p>
+<p>सप्तमोऽध्यायः । एकविशोऽध्यायः ।</p>
+<p>303</p>
+<p>अष्टमोऽध्यायः ।</p>
+<p>રુષ્ઠ डाविशोऽध्यायः ।</p>
+<p>नवमोऽध्यायः । त्रयोविशोऽध्यायः ।</p>
+<p>૨૦ુ</p>
+<p>द्शमोऽध्यायः ।</p>
+<p>રરકુ चतुर्विंशोऽध्यायः ।</p>
+<p>एकाद्ञोऽध्यायः । पञ्चविशोऽध्यायः ।</p>
+<p>ષ્ઠરકુ</p>
+<p>द्वाद्शोऽध्यायः ।</p>
+<p>બ્લુકુ षड्विशोऽध्यायः ।</p>
+<p>त्रयोदशोऽध्यायः ।</p>
+<p>દ્રહર્રુ सप्तविंशोऽध्यायः ।</p>
+<p>चतुर्द्शोऽभ्यायः । अष्टाविशोऽध्यायः ।</p>
+<p>୫७३</p>
+<p>હ્ર્ટ્ર્ટ્ર</p>
+<p>पञ्चद्शोऽध्यायः । एकोनत्रिशोऽध्यायः।</p>
+<p>षोडशोऽध्यायः । त्रिशोऽध्यायः ।</p>
+<p>५८३ सम्पूर्ण सूत्रस्थानम् ।</p>
+<p>१६०३३</p>
+<p>सम्पूर्ण निदानस्थानम् ।</p>
+<p>520</p>
+<p>पूर्वाटत्तित</p>
+<p>पूर्वाटत्तित</p>
+<p>⁄ळोकसख्या</p>
+<p>अध्याया ।</p>
+<p>श्लोकसख्या</p>
+<p>अधिक</p>
+<p>न्यून-</p>
+<p>न्यून- अधिक अध्याया ।</p>
+<p>स्रोका</p>
+<p>श्लोका</p>
+<p>श्लोका</p>
+<p>श्लोका</p>
+<p>उत्तरस्थानस— चिकित्सितस्थानस-</p>
+<p>રરક</p>
+<p>दर्शमोऽध्यायः ।</p>
+<p>१७७ प्रथमोऽध्यायः ।</p>
+<p>463</p>
+<p>एकादशोऽध्यायः । द्वितीयोऽध्यायः ।</p>
+<p>રર્ક</p>
+<p>द्वादशोऽध्यायः ।</p>
+<p>220 ततीयोऽध्यायः ।</p>
+<p>१००</p>
+<p>त्रयोद्शोऽध्यायः ।</p>
+<p>५९३ चतुर्थोऽध्यायः ।</p>
+<p>चतुद्रोऽध्यायः ।</p>
+<p>८३३ पञ्चमोऽध्यायः ।</p>
+<p>રષ્ઠ</p>
+<p>पञ्चद्शोऽध्यायः ।</p>
+<p>ধ্য षष्ठोऽध्यायः ।</p>
+<p>षोडज्ञोऽध्यायः ।</p>
+<p>224 सन्नमोऽध्यायः ।</p>
+<p>રદ્</p>
+<p>सतद्शोऽध्यायः ।</p>
+<p>8833 अष्टमोऽध्यायः ।</p>
+<p>अष्टादशोऽध्यायः ।</p>
+<p>શ્રષ્ઠ नवमोऽध्यायः ।</p>
+<p>एकोनाविशोऽध्यायः । द्रामोऽध्यायः ।</p>
+<p>विशोऽध्यायः ।</p>
+<p>દરૂ एकादशोऽध्यायः ।</p>
+<p>एकविशोऽध्यायः ।</p>
+<p>833 द्वादशोऽध्यायः ।</p>
+<p>१११३</p>
+<p>द्वाविशोऽध्यायः । त्रयोद्द्रोऽध्यायः ।</p>
+<p>त्रयोविशोऽध्यायः ।</p>
+<p>૧૨९- चतुर्देशोऽध्यायः ।</p>
+<p>चतुर्विंशोऽध्यायः ।</p>
+<p>१३१३ पञ्चद्शोऽध्याय, ।</p>
+<p>पञ्चविशोऽध्यायः । षोडशोऽध्यायः ।</p>
+<p>५७३</p>
+<p>षड्विज्ञोऽध्यायः ।</p>
+<p>ષ્ટર सप्तद्रोऽध्यायः ।</p>
+<p>883</p>
+<p>सप्तविशोऽध्याय'। अष्टादशोऽध्यायः ।</p>
+<p>अष्टाविशोऽध्यायः । एकोनविशोऽध्यायः ।</p>
+<p>एकोनत्रिशोऽध्यायः ।</p>
+<p>રરક विशोऽध्यायः ।</p>
+<p>त्रिशोऽध्यायः । एकविशोऽध्यायः ।</p>
+<p>एकत्रिशोऽध्यायः ।</p>
+<p>રૂર द्वाविशोऽध्यायः ।</p>
+<p>રૂરક</p>
+<p>द्वात्रिशोऽध्यायः । सम्पूर्ण चिकित्सितस्थानम् ।</p>
+<p>9900</p>
+<p>त्रयस्त्रिशोऽध्यायः।</p>
+<p>५२३</p>
+<p>चतुस्त्रिशोऽध्यायः ।</p>
+<p>દાઉ कल्पसिद्धिस्थानस-</p>
+<p>पञ्चत्रिशोऽध्यायः ।</p>
+<p>603 प्रथमोऽध्यायः।</p>
+<p>षदात्रिशोऽध्यायः । o for द्वितीयोऽध्यायः ।</p>
+<p>દરકુ</p>
+<p>૮६३</p>
+<p>सप्तत्रिशोऽध्यायः । तृतीयोऽध्यायः ।</p>
+<p>अष्टत्रिशोऽध्यायः । चतुर्थांऽध्यायः ।</p>
+<p>एकोनचत्वारिज्ञोऽध्यायः ।</p>
+<p>१८१ पञ्चमोऽध्यायः ।</p>
+<p>चत्वारिशोऽध्यायः । षष्ठोऽध्यायः ।</p>
+<p>રરકુ</p>
+<p>२२३९-९</p>
+<p>सम्पूर्ण उत्तरस्थानम् । सम्पूर्णे कल्पसिद्धिस्थानम् ।</p>
+<p>304</p>
+<p>कमाइ</p>
+<p>अध्याय उत्तरस्थानस्य----</p>
+<p>स्थाननामानि ।</p>
+<p>संख्या प्रथमोऽध्यायः ।</p>
+<p>૪९ર્ द्वितीयोऽध्यायः ।</p>
+<p>영영국</p>
+<p>والا مراد</p>
+<p>રેકે</p>
+<p>88033</p>
+<p>१ सूत्रस्थानम् । तृतीयोऽध्यायः ।</p>
+<p>દ્વનુ</p>
+<p>२ शारीरस्थानम्।</p>
+<p>446 चतुर्थोऽध्यायः ।</p>
+<p>926</p>
+<p>३ निदानस्थानम् । पञ्चमोऽध्यायः ।</p>
+<p>१९७७</p>
+<p>४ चिकित्सितस्थानम् षष्ठोऽध्यायः ।</p>
+<p>२ न् २</p>
+<p>304</p>
+<p>५ कल्पसिद्धिस्थानम्। सप्तमोऽध्यायः ।</p>
+<p>રરરૂક<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">2</a></sup></p>
+<p>शाखपत्रम् ।</p>
+<p>00000000000 १९ स्तम्भ पक्ति। अशुद्धम् ।</p>
+<p>पृष्ठ सम्भ पक्ति । अशुद्धम् ।</p>
+<p>शुद्धम् ।</p>
+<p>गुद्धम् । भक्षण विधी</p>
+<p>भक्षण च विधी</p>
+<p>वशतोऽपि भिद्यमा- वशतो भिद्यमाना- 219190</p>
+<p>११।१।३३)</p>
+<p>नरूपा अपि</p>
+<p>स्तथापि</p>
+<p>तत्फलेन च स 219199 तत्फलेन स कथमेव वि</p>
+<p>कथमिव वि 511180</p>
+<p>शैत्यमान्द्यगुण</p>
+<p>शैत्यमार्द्वगुण</p>
+<p>9915138 21219</p>
+<p>गाङ्गसामुद्र गाङ्गसमुद्र</p>
+<p>वीर्यकरण</p>
+<p>वीर्यकार्यकरण</p>
+<p>3219120 तीति</p>
+<p>नोक्तम्</p>
+<p>तीति च नोक्तम् 212199</p>
+<p>कटुकात्मकः</p>
+<p>921212</p>
+<p>कटुकात्म कः</p>
+<p>श्चन्द्रो व्याख्यानविशे- इ।२।१९) श्चन्द्रौ व्याख्याविशे-</p>
+<p>ल्खादुविपाक</p>
+<p>921214</p>
+<p>त्स्वादुपाक षमवोचताम्।</p>
+<p>षमवोचत् ।</p>
+<p>चरकमुनी</p>
+<p>चरकमुनि</p>
+<p>3212132 भ्यते । अत उपदेशान-</p>
+<p>भ्यते । उपदेशानन्त- રારારર)</p>
+<p>रमवबोधद्वारे न्तरमुपदेशद्वारे</p>
+<p>9212195</p>
+<p>पुरुषा</p>
+<p>परुषा</p>
+<p>आगन्तौ पुनर्व्यथा अनेन तथा सार</p>
+<p>आगन्तव पुन व्य- 419123</p>
+<p>अनेन तु सार</p>
+<p>1811153)</p>
+<p>थापूर्वमेवोत्पद्यन्ते</p>
+<p>पूर्वमेवोत्पद्यते र्थादाक्षिप्त</p>
+<p>র্থাব্বিম 412120</p>
+<p>र्वते। सङ्ग्रहे ह्यक्तम्</p>
+<p>र्वते । तथा च उन्मा-</p>
+<p>१४।२।६ो प्राशइ०ो प्रकृष्टा च यावस्था,</p>
+<p>प्रकृष्टतावस्थायुक्त</p>
+<p>(उ अ ९)-‘षडु०</p>
+<p>दस्य मानसरोगस्यापि तया युक्त</p>
+<p>‘‘षडु० मित्ता ( सं</p>
+<p>मित्ता.' इत्यादि। उ- कित्सोपदेशो 413183</p>
+<p>कित्सेति व्यपदेशो</p>
+<p>ड क्ष ९)” इत्यु- प्रभृति विचारो 81918</p>
+<p>म्रभृत्युपचारो</p>
+<p>कत्तवात् । उदा विषार्तवम् हाशार९</p>
+<p>विषाततत्वम्</p>
+<p>रणमात्रमुद्देशमात्र</p>
+<p>रणमात्रं वचनमात्रं</p>
+<p>181515</p>
+<p>वचनमात्रम् । अ-</p>
+<p>कृतम् । यतोऽत्रायु 812137 ननु प्रस्तुतत्वादिह</p>
+<p>ननु प्रशस्तत्त्वादिह</p>
+<p>त्रायु धातुसज्ञया वाता-</p>
+<p>वातादयो धातुसज्ञ- दयो निर्देष्ट्र</p>
+<p>सेव दोषाणा साम्य</p>
+<p>यैव निर्देष्ट</p>
+<p>9 6 1 9 1 9 9</p>
+<p>मेव साम्य यदेषा EISI33</p>
+<p>देषु कर्मसु न प्रवर्तते,</p>
+<p>य एषा</p>
+<p>१६।२।१२)</p>
+<p>द्धेषु न प्रवर्तते,</p>
+<p>विहितेपु</p>
+<p>हितेषु र्थ । बहुवचनादेव ६।२।१४)</p>
+<p>र्थ । उपादानादेव त्रित्वे लब्धे त्रि</p>
+<p>त्रिव्यस लब्धत्वात् त्रि</p>
+<p>मिषग्वइयो</p>
+<p>961913</p>
+<p>भिषग्वइयो हारार० रम् । वातादयो</p>
+<p>मन्थ (सङ्ग्रहे</p>
+<p>16515128</p>
+<p>रम् । स्थानाद्यो</p>
+<p>म्रन्थ.</p>
+<p>सुअ७) तेषामन्यतमेन हाराइइ</p>
+<p>तेषामेवान्यतमेन</p>
+<p>कूलछायां</p>
+<p>इड्रारा१८</p>
+<p>कूलच्छायां ગાકારો त्सिते चरकस्य</p>
+<p>स्मिते उदकस्य ज्वर- ज्व० ते वा अस्य</p>
+<p>चिकिल्सिते चामस्य</p>
+<p>इरारा४०</p>
+<p>कूलछाया</p>
+<p>कूलच्छाया इति । अत्र आमस्या- 61314)</p>
+<p>इति । तदेव</p>
+<p>तत्पाप</p>
+<p>281915</p>
+<p>तत्पप पि दोषत्वमुक्तम् ।</p>
+<p>241919</p>
+<p>वाख्यन्ना</p>
+<p>वायवन्ना तदेव</p>
+<p>ब्याल</p>
+<p>হ্মান্ত</p>
+<p>३६।१।३ 019190 स०-विकृता</p>
+<p>स०-ते विकृता</p>
+<p>दार्न्त</p>
+<p>दान्त</p>
+<p>३६।१।४ विनाऽभिधेय હાશાર ક</p>
+<p>विनाऽप्यभिधेय</p>
+<p>स्वैरर्चि</p>
+<p>स्वेरर्चि</p>
+<p>३९।२।३१ ७।२।२ पि। तथा च रुद्रभट्ट</p>
+<p>पि । यथा रुद्रटस्य</p>
+<p>युक्तिजस्यै</p>
+<p>युक्तजस्यै</p>
+<p>801819 912129 तस्यान्ते ज</p>
+<p>तस्यान्तो ज</p>
+<p>सर्शकरान्</p>
+<p>सशर्करान्</p>
+<p>881518 61212 व्यम्, यतो वात०</p>
+<p>ब्यम्। यथा न वात०</p>
+<p>ठ ‘रसाला</p>
+<p>ठ । ३ ‘रसाला त्वात् । अतो</p>
+<p>ષ્ઠપા કાર ર</p>
+<p>क्षणस्य विरुद्धम् , न च</p>
+<p>पित्त० क्षणस्य । अतो</p>
+<p>योनायास.</p>
+<p>योऽनायास.</p>
+<p>219108 ९।२।३५ या सशर्करा</p>
+<p>यासशर्करा</p>
+<p>सू अ ७।४७</p>
+<p>सू अ ७।४८</p>
+<p>५१।१।२२) ११।१।३२ गुणा. स्वाहादि</p>
+<p>गुणास्वादादि</p>
+<p>પ્રકારાઢ ∫</p>
+<p>पृष्ठ स्तम्भ पक्ति । अशुद्धम् ।</p>
+<p>राुद्धम् । १ष्ठ सम्भ पक्ति । अशुद्धम् ।</p>
+<p>शुद्धम् ।</p>
+<p>पित्तास्रं</p>
+<p>पितास्रं</p>
+<p>नीयमध्या</p>
+<p>1913061</p>
+<p>नीयाध्या ષશારાષ્ટ</p>
+<p>सुष्टु</p>
+<p>१७९।१।३६</p>
+<p>सुष्टु</p>
+<p>सू अ ६।२३ 4813153</p>
+<p>सू अ ६।२१</p>
+<p>वक्ष्यति(सं सू अ ७)</p>
+<p>वक्ष्यति (9)</p>
+<p>96615196</p>
+<p>प्रसङ्गित्व</p>
+<p>प्रसंज्ञित्व 4413183</p>
+<p>भेदीयाध्याय</p>
+<p>भेदीयमध्यायं</p>
+<p>99519190</p>
+<p>धिक्य</p>
+<p>धिक्य 441219</p>
+<p>सुष्टु</p>
+<p>१९२।२।३४</p>
+<p>सुष्टु</p>
+<p>रेष. प्रद</p>
+<p>रेष प्रद ५९।१।१६</p>
+<p>আ০ ২০</p>
+<p>অ০ হ০</p>
+<p>१९५।२।२९</p>
+<p>सू अ ५।८३</p>
+<p>सू अ ५।८४ ६०।२।२६</p>
+<p>प्रति</p>
+<p>प्रकृति</p>
+<p>१९७।२।२४</p>
+<p>पित्तन्न દ્ાંગરદ્</p>
+<p>पितन्न</p>
+<p>धमनीप्रति</p>
+<p>धमनी प्रति</p>
+<p>२०२।१।३२</p>
+<p>उरआ ६९।२।१</p>
+<p>उद्रआ</p>
+<p>केवलाचि</p>
+<p>केवलचि</p>
+<p>२०४।१।७</p>
+<p>साममेव</p>
+<p>मामेव ७०।२।३९</p>
+<p>हृ चि अ</p>
+<p>ह सू अ</p>
+<p>२०४।२।१०</p>
+<p>मात्रा पीत</p>
+<p>मात्रापीत 6311158</p>
+<p>बुध्वेति</p>
+<p>बुध्येति</p>
+<p>20019129</p>
+<p>तैकं</p>
+<p>तैकं</p>
+<p>विभेद ७२।१।३०</p>
+<p>विमेद</p>
+<p>२०८।१।३५</p>
+<p>हानिपरि</p>
+<p>द्रवद्रव्यविज्ञानीय</p>
+<p>हानि परि</p>
+<p>द्रव्यद्वव्यविज्ञानीय</p>
+<p>२१०।१।३१ 5150</p>
+<p>भा सुशी</p>
+<p>भा -सुशी</p>
+<p>२१२।२।५</p>
+<p>मलामला ७५१२१२०</p>
+<p>मला मला</p>
+<p>386</p>
+<p>388</p>
+<p>२१४।१।३८</p>
+<p>वृन्देन (अ ६।५६)</p>
+<p>वृन्देन ८२।१।२८</p>
+<p>धारागृहा</p>
+<p>धाराग्रहा</p>
+<p>२१८।२।१६</p>
+<p>कर्दमक</p>
+<p>कदर्भक ८४।२।४३</p>
+<p>यत्तु</p>
+<p>२२३।२।१</p>
+<p>यत्त ९१।२।२५</p>
+<p>अकृतात् कृत</p>
+<p>अकृताकृत</p>
+<p>लंडुन</p>
+<p>२२७।१।२५</p>
+<p>लड्वन</p>
+<p>षदि चूर्णितम्</p>
+<p>षदि पेषितम् ९३।२।४०</p>
+<p>पुस्तकेषूप</p>
+<p>पुस्तकेष्वुप</p>
+<p>२६४।१।३९</p>
+<p>मूर्च्छाभ्रम</p>
+<p>मूर्च्छाश्रम 9813133</p>
+<p>२६४।२।३८</p>
+<p>’’बस्तिमेके</p>
+<p>माधवकरो</p>
+<p>माधवकारो १०२।१।२३</p>
+<p>बस्तिरेके</p>
+<p>२८५।२।३८ १०२।२।२०२</p>
+<p>मुक्तम् (धन्व नि</p>
+<p>मुक्तम्</p>
+<p>पिबेत्</p>
+<p>पीबेत्</p>
+<p>३९६।१।३०</p>
+<p>ৰ গাওহ)</p>
+<p>पैच्छिल्यादौ</p>
+<p>पैच्छित्यादौ</p>
+<p>२९९।२।१० 20313135</p>
+<p>पलाण्डु</p>
+<p>पलाण्डु</p>
+<p>स्रता</p>
+<p>स्रुता</p>
+<p>३२५।२।४</p>
+<p>विषम्</p>
+<p>विषयम् 33813153</p>
+<p>गलगण्डगण्डमालयो.</p>
+<p>गलगण्डमालयो</p>
+<p>इ२८।१।११</p>
+<p>पितन्न</p>
+<p>पित्तन्न</p>
+<p>करेणैवा 99812120</p>
+<p>करणैवा</p>
+<p>इइणरा१४</p>
+<p>शिरा[दि]दाह ११५।२।२९</p>
+<p>एकाल</p>
+<p>शिरादाह</p>
+<p>एककाल</p>
+<p>३५८।२।३६</p>
+<p>ग्दग्धस्योषध</p>
+<p>ग्द्रग्धौषध १२३।१।३७</p>
+<p>केष्वुपलब्धोऽप्युक्त</p>
+<p>केषूपलब्घोऽप्ययुक्त</p>
+<p>३६०।१।१९</p>
+<p>(सूअ १)</p>
+<p>( হাা अ १ ) १२४।२।१०<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">3</a></sup> पृष्ठ सम्भ पक्ति । अशुद्धम् ।</p>
+<p>पृष्ठ साम्भ पक्ति । अत्रुद्धम् ।</p>
+<p>गुद्धम् ।</p>
+<p>गुद्धम्।</p>
+<p>विशोषणे</p>
+<p>विञेषेण 48419198</p>
+<p>६८२।१।४</p>
+<p>थ पक</p>
+<p>थ अपक ५४७।१।२७</p>
+<p>आ र०</p>
+<p>आ০ र०</p>
+<p>६८३।२।७</p>
+<p>वृता स्निग्धं</p>
+<p>वृताऽऽस्निग्धं</p>
+<p>पुम्तकेष्वुप</p>
+<p>पुस्तकेषूप ५४९।२।३८</p>
+<p>काञ्जिकतोय</p>
+<p>६८४।२।३७</p>
+<p>काञ्जिककोष्णतोय-</p>
+<p>यूषोदन</p>
+<p>यूषौदन ५५०।२।३</p>
+<p>दाहादिव्र ५६८।२।२२</p>
+<p>दाहन्न</p>
+<p>६८७।२।२८</p>
+<p>वातकफानुगे</p>
+<p>वाते कफानुगे</p>
+<p>चिकित्सानुवाच</p>
+<p>चिकित्सामुवाच 40919139</p>
+<p>विरक्तस्यापि</p>
+<p>६८७।२।३५</p>
+<p>विरिक्तस्यापि</p>
+<p>जन्मौषध</p>
+<p>जस्यौषध ५७३।२।२५</p>
+<p>क्षीर</p>
+<p>क्षीर</p>
+<p>55161600</p>
+<p>स्तथा गतो</p>
+<p>स्तथागतो ५७५१११३०</p>
+<p>७०५।१।२३</p>
+<p>पानमथवा</p>
+<p>पानामथवा</p>
+<p>रुधिर[ पान ]माह ५७९।२।३१</p>
+<p>रुधिरमाह</p>
+<p>59151900</p>
+<p>11 286 11</p>
+<p>11 96 11</p>
+<p>दुस्पर्शा 46819138</p>
+<p>दुःस्पर्शा</p>
+<p>७०९।२।२०</p>
+<p>11 898 11</p>
+<p>11 98 11</p>
+<p>द्विभेदा</p>
+<p>द्विमेदा ५९८।२।३५</p>
+<p>७०९।२।२२</p>
+<p>तोष्णरूक्षा</p>
+<p>तोष्णा रुक्षा</p>
+<p>मासयोग्य</p>
+<p>मासायोग्य 80019199</p>
+<p>७२३।१।८</p>
+<p>पक क्षी</p>
+<p>पक घृत क्षी</p>
+<p>शोधनमहान-</p>
+<p>शोधनानर्हाणा श ६०४।२।३५)</p>
+<p>सर्वधात्वावृते</p>
+<p>૭રૂરારા૧૧</p>
+<p>सर्वस्थानावृते</p>
+<p>हांणा (?) श</p>
+<p>र०-भेषजकल्प</p>
+<p>38181000</p>
+<p>र०-दुव्यकल्प</p>
+<p>षद्फल 89912190</p>
+<p>षदपल</p>
+<p>चन्द्र ।३‘‘नागो</p>
+<p>८०३।२।३०</p>
+<p>चन्द्र । “नागो</p>
+<p>र्भुक्तवा साय च ६१५।२।८</p>
+<p>र्भुक्त्वा च</p>
+<p>‘त्रि’ फलाकाथम्</p>
+<p>८२०।२।४१</p>
+<p>त्रिफऌाकाथम्</p>
+<p>सिद्धसारे</p>
+<p>सिद्धयोगे ६२१।२।४०</p>
+<p>न्येथा । ६२२।१।६</p>
+<p>८७९।१।२९</p>
+<p>न्येथा । ६४३।१।१४</p>
+<p>सञ्यासा</p>
+<p>सन्न्यासा</p>
+<p>८७९।२।३१</p>
+<p>गोत्रर्मुगति</p>
+<p>गोर्मूत्रगति</p>
+<p>साधितम्</p>
+<p>साधिताम् ६७३।२।११</p>
+<p>चोदीर्ण</p>
+<p>वोदीर्ण.</p>
+<p>९४२।२।१४</p>
+<p>अष्टाङ्ग भू 9</p>
+<p>P. K. Gode. M. A.</p>
+<p>Curator, Bhandarkar Oriental Research Institute, Poona.</p>
+<p>In response to the request of the learned editor (Vaidya Hall Shastri Paradkar Bhisagācārya of Akola) of the present edition of the Astāngahrdaya Samhitā I have collected in this short introduction some information</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="756" height="1122">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="874" height="1285">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 55–78 of the <a href="https://archive.org/details/ashtangahrdaya">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p69-1">
+<p>तोड. ‘भाण्डारकरप्राच्यसंशोधनमन्दिर’स्येद पुस्तकम् । पुस्तकक्रमाङ्गः न्वत्वे २२ । प्रत्यध्यायान्तेअय लेखः—‘‘इति श्रीवैद्यबेइदेवप्रभुद्धुतवैद्यकान्हप्रभुविरचिताया निदानचिन्तामणिटीकाया निदा- अष्टाज्ञ. भू. 8&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>उत्तरस्थानम् ।</p>
+<p>अष्टमोऽध्यायः ।</p>
+<p>રાષ્ટ્ર</p>
+<p>नवमोऽध्यायः ।</p>
+<p>सम्पूर्णमष्टाङ्गहृदयम् । १२०</p>
+<p>ષર્ક&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>98 11</p>
+<p>રૂદ્યા કાર્ડ</p>
+<p>सैर्वकाल</p>
+<p>सर्वकाल</p>
+<p>घृतैक्षीर</p>
+<p>घृतक्षीर</p>
+<p>१२५।१।९</p>
+<p>३८०।१।२</p>
+<p>सुभिक्षायाः</p>
+<p>१३५।२।२९</p>
+<p>त्वग्दष्टयप</p>
+<p>रवग्दष्टयुप</p>
+<p>सुभिक्षायाः</p>
+<p>३८०।१।३</p>
+<p>ष्णुत्वसुष्णा</p>
+<p>ण्णु त्वमुष्णा</p>
+<p>१३६।१।१५</p>
+<p>21926</p>
+<p>३।१२९</p>
+<p>४०७।२।३१</p>
+<p>निदानार्थ</p>
+<p>हरिश्चन्द्रा</p>
+<p>हरिचन्द्रा</p>
+<p>नियमार्थं</p>
+<p>१३९।२।३९</p>
+<p>૪૪૪ારાર્</p>
+<p>१४२।२।३१</p>
+<p>सङ्घ हे</p>
+<p>सङ्ग्रहे तु</p>
+<p>सक्तुप्रभृ</p>
+<p>सक्तप्रभृ</p>
+<p>४४५।२।३८</p>
+<p>त्मौ जौ</p>
+<p>रभौ जौ</p>
+<p>38413153</p>
+<p>उपशममाह</p>
+<p>उपशयमाह</p>
+<p>8491919</p>
+<p>पुस्तकेषूप</p>
+<p>विशेष पृ</p>
+<p>98619130</p>
+<p>पुस्तकेष्वुप</p>
+<p>विशेषण पृ</p>
+<p>88518158</p>
+<p>श्चेति द्वाविति । तौ</p>
+<p>वातै</p>
+<p>93ति</p>
+<p>श्चेति । तौ</p>
+<p>94912126</p>
+<p>४५३१२।१०</p>
+<p>ययो , अष्टा</p>
+<p>र०-रक्तपित्तस्य</p>
+<p>र०-पित्तस्य</p>
+<p>१६२।२।३६)</p>
+<p>ययो शा १ अध्याये</p>
+<p>ષ્ઠદહારારદ</p>
+<p>च, अष्टा</p>
+<p>୪६७।୨।୨୪</p>
+<p>सस्पृष्ठ</p>
+<p>ससृष्ट</p>
+<p>तृष्णाऽनन्तरं</p>
+<p>90912122</p>
+<p>थाऽऽह</p>
+<p>थाऽऽहु</p>
+<p>४८३।१।२३</p>
+<p>तृष्णाऽन्तर</p>
+<p>निदानस्थाने</p>
+<p>ग्नारीरस्थाने</p>
+<p>युक्तस्त्र</p>
+<p>युक्तश्च&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: वाग्भटविमर्शः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+वाग्भटविमर्शः
+</div>
+</div>
+</a>
+<a href="introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

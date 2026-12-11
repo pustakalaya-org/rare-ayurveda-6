@@ -1,0 +1,1032 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094525-text/introduction.html">
+<link rel="prev" href="the-astangahridaya.html">
+<link rel="next" href="chapter.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aṣṭāṅgahr̥dayam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTÂNGAHRIDAYA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुक्रमणिका.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. शारीरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चिकित्सास्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. कल्पस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. उत्तरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अष्टांगहृदये सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टांगहृदये / अ० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अ० २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. तृतीयोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अ० ४ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अ० ५ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अ० ६ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अ० ८ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अ० ९ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अ० १० / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अ० ११ / 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. 23 / अ० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. 208 / अ० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अ० १५ / 208
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="223.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. 223 / अ० १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सप्तदशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="222.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अ० १८ / 222
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="229.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. 229 / अ० १९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. विंशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="238.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. 238 / अ० २१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. अ० २२ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="283.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. 283 / अ० २३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION.<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION.<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE Aryas having fallen out with the Mazaturous in their marches, and determined to carry every thing before them, they made an dayasnians, who preferred the peaceful arts and impression upon the aboriginal races wherever agricultural life to warfare and adventures, and they went. Gradually small Aryan* kingdoms, being compelled to leave their native country surrounded by the settlements of the aboriin quest of new lands-turned their march towards India.* They moved with their famigines, were formed.+ Castles, in which the</p>
+<p>Âryan ladies were protected from the sudden lies, with their cattle, with their servants, and inroads of the aboriginal wild tribes, were conwith such movable property as they possessed.</p>
+<p>The Ksatriyas went a-hunting: the The conditions of this march cannot be sufficistructed. ently described in this sketch. Exposed con-</p>
+<p>Vaishyas plied their trades: and the slaves stantly to dangers from the wild‡ tribes, who quietly ministered to the comforts and convenience of their lords. Aryan colonies were opposed their march, and from wild animals which lurked in mathbf{the} developed. The Aryas, though often annoyed mountain-fastnesses through which they descended into India, and by the aboriginal races, had settled, cultivating lands, and working out a polity.‡ constantly pressed hard for want of sufficient food and good fresh water, they at length en-</p>
+<p>The question is-were there physicians and tered the fertile and well-irrigated plain of the surgeons? When wounds were received, when adventurous Âryas fell down precipices, when Panjâb. The hordes of the Aryas, led by their warlike bards, settled upon the banks of the they were attacked by wild animals, when Indus, and of the Bias as fast as they could.</p>
+<p>insufficient food or bad water injured their New hordes, which succeeded them, marchedhealth, and when children were born, and some into Sindha, some into the Himalayan when their women had to be relieved in their regions, and others, into the desert of Rajapulabours, a physician or a surgeon was a necestânâ.</p>
+<p>Chivalrous in their aspirations, ¶ advensity, and the physician§ and the surgeon are mentioned in the Rik-Samhitâ-a physician or</p>
+<p>This will be apparent by a mere cursory glance a surgeon who associated with the opulent at any of the sections of the Zendávestâ. The Mazadayasnians characterized the Indian Aryas as</p>
+<p>The country occupied by the Aryas was no Devas or adventurous, and the Indian Aryas chadoubt peopled by various tribes and divided into racterized them as Asuras or those who clung to numerous principalities, e. g. king Bhâvya dwelt on their homes.</p>
+<p>the Indus :- + Vide, (III. 33.) of the Rik-Samhitâ and see all</p>
+<p>R. V. I. 126, 1. अमंदान् त्स्तोमान्य भरे मनीषा सिंधा- the hymns in which such clans as Kanvas and</p>
+<p>वधि क्षियतों भाव्यस्य । यो में सहस्रममिमीत सवानततों राजा श्रव Gautamas are mentionsd.</p>
+<p>उच्छमान: 1 king Chitra and others on or near the t The depraved, base, of low colour, the servile people, without renown, men without religious wor-</p>
+<p>Sarasvati, चित्र इंद्राजा राजका इदन्यके यके सरस्वतीमन् । R. ship, the non-sacrificers, the lawless, the haters of</p>
+<p>V. VIII. 21, 18. prayers, the Anindras, the black-coloured :--- are</p>
+<p>+ Fortified cities, stone-built cities, and iron some of the names given to these wild tribes of the fortifications are mentioned :--- aborigines (the Dasyus). R. V. 1-133, 1. I. 131, 4.</p>
+<p>R. V. IV. 30. 20. ज्ञातमइमन्मयीनां पुरामिंद्रो व्यास्यत् । VI. 14,3. X,22,7,8. X. 105,8.</p>
+<p>दिवोदासाय दाज्ञबे । and again in X. 101, 8. पर: कृणुध्व- § Jackals and foxes (Kroshtri, Lopâsa), wolves, (Vrika), Lions (Simha), boars (Varâha) &amp;c., R.</p>
+<p>मायसी: ।. V. X. 28, 4. I. 116. 16, X. 28, 4. VIII. 66. 10.</p>
+<p>‡ All these statements are made on the hymns ¶ R. V. VI. 75. जीमृतस्येव भवति प्रतीकं यद्वमौं याति scattered throughout the Rik-Samhitâ. समदामुपस्थे। अनाविद्वया तन्वा जिय खं स व्या वर्मणा महिमा</p>
+<p>Vide, for instance, (III. 33.) fqqg । * * * This hymn praises the armour.</p>
+<p>Vide (I. 90, 1.). bow and arrow, the war-chariot, the skilled chari.</p>
+<p>Vide (V. 53,9.). oteer, and the strong-hoofed steeds, and shows the</p>
+<p>§ In R. V. IX. 112. The doctor in search of a aspirations of the conquering Aryas.</p>
+<p>patient is mentioned. * * * हतं भिषक * * -- leaders of society can be acquired only by dint Baron or King, who cured an influential priest* of knowledge, uprightness and practical results. or who accompanied a king in his expedition. His social status, under these circumstances,</p>
+<p>The physicians of the times soon distinguished themselves. Princes like Divodâsa,* and bards could not but be high. The season which ushers in a new-year's day, the time of plenty, and leaders of the tribe of the Angiras, admiof hilarity and festivity, was early personifiedas the god of health and of relief. The physinistered medicines and gloried in effecting cures. A skilled physician is distinctly defined cian was identified with the gods, he invoked.</p>
+<p>as "one who lives in a place abounding with medicinal plants, and who assiduously devotes It is a special trait in the character of the his time to the acquisition of knowledge."+ ancient Aryas that they acted through their gods. When they obtained success in a battle,</p>
+<p>Thus growth of knowledge divided the functions of medical men. The followers of the they spoke of the prowess and triumph of their</p>
+<p>Ashvins were more surgeons than physicians. Indra. When relief from disease was obtained,</p>
+<p>The Bhisag+ Angiras were more physicians the Ashvins were praised. Gods thus reprethan surgeons. The story of the Ashvins is an sented social divisions and professions the inheir-loom of the Aryans,§ as they energized on fluence and action of which was focused in a the banks of the Nile in Egypt or on the shores sacrifice; and it is a significant fact that the of the Grecian Archipelago, when the physician Ashvins were for some time excluded from a or the surgeon afforded them relief and aid. share in a sacrifice.+ The medical profession</p>
+<p>The plains of the Panjâb, abounding in medito this extent was considered to be inferior re-cal plants, I and surrounded by high mountains ligiously and socially. But a profession, which is pre-eminently useful and scientific, cannot from which streams perpetually poured their refreshing stores, varied climate, stirring avocabe ignored, though the whole priesthood be tions of life, military expeditions planned and opposed to it. The Ashvins were at length executed, the means of luxury, abundance of admitted‡ to a share of sacrificial food-a fact food, and the restraints of social customs exwhich undoubtedly discovers the progress which pressed by the sacrificial system—all these conthe medical profession achieved in those days.</p>
+<p>tributed to the development of the medical Such social elevation is an index of the power profession. We can present a chart to the which physicians or surgeons possessed, and reader of the progress the Indian Aryans had power under opposition from the religious made in the different branches of knowledge * The sage Chyavana was restored to youth</p>
+<p>* In (I. 112,14.) the Ashvins are said to have when he had grown old and was forsaken by every body. R. V. I. 117,13. युवं च्यवानमश्विना जरंतं पुनaided an Âryan prince called Divodâsa in overcom- ग्रेवानं चक्रशु: राचीमि: I Also R. V. V. 74. 5.</p>
+<p>ing an aboriginal prince called Shambara. The</p>
+<p>Ashvins could have afforded him only surgical aid, + The hymns of the Ashvins in which the when Divodâsa was actually in the battle field. Ashvins are mentioned, do not only illustrate the statements we have made, but throw a special</p>
+<p>+ Read in this connection (X. 97, 6.) of the light on the history of surgery and medicine espe-</p>
+<p>Rik-Samhitâ. "Yatraus'adhih samagmata râjânah cially in connection with the religious feeling of samitáviva / viprah sa uchyaté bhis'ag raks'ohâmî-vachatanah." / The whole of this hymn is imthe age. t The story of Ashvins replacing the head of portant as it shows the importance attached to Sacrifice is always alluded to by teachers of Medimedical herbs and the knowledge the ancient cine. Dhanvantari in his introductory lecture</p>
+<p>Aryas possessed of them. dwells on the importance of surgery, laying stress</p>
+<p>The Bhisag-Atharvana of the tribe of Agnion the social elevation attained by surgeons in the ras distinctly states as follows :--- "Yasmaikrinoti Vedic times. "At one time," says he, "surgeons brâhmaņas tam râjan parayâmasi." were looked upon as unclean and unfit to mix</p>
+<p>§ The story of the Ashvins and of Æsculapius in respectable society; but the success gained by have their counterpart in the mythology of the the Ashvins in the case of Yajna at once raised</p>
+<p>Egyptians. them in the estimation of all." (Vide, Taittiriya-</p>
+<p>¶ Bhishagatharvana dwells at length on the Samhitâ, VI. 4. 9. 1. Satap. Brâhman and Ait. Br.</p>
+<p>Medicinal plants. R. V. X. 97. This hymn isimportant for several reasons. In it a classification I. 18.) The Ashvins have conferred an everlasting boon on the science of surgery. In replacing the of plants is attempted, both according to their external appearances as well as their medicinal head of Sacrifice they received the Ashvin libation. Vide, Sus'rut chap. I. Sûtrasthâna.</p>
+<p>virtues.</p>
+<p>was artificially prepared, and a special apparawhich surgeons and physicians cultivatetus was constructed. Being squeezed, and dibranches of knowledge which include a field of luted, it was filtered. A particular process of research at once extensive and intricate. The squeezing* and filtering it enhanced its subtile action of food, water, and air upon the strength, imparted to it a taste, and created in intricate mechanism of the human body was it a sparkling appearance which moved the andistinctly perceived by these early investigators, cient Aryas to shed tears of joy. A variety of and preparations, involving the use of a variety medicaments, + and their preparations are re-of medicaments, were made and administeredferred to by the Ris'is, the Vedic bards, on diffoperations which necessitated an insight into erent occasions. As time and means permit, physical nature in her magnitude and subtility, the investigation of these medicaments ‡may and into human nature in its fickle variations be taken up—an investigation that cannot fail and infirmities. The ancient Ashvins and Bhito be of special interest at least to those whose sag Angiras accomplished their professional lot is cast in India. We will illustrate this tasks in a way, and achieved important results.</p>
+<p>statement by a quotation, perhaps of some in- Materia Medica could not but attract attenterest to an important section of society. "IS tion at the earliest times. The properties of dig this creeper, medically most powerful, by different vegetables,* which constitute the food of man, could be easily noticed, and rememberof Soma in its varieties and the apparatus used ed. Such knowledge, so far as essential to the for preparing it. The filters, the vessels, and re-maintenance of his health and strength even verberating furnace which produced musical notes.</p>
+<p>All these have a historical importance in connecwhen he is a savage hunter, is instinctively tion with medicine. acquired. Lower animals know instinctively what constitutes their food and what is to be</p>
+<p>Compare Sâmaveda, Part II. 1, 3. avoided as poisonous. They also know what</p>
+<p>All wise (divinity,) source of nourishment the streams of Juice which are extracted from thy gives them relief when their stomachs ache.</p>
+<p>purified essence, and which are desirous of union Thus Materia Medica, however elementary, is with the sacrificial viands, flow down with the celea necessity even in the earliest and simplest rity of horses, just broken loose from their tramstage of civilization. But the Indian Arvas at mels, our fingers have repeatedly manifested a dethe time, of which we are writing, had made a sire to handle the sweet distilled juice which is great progress. The properties of water were strained, clear through goat's hair strainer and the well-known. The national beverage, the celesreceiving vessel. The Moon-plant juice descends tial drink, the prince of vegetables, the Somat into the liquid receiving ocean; the womb of the genuine spirit with alacrity that the new-calved</p>
+<p>गोभिर्यवं न चकृपत् । ( I. 23, 15. ) दाधार क्षेममोको नरcows return to their houses. (Stevenson). ण्वो यवो न पक्को जेता जनानां (I. 66. 2.) तं ते यवं यथा गोभिः</p>
+<p>Vide, Rik-Samhitâ (I. 24, 9). The following स्वोदमकर्म श्रीणंत: ( 1-2,-3. ) &amp;c. mention yava. ससोम in which one hundred and one thousand medica- आमिश्रम्दतमः सुतो भृद्यस्मिन्पक्तिः पच्यते संतिधानाः । ( I. 29, ments are mentioned, is remarkable. "Shatante 4.) mentions dhana. प्रपण्वते ते चक्रमा करंभं हरिवते हर्यrâjanbhisajah sahasramurvî gabhîrâ sumatis'te थाय धाना: speaks of apûpa and dhânâ. वृक्षं पक्तं फलastu, / bâdhasva dûre nirritim parâchaih kritam मंकीव धनुहींद्र संपारणं वसु । phala or fruit. द्यं न ओपधीर्वchidenah pra mumughayasmat./" निनो भवंत दां नो रजसस्पतिरस्त जिष्णुः । (III. 45. 4.)</p>
+<p>‡ Soma or the Moon-plant (Sarcostema Vimi- ओपधाः प्रतिमोदध्वं पुष्पवतीः प्रसूवरीः । अश्वा इव सजित्वरीवींरुधः nalis). Efficate which Prof. Wilson, wrongly calls पारयिष्णवः । (X. 91, 3.) याः फलिनीयां अफला अपुष्पा याश्च</p>
+<p>Haritála (I. 50, 12.) वीर्घामोपधीम्. which Sayâna पुडिपणी: 1 (X. 97, 14.) speak of flowerless or cry.</p>
+<p>says is पाठा or ambastâ. (Stephania Herandifolia).पर्णः or पढाद्या: (Butea Frondosa). अश्वत्य: (Ficus ptogamous plants and flowering or phanerogamous plants. These distinctly show the advancement of</p>
+<p>Religiosa ) X. 97. अर्गि: (Premna Spinosa.) The the times I am speaking of.</p>
+<p>Atharvaveda mentions a number of plants and<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> which (she) puts down a rival mistress, and to possess disinfectant power. Curious flowerby which she obtains power over her husband.</p>
+<p>plants were grown in a garden surrounding a Oh creeper, that hast its leaves turned updwelling house, and pleasant foot-paths were wards ( and exposed to the Sun )." The anconstructed. The hymn in praise of the tutelcient Arya, at least the opulent warrior who ary god of a house" as such discovers that lived in a castle of his own and ruled over his their sanitary arrangements were not inferior vassals and serfs, married more than one wife.</p>
+<p>to those of our houses. Nourishing food and Blessed with luxurious ease and naturally jealpleasant breezes are often mentioned in the ous of one another, they adopted the means of</p>
+<p>Rik-samhitâ. The properties of milk, curds, obtaining exclusive power over their common butter clarified butter, and the preparations of husband. The aid of the physician was called milk in which Soma-juice was put, were well-in. He recommended a vegetable preparation known. which perhaps produced a freshet in the cheeks,</p>
+<p>The basis of their system of Pathology was created a tendency to that ease of body which the theory of the three humours,+ correspondproduces dimples in the cheeks, and a smoothing to the three powerful natural agents. The ness of skin and enriches the whole system sun, twhich glows intensely in India, and helps with a grace at once attractive and overpowerthose secretions which produce activity, hilaing. The medicament is specified. It had its rity and cheerfulness, is the deity which presileaves turned upwards, possessed a pleasant des over Pitta, which, when in excess, causes depression and disease. The Waters§ or their taste, and was obtained from below the ground. When it is considered that agriculture had deity presides over all the watery secretions made great progress, that nice articles of food phlegmatic in their nature; and Air¶ is the were cultivated, and dainties were prepared</p>
+<p>Vide the hymn of the Vâstospati. and that ladies of the zenana would think of</p>
+<p>+ The Three humours :- the three disturbing medical preparations for enhancing their beauty elements in the human body are alluded to in :-- and fascinations, the conclusion-that Mate-</p>
+<p>त्रिनों अश्विना दिव्यानि भेषजा त्रिः पार्धिवानि त्रिरुदत्तमदभ्यः । ओria Medica had made sufficient progress at</p>
+<p>मानं श्रांयोर्मम कायसूनवे त्रिधातु शर्म वहतं शुभस्पती । R. V. I. least four thousand years before the Christian</p>
+<p>34, 6. Here the त्रिधात्रामी वहतं is put by Sâyana era-can be warranted.</p>
+<p>thus:--त्रिधात वातपित्त श्रेज्मधातुत्रयश्रामनविषयं सुखं वहतं । The The surgeons, the representatives of the</p>
+<p>Ashvins are connected strangely enough with a variety of three acts thrice over. R. V. I. 34. power of the Ashvins, were much esteemed. Surgery could not be neglected. In war legs</p>
+<p>‡ The sun who illuminates the atmosphere and were sometimes broken, and iron-legs* were all the regions of the earth, whose golden arms are assumed. Eyest were plucked off or injured stretched out to bless and infuse energy into all and the surgeons artificially helped the warrior creatures. R. V. II. 38, 2. विश्वस्य हि अप्टरे देव ऊर्ध्वः ---surgeons who extracted the shafts of arrows</p>
+<p>प्रवाहवा प्रथुपाणिः सिसाति । आपश्चिदस्य वत आनिभूमा अयंचिद्रातो lodged in the body and dressed wounds which</p>
+<p>रमते परिडमन । Then again he impells the four-footed the ancient Aryas dreaded much, because, beand the two-footed to their avocations and rouses fore they went to war, they donned coats of each moving thing. He is the lord of the vivifying mail, cuirasses, and helmets.</p>
+<p>power, Pûshan, the Nourisher. Rigveda (IV. 53, Therapuetics, hygiene and the general principles of sanitation were understood. Attention</p>
+<p>आपारजांसि दिव्यानि पार्थिवा श्लोकं देवः कृणुते स्वाय धर्मणे । प्र to dietetics was paid. Water‡ was considered</p>
+<p>वाहु अस्ताक्सविता सवीमनि निवेशयन्प्रसुवन्नक्तुभिर्जगत् ।</p>
+<p>Vide Rik-Samhitâ (I. 116, 15.), where Aya-</p>
+<p>वहरसुम्नः प्रसवीता निवेशनो जगतः स्थातुरुभयस्य यो वशी । स नो simjanghâm or iron-leg as given by the Ashvins is</p>
+<p>देवः सविता शर्म यच्छत । R. V. I. 81, 2. I. 124, 1. mentioned.</p>
+<p>§ The Apas, with the God Varuna presiding over + Vide Rik-Samhitâ (I. 116, 16.), where the the oceans into which all the rivers flow is sung in: following occurs. "Tasmâ aks'î nâsatyâ vichaks'a vii. 49. 2. and the three. viz. Agni, Vàta, and âdhattam dasrâ bhis'jâvanarvan."</p>
+<p>Varuna are thus put together in, I. 161, 14. दिवा: ‡ Vide Rik-Samhitâ (X. 9, 1.) where the follow-</p>
+<p>यांति मरुतो भूम्याग्निरयं वातों अंतरिक्षेण याति । अद्विर्याति वरुण ing deserves attention. "Âpo hi stâ mayobhu-</p>
+<p>समुद्रैर्यथमां इच्छंतः ज्ञवसो नपातः । vastâna ûrje dadhâtana mahe ranâya chaksase; yo</p>
+<p>¶ Hurricanes, stormwaves, arched squalls, whrilvah shivatamo rasastasya bhajayatehanah, ushawinds, water spouts, the aspects of the Atmosphere tîriya mâtarah.”</p>
+<p>lungs, the heart* the stomach, the intestines,+ deity of all the air that circulates in the human body. Raja-Yaksma* or consumption, the kidneys, and the other Viscera.+ He difficult labour, the throwing off of after-birth, necessarily knew these parts, the knowledge of indigestion, and general debility*—all these which he esteemed. He speaks of his heart mentioned in the Rik-Samhitâ show that the and of his other organs specially as affected by general principles of pathology could not but good weather, s appreciates the influence of be known.</p>
+<p>food upon his system, discriminates the power The ancient Arya possessed a kind of knowof heat in causing digestion, suspects that vitaledge of Anatomy, and Physiology.</p>
+<p>He killlity or life and pulsations are inseparably coned the lower animals for his food, and, therenected. fore, was able to distinguish between the</p>
+<p>Thus the physician of the times possessed at least an elementary, if not an advanced knowin its disturbed condition; polar currents, the ledge of the processes of digestion, and the trade winds, and the Monsoons : its aspects in an circulation of gases generated in the human undisturbed condition could not but attract the system, and of the properties and functions of attention of the Vedic Aryas. Vâyu and the flesh, fat, muscles, tendons, ligaments and car- Maruts, have several hymns alloted to them in the Rik-Samhitâ. Observing that in a storm, the trees tilages. If this much be not admitted, such are rent, roaring thunder is heard and flashes of hymns as describe the treatment of Rajalightening are seen, in short, observing the fearful</p>
+<p>Yaksmâ could not be interpreted adequately. phenomenon which almost appears to quake the</p>
+<p>While positive knowledge of medicaments, and mountains, the earth, or the Universe as it were, of human mechanism, as affected by nature the Arya exclaimed. वर्षति मरुतो मिहं प्रवेषयन्ति पर्वतान् । and its influence, was assiduously acquired and यग्रामं यांति वायभिः (। R. V. VIII. 7., 4. विविंचंति वनस्पतीन्.</p>
+<p>used by a physician, and while the surgeon I. 64, 7. सिंहा इव नानदति 1. 64-8. भयंते विश्वा भुवनामरुद्भ्य: 1-85, 8. वज्जहस्ते: * * * मरुद्रग्र: viii. 7, 4.</p>
+<p>used his instruments and afforded relief, the super-human* means were adopted in cases While when there is calm the winds at regular intervals (Monsoons) distribute rain-clouds over</p>
+<p>यक्रत &amp;c. as referred to in this hymn verify the the world watering the earth and averting heat, assertion above made. he said :--- उदीरयथा मरुत: समुद्रतो यूयं वृष्टिं वर्षयथ * * *</p>
+<p>R. V. vi. 53, 8. तया समस्य हदय मारिख किकिरा V. 55, 5.</p>
+<p>表頭 With that penetrate and tear the heart of</p>
+<p>Râjyaksmâ has a whole hymn devoted to every such man. it, X. I63. in addition to others, in which the dif-</p>
+<p>+ Jathara, udara, and kukshi, refer to the aliferent organs of the human body are referred to.</p>
+<p>mentary canal (stomach, intestines &amp;c.) e. g. R. + In connection with delivery, see X. 172.</p>
+<p>V. III. 36. 8. हदा इव कुक्षयः सोमधानाः। VIII. 1, 23. † Amivah is the general name for disease, but</p>
+<p>सरो न प्रास्यदरं । III. 35, 6. दधिष्वेमं जठर इंद्रमिद्र ।. in several places it means indigestion and general</p>
+<p>1 Let Vishnu develope the uterus (womb) and nervous debility.</p>
+<p>Twastâ, the distinction of sex &amp;c. The whole of</p>
+<p>When a reference of such a nature is made this hymn is so interesting so far as the theory of to the Rigveda the reader will understand that I generation in general goes, that I quote it. X. 184. am not referring to a treatise on Descriptive or</p>
+<p>विष्णुर्योनिं कल्पयतु त्वष्टा रूपाणि पिंद्रातु । आसिंचतु प्रजापतिर्धाता Surgical Anatomy, nor to Physiology, Practical</p>
+<p>गभे दधातु ते ॥ १ ॥ गर्भ धेहि सिनीवांछि गर्भ धेहि सरस्वति । गभे and Theoretical, as are now taught in Medical</p>
+<p>ते अश्विनौ देवावाधत्तां पुष्करस्रजा ॥ २ ॥ हिरण्ययी अरणीयं निमे- schools. When the Rishi refers to the Viscera of the</p>
+<p>थतो अश्विना । तं ते गर्भे हवामहे दशमे मासि सृतवे ॥ ३ ॥ body or to the function of the inspired air, he does</p>
+<p>§ "Let Vâta, the wind, waft to his healing, it in conformity with the general advancement of salutary, and auspicious, to our heart; May he the age he lives in and is not expected to enter prolong our lives. 2, and Wind thou art our into details in his hymns.</p>
+<p>father our brother, and our friend, cause us to live.</p>
+<p>X. 16. 3. 4. 5. 6. 7. Here the pânchabhoukti-</p>
+<p>3 From the treasure of immortatity which is deka origin of the human body is distinctly underposited yonder in thy house, O Vâta give us to stood, when the Rishi addresses Agni, and says, " let his eye go to the sun, his breath to the wind, live." R. V. X. 186, and to the sky and to earth according to the nature</p>
+<p>वात आवातु भेपजं दां भूमयो भूनो हदे । प्रण आयृंपितारिषत् ॥ १॥ of the several parts (of his body) and to the</p>
+<p>उत आत पितासि न उत स्नातोत नः सखा । स नो जीवातवे कृधि ॥१॥ waters &amp;c."</p>
+<p>यददो वात ते गृहे मृतस्य निधिहितः । ततो नो धेहि जीवसे ॥ ३ ॥ || R. V. X. 163. छुयुक, मस्तिष्क, कीकसा, आंत्र, गुद,</p>
+<p>* Agni, Some, Indra, Sûrya, Varupa, Vâyu, devotion, and their faith, performed their sacriwhen required. Irritated feelings were assuaged, fears were allayed, the power of evil spirits* fices themselves, because they were bards whose minds were stirred up by the circumstances of was checked or averted, and the peace of mind invasion and whose energies were called out. was secured by means of incantations or by the invocations of their gods who perpetually</p>
+<p>What was sought by the invasion was accomplished. The cause ceased to operate. The dwelt in the sacrificial altar in the sanctum.</p>
+<p>Aryas ceased to energize. Society stagnated. The period of the Brahmavâdins is the</p>
+<p>Luxury and ease came in the place of energy period of prosperity, the gratifying effect of and agitation. The warriors now knew nothwhich was enhanced by the feeling of triumph ing beyond hunting and sporting. This was which the Risis had achieved over the aborithe opportunity for those who cultivated intelgines of India. Small kingdoms were formed:</p>
+<p>lectual persuits. A priest-hood came into warriors followed by their retainers marched existence. The Brahmanas were separated in gorgeous processions and paraded their from the Ksatriyas-the first signs of a conflict power: the prestige of the Aryas was establishbetween the two being apparent even in these ed: they came in possession of so much wealth early times. The Vais'yas formed in one sense that they lost the balance of their minds. Inthe proletariat. The S'ûdras were not intoxicated with success, and influenced by the cluded in this society: they were mere slaves. feeling of triumph which their intellectual,</p>
+<p>Such a social constitution is sketched out in moral, and material superiority to the aborithe Aitareya Brâhmana. gines fostered they began to perform sacrifices,</p>
+<p>सपत्नां विजितिं वि जयते य एवं वेद । He who has such being under the influence of the religious noknowledge obtains Victory, destroying all his tions entertained and developed by the Risis, enemies. who attributed all their success, all their hap-</p>
+<p>प्राणान् यजमाने दधाति । प्रजां च वाचं च यजमाने दधाति । पशू- piness, and all they possessed to their gods and</p>
+<p>न्यजमाने दधाति । वृष्टिमन्नाग्रं यजमाने दधाति । Thus he puts to the means of pacifying and propitiating</p>
+<p>Vital airs in the Sacrificer, he puts offspring and them-their +sacrifices-and who, led by their speech in the Sacrificer. He puts Cattle &amp;c. Ait the Maruts, Ashvins, and the other major deities</p>
+<p>स्वरसेव होतोन्मुच्यते सर्वायुः सर्वायुत्वाय । The Hotar enof the Rigveda are often invoked in cases of dearth, joys happiness ( clears himself from all guilt ) and sickness, despair, attacks from the Dasyus and the attains the full length of his life. प्रजया पश्रामिये एवं wild animals. The Minor deities, Agnâeyi, Varu-</p>
+<p>वेद He who has such knowledge is blessed with nânî, Râkâ, Sinîvâli and Gangâ are supplicated in children and cattle. cases of difficult labour, for progency, and in preg-</p>
+<p>"Indra thus became by means of this great innancy. Vide II. 32, X. 184, 2. V. 42, 12.</p>
+<p>augurating ceremony possessed of the power of ob- * Evil spirits, &amp;c. Vide. X. 87. Taig X. 118.</p>
+<p>taining any thing wished for. As has been only रक्षोहा X. 145, सपत्निवाधनं X. 161. राजयक्षमग्नं X. 162.</p>
+<p>the prerogative of Prajâpati. He won in all the गर्भसंस्रावे X. 163. यक्ष्मन्नं X. 164. दु:खन्नं. X. 165. कपो- various ways of all possible conquests and won all people." तोपहती प्रायश्चित्तं । X. 166. सपत्नन्नं. † सर्वमायुरेति य एवं विद्वानुष्णिहौ कुरुते । He who hav.</p>
+<p>स य इच्छेदेवंविग्क्षत्रियमयं सर्वी जितीर्जयेतायं सर्वान्लोकान्विदेतायं ing sued a knowledge uses the ten Ushnihas, ar.</p>
+<p>सर्वेषां राज्ञां श्रेष्टग्रमतिष्ठां परमतां गच्छेयं साम्वाज्यं भौज्यं स्वाराज्यं rives at the age (of 100 years). Ait. Br. I. 5.</p>
+<p>वैराड्यं पारमेष्ठग्रं राड्यं माहाराड्यमाधिपसमयं समंतपर्यायी स्यात्सा- त्रिष्टमौ भवत: सेंद्रियत्वाय । " These verses are in the</p>
+<p>र्वभौमः सार्वायुप आंतादापरार्धात्यथिव्यै समुद्रपर्यताया एकराळिति</p>
+<p>* * * ऐ. बा. ८. १९. Tristubha Metre, that the sacrificed may acquire</p>
+<p>With this ceremony Udamaya, the son of Atri, the properties of Indra (Vigour and strength) Ait.</p>
+<p>inaugurated Anga who went conquering every Br. I. 22.</p>
+<p>where. "He who wishes for long life should repeat a</p>
+<p>एतेन ह वा ऐंद्रेण महाभिषेकेणोदमय आत्रेयोंगमाभिषिषेच तस्मा- hundred Verses" * * Secures to the sacrificer</p>
+<p>द्वंगः समंतं सर्वतः पृथिवीं जयन्परीयायार्थन च मेध्येनेजे । ऐः व्रा- his full age, his (mental and bodily) powers and</p>
+<p>6. 22. his senses." Ait. Br. II. 17.</p>
+<p>Tara, the son of Kavasha, inaugurated with the आगन्देव इसन्वाहागतो हि तहिं भवसतुभिर्वर्धतु । “The Hotar great ceremony went conquering the earth up to its repeats; agan deva (IV. 53-7.) "May the divine ends. Savitá come with the seasons." Ait. Br.</p>
+<p>एतेन हवा ऐंद्रेण महाभिषेकेण तुरः कावषेयी जनमेजयं पारिक्षित- विश्वरूपमवरुंध आत्मने च यजमानाय च। He obtains for</p>
+<p>मभाषिपेच तस्मादु जनमेजयः पारिक्षितः समंतं सर्वतः * himself and the Sacrificer every form. Ait. Br.</p>
+<p>ऐ. जा. ८. २१. Some Aryas had even now retained a love fices secured them health and wealth, they did of adventure, and others carefully cultivated not neglect the practical means. A careful their land. But opulence, the means of luxury, perusal of the Brâhmana-literature including the Aitareya, Taittirîya, Shatapatha, Gopatha and general prosperity afforded the Aryas an and Tândya, discovers that real practical means opportunity of making observations. To us, were carefully adopted, and some sacrificial this side of their activity is interesting and important. Settled in the valleys of the rivers legends to justify them and to rationalize them of the Panjâb, and on the banks of the lower were narrated. An explanation is considered to be rational when it satisfies the ideal a Indus and at the foot and on the slopes of the Himalayas between Peshavar and Jalandhar, nation has before it, whether the ideal is corand having penetrated to some of the oasis of rect or not, it does not matter. The Romans the Rajputânâ desert, the Brahmavâdins ocacted against their traditions and their estacupied an extent of country, which afforded blished polity, because their ideal of an empire the means for the observation of climate, its was somehow satisfied. The ideal, which the changes, the variations of weather, the fauna</p>
+<p>Âryas of this period had, was not many-sided. and the flora* of plains and mountains, the in-</p>
+<p>They simply enjoyed this life. This was rafluence of water upon health, and the metals tionalized and spiritualized away by connectand minerals+ that could be used in common ing it and merging it into a variety of complicated sacrifices. Thus the sacrifice was the life. They always apprehended that they might national ideal of life.</p>
+<p>Thus the sacrifice in its lose what they possessed—their fertile lands variety and complexity was co-extensive with and settlements or their health. Where special the life of the Aryas, who yet cherished the anxiety for health exists, there the medical profession is encouraged. While the Brahmaglory of their past and aspired after maintainvádins believed that the performance of sacriing it in the future. The sacrificial ground was a place of expressing their feelings and in-</p>
+<p>ग्रम्गुल: १. २८. ऐ. चा. Vide Ait. Br. II. 1. Here dulging in their aspirations. In the form of the Khadira, the Bilva, and the Palasa are describsacrificial dicta, legends and explanations, they ed. In connection with Palasa it is said here;--- indicated to the assembly of intellectual leaders, As regards the Yûpa made of palasa wood (there is and of warriors, the results of their observafurther to be remarked) that the Palasa is the tions, as yet not systematized, as yet not genewomb of all trees.</p>
+<p>ralized into principles, but directly connected Thence they speak on account of the Palâsam with relief in special cases. When Bhârdvâjas, (foliage) of the Palâsa tree, of the Palâsam (foliage)</p>
+<p>Budilas, Shyâparnas energized, and devoted of this or that tree. (i.e. they call the foliage of their whole life, if not more lives than one, to every tree Palâsam). The Oleander, Ait. Br. II. 6. Turmeric.-Ait.</p>
+<p>the acquisition of knowledge and power over Br. III. 7.</p>
+<p>nature or man, when the Ashvins or their followers, the surgeons, though not required to † सोसं lead, Atharva Veda. I. 16. मांग: Jewel A.</p>
+<p>extract the shafts of warriors, attended the V. I. 29. सुवर्णम gold. A. V. 1. 55. हिरण्य A. V. 1. 55. जङ्गिद: A. V. II. 2. This is a precious stone which luxurious ladies in their zenanas, and assisted is called सहस्रवीर्य:, विश्वभेषज:. विषम (A. V. IV. 6. and them at the birth of a child, when the physi- A. V. IV. 7.) in these two hymns the poison refercians were essential to give relief in cases of red to in the first is mineral and in the second is dropsy or dyspepsia—diseases perhaps inseparvegetable. इांख: coral. IV. 10. पार्थिवानि रजांसि VI. 26.</p>
+<p>able from the social conditions which prospe- प्रतिसारो मणि: 1 स्नाक्सो मणि: VIII. 5. वरणो मणि: X. 3.</p>
+<p>rity produces, and when Narada vehemently हिरण्यस्त्रगयं मणि: X. 6. मणिरागः X. 6. निधि: a mine, preached and protested against indolence,* and occurs in several hymns, qu: occurs in several want of exercise in the open air, and the conhymns. fator. XIX. 26. 27.</p>
+<p>sequences which indolence and luxury engender; मणि क्षत्रस्य वर्धनं XIX. 28. 30. औदुंवरो मणि: IX. 31.</p>
+<p>the conclusion is-Medicine and Surgery could जङ्गिड: XIX. 34. 35. संधवं XIX. 38. दुर्णामहा मणिः not be neglected. We will categorically pre- XIX. 36.</p>
+<p>sent the results of the observations made by अस्मिन्मणावेकदातं वीर्याणि सहस्रं प्राणा: XIX. 45. The the Brahmavâdins. study of the Atharva Veda is of special importance in connection with Indian Medicine.</p>
+<p>The</p>
+<p>Materia Medica-During the Risi-period, above imperfect list includes some of minerals, and metals mentioned in the Atharva Samhitâ.</p>
+<p>Vide Ait. Br. VII. 13.</p>
+<p>The method of anatomical investigation* the general outlines of medicine and surgery was changed. Materials for comparison were were perceived, and necessitated by the circumbrought together. The principal anatomical stances in which the Risi was placed, he adapted organic and inorganic preparations or parts of the human body and of the lower anisurgical operations to them. Prosperity affordmals are described, and the foundation of ed leisure and means, and these resulted in an</p>
+<p>Comparative Anatomy was laid. It may apenlarged observation of nature and in an expear to be of little or no importance to the tensive application of the medical and surgical reader that the ancient Aryas possessed a little elementary knowledge of Anatomy. But hisprinciples.</p>
+<p>tory notices with pleasure the struggles of man When they rolled away in splendid carriages in observing, recording, and generalizing natuan accident occurred. A surgeon was a necesral phenomena. The Aitareya Brâhmana sity. Surgery was in one sense divided accordcommends the scientific Arya who demonstrating as the followers of the Ashvins treated ed a correct division of a sacrificial animal. either man or a lower animal. Thus pure surgeons were distinguished from veterinary sur-</p>
+<p>Physiology+ received a new impulse from geons. Surgical instrumentology was developprogress in Anatomy. The gastrict fire or the ed. A saw or a probe appears to be used. In deified power of digestion in particular is mendressing wounds, honey appears to have been tioned in connection with medical knowledge. used. But the department of Materia Medica</p>
+<p>The action of electricitys in the form of a seems to have made a special progress. Medilightening was particularly observed and applicinal wines, to be distinguished from that ined. When embryology had made a start by toxicating beverage which was national and the minute observation of the development of taken on all occasions, were administered. A the child in the womb; when it was known process of preparing Soma without any fermen-</p>
+<p>Vide Ait. Br. VII. 1. for the different parts tation* was discovered, and the discovery is of the sacrificial animal amongst the priests. There mentioned in terms of commendation in the was a particular way of dividing the organs &amp; vis- Aitareya Brâhmana. This is an important cera, this process was kept a secret. Also notice historical fact. To know the conditions of the names, मस्तिष्क, कीकासा, वैकर्त, क्रोम, Ait. Br. I. 2. fermentation, to be able to check them so as</p>
+<p>जराय, उत्त्व. II. 12. मेद:. which Sâyana says is Vapâ to prevent it, to be aware of the effects of or the Omentum. Haff the median raphe of the fermented drinks, and to value unfermented perineum.—III. 37. beverages-all these indicate a considerable</p>
+<p>† Occasional references to the functions of the scientific progress. The properties of special different parts. Ait. Br. II. 22. The gharma cerevegetables were investigated. Substitutes for mony. The Vital airs II. 4. The process of such drinks as the Soma were discovered.</p>
+<p>generation and the stages of the development of the foctus, I. 2. Aphasia explained. II. 23. The * "He then said (invented) the method of direct</p>
+<p>Vapâ oblation II, 14. The same refers to the seve. preparation of the Soma juice (anjahsava) without ral parts of the human body. intermediate fermentation. After it is squeezed,</p>
+<p>Vyâna or air circulating in the body which in and carried it out under recital of the four verses the later Sanskrit Medical works is said to pass through the Dhamanis (from dhma to blow) is an अथ हैतं ज़ुनः ज़ेपोंऽजः सवं ददर्श तमेताभिश्वतसृभिरभिसपाव idea common to the western and eastern Medicine यचिद्धि तं गृहे गृह इति । ऐ. वा. ७, १७.</p>
+<p>of Early times. This way of enjoying the Soma juice (by means</p>
+<p>‡ Vide the Taittirîya-Brâhmana (111. 9, 17, 1.) of a substitute) was told by Râma Mârgaveya to where Agni, fire is identified with all gods and by Visvantara, the son of Sushadman. The king means of all gods one is said to medicate another. then after having been told it, said, "we give thee</p>
+<p>§ Vide the Aitareya-Brâhmana (VIII. 28.) on a thousand cows, O Brâhmana. Ait. Br. VII. 34.</p>
+<p>the subject of lightning, its appearance and disap- In connection with this; Vide VII. 32. "where the pearance. symbolical meaning of the fruits of the Udumbara,</p>
+<p>¶ Vide the Aitareya-Brâhmana (II. 32), (III. As'vattha, and Plaksha trees and what implements</p>
+<p>2.), (III. 3.) and (III. 6.). are required for this quasi Soma feast of the king" are referred to.</p>
+<p>|| "Because the embryos are lying in the womb तमेवभेतं भक्षं प्रोवाच रामो मार्गवेयो विश्वंतराय सौपद्मनाय त-</p>
+<p>with their heads turned downwards and thus they स्मिन्होवाच प्रोक्ते सहलगुह ब्राह्मण तुभ्यं दद्मः । ऐ. ब्रा. ७, ३४.</p>
+<p>are born ( the head first coming out of the womb), that the eye is first formed in the human body, tion, and their scope was enlarged. Botany* was particularly studied. The Vegetation of the and that the progressive processes from concepslopes of the Himalayas in the provinces of the tion to generation are referred incidentally, we upper Madra and Kurus could not but be so cannot but admire the energy and the insight luxuriant and present such a variety that of the ancient Aryas.</p>
+<p>botany or rather the properties+ of vegetables Now the origin of mountain* or the even and constituting the local flora necessarily attracted uneven surface is explained scientifically, and attention, and being particularly observed, now the different + seasons of the year are destheir knowledge materially contributed to the cribed. The progress of these sciences does success of a physician. The seed, its developnot astonish a scientific historian, because the social conditions necessitated more knowledge.</p>
+<p>ment into a sprout, its ascending and descend- The catalogue of general diseases is large—the ing axis or rather the ascending and descending diseases being such as abundance of food, ingrowth peculiar to parts of trees, ‡ and such dolent life, and unusual intercourse produce trees as conduced to the salubrity of a locality, and aggravate. Dropsy,+ jaundice, excessive</p>
+<p>Vide Taitirîya-Brâhmana (II. 5, 6, 4.). The agony§ or uneasiness of the system, the diseases original is-yatte sujâte himavatsu bhesajam. of the spleen, of the hair, different kinds of</p>
+<p>† ज्ञाण: 1 २, ४ 1 Cannabis Sativa? itches, I white leprosy, premature grey hair, un-</p>
+<p>अघद्रिष्टा देवजाता वीरुच्छपथयोपनी अ. वे. २, ७. Paincum natural discharges and dreams, and the conse-</p>
+<p>Dactylon ? quent debility and consumption. Such general</p>
+<p>वभ्तेर्रार्जुनकांडस्य यवस्य ते पठाल्या तिलस्य तिलपिञ्ड्या । अ. diseases naturally resulted in the development q. 2, c. Sesamum orientale and Indian Barley. of the medical profession. Scientific physicians</p>
+<p>दश्च मुंचेमं रक्षसो माद्या । अ. वे. २, ९. * * * In and anatomists undertook the investigation of this hymn the celebrated Dasamula are alluded to.इंगो देवी पृक्षिपण्येशं * * 1 अ. वे. २. २९. special branches. Hygiene,** medical specialities, ++ sanitation ++ necessarily attracted atten-</p>
+<p>Hernionitis Cordifolid ?</p>
+<p>Because the embryos have their hold</p>
+<p>पाठामिंद्रो जलापमेपनाअ. वे. २. २७. Clyper Herandifolia? in the middle of the womb."</p>
+<p>गमेदिमां कुमारीं सहनो भगेन (Clitoria Jernatea ?</p>
+<p>इदं हिरण्यं गुग्गुल्वयेमोक्षो अथो भगः। अन्वेन् २न् ३९, तस्मालरांचो गर्भा धीयंते परांचः संभवंति । * * तस्मान्मध्ये</p>
+<p>Bdellium. गर्भा धताः । ऐ. वा. २. १०.</p>
+<p>यथाश्वरथ निरभनोऽन्तर्महसर्णवे । अ. वे. 3. 6. The cele-</p>
+<p>Vide the Aitareya-Brâhmana (VI. 35.)</p>
+<p>brated Asvattha.</p>
+<p>Vide the Taitirîya-samhitâ (II. 6, 1, 1.)</p>
+<p>आधिपणों कामज्ञल्यामिषुं संकल्पकुल्मलाम् । अ. वे. ३, ३९। ‡ Read the well-known story of Harischandra</p>
+<p>एहि जीवं त्रायमाणं पर्वतस्यास्यक्षम् । विश्वेभिर्देवेर्दत्तं परिधिर्जीवattacked by dropsy. Ait. Br. VII. 15.</p>
+<p>नायकम् । अ. वे. ४, ९. । शर: 1 १. २. Saccharam Sara.</p>
+<p>रोहिण्यसि रोहण्यास्यच्छिन्नस्य रोहणी अन्वे. ४. १२. The</p>
+<p>Vide the Aitareya-Brâhmana (VII. 15.) on plant that unites the broken ends of bones, ulcers, the subject of dropsy. Vide Taitiriya-samhitâ (II.</p>
+<p>and wounds. 3, 5, 2.). Vide Taitiríya-Bráhmana (III. 9, 19, 3.)</p>
+<p>अपामार्गः अ. वे. ४, १७, १८, १९, २०, Achyranthes on the subject of अतिच्याधि. Vide the same ( II. 6, 4, 3.) on the subject of the spleen. On the subject</p>
+<p>Aspera? The medicinal virtues of this plant re-of dreams and discharges, see Tândya-Brâhmana quire a special investigation.</p>
+<p>त्वया पूर्वमथर्वाणो जन्न रक्षांस्योपभे । अ. वे. ४. ३७. ¶ रजनि रजय किलासं पलितं च यत्। अ. वे. १, २३।</p>
+<p>यो गिरिष्वजायथा वीरुधां वलवत्तमः । अ. वे. ९. १. आसरी चके प्रथमेदं किलासमेषजभिदं किलासनाज्ञनम् अ. वे.।</p>
+<p>सुपर्णस्त्वान्वविन्सूकरस्त्वास्वनन्नसा । अ. वे. ९, १४. &amp;c. १. २४। Sinapis Racemosa. इयं वीरुन्मधुजाता मधुना</p>
+<p>Vide Aitareya-Brâhmana (VII. 31.) खा खनामसि। अन्वेन् १.३४.</p>
+<p>The roots of Abrus</p>
+<p>"Oh Breath who goest in (my body) keep in Pterocarpus.</p>
+<p>(my body) the breath," Ait. Br. II. 21. || Go away become infested with leprosy thou</p>
+<p>They cure a sick person by means of medicaments, taken from the vegetable kingdom. The who hast murdered my speech --- अपेख़ उसो भूयों मे वाच- मवधीः ऐ• ब्रा. ६. ३३.</p>
+<p>king Soma belongs to herbs all the vegetable ** See on the subject of heygiene, Taittiriyamedicaments following the king Soma when being Brâhmaņa (II. 5, 8, 6.).</p>
+<p>bought.</p>
+<p>36 - 36</p>
+<p>Vide Taittirîya-Brâhmana (I. 8, 6, 6, ).</p>
+<p>औषधो वै सोमो राजौषधिभिस्तं भिषड्यंति । यंभेव राजानं कीयामाणमन् * * ऐ बा</p>
+<p>Vtde the same (II. 4, 1, 8.). The original is<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">2</a></sup> were characterized as sacred. The exclamation-</p>
+<p>The Aryas had invaded India, had settled "oh, air blow as a medicinal breeze and thou in it, and had developed those phases of civiliart indeed all medicine"*-are the essence of zation which are inseparable from continued what is now known as sanitation; sanitation and undisturbed prosperity. The period of the again was not divorced from correct and care-</p>
+<p>Achâryas who followed the Rishis and the Braful appreciation of the general principles of hmavâdins is the Augustan age of the Aryan hygiene:-particular food, such as the flesh of predominance in India. The Aryas, who had sheep in a certain condition, preparations of already shown indomitable courage, and great milk, and attention to nutrient properties. But perseverence, who had explored deserts and mountain-recesses, and who had turned the the prayer; "oh waters, I seek a medicine from channels of rivers,* succeeded in establishing you"+--is characteristic. And the fact---that surgeons† travelled from place to place, dresskingdoms of their own. A many-sided activity ing wounds, giving advice, and distributing was the necessary consequence—an activity which was specially provoked by the opposition. medicines-shows that the medical profession of the aspiring non-Âryas, + half-Âryas or Âryas of the time of which I am writing was systemof mixed blood and Aryanized non-Aryas. A atized and its usefulness as a distinct and party consisting of all these classes had come honorable section of society was recognized.</p>
+<p>into existence, and the prominent men had al- The influence of the mind on general health or its power to afford relief was carefully ready acquired political ascendency. Constantnoticed and psychological medicine was devely attacked by these classes who had been loped.§ Incantations and amulets¶ were uti-lized. Poisons were given to cause death and persecuted into forests, and who had begun to think for themselves+ and to attempt an orgaprobably forensic medicine was a necessity.</p>
+<p>nization of their own, threatening a dismem- All these facts show that abundant materials berment of the Aryan polity by civil dissenin different departments of knowledge were sions, and scattered in all parts of India beaccumulated, that the observations on which tween the Indus, the Vindhyâ mountains, the the statement and record of the materials were</p>
+<p>Himâlayas and the Râjmahâl hills, the genubased, were correct and careful, and that the ine Aryas could not but be compelled to ener- Âryan community appreciated scientific re-gize. They planned expeditions into Southern search. The further development of which is</p>
+<p>India¶ and established colonies at Madura, and perhaps in Ceylon. Thus the focus of observa-tion was enlarged. The conseption of large to be marked in the Acharya period. "(The reason, that he should take this Dîkshâ plans is an index of mental grasp, and their during the two months of the dry season) because execution, an index of an organized polity and both the tame and wild animals are in these two adequate resources. While Râma extended the months (for want of green fodder ) very lean and area of Aryan domination the literary, philososhow only bones. * * * तस्मादेतयोरेव शैशिरयोर्भासयोरागतयोर्थे चैव माम्याः पश्चवो ये</p>
+<p>* Vide sûtra of Pânini (IV. 1, 174.). The चारण्या आणमाणमेव तलपहाषमाणं नियंति । ऐ. बा. ४, २६.</p>
+<p>original words are-Te tat râjâh. "Rice with small grains, rice with large grains,</p>
+<p>Vide the discussions between the Aryas and priyangu and barley VIII. 16. Curds, honey, clari.</p>
+<p>Nisâdas and the Upakrustas given in the Kâtyâfied butter.</p>
+<p>yana-Shrauta Sûtra and in the sixth chapter of the</p>
+<p>Vide Taittiriya-Brahmana (II. 4, 1, 7.) The</p>
+<p>Pûrva-Mîmâmsâ. original words are-Avâta vâhî bhesajam, tvam hi</p>
+<p>+ The distinction between higher learning and vishvabhesjah.</p>
+<p>lower learning-Parâvidyâ and Aparâvidyâ is + Vide the Taittiriya-Brâhmana (II. 5, 8, 6.)</p>
+<p>made in the Upanisads and this was the point of The original words are-Apoyachhámi bhesajam.</p>
+<p>difference between the Aranyaka-thinkers and the</p>
+<p>See the Satapatha-Brâhmana (IV. 1, 5, 8.)</p>
+<p>Brahmavâdins. The Âranyaka-thinkers were not The original words are-Ashvinau havâ idam bhipermitted to expound their doctrines in their sajyantau cheratuh.</p>
+<p>houses. § See in this connection the Gopatha-Brâhmana</p>
+<p>§ See the description of the Aryâvarta given by Patanjali in the Mahâbhâsya.</p>
+<p>See the Taittiriya-Samhitâ (IV. 2. 6, 2.).</p>
+<p>¶ See the description of Daksinapatha in the</p>
+<p>See the Taittiriya-Brâhmana (III. 2, 9, 2.).</p>
+<p>Mahâbhâsya of Patanjali. phical,* and scientific Aryas were not idle.</p>
+<p>criticism, and Charaka revels in scholasticism The Râmâyana and the Mahâbhârata-Epics and exegetics. This is the medical department characteristic of this period present a picture of the Aryan intellectual activity of this period. Medicine as contradistinguished from of the social, religious, philosophical, and scientific activities of the Aryas. The Grîhyasûsurgery was engaged in collecting materials, tras give the lights and shades. Powerful Eduand Dhanvantari arranges them in his Nighantu corresponding to and occupying the same cational Institutions+ existed, and society had position as the Nighantu of Yâska or rather already passed from a patriarchal system and the Nighantu on which Yâska bases his cripolity followed by the feudal polity into a tical commentary (Nirukta), and the work general community of the Aryas. Ecclesiastiattributed to Sushruta cosists of poetical pascal and representative associations† engaged their attention. Numberless Achâryas systemsages and prose-the former being critical, and atized and generalized. They registerd and the latter merely exegetical. recorded the observations already made by the</p>
+<p>The correspondence between the linguistic Brahmavâdins.</p>
+<p>departments and medical departments will The Achâryas mentioned in the medical elicit the salient points of the development of literature are referred to by Pânini, Kâtyâyana medicine specially because the methods of inand Patanjali and thus corroborative evidence vestigation were common to them in all resfor the statements made is secured. Bhâradvâpects, and because in some cases, the same ja, Angiras, Jamadagni, Atreya, Gautama, Agasscholar was a medical practitioner and theolotya, Vâmadev, Kapisthala, Âs'marathya, Bhârgical grammarian. gava, Kus'ika, Kâpya, Kas'yapa, Sharkarâksa,</p>
+<p>Their treatises give an insight into and show Shaunaka, Maitreya, Maimatâyani, Agnivesha, progress in the different branches of know- Sushruta, Charaka. The Epic literature and ledge connected with medicine and its practice. the Upanisad literature mention Nârada, Pu-</p>
+<p>There are regular disquisitions on all the follastya, Asita, Chavana, Paingî and Dhaumya.</p>
+<p>lowing branches-Materia Medica, Thera- Acquainted with a scientific method of investipeutics, Botany, Anatomy, Physiology, Pathogation, imbued with that spirit of accurate§ logy, Surgery, Chemistry and symptomology. observation, critical examination, and grasping</p>
+<p>I think, my statements will be more worthy of generalization which constitute scientific re-acceptance if I offer my readers a translation scarch and unwearied in their assiduity, these from the work of Sushruta. Achâryas created a medical literature, the representative authors of which are Atreya,</p>
+<p>"Now hereafter we shall explain the chapter Agnivesha, and Charaka, who are more physienumerating the different headings of the cians than surgeons and Dhanvantari, and study [ of the Science of Medicine. ] It has Sushruta, who were more surgeons than physibeen mentioned before that a hundred and cians, investigated Materia Medica and subjects twenty chapters have been placed under five cognate to it. The grammatical literature of divisions. Of these, the Sûtrasthâna contains this period is historically important, and it forty-six chapters, the Nidâna, sixteen, the shows three epochs to be demarkated-Pânini</p>
+<p>S'ârîra, ten, the Chikitsâ, forty, and the Kalpa, and his method, characterize the epoch of the eight. These are followed by sixty-six of the positive investigation, Kâtyâyana that of criti-</p>
+<p>Uttaratantra. cism and scholasticism, and Patanjali, exegetics.</p>
+<p>Sûtrasthâna which contains forty-six chap- Medical writers of this period show a corresponding development. The Samhitas corresters, is so called because it informs in the form of hints, it arranges in the form of aphorisms, pond to Sûtras, as that of Atreya. Agnivesha seems to take stock of all this and to offer and it connects by links, topics relating to longevity. Chapter 1 Describes the descent of</p>
+<p>See the Bhîsmaparva in this connection.</p>
+<p>the knowledge of Medicine. 2 Relates the ; See the Mahâbhâsya of Patanjali where ceremony of the initiation of a pupil into the schools are frequently mentioned.</p>
+<p>Science of Medicine. 3 Enumerates the diff- \: These are the Charana and the Parisad.</p>
+<p>erent headings of the study of the Science of § See Prof. Kunte's lecture on "Indian medicine. 4 Dwells on the necessity of dis- Dialecties."</p>
+<p>cussions, interpretations, and explanations of purgatives. 45 On Liquids. 46 On Food and subjects studied. 5 On preliminary preparations for surgical operations. 6 On seasons</p>
+<p>Beverages. and their influence on health and drugs.</p>
+<p>From their investigating the (pathological)</p>
+<p>causes and symptoms of diseases, they are Treats of blunt instruments. 8 Describes sharp instruments. 9 On "Practical instructions forsurgical operations." 10 Dwells on the duties called Nidânâni, and are sixteen in number.</p>
+<p>1st Causes and symptoms of diseases caused of Medical men ( before and after ) entering by wind. 2nd Hemorrhoids. 3rd Urinary Calthe sick room. 11 Pharmacy of alkalies, ( poculi. 4th Fistulæ. 5th Diseases of skin. 6th tential cauteries.) 12 On cauteries and the</p>
+<p>Urethral discharges. 7th Abdominal tumours.</p>
+<p>13 On rules to be observed in their use.</p>
+<p>8th Abortion and unnatural labours. 9th</p>
+<p>14 On Leeches [ how and which to use. ]</p>
+<p>Abscesses. 10th Erysepalas and Carbuncles. Blood. 15 On the study of the development</p>
+<p>11th Tumours. 12 Scrotal tumours. 13th Fracand non-development of the humours, constitures (and dislocations). 14th Diseases of the tuents of the body and the excrements. 16 On male organ of generation caused by S'ûka.* the ceremony of piercing the ear. 17 On how</p>
+<p>15th Minor (and miscellaneous) diseases. 16th to know suppurating and non-suppurating</p>
+<p>Diseases of the mouth. swellings. 18 On dressings and bandages of</p>
+<p>The great sage has devoted ten chapters to ulcers. 19 Management of patients with ulcers, the subject of Anatomy, for Medical men and &amp;c. 20 On the saluratary and non-saluratary</p>
+<p>Contemplative Saintst to learn the component effects of regimen, &amp;c. 21 On the decisive parts of the human body. They are:-- modes in the treatment of sores, &amp;c. 22 On opening of abscesses, &amp;c. 23 On general rules</p>
+<p>S'uka:-is moss, weeds, small insects and water leeches, growing in stagnant water. They to be observed in the treatment of curable and incurable (surgical) diseases. 24 On the are covered with small bristles, hair, or spiculæ. nature of diseases in general. 25 On the eight</p>
+<p>They correspond to cowhage, a leguminous plant of genus, stizolobium, having crooked pods covered ways of using sharp instruments. 26 On the exploration of splinters lost (deep seated) in with sharp hair, which penetrating the skin cause the body. 27 On the extraction of splinters.</p>
+<p>irritation. Medicines containing irritating ingre- 28 On how to know favourable and unfavourdients of the above kind, seem to have been used able terminations in surgical diseases. 29 On for improving the verile power and were rubbed. the favourable or unfavourable prognosis in locally. These ointments gave rise to eruptions, which were named S'úkadoshani-mittavyádhayah: diseases as known from messengers, omens and diseases caused by the poisonous effects of S'úka. dreams. 30 On Prognosis from the perversion</p>
+<p>The Madhukosha describes S'uka thus :- of the perception of the five objects of the senses, &amp;c. 31 Prognosis based on the altered</p>
+<p>ग्नूको जलग्नुकः यस्तु विषजंतुर्जलमंडूकः स ग्रूकः । ग्नूकप्रधानो condition of features, &amp;c. 32 Prognosis based</p>
+<p>वाल्स्यायनाद्यक्तो योगो लिंगवृद्धिकरः स झूक उच्यते। सटीकनिदानम्- on the perversion of the external appearances</p>
+<p>Calcutta Edition p. 280. Vide वात्स्यायनीयं कामसूत्रं । of the body. 33 On palliative treatment of vii., 2. diseases incurable. 34 On the precautions to</p>
+<p>+ The word yoga is derived from yuj to join. be taken ( against the dangers, such as poison-</p>
+<p>It literally means junction or union. Philosophiing of water, &amp;c., ) by a medical man for the cally it means junction with the Supreme Being. safety of a king whose army is ready for mar-</p>
+<p>The state of a yogi is Jivannukti; (absorption ching. 35 On clinical observations made by into the Supreme Being during life in which he is physicians. 36 On miscellaneous subjects conin a spiritual union with the Creator;) to which nected with the treatment of injuries and surhe has reached by "ascetic contemplation." Patangical diseases, such as soothing and healing jali the founder of the practical Sánkhya system, applications, tents, injections, lotions, &amp;c. 37 composed the Yoga Sûtras, embodied in four chap- On the examination of the soil for the selecters. Yoga as practised now, has been divided into tion of the vegetable products growing on itused as medicines. 38 Classification of drugs two schools. The Hatta Yoga and the Rája Yoga.</p>
+<p>The former is a particular mode of abstract contemaccording to their (therapeutical) uses.</p>
+<p>plation where the mind is shut away from external On ( the two classes of ) drugs which increase objects and is practised in a variety of ways :-- vigour (by evacuating bad humours,) and standing on one leg, holding up a single arm, sitting drugs which lower the tone of the irritated amongst a number of burning piles, looking at the humours. 40 On drugs, their flavours, propermidday sun, &amp;c. The Rája Yoga is a mode of ties and maturity. 41 On properties of drugs mental abstraction, consisting of contemplation of specially considered. 42 On flavours. 43 On the Divine Spirit without any severe bodily the choice of emetics. 44 On the choice of austerities.</p>
+<p>Minor diseases. 21 Diseases of the male geni- Chapter 1 On Cosmology. 2 Healthy (and tal organ caused by S ûka. 22 Diseases of the unhealthy) condition of the male and female germs. 3 Development of the fætus. 4 On mouth. 23 Swellings. 24 Prophylactic treatment, against diseases in general. 25 Miscel- Analytical description of the foctus. 5 Comlaneous diseases. 26 Tonics for verile debility. ponent parts of the body. 6 Investigation of</p>
+<p>27 Tonics for general debility. 28 Remedies each vital part. 7 Description of the Veins.</p>
+<p>for increasing mental powers. 29 Remedies for 8 Venesection. 9 On Arterties.* 10 On Pre-innate maladies. 30 Means for removing wordgnancy (child-birth &amp;c., management of women ly distresses. 31 Treatment of diseases where in child-birth and children).</p>
+<p>32 On oleaginous substances are useful. The Divison Therapeutics, includes (amongst treatment by Diapheretics. 33 Emetics and others) the modes of treating diseases by medi-</p>
+<p>Purgatives. 34 Treatment for mishaps from cines, explatory ceremonies, propitiatory rites, the injudicious use of emetics. 35 On nozzles and tranquillizing efforts. Forty Chapters and pipes, and enema apparatus. 36 Mishaps have been devoted to this division. Chapter from the injudicious use of enemas. 37 Enemas 1 On the treatment of two varieties of ulcers.</p>
+<p>and injections. 38 Clysters. 39 Treatment of 2 Treatment of instant wounds (and ulcers re-complications in general. 40 On inhalation, sulting therefrom). 3 Of Fractures (and dislofumigations, gargarismata, &amp;c. cations). 4 Of diseases of wind. 5 Of grie-</p>
+<p>From their proposing remedies against, poivous maladies caused by wind. 6 Hemorrhoids.</p>
+<p>sons, they are called Kalpas, and are eight in 7 Urinary calculi. 8 Fistulæ. 9 Skin diseases. 10 Grievous skin diseases. 11 Urethral disnumber. charges. 12 Warts, pustules and sores caused</p>
+<p>1st Preservation of food. 2nd Vegetable and by urethral discharges. 13 Diabetes. 14 Abinorganic poisons. 3rd Poisons from the animal dominal tumours. 15 Abortions and unnatural creation. 4th Poison of the Snake. 5th Treat-</p>
+<p>16 Abscesses.</p>
+<p>17 Erysepalas and labours.</p>
+<p>ment for Snake-bites. 6th Rat-bite and its Carbuncles. 18 Tumours. 19 Scrotal tumours treatment. 7th Emitting the sound of kettle and diseases of the male genital organ.</p>
+<p>drums against evil spirits. 8th Antidotes and treatment for stings of venomous insects. A knowledge of the components of the body is necessary for the Yogis, as they restrain the vital</p>
+<p>Thus a synopsis of one hundred and twenty airs by a particular posture and drive it through chapters has been given. Now hereafter follows the air-carrying vessels into the cranial cavity, and the supplementary division called after its own though living, are supposed to spend days and name. (Uttara). months in a state of temporary trance. The third chapter of the Yoga Sutras named vibhúti-(tran-</p>
+<p>The Chapter on sympathetic diseases is scendental powers acquired by contemplation)</p>
+<p>placed first, as this division has for its main "gives directions for bodily and mental exercises conobject the description of such diseases and their sisting of intensely profound meditation on special treatment. 2 Diseases of the joinings (margins of the eyelids) of the eyeball. 3 Diseases of topics accompanied by the suppression of the breath eyelids. 4 On the Selerotic. 5 On the Cornea. and restraint of the senses, while steadily maintain-</p>
+<p>6 On the eyeball, as a whole. 7 Diseases of ing the prescribed postures. By such exercises, the the pupil. 8 Treatment of the eye diseases. adept acquires the knowledge of everything past<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">3</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">4</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">5</a></sup> fections. 24 Treatment of nasal catarrh.</p>
+<p>stood as being supplementary and as orna- Signs and symptoms of cranial diseases. 26Treatment of cranial affections. These (twenty ments of this division,</p>
+<p>This last division from its superiority over six chapters) form the 2nd of the eight divisions the others the great sages have called the exof Ayurveda, called S'âlâkya.</p>
+<p>cellent (uttaram). From the information it gives on varied subjects, it is called the best, Chapter 27 Signs of diseases caused by the permanent and the last. the Navagrahas. 28 Prophylactic treatment of diseases caused by Skandha. 29 Treat-</p>
+<p>In this division which is called the last, ment of convulsions caused by Skandha.</p>
+<p>there are included four divisions (of the Ayur-<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">6</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">7</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">8</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">9</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">10</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">11</a></sup><sup id="fnref:p25-7"><a class="footnote-ref" href="#fn:p25-7">12</a></sup><sup id="fnref:p25-8"><a class="footnote-ref" href="#fn:p25-8">13</a></sup><sup id="fnref:p25-9"><a class="footnote-ref" href="#fn:p25-9">14</a></sup><sup id="fnref:p25-10"><a class="footnote-ref" href="#fn:p25-10">15</a></sup></p>
+<p>literature on which he bases his state-</p>
+<p>(p). Even the flesh of a cow is prescribeda fact which ignores the Brahmanical ments.</p>
+<p>against it—a sentiment sentiment (b). He recognizes the theory of the huwhich was predominant about the mours rather in its purity and simplifourth or the fifth century. The first city-a fact which removes him from period of Buddhism could tolerate the epoch of gross and rank Brâhmaanimal food.</p>
+<p>nism of the 5th and 6th centuries A.</p>
+<p>(q). The royal physician is mentioned. The</p>
+<p>D.-the time when Huanthsang traking was an Aryan as distinguished velled through India.</p>
+<p>from a S'ûdra. (c). He recommends flesh as food—a fact</p>
+<p>(r). Varnini or female ascetic was well-which shows that genuine Aryan feeling was not extinct in his time and known in the first period of Buddhism.</p>
+<p>that popular Buddhistic antagonism to</p>
+<p>(s). Charaka is mentioned. Therefore Vaganimal food was not recognized by bhata comes after Patanjali scientific thinkers.</p>
+<p>(t). The spirit of classification (scientific) (d). He mentions the six rasas in the as developed in the first period of order of the Vaisesika-philosophy and</p>
+<p>Buddhism pervades his system.</p>
+<p>as indicated in the Upanisads.</p>
+<p>(u). I possess a manuscript copy of a com- (e). He gives pre-eminence to mental dismentary 410 years old.</p>
+<p>tempers which predominated in the</p>
+<p>(v). The Asiatic botany of Vâgbhata is first epoch of Buddhism which inculcatmore advanced than that of any Vedic, ed Pessinism.</p>
+<p>or Buddhistic work. (f). Such ancient districts as Sauvîra are</p>
+<p>(w). Hemâdri wrote a commentary on the mentioned.</p>
+<p>Sûtra-sthâna and Kalpasthâna. Thus (g). Himsâ, in the sense known to the his chronology is thrown to earlier</p>
+<p>Vârtika-kâra Kâtyâyana, is mentioned.</p>
+<p>times. (h). Buddhistic benevolence is inculcated.</p>
+<p>'All these circumstances, which can be cumu- (i). Such Buddhistic institutions as a chaitya lated to any extent induce me to place Vâgbhata are mentioned.</p>
+<p>at least as early as the second century before (j). Sus'ruta was known to Kâtyâyana</p>
+<p>Christ, because about that period, the edicts of and Vâgbhata flourished centuries after</p>
+<p>Buddhistic rulers had consolidated Buddhistic</p>
+<p>Sus'ruta.</p>
+<p>polity, which specially forbade flesh as food (k). One is not to serve the non-Aryas (such and which gave a new turn to popular feelings as the Maurya-princes of the Gupta on the subject. I have been able to collect dynasty). This is pre-Bauddhistic feelfrom external evidence a little information ing, and particularly strong in the first about the life of Vâgbhata which has already period of Buddhism.</p>
+<p>been placed before the reader. (l). Shringavera, a town in the Daksinâ-</p>
+<p>A scientific history of Indian medicine canpatha, is mentioned; southern breezes not be attempted in such an introduction as being specially recommended; at the time of Patanjali, the Daksinapatha or this, because it is a large subject embracing a variety of the branches of knowledge conthe peninsular India was opened up.</p>
+<p>nected with and allied to medicine and surgery (m). Surâpâna or drinking is recommended and their practice. I seek to present only a freely.</p>
+<p>bird's-eye view so that Vâgbhata whom 1 (n). The subduing of passions is commendintroduce to the public, may be duly appreed-rather according to the Buddhistic ciated and his merits may be adequately conception.</p>
+<p>adjudged, specially in the 19th century when (o). Such geography as was well-known in the first period of Buddhism is referred he has to compete with European science and progress. Bombay, June, 1880.</p>
+<p><em>Scan pages 12–26 of the <a href="https://archive.org/details/b30094525">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>The properties of water are often mentioned</p>
+<p>their uses in Medicine. This under its proper head by the Ris'is and they speak even of medicinalherbs growing in water. See in this connection</p>
+<p>hereafter. (I. 23, 19.) of the Rik-Samhitâ. "Apsvam tara-</p>
+<p>Vide of the Rik-Samhitâ (X. 145. I.). Imâm mritampsu bhesajamapâmuta prashastaye'devâ</p>
+<p>khanâmyosadhim vîrudham balavattamâm / yayâ bhavata vâjinah."</p>
+<p>sapatnîm bâdhaté yayâ samvindate patim / Uttânat The whole of the ninth Mandal a of the Rik-</p>
+<p>parné subhago devajûte sahasvati / sapatnîm mé Samhità teems with description of the preparations</p>
+<p>parâ dharma patnim mé kéyalam kuru.”/&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>भिपड्यंति सोममेव राजानं कीयामाणमनु -vâta avâta bhes'ajam.</p>
+<p>3, 80.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Prophylactic and curative treatment of wind and future, remote and hidden, he divines the</p>
+<p>affections of the eye and ophthalmia. 10 Treatthoughts of others, gains the strength of the elephant,</p>
+<p>ment of Bile-affections of the eye and ophthal- &amp;."-Vide Colebrooke's Essays, vol. i, page 263.</p>
+<p>mia. 11 Treatment of Phlegm affections of the Thomson's Bhagvatagitâ, Introduction, part iv.</p>
+<p>eye and ophthalmia. 12 Treatment of blood Patanjali Yoga Sutra's Vibhúti.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Some tubular vessels in the human body</p>
+<p>affections of the eye. 13 Treatment of affections</p>
+<p>in which Scarification is needed. 14 Treatment were named arteries by the older anatomists (of</p>
+<p>in which paracentisis is needed. 15 Treatment Europe) on the supposition that they contained</p>
+<p>by excisions. 16 Of Entropium and Ectropium. air which circulated throughout the whole body.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>Treatment of the diseases of the pupil and I have translated the word dhaman' by its equiva-</p>
+<p>vision. 18 General rules regarding ophthalmic lent "an artery" which etymologically means the</p>
+<p>medicine and surgery. 19 Treatment of traucarrier of air. It is not to be understood to express a blood vessel carrying pure blood. The</p>
+<p>matic affections of the eye ball. 20 General</p>
+<p>signs and symptoms of ear diseases. 21 Treatword dhamaní is defined by Gayadása and Jejjata,</p>
+<p>ment of ear diseases. 22 Signs and symptoms as a tubular vessel throbbing and full of air :---</p>
+<p>of nose affections. 23 Treatment of nose af-</p>
+<p>ध्यानादनिरुप्रणाँछमनी.&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Treat-&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Treatment of Sakuni affections.</p>
+<p>veda ) viz., S'âlâkya, (treatment of diseases of ment of Revati affections. 32 Treatment of</p>
+<p>parts situated above the clavicles ), 2 Kaumár-&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>Treatment of Andha Putaná. Putanâ.</p>
+<p>bhrityam ( management of children ), 3 Kâya-&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>Treatment of white (sîta) Putaná. 35 Treat-</p>
+<p>chikitsâ (general diseases) and 4 Bhûta-Vidyá ment of Mukhamandikâ. 36 Treatment of</p>
+<p>( Demoniacal diseases ). Naigamesha. 37 Origin of the nine Grahas.</p>
+<p>The division (named) Vajikaranam (on&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>Diseases of the Vagina (and internal female</p>
+<p>the strengthening of verile power, &amp;c., ) and genital organs). These twelve chapters toge-</p>
+<p>Rasâyanam ( remedies preserving vigour, &amp;c. ) ther with what is included in (the last chapter</p>
+<p>have been included in the (fourth) division of) the division on anatomy, forms (the fifth</p>
+<p>( of this treatise ) called Chikitsâ. division of A'yurveda) called Kaumârbhrityam.</p>
+<p>The doctrine of antidotes comes under the Chapter 39 On Fevers and their treatment.</p>
+<p>head of Kalpa ( of this treatise ) and Shalyam&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>On Enteric Catarrh and its treatment. 41</p>
+<p>(surgery) is treated off in the Sútrasthâna. Consumption and its treatment. 42 Diseases</p>
+<p>Thus these are the eight limbs (divisions) of of abdominal glands and their treatment.</p>
+<p>the Science of Medicine proclaimed (to the Diseases of the heart, &amp;c. 44 Anemia and</p>
+<p>world ) by the Creator. Those who study&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-7">
+<p>Heallied diseases and their treatment.</p>
+<p>them with due care and make use of the knowmorrhagic affections and their treatment. 46</p>
+<p>ledge with caution shall preserve the lives of Apoplectic diseases and their treatment. 47</p>
+<p>men on this earth. Diseases from excessive drinking and their treatment. 48 Symptoms, causes, and treat-</p>
+<p>I can with propriety close this brief sketch of</p>
+<p>the history of Indian Medicine presented to the ment of excessive thirst. 49 Causes, symptoms and treatment of vomiting. 50 Causes, symp-</p>
+<p>reader in this introduction by indicating the toms and treatment of Hiccup. 51 Causes,</p>
+<p>place of Vâgbhata, whose compendium covers symptoms and treatment of Dyspepsia. 52</p>
+<p>an extensive field and embodies the results of Causes, symptoms and treatment of cough.</p>
+<p>the researches of Indian Doctors of Medicine&#160;<a class="footnote-backref" href="#fnref:p25-7" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-8">
+<p>On Aphonia. 54 On Entozoa. 55 Causes,</p>
+<p>and Surgeons at once assiduous and erudite. symptoms and treatment of retention of excre-</p>
+<p>who elaborated scientific principles and appli-</p>
+<p>ed them as medical practitioners in the longhistorical periods of the Brahmanical revival, ments. 56 Causes, symptoms and treatment of Dyspeptic and Choleric diarrhea. 57 Anorexia and its treatment. 58 Causes, symptoms</p>
+<p>the Buddhistic revolution in its different</p>
+<p>epochs, of the Âryan Achâryas, the Brahmaand treatment of cystic and urethral affections.</p>
+<p>vâdins and the Risis, distinguishing betweenmental maladies and distempers and the di-&#160;<a class="footnote-backref" href="#fnref:p25-8" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-9">
+<p>Causes and treatment of urine diseases. These (twenty chapters) describe the remaining diseases of Káyachikitså; (which forms the</p>
+<p>seases of the body, and examining them with</p>
+<p>a precision and a scientific vision which excites third division of the Ayurveda).</p>
+<p>or ought to excite admiration in modern me- Chapter 60 Causes, symptoms and treatment</p>
+<p>dical men. of diseases caused by superhuman powers. 61 Causes, symptoms and treatment of Epilepsy.</p>
+<p>The period of Buddhism acquires a new&#160;<a class="footnote-backref" href="#fnref:p25-9" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-10">
+<p>On mania. These (three chapters) form</p>
+<p>significance when I state that Vâgbhata was Bhûta-Vidya (the fourth division of the</p>
+<p>probably a Buddhist, and that his treatise now Ayurveda ).</p>
+<p>presented to the public was probably written</p>
+<p>about the first or second century before Christ. Chapter 63 on the different varieties of fla-</p>
+<p>In support of this statement I can produce yours. 64 General rules for the preservation of health. 65 Deductions and inductions drawn</p>
+<p>sufficient internal evidence which can be colfrom the texts and study of the Ayurveda. 66</p>
+<p>lected to any extent, but I categorically insist,</p>
+<p>though with due diffidence on the following. On the varieties of morbid elements (humours ). These four chapters are to be under-</p>
+<p>(alpha). He refers to an extensivo medical&#160;<a class="footnote-backref" href="#fnref:p25-10" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-astangahridaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE ASTÂNGAHRIDAYA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE ASTÂNGAHRIDAYA.
+</div>
+</div>
+</a>
+<a href="chapter.html" class="md-footer__link md-footer__link--next" aria-label="Next: उपोद्धात.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+उपोद्धात.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

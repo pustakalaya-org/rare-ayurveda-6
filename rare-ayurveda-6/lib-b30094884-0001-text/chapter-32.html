@@ -1,0 +1,934 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0001-text/chapter-32.html">
+<link rel="prev" href="chapter-31.html">
+<link rel="next" href="chapter-33.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>30. विरेचनविधिः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#301" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+30. विरेचनविधिः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+बृहन्निघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ मूत्रपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ कालज्ञानमाह
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. स्वरूपपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. जठररोगज्ञानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. देशलक्षणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. मानकोष्ठकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. औषधंसेवनप्रमाणाद्यः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. युक्तायुक्तविचारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. औषधलानेकाप्रकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. द्रव्यपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. औषधग्रहणमें संकेत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. औषधभक्षणमेंकाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ओषधिप्रतिनिधि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. रसविशेषविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. रसभेदवर्णन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. द्रव्योंकेगुणागुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. दीपनादिद्रव्योंकेगुणागुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. औषधोंकेगुणवीर्यादिकथन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. पश्चकषायविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. पंचकषायसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. यूषपेयादिकल्पना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. चूर्ण-गुटिकादिकल्पनाविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. उष्णोदकविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. धन्वन्तरिभागनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. स्नेहपाकाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. तैलादिस्नेहसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. स्नेहनविघि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. स्वेदविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. वमनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+30. विरेचनविधिः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-32.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+30. विरेचनविधिः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#301" class="md-nav__link">
+<span class="md-ellipsis">
+30.1 विरेचनविधिः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. अथ बस्तिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. उत्तरबास्तिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. नस्यविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. धूमपानविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. गंडूष-कवल और प्रतिसाधारण-विधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. नेत्ररोगचिकित्साविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. संधानादिसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. सुरादिकल्पनाविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. भूमिप्रविभागविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. द्रव्यसंग्रहणीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. संशोधनसंशमनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. द्रव्यविशेषविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. हिताहितीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. चिकित्साखण्डप्रारम्भः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. चिकित्सानिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. चिकित्सापादनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. वैद्यवर्णनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. दशप्राणायतनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. वैद्यकोपालनीयातियम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-52.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. कलियुगियावैद्योंकासिद्धान्त
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-53.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. उत्तमवैद्यकेगुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-54.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. वैद्यविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-55.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. रोगीकाविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-56.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. औषधविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-57.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. परिचारकविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-58.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. व्याधिसमुद्देशीयाध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#301" class="md-nav__link">
+<span class="md-ellipsis">
+30.1 विरेचनविधिः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-30">Chapter 30: विरेचनविधिः<a class="headerlink" href="#chapter-30" title="Permanent link">&para;</a></h1>
+<h2 id="301">30.1 विरेचनविधिः<a class="headerlink" href="#301" title="Permanent link">&para;</a></h2>
+<p>मुंजिश देकर मलको फुलाय मुलायम कर फिर दस्त कराते हैं तो बहुत जल्द और बद्धत सफाईके साथ दस्त होते हैं और बिमारभी खुशी रहता है ॥</p>
+<p>परंतु इस तरह कहनेवाले हकीमोंको हम निरे वैशाखनंदन ही जानेहें खैर मुसलमान हकीम कहेती कहे, परंतु दो दिनसे पैर अडानेवाले कि, जिन्होंने अच्छीरीतिसे हिकमतके भी पूरे २ प्रंथ नहीं देखे, फिर हमारे यंथ देखना तो उनको मानो एक बडाभारी समुद्रका तैरना है। ऐसे हमारेही हिंदू हकीम हमारी और हमारे शास्त्रोंकी निंदा करते हैं तो हमको उनकी बुद्धिपर अत्यंत शोक होता है कि, देखो जैसे कोई बालक अपने घरमें अमूल्य पदार्थ धरेहुएओंको अंधकार वज्ञ न दीखनेसे तुच्छ मोलके दूसरोंके पदार्थ लेकर अपने मनमें यह विचार करता है कि, ऐसे पदार्थ अमूल्य हमने नहीं देखे और उनकी वो अत्यंत इजत करता है। यदि उसका पिता आदि कोई बडा मनुष्य उसको दीपकका उजेला दिखाकर घरके धरेहुए पदार्थोंको दिखलावे और उनका गुणभी बत- लाबे तो उस लडकेको कितनी खुशीहो और फिर वो दूसरेकी तुच्छ वस्तुओंकी तरफ देखेभी नहीं। क्यों देखे जिसके हाथमें चिंतामणी आगई वो कौडी पैसोंकी तरफ क्यों देखेगा ॥</p>
+<p>इसी दृष्टांतके अनुसार हमारे हिंदूभाई जो हकीमी विद्याके जालमें पडके अपनी अमोल वैद्यविद्याका प्रभाव न जानके इसकी निंदा करते हैं वो उक्त बालकके बतौर हैं;यदि उनको उनके घरकी धरीहुई वस्तु दिखलाई जाय तो अवश्य फिर जो दुरायही और जाहिल नहीं हैं वो इसकी प्रशंसा करते २ थकजावेंगे और उनको यह निश्चय होजावेगा कि, हकीमी और डाक्टरी आदि विद्या हमारी ही उच्छिष्ट (जूठन) है ॥</p>
+<p>उन भोलेभाले भाइयोंको हम इसजगे हिंदी जुलाबकी विधि दिखला. कर कहते हैं कि, हमारे हिन्दी वैद्यकका कायदा ठीकहै कि, अन्य मुल्कके हकीमों का कायदा ?॥</p>
+<p>अब आप देखिये कि, हमारे पृथकू जिसको जुलाब लेनाहो वो प्रथम घृतआदिको पीवे कि,जिस्से देहकी रग रग और नाडीआदि कि जिन्में मवाद भराहै वो अत्यंत चिकनी होजावें । बाद इसके उसरोगीके पसीने निकाले,पसीने निकालनेका यही कारणहै कि,प्रथम घीके पीनेसे उसका देह चिकना होगया फिर जो स्वेदन करा तो जहां २पर मवाद चिकट रहा था वो पसनिके निकालतेही तत्काल सबदेहसे अलग होगया। जैसा स्नेहन और स्वेदनसे मवाद फूलताहै और ढीला पडता है ऐसा आप लाख मुंजिश पिलायाकरों कभी नहीं मवाद मुलायम होगा?इसीसे हमलोगोंमें मुंजिश नहीं देते ॥</p>
+<p>अब पीछे कराई उलटी तो जितना छातींके ऊपर कफ जमा हुआ है वो सब निकलजावेगा यदि इसको विना निकाले जुलाब देवे तो वो कफ नीचे जायकर मंदामि, प्रवाहिका आदिरोग करता है इसी कारण रोगीको बलाबल विचारके रद्द करावे जिस्से ऊपरका भाग साफ होजावे॥</p>
+<p>फिर जुलाबदेना तो वो सब मवाद फुलाहुआ और अलग धरा- हुआ जल्द निकल जावेगा, फिर भी उसको देहमें रहे हुए यवाद साफ करनेको बस्तिकर्म करतेहैं अर्थात् दवाइयोंके रसकी पिचकारी उसकी गुदामें मारते हैं कि, जिस्से रहा सहा बिलकुल मल साफ होजावे । इस प्रकार पूर्ववस्ती और उत्तरबस्ती तथा शिरोबस्ती आदि अनेक प्रकारसे हमारे रोगीको साफ करना लिखाहै ॥</p>
+<p>इसरीतिसे जब वो शुद्ध होजाता है तब नकाहत बहुत आयजातीहै इसके वास्ते फिर बृंहण चिकित्सा द्वारा उसको पुष्ट और बलवान् करने की विधि लिखीहे ॥</p>
+<p>इसप्रकार शुद्ध इए मनुष्यके कदाचित् रोग नहीं होते इसीसे हमारे शास्त्रमें जहां लिखाहै तहां यही आज्ञाहै कि, “येतु संशोधने शुद्धा न तेषां पुनरुद्भवः ”॥</p>
+<p>बाकी संपूर्णविधि इस हमारे बृहन्निघंटुरत्नाकरमें गौर करके देखिये और जिनको जो शंकाहोंवे वो हमसे पूछें हम अपनी बुद्धिके अनुसार उनका समाधान करेंगे-इसीप्रकार प्रत्येक वस्तु हमारे शास्त्रसेही अन्य विलायतवालेंनि लीनीहै कहांतक लिखें ॥</p>
+<p>दुस्तोंकादूसराप्रकार ।</p>
+<p>स्निग्धस्य स्नेहनैःकार्यं स्वेदःस्विन्नस्य रेचनम् ॥</p>
+<p>अर्थ-घृत दुग्धादिक स्नेहद्रव्य करके स्निग्ध मनुष्यको तथा पिंडेष्टि- कादि करके स्विन्न ( अर्थात् जिसके पसीना काढाहो ) ऐसे मनुष्यको दस्त कराने चाहिये ॥</p>
+<p>विनावमनकेदुस्तकरानेयोग्य।</p>
+<p>शरहतौ वसंते च देहशुद्धचैर्विरेचयेत् ।</p>
+<p>अन्यदात्ययिके काले ज्ञोधनं ज्ञीलयेद्बुधः ॥<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">1</a></sup></p>
+<p>अर्थ-शरदऋतुमें और वसंतकालमें मनुष्यके शरीरशुद्धीके वास्ते जुलाब देवे कि, जिस्से देहशुद्धी होकर शरीर उत्तमदीखे। तथा उक्तकालके सिवाय दूसरे कालमें रोग उत्पन्नहोनेसे उसकालमें वैद्य रोगीका अच्छीरीतिसे विचार करके दस्तकरावे तात्पर्य यहहै कि, शरदू और वसंतऋतुमें विना वमनके भी दस्तकरावे, परंतु अन्य ऋतुमें नहीं ॥</p>
+<p>दुस्तकरानेयोग्यरोगी।</p>
+<p>पित्ते विरेचनं दद्यादामोद्धते गदे तथा।</p>
+<p>उदरे च तथाध्माने कोष्ठाशुद्धौ विशेषतः॥</p>
+<p>अर्थ-पित्तके विकारमें. आमवात, उद्रेररोग, अफारा और बद्धकोष्ठ ( मलन उतरे ) इन रोगोंमें वैद्यको विशेषताकरके दस्तकराने चाहिये॥</p>
+<p>दोषदूरकरनेमें विरेचनकी उत्कृष्टता ।</p>
+<p>दोषाःकदाचित्कुप्यंति जिता छंघनपाचनैः।</p>
+<p>येतु संशोधने शुद्धा न तेषां पुनरुद्रवः॥</p>
+<p>अर्थ-कफादिकदोष लंघन और पाचन औषधसे यद्यपि शमन (शांति) हो जातेहैं फिर कालपायकर कुपित होते हैं, परंतु जो दोष वमन विरे- चन आदि संशोधन करके शुद्ध हुये हैं उनदोषोंकी फिर कदाचित् उत्पत्ती नहीं होती अर्थात् संशोधनदारा दोष जडसे नष्ट होजाते हैं ॥</p>
+<p>दुस्तकरानेयोग्यमनुष्य।</p>
+<p>जीर्णज्वरी गरव्यातो वातरकी भगंदरी । अर्जाःपांडूदर-</p>
+<p>ग्रंथिहद्रोगारुचिपीडिताः॥योनिरोगप्रमेहात्तांगुल्मष्ठीह-</p>
+<p>त्रणार्दिताः । विद्वधिच्छर्दिविरुफोटविषूचीकुष्ठसंयुताः॥</p>
+<p>कर्णनासाशिरोवकगुद्मेद्रामयान्विताः । यकुच्छोथोक्षि-</p>
+<p>रोगात्तांः कृमिक्षारानिछार्दिताः॥ श्रूछिनो मूत्रवातात्तां</p>
+<p>विरेकाहाँ नरा मताः॥</p>
+<p>अर्थ-जीर्णज्वर,वत्सनाग विषादिकसे व्याप्त,वातरक्ती, भगंदर,ववा सीर, पांडुरोगी, उदररोगी, गांठकारोगी, हृदयरोग, अरुचि, प्रभेह, योनि- रोग, गोलावाला, तिल्ली, वणरोगी, विद्धि, वमन, विस्फोटक, विषूची<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">2</a></sup> (हैंजा) कोढ कर्णरोग,नासारोग, मस्तकरोग, मुखरोग.गुदारोगी, लिंगमें उपदंशादिकरोग, कलेजेकारोगी, सूजन, नेत्ररोग, कुमिरोग, सोमरोग, क्षारजन्यविकार, वातरोग, शूलरोग और मूत्राघातरोग, इतनेरोगोंसे व्याप्त मनुष्य दस्तकराने योग्यहै अर्थात् इतने रोगवाले मनुष्योंको दस्तकराना</p>
+<p>दुस्तदेनानिषेध। चाहिये।</p>
+<p>बालवृद्धावतिस्निग्धक्षतक्षणिभियान्वितः । शांतस्तृषा-</p>
+<p>र्तःस्थूलश्चगभिणी च नवज्वरी॥नवप्रसूतानारी च मंदा-</p>
+<p>ग्निश्च मदात्ययी। शल्यादितश्च रूक्षश्च नविरेच्या विजानता॥</p>
+<p>अर्थ-बालक, आतिवृद्ध, आतिस्निग्धमनुष्य, उरःक्षतकरके क्षीणमनुष्य, भयकरके युक्त, श्रमित (जोमेहनतकरनेसेथका)है,प्याससेववरायाहुआ, अत्यंतमोटामनुष्य, गर्भिणीस्त्री, नवीनज्वरकरके पीडित, नवप्रसूतास्त्री, मंद्रौंपिवालामनुष्य, मदात्ययरोगी, शल्यकरकेपीडित तथा रूक्ष (निस्तेज) मनुष्य इनको चतुरवैद्य दस्त न करावे [ जो करावे तो वो मूर्खजानना ]</p>
+<p>मृदु मध्य और क्रूरकोष्ठ।</p>
+<p>बहुपित्तो मृदुःप्रोक्तो बहुश्चेष्मा च मध्यमः। बहुवातः ऋर</p>
+<p>कोष्ठो दुर्विरेच्यःसकथ्यते।मृद्रीमात्रा मृदौकोष्ठे मध्यकोष्ठे</p>
+<p>च मध्यमा। कूरे तीक्ष्णामता तज्ज्ञैर्मृदुमध्यमतीक्ष्णकैः॥</p>
+<p>अर्थ-जिस मनुष्यका कोठा अत्यंत पित्तकरके व्याप्तहें वीमनुष्य मदुकोष्ठ (नरमकोठेवाला) जानना।तथा जिसके कोठेमें अत्यंत कफहोवे वो मध्यम कोष्ठका जानना।तथा जिसके कोठेमें अत्यंत वायुहोवे वो मनुष्य क्रूर ( क- ठिन) कोठेका जानना। यह ऋरकोठेवाला दस्त करानेमें दुखदाई है [ अर्थात्,इसको करडी सेभी करडी द्वादेनेपरभी द्स्त नहीं होते ] और जिसका नरमकोठाहै उसको मृदु (नरम) औषधकरके मृदुमात्रादेवे तथा जिसका कोठा मध्यमहै उसको मध्यम औषध करके मध्यम मात्रादेनी। तथा जिसका कोठा कूरहै उसको तीक्ष्ण औषध करके तीक्ष्णमात्रा देनी चाहिये। वो औषध आगेके श्लोकमें कहतेहैं॥<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">3</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">4</a></sup></p>
+<p>मृदुमध्यमादिकोष्ठोमें मृदुमध्यमादिक औषध।</p>
+<p>मटुर्द्राक्षापयश्चंचुतैरुँरपिविरच्यते ॥ मध्यकस्त्रिवृताति</p>
+<p>काराजवृक्षेर्विरिच्यते ॥ कुरःस्नुक्पयसाहेमक्षीरीदंती</p>
+<p>फलादिभिः॥ अर्थ-जिसका नरम कोठाँहै उसको कालीदाख और दूध अंडींक तेलसेही दस्त होतेहैं और जिसका मध्यम कोठाहै उनको निसीथ, कुटकी और अमलतासका गूदा इन तीन औषधोंकरके दस्तहोतेहैं अतएव यही औषध देवे । तथा जिसका कूरकोठाहै उसको थूहरका दूध, हेमक्षीरी ( चौक) जमालगोटा, आदि शब्दसे जलफ इन्द्रायणकी जड सनाय आदि इन करके दस्त करावे, तो दस्तहोंवे. परंतु वैद्यको उचितहै कि, इसमें विप- रीत न करे अर्थात् मृदुकोठेवालेको क्रूरकोठेकी औषध नदेय और क्रूरकोठे- वालेको नम्रकोटेकी न देवे। दस्तोंकीहीनोत्तमादिमात्रा।</p>
+<p>मात्रोत्तमाबिरेकस्य त्रिंशद्रेगैःकफांतिका।</p>
+<p>वेगैर्विं इतिभिर्मध्या हीनोक्ता द इावेगिका ॥</p>
+<p>अर्थ-दस्तके वेग ३० होकर अंतके दस्तमें कफ गिरेतो उत्तम मात्रा जाननी तथा दस्तके २० वेगहोकर कफ निकलेतो मध्यम और दशवेग होनेके उपरांत यदि कफ गिरने लगेतो हीन मात्रा जाननी। यदि दस्त चाहिये जितने होवें, परंतु जबतक कफ नहीं निकले तबतक जुलाब उत्तम नहीं कहलाता, आँवे और कफके निकलनेपरही जुलाबकी तारी फहे।</p>
+<p>दस्तोंमेंकाढेआदिकीमात्राकाप्रमाण।</p>
+<p>द्विपलं श्रेष्ठमाख्यातं मध्यमं च पलंभवेत्।</p>
+<p>पलाई च कषायाणां कनीयस्तु विरेचने ॥</p>
+<p>अर्थ-द्स्तहोनेमें दोपल काढादेनेसे उत्तम द्स्त होतेहें और एकपल देनेसे दस्त मध्यमहोते हैं तथा अर्द्धपल ( दोतोले ) देनेसे दस्त कनिष्ठ होते हैं ॥<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">5</a></sup></p>
+<p>दस्तोंमेंकल्कादिकोंकाप्रमाण।</p>
+<p>कल्कमोदकचूर्णानां कर्षमध्वाज्यलेहतः ।</p>
+<p>कर्षद्वयं पछं वापि वयोरोगाद्यपेक्षया ॥</p>
+<p>अर्थ-कल्क,-मोदक ( लड्डू ) और चूर्ण ये प्रत्येक सहत और घीमें मिलायके, कर्श १ द्स्तहोनेके अर्थ देवे अथवा अवस्था और रोग इनका तारतम्य विचारके दोकर्ष अथवा पलमात्र देने चाहिये॥</p>
+<p>वातपित्तकफमें औषधी।</p>
+<p>पित्तोत्तरे त्रिवृज्जूणं द्राक्षाकाथादिभिःपिवेत्।त्रिफलाका-</p>
+<p>थगोमूत्रैःपिबेद्योपं कफार्दितः ॥ त्रिवृत्सैंधवद्युंठीनां</p>
+<p>चूर्णमम्लैःपिबेन्नरः।वातार्दितो विरेकाय जांगलानांरसेन च॥</p>
+<p>अर्थ-पित्तकी अधिकतामें निसोधका चूर्ण कर दाखके काढेमें मिला- यके देवे, आदि शब्दकरके गुलकंद, गुलाबके फूल, सौंफ, सनाय इत्या- दिकके कांट्रेसे देवे और कफके प्रकोप होनेसे त्रिफलाका काटा और गोमूत्र दोनोंको मिलाय उसमें सोंठ, मिरच, भीपल इनका चूर्ण डालके देवे। तथा जो मनुष्य वायुके कोपसे पीडितहो उसको निसोथ, सेंधा- निमक और सोंठ इनका चूर्णकर नींबूके रससे देना चाहिंये । अथवा जंगली जीवोंके मांसरसके साथ देवे तो दस्तहोय ॥</p>
+<p>अन्यऔषधकर केद्र स्तोंकाविधान।</p>
+<p>एरंडतैछं त्रिफछा काथेन द्रिगुणेन च।</p>
+<p>युक्तं पीत्वा पयोभिर्वा नाचिरेण विरिच्यते॥</p>
+<p>अर्थ-अंडीके तेलसे दूना त्रिफलेका काढा मिलाय दोनोंको एककरके पीवे अथवा उस अंडीके तैलको दूधमें मिलायके पीवेतो बहुत जल्दी दस्तहोवे॥</p>
+<p>ऋतुभेदकरकेदुस्तकीविधि ।</p>
+<p>त्रिवृतांकोटबीजं च पिप्पली विश्वभेषजम्।</p>
+<p>समृद्रीका रसक्षौद्रं वर्षाकाले विरेचनम् ॥</p>
+<p>अर्थ-निसोथ, इन्द्रजौं, पीपल, सोंठ, दाखका रस और सहत इन औषधोंको दस्त होनेके वास्ते वर्षाकालमें देना चाहिये॥</p>
+<p>शारत्कालमें विरेचन।</p>
+<p>त्रिवृहुरालभा मुस्ता शर्करादिव्यचंदनम् ।</p>
+<p>द्राक्षांबुना सयप्टीकं ज्ञीतलं च चनात्यये॥ अर्थ-निसोध, धमासा, नागरमोधा, शकर, उत्तम सपेद चंदन और मुलहटी इनका चूर्ण कर दाखके पानीमें मिलाय शरद कालमें पीवे, तो इस्से दस्तहोंवे। ये दुस्त शीतलहें ऐसा जानना चाहिये॥</p>
+<p>हेमंतऋतुमेंविरेचन।</p>
+<p>त्रिवृतां चित्रकं पाठामजाजींसरलां वचाम्।</p>
+<p>हेमक्षीरी च हेमंते चूर्णमुष्णांचुना पिवेत् ॥</p>
+<p>अर्थ-निसोथ, चित्रक, पाढकी जड, जीरा, देवदारु, वच और चोक. अथवा पीलेदूधका थूहर इनका चूर्णकर गरमजलसे हेमंतऋतु ( अगहन और पौषमास ) में लेवे तो दस्तहोय ॥</p>
+<p>शिशिर और वसंतमें विरेचन ।</p>
+<p>पिष्पली नागरं सिंधु इयामात्रिवृतया सह ।</p>
+<p>लिहेत्सोंद्रिण शिशिरे वसंते च विरेचनम् ॥</p>
+<p>अर्थ-पीपर, सोंठ, सेंधानिमक, विधायरा और निसोध इन औष- धोंका चूर्णकर सहतमें मिलायके शिशिरऋतु और वसंतऋतुमें लेवे तो इस्से</p>
+<p>ग्रीष्मऋतुमें विरेचन। द्स्त होय ॥</p>
+<p>त्रिवृताहार्करातुल्या ग्रीष्मकाळे विरेचनम्॥</p>
+<p>अर्थ-निसोधका चूर्णकर उसमें मिश्री मिलायके द्स्तहोनेके वास्ते योष्म ( गरमीकी ) ऋतुमें सेवन करे तो दस्तहोय ॥</p>
+<p>सुखसे दुस्तहोनेके लिये अभयादि मोदक।</p>
+<p>अभया मरिचं शुंठी विडंगामछकानिच। पिप्पली पिप्प-</p>
+<p>लीमूलं त्वक्पत्रं मुस्तमेव च ॥ एतानि समभागानि दं-</p>
+<p>ती च द्रिगुणा भवेत्। त्रिवृद्षगुणाज्ञया षड्गुणा चात्र</p>
+<p>इार्करा ॥ मधुना मोदकं कृत्वा कर्षमात्रप्रमाणतः । ए-</p>
+<p>कैकं अक्षयेत्प्रातः शीतं चानु पिवेजलम् ॥ तानाद्वीरच्यते</p>
+<p>जंतुर्यावदुष्णं न सेव्यते ॥ पानाहारविहारेषु भवेन्निर्यंत्र-</p>
+<p>णं सदा ॥ विषमज्वरमंदाग्निपांडुकासभगंदरान् ॥ विदा-</p>
+<p>हप्रीइमेहांश्च यक्ष्माणं नयनामयान् ॥ वातरोगं तथा</p>
+<p>ध्मानं मूत्रकुच्छाणि चाइमरीं।पृष्ठपाइवोंरुजघनकटचूद-</p>
+<p>ररुजं जयेत्॥ सततं शीलनादेष पलितानिविनाशयेत्।</p>
+<p>अभयामोदकोह्येतद्रसायनवरास्मृता ॥</p>
+<p>अर्थ-हरड, कालीमिरच, सोंठ, वायविडंग, आवले, पीपर पीपरा- मूल, दालचीनी, पत्रज और नागरमोथा ये दुश औषध समान भागले, तथा दंतीकी जड तीनभागले, निसोथ आठभाग, मिश्री छःभाग इस प्रमाण सब औषधोंके भागलेकर सबका चूर्णकर सहत डाल एकएक तोलेकी गोली बनावे, इसमेंसे एकगोली पातःकाल दस्तहोनेके अर्थ भक्षणकरे ऊपरसे थोडा शीतलजल पीवे और जबतक दस्तहोंवे तब तक गरम पदार्थोंका सेवन न करे तथा पान और भोजन तथा बिहार कहिये परिश्रमादिक इनको सदैव नियमित (परमाणका) करे कि, जिस्से विषमज्वर, मंदामि, पांडुरोग, खांसी, भगंदर, कुछ, गुल्मरोग, बवासीर, गलगंड, अम, उदररोग, दाह, तिल्ली, प्रमेह, राजायक्ष्मा, नेत्ररोग, वातरोग, पेटकाफूलना, मूत्रकृच्छ, पथरीरोग और पीठ पस- वाडे-कमर-ऊरु-जाँघ-उदर की पीडा इन सबरोगोंको दूरकरे । इस मोद- कको अभयादिमोदक कहते हैं। यह अभयादि मोदक निरंतर सेवन करनेसे पलित (सपेदवालोंका होना) दूर होय और कालेबालहो यह अभ- यादि मोद्क उत्तम रसायनरूपहै॥</p>
+<p>द्स्तोंकोसहायकरनेवालेपदार्थ।</p>
+<p>पीत्वा विरेचनं झीतजलेःसंसिच्य चक्षुषी।</p>
+<p>सुगंधं किंचिदात्राय तांबूलं शोलयेवरः॥</p>
+<p>अर्थ-मनुष्यको दस्तकी औषध देकर पश्चात् उसके नेत्रोंमें शीतल ज- लसे छिडके और सुगंधित वस्तु (अतर आदि अर्गजा आदि) सुंघावे तथा बीडा चबावे इत्यादि विधिक करनेसे उत्तम प्रकारके दस्तहोते हैं ॥</p>
+<p>दुस्तहोनेपर रहनेकानियम।</p>
+<p>निर्वातस्थो न वेगांश्च धारयेन्न स्वपेत्ततः ।</p>
+<p>इतिांबु न स्पृश्तेत्कापि कोष्णनीरं पिबेन्मुहुः॥</p>
+<p>अर्थ-दस्त होनेके अनंतर हवामें न बैठे, मल मूत्रका जब २ वेग आवे उसी वक्त त्यागे रोके नहीं, जबतक दस्तहोय तबतक सोवे नहीं[जुला- बमें किसी २ को निदा अधिक आतीहे ] शीतलजलका स्पर्श करे नहीं। दस्तोंमें गरमजल बीच २ में पीतारहे ऐसा करनेसे उत्तम दस्त होतेहैं॥</p>
+<p>दस्तोंमेंनिकलनेवाली वस्तु।</p>
+<p>बलासौषधपित्तानि वायुवांति यथा व्रजेत्।</p>
+<p>रेकात्तथा मलं पित्तं भेषजं च कफो व्रजेत्॥</p>
+<p>अर्थ-वमनकी औषध लेनेसे कफ तथा जो औषध लीनी है वो एवं पित्त और वायु ये पदार्थ जैसे वमनके साथ बाहर गिरते हैं।उसी प्रकार दस्तकी औषध लेनेसे मल-पित्त और जो औषध लीनी है वो एवं कफ ये पदार्थ गुदाके दारा बाहर गिरते हैं ॥</p>
+<p>द्रष्टविरेचनकेअवगुण।</p>
+<p>दुर्विंग्तूस्य नाभेस्तु स्तब्धत्वं कुक्षिशूलता । पुरीष</p>
+<p>वातसंगश्च कंडुमंडलगौरवाः । विदाहो रुचिराध्मानं भ्रम-</p>
+<p>च्छर्दिश्च जायते।</p>
+<p>अर्थ-उत्तम द्स्त न होनिसे इस प्राणीकी नाभिमें स्तब्धता, कूखमें शूल, मल और अधोवायु इनकी अप्रवृत्ति, शरीरमें खुजली तथा चकते ये उत्पन्नहो तथा अंगोंका जडपना, दाह, अरुचि, पेटका फूलना, भ्रम और वमन ये उपदव होते हैं ॥</p>
+<p>जिसकेउत्तमदस्तनहुएहोउसकायत्न।</p>
+<p>तं पुनःपाचनैःस्नेहैःपकासंस्नेह्यरेचयेत्।</p>
+<p>तेनास्योपद्रवायांति दीप्तोग्निर्छघुताभवेत्॥</p>
+<p>अर्थ-जिस मनुष्यको उत्तम जुलाब न हुआहो उसे आरग्वधादि पाचन काढा देकर आमको पचन करावे, फिर उसको स्नेहपान ( घृत- पिलायके ) उसके कोठेको चिकना करके फिर दस्त करावे। ऐसा करनेसे संपूर्ण उपदव दूरहोकर जठरामि प्रदीप्तहोय और अंग हलका होयहै॥</p>
+<p>अत्यंतद्स्तहोनेके उपद्रव।</p>
+<p>विरेकस्यातियोगेन मूच्छांभंज्ञो गुद्स्य च।</p>
+<p>शुरुं कफातियोगः स्यान्मां सधावन संनिभम् ॥</p>
+<p>मेदोनिभं जलाभासं रक्तंचापि विरिच्यते॥</p>
+<p>अर्थ-मनुष्यको बहुत दस्त होनेसे मूच्छा-गुदा (कांचका ) निकल आना और गुदामें पीडा-उपदव होते हैं । तथा कफ अत्यंतगिरे और मांस धुले हुए पानीके समान तथा मद्यके समान अथवा चर्बांके समान तथा जलके समान गुदाके दारा जल और रुधिरभी गिरे है ॥</p>
+<p>अत्यंतदस्तोंकाउपाय।</p>
+<p>तस्य श्रीतांबुभिःसिक्तं श्रीरं तंदुलांबुभिः।</p>
+<p>मधमिश्रेस्तथाशांतैःकारयेद्रमनं मृदु॥</p>
+<p>अर्थ-द्स्त अत्यंत होनेसे मनुष्यके शरीरको शीतल जलकी धारसे भिगोवे तथा चावलके धोवनके जलमें सहत मिलायके पिवावे, तथा नरम वमन करावे तो ऐसा करनेसे अत्यंत दस्तोंकी शांति होय॥</p>
+<p>द्स्तबंदहोनेकाउपाय।</p>
+<p>सहकारत्वचःकल्को दुधासौवीरकेन वा।</p>
+<p>पिष्टो नाभिप्रलेपेन इंत्यतीसारमुल्वणम् ॥ अर्थ-आमकी छालको गौकी छाछमें अथवा सौवीरमें पीस कल्ककर नाभकि ऊपर लेपकरे तो अत्यंत दस्तहोना बंदहाय ॥</p>
+<p>अजाक्षीरं पिबेद्वापि वैकिरंहारिणं तथा। ज्ञालिभिः षष्टिकैः</p>
+<p>स्वल्पं मसूरैर्वापि भोजयेव ॥ आतिः संयाहिभिदिंव्यैः</p>
+<p>कुर्यात्संग्रहणं भिषक् ॥ अर्थ-दस्त बंद होनिवास्ते बकरीका दूध पिवावे। अथवा विष्किर पक्षी<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">6</a></sup> लवाआदिका मांबरस तथा हरिणका मांसरस सेवन करे तथा सांठी वा शाली चावलोंका भात करके थोडा खाय अथवा भसरको सिजायके थोडी खाय और भी अनार आदिशब्दकरके शीतल और माहक ऐसे पदार्थ सेवनकरे कि, जिस्से दस्त बंदहोवे ॥</p>
+<p>उत्तमजुलाबहोनेके उक्षण ।</p>
+<p>लाघवे मनसस्तुष्या मनुलोमगतेनिले।</p>
+<p>सुविरक्तं नरं ज्ञात्वा पाचनं पाययेत्रिज्ञि॥</p>
+<p>अर्थ-उत्तम दस्तहोनेसे देह हलका होजावे, चित्तमें प्रसन्नता अधो वायुका स्वस्थानमें गमन इतने लक्षण होनेसे उस मनुष्यको दस्त उत्त- महुए ऐसा जानना । उसको रात्रिके समय पाचन ( सोंठ अंडिकीजड और धनियां, ये तीन औषधोंका काढा पाचनार्थ देवे )॥</p>
+<p>उत्तमजुलाबहोनेकाफल।</p>
+<p>इन्द्रियाणां बलं बुद्धेःप्रसादो वह्निदीप्तता।</p>
+<p>धातुरूथैर्यं वयःस्थैर्थं भवेद्रेचनसेवनात् ॥</p>
+<p>अर्थ-जुलाबके लेनेसे मनुष्यकी इन्द्रियोंमें बलआवे, बुद्धि प्रसन्नहो तथा जठराामि प्रदीस और धातु तथा अवस्था इनका स्थिरपना होयहै अर्थात् रसादिधातु और आयु बढकर बहुत दिनतक रहे ॥</p>
+<p>जुलाबमें अपथ्य।</p>
+<p>प्रवातसेवा जीताम्बु स्नेहाभ्यंगमजीर्णताम् ।</p>
+<p>व्यायामं मैथुनं चैव न सेवेत विरेचितः॥</p>
+<p>अर्थ-मनुष्य दस्तहोंने उपरांत अत्यंत हवा नखाय तथा शीतल और तैलादिककी मालिस अजीर्णकारी पदार्थ भोजन परिश्रम और मैथुन इनका सेवन न करे॥</p>
+<p>जुलाबमेंपथ्य ।</p>
+<p>ज्ञालिषष्टिकमुद्राद्यैर्यवाग्रं भोजयेत्कृताम् ।</p>
+<p>जांगलैर्विष्किराणां वा रसैः झाल्योदनं हितम् ॥</p>
+<p>अर्थ-द्स्तहोनेके पश्चात् सांठीचावल और मूंग आदिशब्द्से अन्यधा- न्यकी यवागू करके सेवनकरे तथा जंगली जीव (हरीण ससे आदि) का मांसरस अथवा विष्करजीव ( लवा बटेरआदि ) पक्षियोंका और मुरगा इनके मांसरसके साथ चावलका भात सेवन करे॥</p>
+<p>नाराचरस।</p>
+<p>तुल्यं पारदटंकणं समरिचं गंधाइमतुल्यं त्रिभिर्विश्वं च</p>
+<p>त्रिगुणंततो नवगुणं जेपालवीजं क्षिपेत् । खल्वे दंडयु-</p>
+<p>गं विमर्द्य विधिवत्संन्यस्य पर्णे ततः स्वित्रं गोमय वहिना</p>
+<p>स तु भवेन्नाराचनामा रसः ॥ गुंजकप्रमितोरसोहिमजलैः</p>
+<p>संसेवितो रेचयेद्यावत्कोष्णजलं भजेत्खलुनरो भोज्यं</p>
+<p>तु दध्योदनम् ॥</p>
+<p>अर्थ-शुद्धपारा-फुलायाहुआ सुहागा, कालीमिरच ये समान भाग लेवे और शुद्धगंधक तीनोंके समान लेवे तथा सोंठ तीनभाग, जमाल गोटाके बीज नौ भाग इन सबको दोप्रहर खरलकर पत्तेपर निकाल आरने उपलोंकी अग्निपर स्वेदन करे इस रसका नाम नाराचरस है यह एकरत्ती खांडके साथ देवे ऊपरसे शीतलजल पीवे तो दस्तहोय और गरमजल पीनेसे दस्तबंदहोते हैं इसके ऊपर दही भात खाना पथ्य है॥</p>
+<p>द्वितीयनाराचरसः।</p>
+<p>जेपालेन समैःसूतव्योषटंकणगंधकैः । नाराचःस्याद्रसो-</p>
+<p>माषमात्रः सपिंः सितायुतः ॥ इंतिसंग्रहमानाहमामशूळं</p>
+<p>तथाज्वरम् । वेलाज्वरं विरेकेण शतिलांबुनिषेवणम् ॥</p>
+<p>अर्थ-जमालगोटा, पारा, सोंठ, कालीमिरच, सुहागा, गंधक ये समा- नभागलेकर एकत्र करके खरलकरेतो यह नाराचरस सिद्धहोवे इसमेंसे६ रत्ती रस खांड और घीके साथ देवे तथा ऊपर शीतल जल पिवावे तो मल- संग्रह अनाहवायु (अफारा) आमशूल, बेलाज्वर इनका दस्तहानेसे नाश करे है ॥</p>
+<p>इच्छाभेदीरसः ।</p>
+<p>शुंठीतीक्ष्णरसेन्द्रटंकणवलिःप्रोक्तःसमंतात्रिधा कुंभीवी-</p>
+<p>जयुतं विमर्च सभवेदिच्छाविभेदीरसः । वछंशर्करया</p>
+<p>युतन चुलुकं पुंसःसुखं रेचयन्निःशेषं मलदोषमेषविनिहं</p>
+<p>त्युचेर्यथेभं हरिः ॥</p>
+<p>अर्थ--सोंठ, कालीमिरच, पारा, सुहागा, गंधक ये समानभागले उसमें जमालगोटा तिगुना डालके खरलकरे इसको इच्छाभेदी रस कहते हैं इस</p>
+<p><em>Scan pages 219–230 of the <a href="https://archive.org/details/b30094884_0001">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p220-1">
+<p>माटीका गोला टिकिया आदि करके।&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>उद्ररोगीको दस्तकरावे ये प्रथम कह आये हैं, परंतु विशेषता दिखानेको यहांपर फिर कंहाहै।&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>देखों हैजामें दस्त करना स्पष्ट लिखाहै, परंतु यह लोकविरुद्ध होनेसे वैद्यको वर्जितहै।&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>तथा मंदामिवालेको भी वैद्य दस्त न करावे कारण कि, रहीसही जो जठरामि है, वोभी दस्त करानेसे शांति होजाती है। ३ कांच, कांटा, सुई, न ख, इत्यादिक शरीरमें रहनेसे जो दुःखी होताहै उसे शल्यार्दित जानना ।&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>आँव ये नाभिके चारों तरफ लिपटी है और ऊपरसे बडाभारी मलका लपेटा लगाहुआ है. जब यह प्राणी दुस्तकी दवाई लेताहै तो ऊपरके मलके लपेटेमेंसे थोडाबहु- तमल निकलताहै, परंतु जब आँव निकलनेको होती है तब इसप्राणीके नाभिके चारोंतर- फ थोडा बहुत मरोडा होने लगता है उस समय जानना कि, अब आम निकलेगी ।&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>कचे जों अथवा भुनेजवोंको कूट उसमें पानी डालके उस पात्रका मुख बंदकर तीनदिन धरा रहनेदे तो सौवीर बनकर तय्यारहो इसीप्रकार गेहूंका भी बनायलेना ।</p>
+<p>टीकाकारोंने दस्त बंद करनेका विषय होनेके कारण, सैवीर ज्ञब्दकरके कांजीलेना ऐसा कहाहै । उसकांजी बनानेकी विधि इस प्रकार है कि, एकमिट्टीका पात्र लायके उसके भीतर सरसोंका तेल चुपडदेवे फिर उसमें निर्मल जल भरके राई, जीरा, सैंधानिमक, हींग, सोंठ, हलदी, इन छः औषधोंका चूर्ण तथा भातसहित पेज, कुल्थीकाकाढा और थोडे बांसके पत्ते ये सब वस्तु उसपात्रमें डाले तथा घकि तले हुये उडदके बडे दस पांच उसमें डाले, उसका मुख बंदकर तानदिन धरा रहनेदे जब उसमें खटाईकी वास आने लगे तब जानेकी कांजी बनकर तयार होगई।&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-31.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 29. वमनविधिः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+29. वमनविधिः
+</div>
+</div>
+</a>
+<a href="chapter-33.html" class="md-footer__link md-footer__link--next" aria-label="Next: 31. अथ बस्तिप्रकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+31. अथ बस्तिप्रकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

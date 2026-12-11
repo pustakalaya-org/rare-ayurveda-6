@@ -1,0 +1,1958 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094884-0001-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>अनुकमणिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Br̥hannighaṇṭuratnākara (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+बृहन्निघण्टुरत्नाकरः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ मूत्रपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ कालज्ञानमाह
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. स्वरूपपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. जठररोगज्ञानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. देशलक्षणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. मानकोष्ठकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. औषधंसेवनप्रमाणाद्यः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. युक्तायुक्तविचारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. औषधलानेकाप्रकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. द्रव्यपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. औषधग्रहणमें संकेत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. औषधभक्षणमेंकाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ओषधिप्रतिनिधि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. रसविशेषविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. रसभेदवर्णन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. द्रव्योंकेगुणागुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. दीपनादिद्रव्योंकेगुणागुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. औषधोंकेगुणवीर्यादिकथन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. पश्चकषायविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. पंचकषायसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. यूषपेयादिकल्पना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. चूर्ण-गुटिकादिकल्पनाविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. उष्णोदकविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. धन्वन्तरिभागनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. स्नेहपाकाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. तैलादिस्नेहसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. स्नेहनविघि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. स्वेदविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. वमनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. विरेचनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. अथ बस्तिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. उत्तरबास्तिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. नस्यविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. धूमपानविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. गंडूष-कवल और प्रतिसाधारण-विधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. नेत्ररोगचिकित्साविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. संधानादिसाधनविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. सुरादिकल्पनाविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. भूमिप्रविभागविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. द्रव्यसंग्रहणीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. संशोधनसंशमनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. द्रव्यविशेषविज्ञानीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. हिताहितीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. चिकित्साखण्डप्रारम्भः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. चिकित्सानिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. चिकित्सापादनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. वैद्यवर्णनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. दशप्राणायतनीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. वैद्यकोपालनीयातियम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-52.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. कलियुगियावैद्योंकासिद्धान्त
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-53.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. उत्तमवैद्यकेगुण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-54.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. वैद्यविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-55.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. रोगीकाविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-56.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. औषधविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-57.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. परिचारकविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-58.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. व्याधिसमुद्देशीयाध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुकमणिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">अनुकमणिका<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">अनुकमणिका<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>बहन्निघंदुरताकर-तीसरेभागकी अनुकमणिका।</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>प्रष्ठांक.</p>
+<p>मंदाग्निवाले आदिके मूत्रके वर्ण</p>
+<p>अथ मूत्रपरीक्षा।</p>
+<p>गरमा आदिकारणोंसे मुत्रके विकारादि८६० म्त्रपरीक्षाकासमय ....</p>
+<p>643</p>
+<p>रक्तपित्तके मूत्रका वर्ण .... प्रथम धारत्यागकर मूत्रपरीक्षाकीआज्ञा „</p>
+<p>अतिरुधिर वृद्धिमें मूत्रके चिह्न वात पित्त कफ और मिश्रित मूत्रकी</p>
+<p>भाषासे मूत्रपरीक्षाका विस्तार कथन</p>
+<p>189</p>
+<p>परीक्षा</p>
+<p>मूत्ररंग जाननेके चक्र</p>
+<p>682 तथा</p>
+<p>पीले रंगके छः भेद अजीर्ण रोगीके मूत्रकी परीक्षा ....</p>
+<p>648</p>
+<p>हरित और कुष्ण वर्णके भेददर्शक यंत्र ८६३ दंदज और संनिपातज मूत्रकी परीक्षा</p>
+<p>रक्तवर्णके भेद .... तृणसे तेलकी बूंद डालकर परीक्षा</p>
+<p>श्वेतवर्णके भेद .... तेलविंदुसे साध्यासाध्य परीक्षां....</p>
+<p>244</p>
+<p>मूत्रकी पकापकद्शा प्रदर्शक यंत्र</p>
+<p>८६४ तेलबंदके फैलनेसे रोगीकी परीक्षा</p>
+<p>स्वच्छता नैरोग्यप्राणीके मूत्रके चिह्न</p>
+<p>रसूव ( ऊर्ध्व मध्य अधोभागस्थ ) मूत्रसे सुसाध्यरोगीकीभी मृत्यु....</p>
+<p>पूर्वोक्त पाकद्शाका चक परीक्षान्तर आरोग्यलक्षण</p>
+<p>245</p>
+<p>डाक्तरी मतानुसार प्रेतदोषके लक्षण ....</p>
+<p>मूत्रकी परीक्षा। भूतबाधाके लक्षण ....</p>
+<p>आरोग्यावस्थामें मूत्रपरीक्षा साध्यके लक्षणान्तर ....</p>
+<p>684</p>
+<p>मूत्रमें मिश्रित वस्तुका नकसा.... वातादिकीदूसरी परीक्षा</p>
+<p>633</p>
+<p>240</p>
+<p>मत्र निकलनेकी रीति प्रकारान्तरसे मूत्रपरीक्षा....</p>
+<p>मत्रका प्रमाण ....</p>
+<p>186 यूनानीमतानुसार मूत्रपरीक्षा ।</p>
+<p>मूत्रका रंग</p>
+<p>153 रोगपरीक्षामें मूत्रऔरनाडीपरीक्षाको</p>
+<p>मूत्रकी गंध</p>
+<p>मूत्रका सवाद मुख्यत्व</p>
+<p>646<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup></p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>आर्त्तवपरीक्षा।</p>
+<p>तथा राद्धआत्तवके लक्षण ....</p>
+<p>तथा आर्त्तवके यथार्थ अप्रवृत्तिके दोष</p>
+<p>यामलका प्रमाण</p>
+<p>503</p>
+<p>स्पर्शपरीक्षा</p>
+<p>मलपरीक्षा।</p>
+<p>वातादिसे स्पर्शके लक्षण वातपित्तादिसे मलके चिह्न</p>
+<p>662</p>
+<p>603 पित्तवात और कफ पित्तजन्य मलके</p>
+<p>त्वचाका स्पर्शगग</p>
+<p>थर्मामेटर लगानेकी विधि चिह</p>
+<p>803</p>
+<p>163</p>
+<p>प्लैक्सीमेटर यंत्र त्रिदोषजन्य मलके चिह्न</p>
+<p>664</p>
+<p>स्टिथसकोप यंत्र जीर्ण मलके लक्षण .... क्षीण दोष और जलोदरवालेके</p>
+<p>अवस्थापरीक्षा ....</p>
+<p>जातिपरीक्षा मलके लक्षण</p>
+<p>165 क्षयादिमें मलके लक्षण ....</p>
+<p>कालज्ञानम्। वातादिदोषजन्यमलके चिह्न ....</p>
+<p>कालको मुख्यत्व</p>
+<p>660 आमादि रोगके कारण मलके लक्षण</p>
+<p>296</p>
+<p>सृष्टि संहार और पालनमें कालका मुख्यत्ष वातादि मूत्रके लक्षणांतर</p>
+<p>कथन असाध्य आदिसे मलके चिह ....</p>
+<p>छः महनि पूर्व मृत्युजाना जाय है यह</p>
+<p>मुखपरीक्षा।</p>
+<p>कथन वातादिसे मुखका स्वाद</p>
+<p>उत्पन्न संहार और सुप्तावस्थामें कालको</p>
+<p>305 डाक्तरी मतानुसार मुखपरीक्षा....</p>
+<p>मख्यत्व कथल</p>
+<p>देव नागादिकोंका कालसे नाश</p>
+<p>जिह्वापरीक्षा।</p>
+<p>ब्रह्मदेवका मरणत्वसे कालको मुख्यत्व ” वातादिदोषसे जिह्वाके लक्षण ....</p>
+<p>01013</p>
+<p>मनुष्यको मरणत्वकथन डाक्तरीमतसे परीक्षा .... ....</p>
+<p>666</p>
+<p>203</p>
+<p>वर्षांशीतादिकालके रूप ....</p>
+<p>शब्दुपरीक्षा।</p>
+<p>वृक्ष बीज और स्त्रीको प्रस्तित्व वातादि दोषसे स्वरके लक्षण ....</p>
+<p>203</p>
+<p>कथन</p>
+<p>कालमें कर्मको मुख्यत्व</p>
+<p>नेत्रपरीक्षा।</p>
+<p>कालाभिकी चर्तुविधवांच्छा वातजन्यनेत्र</p>
+<p>660</p>
+<p>षट्चकादिका कथन पित्तकफजन्यनेत्र</p>
+<p>तत्रादौषट्चकाण्याह दंद्रज और सन्निपातजन्य</p>
+<p>मतांतर डाक्तरीमतानुसार इाब्दपरीक्षा....</p>
+<p>669</p>
+<p>षोडशाधार डाक्तरीमतसे नेत्रपरीक्षा</p>
+<p>त्रिलक्ष्य .... असाध्य लक्षण</p>
+<p>669</p>
+<p>स्तम्भादिकथन</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>नेत्रोंकी विकृति प्राण पवनकी संख्या कथन ....</p>
+<p>बालोंकी विकृति आत्मा अंत्तरात्मा और परमात्मा</p>
+<p>195 प्राण पवनको निकलनेके पश्चात्</p>
+<p>देहके अवयव कियाकी विपरीतता देहको शून्यत्वकथन</p>
+<p>गिरकर न उठनेकी वैकृति स्वरोदयकामत ....</p>
+<p>उत्तान शयनादिकी विकृत्ति सूर्य और चंद्रमार्गसे उद्यास्तकाफल</p>
+<p>श्वासकी विकृति</p>
+<p>निद्रा जागरण और बोलनेकी विकृति ” पक्षमें होनहार मृत्युका ज्ञान</p>
+<p>699 शीघ्र मृत्यु होनेका ज्ञान</p>
+<p>होठोंका चाटना आदि ....</p>
+<p>699</p>
+<p>रोमकूपोंसे रूधिर निकलना .... चंद्र सूर्यके गमनका कम ....</p>
+<p>वाताष्ठीलाका फल पंचभूतात्मक दीपकी रक्षा आयुहीनके लक्षण</p>
+<p>अतिसारादि उपद्रव<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">2</a></sup></p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>वृक्त द्वारा परीक्षा .... रसज्ञानमें शंका समाधान ....</p>
+<p>308</p>
+<p>तिलक (क्लोम) की विकृति .... मुखमें तीन उंगली न जानेका फल</p>
+<p>आंतोकी परीक्षा .... चंद्रादिककी छाया आदि न दीखनेका फल</p>
+<p>वालकोंकेरोगकीपरीक्षा। स्नानमें प्रथम छाती आदि सूखनेका</p>
+<p>बालकोंके रोग ज्ञानको दुर्घटत्व .... ९१६</p>
+<p>8019 कानोंकी विपरीततादि</p>
+<p>बालकोंको दयाके पात्र कथन .... ??</p>
+<p>बालकको यत्नमें असावधानी करने- भोजनादिककी विपरीतता पहुचे न देखने आदिका फल</p>
+<p>वाले वैद्यको पापीयत्व कथन .... ९१७ रोमांच और नख उखरनेका फल</p>
+<p>धायसे प्रष्णद्वारा बालकोंके रोगकी अरिष्टोंको मृत्युसूचकत्व कथन</p>
+<p>परीक्षा ....</p>
+<p>306</p>
+<p>परीक्षा करनेमें आज्ञा और परीक्षाविधि ” मर्ख प्राणीको अरिष्टोंका अयाह्यत्व अरिष्टका परिपाक</p>
+<p>संनिपातादि परीक्षा.... .... ९१८ वैद्यको आरिष्टज्ञानकी मुख्यता</p>
+<p>वस्त्रपरीक्षा। अरिष्टकी शांति ....</p>
+<p>909</p>
+<p>वातादिकी वस्त्रद्वारा परीक्षा</p>
+<p>छायापुरुष।</p>
+<p>दीर्घ रोग और मरणासन्नेक वस्त्रकी छाया पुरुष द्वारा काल ज्ञान कथन</p>
+<p>329</p>
+<p>परीक्षा एकांतमें छायासाधन ....</p>
+<p>देशपरीक्षा। मंत्रकथन</p>
+<p>अनूपदेशलक्षण.... कालपुरुषका स्वरूपद्र्शन</p>
+<p>अन्पदेशके भेद</p>
+<p>820 दोवर्षमें त्रिकालज्ञत्व .... ....</p>
+<p>890</p>
+<p>जांगल देशके लक्षण .... निरंतर अभ्यासका फल</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>प्रष्ठांक. त्रसरेणुसंज्ञा</p>
+<p>अनुक्त कालादिकोंकी योजना ....</p>
+<p>विशेष कथन परमाणुके लक्षण</p>
+<p>838</p>
+<p>औषधके हीन वीर्य होनेमं प्रमाण वंश्यादिकोंके परिमाण</p>
+<p>उक्तानुक्त द्रव्यका त्याग और यहण मासेकापरिमाण</p>
+<p>देशमेद्करके औषधोंके भेद .... ज्ञाण और कोलका परिमाण</p>
+<p>934</p>
+<p>औषधी लानेका प्रकार कर्षका परिमाण</p>
+<p>९२४</p>
+<p>ऋतुविशेष करके रोगविशेषोंपर अर्धपल तथा पलका परिमाण ....</p>
+<p>औषध लेनेका काल प्रसृतिसे आदिलेमानिका पर्यंतका</p>
+<p>औषध विशेषका अंग महण .... परिमाण</p>
+<p>338 प्रस्थ और आहकका परिमाण....</p>
+<p>पक पदार्थोंका फिर पक करनेमें दोष ९३७</p>
+<p>924</p>
+<p>द्रव्योंकी परीक्षा द्रोणसेलेकर द्रोणी पर्यंतका परिमाण</p>
+<p>वाराहीकंद संचर और सेंधव इनकी परीक्षा” खारीका प्रमाण भारका और तुलाका परिमाण....</p>
+<p>सुवर्णमाक्षिक तथा रौप्यमाक्षिककी परीक्षा”</p>
+<p>१२६</p>
+<p>जिलाजीतकी परीक्षा मुखवोधार्थ उक्तमानका संग्रह ....</p>
+<p>कपूरइलायची और चंदनकी परीक्षा परिभाषाके मतभेदकी ऐक्यता....</p>
+<p>९३८</p>
+<p>रक्तचंदनकी परीक्षा पतलीगीली और शुष्क औषध इनके</p>
+<p>देवदारु और सरलकी परीक्षा .... योगका मान</p>
+<p>326</p>
+<p>दारुहलदी और जायफलकी परीक्षा दूध आदिपतली वस्तुनापनेकी युक्ति</p>
+<p>दाखकी परीक्षा कलिंग, मागध और गौड़देशके मासे-</p>
+<p>खांड और जहदकी परीक्षा की संजा</p>
+<p>9.39</p>
+<p>स्वभावसे हितकारक द्रव्य सुश्रुत और चरक तथा गौडदेशका मान”</p>
+<p>शिम्बीधान्यमें उत्तम औषधतोलनेमें मागध परिभाषाके</p>
+<p>828 वजनका उदाहरण ....</p>
+<p>उत्तम फल</p>
+<p>पत्रफल और कंद इनजाकोंमें उत्तम प्रथम औषधके नामानुसार योगकी संज्ञा कथन</p>
+<p>मुग पक्षी और मछली इनमें उत्तम ९४०</p>
+<p>930 अत्यंत और थोडी औषध देनेको निष्फलत्व”</p>
+<p>हरिणोंके भेद तथा</p>
+<p>जल दूध घृत तेल इक्षु विकार इनमें उत्तम भक्षणरूप मात्राका आनियम ....</p>
+<p>स्वभावसे अहितकारी द्रव्य औषध सेवनका प्रमाण कलिंग परिभाषाकर</p>
+<p>संयोगविरुद्ध के कथन</p>
+<p>932</p>
+<p>औषध ग्रहणमें संकेत .... ....</p>
+<p>989 कलिंग परिभाषाका वजन</p>
+<p>अंतः संमार्जन और बहिः संमार्जनमें कृष्णात्रेयका वजन</p>
+<p>माह्य</p>
+<p>९४२ औषधोंका युक्तायुक्त विचार</p>
+<p>औषधभक्षणमें काल....</p>
+<p>559</p>
+<p>पृष्ठांक.</p>
+<p>विषय</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>९४३</p>
+<p>मधुररसकी द्रध्य (मधुरवर्ग).... द्वितीयकाल</p>
+<p>949</p>
+<p>. 177</p>
+<p>अम्लवर्ग त्तीय काल</p>
+<p>. 688 चतुर्थ काल</p>
+<p>लवण वर्ग पंचम काल</p>
+<p>कटक वर्ग</p>
+<p>9:50 औषधकी प्रतिनिधि ....</p>
+<p>तिक्तवर्ग अप्रधानकी प्रतिनिधिलेना प्रधानकी</p>
+<p>कषाय वर्ग नहीलेना</p>
+<p>रसोंके संयोगसे भेद वर्णन</p>
+<p>९६१</p>
+<p>पद्यद्वारारसोंके भेद वर्णन रस विशेषविज्ञानीयाध्यायः।</p>
+<p>एक रसके भेदका उदाहरण</p>
+<p>९६२ आकाझादिमें शब्दादिककी योजना कहकर</p>
+<p>दोरसके भेद</p>
+<p>आप्यरसकी उत्कृष्टता कथन ९५१</p>
+<p>तीन रसकेभेद ....</p>
+<p>983 आप्यरसंकेछः भेद .... ९५२</p>
+<p>चार रसके भेद.... छः रस</p>
+<p>पांच रसके भेद....</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>प्रष्ठांक.</p>
+<p>विषय.</p>
+<p>योगवाही द्रव्य ....</p>
+<p>9.08 ज्ञीतगुण</p>
+<p>वीर्य .... उच्णगुण</p>
+<p>उष्ण ज्ञीत वीर्योंके गुण.... स्थलगुण</p>
+<p>अन्यच .... सूक्ष्मगुण</p>
+<p>9.04</p>
+<p>विपाक .... द्रवगुण....</p>
+<p>विपाकके गुण .... शुष्कगुण</p>
+<p>प्रभाव .... आज्ञकारीद्रव्य....</p>
+<p>356</p>
+<p>औषधोंके प्रभावमें अचिंत्यत्व कथन ९७६ मंदगुण</p>
+<p>औषधको हेतुद्वारा परीक्षाका निषेध मृदु और कर्कशगुण</p>
+<p>रसवीर्य विपाकको अन्योन्यनाज्ञकत्व दीपन औषधकेगुण</p>
+<p>पंचकषायाः । पाचनादि औषध</p>
+<p>स्वरस संशमन औषध</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>पृष्ठांक. चावल धोनेकी किया ....</p>
+<p>जलमें द्रव्यका वजन ....</p>
+<p>963</p>
+<p>अनुक्तप्रमाणमें युक्ति .... .... अवलेहकल्पना चूर्णविधि</p>
+<p>स्नेहपाकमें दूधडालनेका नियम</p>
+<p>वृन्दका प्रमाण चूर्णमें गुडादि डालनेका नियम</p>
+<p>968</p>
+<p>स्नेहमें पांचसे अधिक द्रव्योंमें परिमाणकी अनुपानकेवल औषधका देहमें फैलना</p>
+<p>युक्ति</p>
+<p>994 भावनाविधि</p>
+<p>जलद्वारास्नेहपाकमें कल्कका परिमाण ” उष्णोदकविधि</p>
+<p>964</p>
+<p>द्धदही रसजारणमें कल्कका परिमाण ?? बटक (गोली)</p>
+<p>केवल काथद्वारा स्नेहसाधनमें परिणाम” वटक कल्पनामें मतभेद और सिता</p>
+<p>कल्कद्रव्य पुष्प होवे तो उसका प्रमाण” आदि मिलानेकाउपकम....</p>
+<p>कल्कादिकोंका स्नेहमें डालनेका कम चूर्णका पाकनिषेध</p>
+<p>९८६</p>
+<p>गंधद्रव्याणि अथानुवटिकाविधि</p>
+<p>स्नेहपाकपरिज्ञा न रसूचर्ण</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>स्वेद्कर्मवर्जित मनुष्य चर्बीयोग्य</p>
+<p>अल्प पसीने काढने योग्यस्थल.... १०१० मज्जा ( हड्डीका तेल )</p>
+<p>अत्यंत पसीने निकालनेके दोष स्नेहपानकाल</p>
+<p>2003</p>
+<p>उक्तचार प्रकारके स्वेदोमें तापसंज्ञक म्नेहकीस्थलविशेषमें योजना ....</p>
+<p>स्वेद्के लक्षण .... स्नेहके पृथक अनुपान</p>
+<p>उष्णसंज्ञक स्वेदके लक्षण .... १०११ भातके संग स्नेह देने योग्य ....</p>
+<p>उपनाहसंज्ञक स्वेदके लक्षण .... १०१२ यवागको सद्यः स्नेहकारित्व</p>
+<p>दूसराप्रकार तथा महाज्ञाल्बण प्रयोग ” धारोष्ण दुग्धसे तत्कालधातु उत्पन्न</p>
+<p>द्रवसंज्ञक स्वेद्के लक्षण .... १०१३</p>
+<p>.... 2008</p>
+<p>होना ....</p>
+<p>स्वेदकी समाप्ति मिथ्योपचारसे जिसको स्नेह न पचे</p>
+<p>.... 8088</p>
+<p>पसीने निकालनेके अनंतर उपचार</p>
+<p>उसका यतन .... दूसरायत्न ....</p>
+<p>वमन। स्नेह न करके पित्तकोपहो त्षालगे उसका</p>
+<p>वमनमें ऋतुप्रधान</p>
+<p>.... 2024</p>
+<p>उपाय</p>
+<p>वमन योग्य मनुष्य वर्जित स्नेही मनुष्य</p>
+<p>.... 2004</p>
+<p>वमनके अयोग्य मनुष्य उत्तम स्नेहके लक्षण ....</p>
+<p>वमनअयोग्य अधिक स्नेह पानके उपद्रव .... १००६</p>
+<p>रद्द करनेमे विहित पदार्थ रूक्षको स्निग्ध करना और स्निग्धको ”</p>
+<p>वमनमें हितकारी पदार्थ</p>
+<p>.... 2020</p>
+<p>रूक्षकरनेका प्रकार</p>
+<p>वमनमें काढेका प्रमाण स्नेहसेवनकां फल ....</p>
+<p>वमनमें काढा पीनेका प्रमाण .... स्नेहसेवनके नियम</p>
+<p>वमन विषयमें कल्कादिकोंका प्रमाण मद कर कोष्ठवालेको स्नेह सेवनका</p>
+<p>वमनके उत्तम मध्यम कनिष्ठवेग</p>
+<p>समय .... १००७</p>
+<p>वयन विरेचन आदिमें प्रस्थका प्रमाण१०१८ स्नेहव्यापत्तीका यत्न</p>
+<p>कफ पित्त और वातहारक औषधी</p>
+<p>स्वेद्विधि।</p>
+<p>वातादि दोषोंके निकालनेको पृथक् २ स्वेद्को चतुर्विधत्व</p>
+<p>औषधा .... दोषोंकी तारतम्यतासे स्वेदविधि</p>
+<p>वमन करते समय बाह्योपचार १०१९ रोगविज्ञेषमं स्वेदाविधि .... १००८</p>
+<p>दुष्ट वमन होनेके उपद्व .... पसीने काढने योग्य मनुष्य</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>दस्त होने पर रहनेके नियम वमनसे नेत्रोंमें विकार होनेका यतन ” वमन करते २ ठोडी स्तंभित होगई हो</p>
+<p>दुस्तोंमें निकलनेवाली वस्तू .... १०३१</p>
+<p>उसका उपचार</p>
+<p>दुष्ट विरेचनके अवगुण वमन करते २रहमें रुधिर आनेलगे उसका</p>
+<p>जिससे उत्तम दस्तनहुएहों उसका यतन ”</p>
+<p>उपचार</p>
+<p>अत्यंत दस्तहोनेके उपद्रव अत्यंत वमनकें होनेसे प्यासलगे</p>
+<p>अत्यंत दस्तोंका उपाय .... १०३२</p>
+<p>उसकायत्न ....</p>
+<p>दुस्त बंद होनेका उपाय .... उत्तम वमन होनेके लक्षण .... १०२१</p>
+<p>तथा उत्तम वमन होनेके पश्चात् पथ्य</p>
+<p>उत्तम जुलाब होनेके लक्षण .... १०३३ उत्तम वमगका फल</p>
+<p>उत्तम जुलाब होनेका फल वमनकर्भमें निषिद्ध पदार्थ .... १०२२</p>
+<p>जुलाबमें अपथ्य ....</p>
+<p>जुलाबमें पथ्य ....</p>
+<p>अथ रेचनाधिकार।</p>
+<p>नाराचरसः ....</p>
+<p>.... १०३४ स्निग्ध स्विन्नको रेचन देना .... ”</p>
+<p>दितीय नाराचरसः .... .... दस्तोंका दूसरा प्रकार</p>
+<p>.... १०२४</p>
+<p>इच्छाभेदी रसः विना वमनके दुस्तकराने योग्य</p>
+<p>दितीय इच्छाभेदीरस ....</p>
+<p>.... 2034 दस्तकराने योग्य रोग .... १०२५</p>
+<p>बस्तिप्रकरणम् । दोष दूर करनेमें विरेचनको उत्कृष्टता दुस्तकराने योग्य मनुष्य ....</p>
+<p>बस्तीके दोभेद .... दस्त देना निषेध .... १०२६</p>
+<p>प्रकारांतर मृदु, मध्य, और क्रूरकोष्ट ....</p>
+<p>प्रथम अनुवासन बस्ती</p>
+<p>.... १०३६</p>
+<p>अनुवासनबस्तीयोग्य प्राणी म्दुमध्यमादिकोष्टोंमें मृदु मध्यमादिक</p>
+<p>औषध</p>
+<p>0509 ....</p>
+<p>अनुवासनअयोग्यपुरुष दुस्तोंकाहीनोत्तमादि मात्रा ....</p>
+<p>बस्तीका मुखस्थापन विषयमें सुवर्णादि- द्स्तोंमें काढे आदिकी मात्राका प्रमाण ”</p>
+<p>कोंकी नली .... दस्तोंमें कल्कादिकोंका प्रमाण १०२८</p>
+<p>रोगीकी अवस्थानुसारनलीकाप्रमाण १०३७ वात पित्तकफमें औषधी</p>
+<p>नलीके छिद्रका प्रमाण .... अन्य औषध करके दुस्तोंका विधान ”</p>
+<p>बस्ती किसके आंडोकी बनावे ऋतु भेद करके दस्तकी विधि</p>
+<p>वणबस्तीका प्रमाण .... १०३८ शरदकालमें विरेचन .... १०२९</p>
+<p>बस्तीके गुण</p>
+<p>प्रष्ठांक.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>निरूहबस्तीकी बिधि। बस्ती देनेका प्रकार .... पिचकारी लगानेमें काल</p>
+<p>.... 2080</p>
+<p>निरूहबस्तीको अनेकबिधत्ववर्णन मात्राका प्रमाण</p>
+<p>निरूहबस्तीके दूसरे नाम</p>
+<p>निरूहबस्तीमें काढेआदिका प्रमाण वाङ्मात्राका प्रमाण पिचकारी लगानेके पश्चात् किया</p>
+<p>2085</p>
+<p>निरूहबस्ती अयोग्य .... १०५१</p>
+<p>निरूहबस्ती योग्य पुरुष .... उत्तम बस्ती होनेके गुण</p>
+<p>निरूह बस्ती देनेका प्रकार स्नेहका विकार दूर होनेमें उपाय</p>
+<p>निरूहको बाहर लानेवाली औषध १०५२ वातादि दोषोंमें पिचकारी मारनेका</p>
+<p>निरूहबस्ती उत्तम होनेके लक्षण</p>
+<p>.... 2082</p>
+<p>जिसको उत्तम नहुई हो उसके लक्षण वस्तीके गुण ....</p>
+<p>बिषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>पृष्ठांक. वयोनुमानकरके मात्राका प्रमाण १०५८</p>
+<p>पक्षघातादि रोगोंपर नस्य .... १०६६ उत्तरबस्तीकी योजना कैसे करावे</p>
+<p>प्रतिमर्शनस्यकी दो बिंदुरूपमात्रा स्त्रियोंकेवस्ती देनेका प्रमाण ....</p>
+<p>बिंदुसज्ञकं मात्रा .... बालकोंके बस्तिदेनेके विषयमें प्रमाण१०५९</p>
+<p>प्रतिमईा नस्यका समय.... १०६७ स्त्री और बालकोंके बस्तिदेनेमें स्नेहकी</p>
+<p>प्रतिमर्श द्वारातृप्त हुएके लक्षण</p>
+<p>प्रतिमर्शके योग्य .... .... मात्रा शोधन द्रव्यकरके बस्तीका विधान</p>
+<p>क्समयपरसपेदवाल होनेपरनस्य</p>
+<p>2086 उत्तम उत्तरबस्ति होनेके लक्षण १०६०</p>
+<p>नस्यकी विधि .... गुदामें फलवतींकी योजना ....</p>
+<p>नस्यके ग्रहणमें आज्ञा....</p>
+<p>नस्यसंधारणका प्रकार .... १०६९</p>
+<p>नस्यविधि।</p>
+<p>नस्यकर्ममें वर्जितवस्तु ....</p>
+<p>नस्यमें शुद्धादिभेद .... .... नस्यके नाम और भेद</p>
+<p>उत्तमशुद्धीके लक्षण ....</p>
+<p>.... 2000</p>
+<p>हीनशुद्धीके लक्षण .... नस्यका काल .... .... १०६१</p>
+<p>अतिशुद्धीके लक्षण .... नस्यका निषेध ....</p>
+<p>हीनशुद्धचादिमें चिकित्सा .... नस्यकर्ममें योग्य अथोग्य मनुष्य</p>
+<p>अतिस्निग्धके लक्षण .... रेचक नस्यका विधान .... १०६२</p>
+<p>नस्यमें पथ्य .... १०७१ रेचन नस्य प्रकार ....</p>
+<p>पंचकर्मीकी संख्या .... नस्य कर्ममें औषंधीका प्रमाण.... रेचन नस्यके दूसरे दो भेदु .... अवपीडन और प्रधमनके लक्षण ”</p>
+<p>धूमपान। रेचन और स्नेहन नस्यके योग्य १०६३</p>
+<p>धूमपानकेछः भेद अवप्रीडन नस्य योग्य .... ??</p>
+<p>शामनादिक धूमोंके पर्याय शब्द प्रधमन नस्यके योग्य ....</p>
+<p>धूमसेवनके अयोग्य .... .... रेचन संज्ञक नस्य .... ??</p>
+<p>धूमपानके उपद्रवोंका यत्न .... १०७२ रेचन नस्यकी दूसरी विधि .... १०६४</p>
+<p>धूमपानका काल और उसके गुण</p>
+<p>ध्मोपयोग होनेपर गुण .... १०७३ रेचन नस्यका तीसरा प्रकार ....</p>
+<p>धूममें नलीका विधान .... प्रथमन संज्ञक नस्य .... बृहण नस्यकी कल्पना ....</p>
+<p>धूमपानार्थ ईषिकाका विधान .... १०७४ मईा संज्ञक नस्य तथा विरेचन संज्ञक</p>
+<p>कौनसी औषधका कल्क कौनसे</p>
+<p>धूममें देवे</p>
+<p>नस्य इनके आधिक्य होनेसे जो ” रोग होतेहैं उनका उषाय .... १०६५</p>
+<p>बालग्रहादि दूर करनेकी धूनी</p>
+<p>20104 जो बृंहण नस्यमें योग्यहें</p>
+<p>धूम पीनेका यंत्र</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक. धमपानके गुण .... १०७६</p>
+<p>सेकके लक्षण</p>
+<p>2062 गंडूष और कवल तथा प्रतिसारणकी</p>
+<p>सेकके भेद</p>
+<p>सेककी मात्रा विधि ....</p>
+<p>सेक कर्मका काल स्नेहादि गंडूषोंकी दोष भेदकरके</p>
+<p>वाताभिष्यदादिरोगपर सेक .... योजना गंडूष और कवल इनमें भेद ....</p>
+<p>तथा दूसराक्रम गंडूष और कवलकी औषधका प्रमाण १०७७</p>
+<p>पित्त रक्त और अभिघातपर सेक १०८३ किस अवस्थामें गंड्रष करे और</p>
+<p>रक्ताभिष्यंद कैसे करे</p>
+<p>तथा दूसरा .... प्रमाणान्तर</p>
+<p>नेत्रज्ञलमें सेक .... .... वातरोगमें चिकनाईके कुरले .... पित्तरोगमें शमन संज्ञक गंडूष ....</p>
+<p>आश्चोतनके लक्षण। वणादि रोगोंपर मधु गंड्रष .... १०७८</p>
+<p>आश्रोतनकी विधि .... १०८४ गंडुष धारणके गुण .... ....</p>
+<p>लेखनादिक आश्रोतनमें कितनी बँदडाले” कबल धारणके गुण .... ....</p>
+<p>वातादिकमें आश्रोतन....</p>
+<p>आश्चोतनकी मात्राकाकम</p>
+<p>2064</p>
+<p>प्रतिसारणम् (भंजन)।</p>
+<p>वाताभिष्यंदपर आश्चोतन प्रतिसारणकी संज्ञा और गुण ....</p>
+<p>वायुजन्य वा रक्तपित्तजन्य अभिष्यंद्पर गंड्रष कवल और प्रतिसारणकी विधि १०७९</p>
+<p>आश्वोतन .... ... विषादिमें गंडूष</p>
+<p>सर्व अभिष्यंदोंपर आश्वोतन दंतचालनमें गंडूष ....</p>
+<p>रक्तपित्तजन्यअभिष्यंदों परआश्चोतन १०८६ मुखशोषपर गंडूष .... ....</p>
+<p>पिंडिकाके लक्षण .... कफपर गंडूष ....</p>
+<p>वातपित्तकफपरपिंडी .... कफ तथा रक्तपित्तपर गंड्ष ....</p>
+<p>नेत्राभिष्यंद्में शिरोविरेचन मुखपाकपर गंडूष .....</p>
+<p>2010</p>
+<p>उपायांतर .... गंडूषकी आषधोंसेही प्रतिसारण करण</p>
+<p>वाताभिष्यंद्का यत्न ....</p>
+<p>2069<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">3</a></sup></p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विरेचन अंजनमें चूर्णका प्रमाण.... सर्व नेत्ररोगोंमें लेप</p>
+<p>सलाई बनानेकी युक्ति .... १०९७ तथा दूसरा लेप</p>
+<p>लेखनादिमें ज्ञलाईका प्रमाण ....</p>
+<p>2069 तथा तीसरा लेप</p>
+<p>अंजनमें समयका निश्चय चतर्थ लेप ....</p>
+<p>चन्द्रोद्यवतीं अर्मरोगपर लेप ....</p>
+<p>फलाछर इत्यादिकरोगोंमें लेखनीवर्ती १०९८ अंजननामिकापर प्रतिसारण</p>
+<p>दूसरी विधि नेत्ररोगमें तर्पण</p>
+<p>लेखनीदंतवर्ती हीनाधिक तर्पणमें उपचार</p>
+<p>2090</p>
+<p>.... 8099</p>
+<p>तन्द्रानांशक लेखनवर्ती तर्पणका निषेध</p>
+<p>रोपणी कुशमिता वर्ती.... तर्पणकाविधान</p>
+<p>नक्तांध्यनाशिनी वर्ती .... तर्पणकी मात्रा ....</p>
+<p>2092 तर्पणसे स्नेहके अधिक योगद्वारा कफाधिक्य</p>
+<p>नेत्रसावनाज्ञक वर्ती ....</p>
+<p>रसकिया होनेका उपाय</p>
+<p>2200</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक. नेत्ररोगनाञ्चनसुगमोपाय</p>
+<p>सर्वकाल यहण</p>
+<p>3858 ....</p>
+<p>छः रसयुक्त पृथ्वीके अनुसार वृक्ष वर्णन” तथा उपायांतर</p>
+<p>अप्रकट रस पृथ्वीके गुणसे जाना जायहै”</p>
+<p>अथ संधानविधिः।</p>
+<p>भूमिद्रव्यका कारण कहतेहैं संधानके भेदकथन</p>
+<p>नवीन वा पुरानी कैसी द्रव्य लेनी १११७ आसवारिष्टके लक्षण</p>
+<p>विडंगादि प्राचीन लेनेकी आज्ञा</p>
+<p>22019 आरेष्ट</p>
+<p>औषध रखनेका उपाय सामान्यसे आरेष्टविधिः</p>
+<p>द्रव्य संग्रहणीयाध्यायः। दिविधसीध</p>
+<p>अध्यायका पिंडार्थ</p>
+<p>.... 2296 सुरादिलक्षण</p>
+<p>विदारी गंधादि गण</p>
+<p>2228</p>
+<p>.... 1906 सुराप्रसन्नादिमद्योंके भेद</p>
+<p>आरग्वधादिगण</p>
+<p>1920 वारुणी</p>
+<p>वरुणादि गण शुक्त</p>
+<p>वीरतब्बीदि गण</p>
+<p>2209</p>
+<p>2222 गुडशुक्त</p>
+<p>सालसारादि गण मुद्दीकाशुक्त</p>
+<p>रोधादि गण तुषांबु और सौवीर</p>
+<p>अर्कादि गण ग्रन्थांतरसे</p>
+<p>सुरसादि गण</p>
+<p>2220</p>
+<p>2923 आरनाल</p>
+<p>मुष्ककादि गण कांजिक</p>
+<p>पिप्यल्यादि गण</p>
+<p>1128 सांडाकी</p>
+<p>एलादि गण धान्याम्ल</p>
+<p>वचाहीरदादि गण</p>
+<p>2224 कांजिक साधन</p>
+<p>रयामादि गण भूमिप्रविभागविज्ञानीयाध्यायः</p>
+<p>बृहत्यादि गण</p>
+<p>.... ११२६ सामान्य भूमिविभागका वर्णन .... ११११</p>
+<p>पटोलादि गण</p>
+<p>काकोल्यादि गण स्वगुणभूयिष्ठ पृथ्वीके गुण</p>
+<p>---- 2222</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक. त्रिफलादि गण</p>
+<p>द्रव्यविशेषविज्ञानीयाध्यायः।</p>
+<p>.... 2920 त्रिकटु गण</p>
+<p>पृथ्व्यादिसे द्रव्योंकी उत्पत्ति .... आमलक्यादि गण</p>
+<p>उत्कर्ष उपाधि भेदुको दिखाना त्रप्वादि गण</p>
+<p>जल द्रव्यकी उत्कर्ष उपाधि .... ११४१ लाक्षादि गण</p>
+<p>तेजस द्रव्यके गुण और स्वभाव लघुपंचमूल गण</p>
+<p>वायवीय द्रव्यके गुण स्वभाव .... ११४२ बृहत्पंचमूल गण</p>
+<p>आकाशीय द्रव्यके गुणस्वभाव •••• द्रशमूल</p>
+<p>.... ११३२</p>
+<p>सब औषधोंको पांचभौतिकत्व.... वहीापंचक तथा कंटक पंचक ....</p>
+<p>औषधोंका काल कर्म वीर्यादि .... ११४३ त्णपंचक</p>
+<p>औषधज्ञानमें अनुमानकी योजना पांचोंके गुण एक श्लोकमें</p>
+<p>संज्ञमनादि औषधोंको आकाजादि गुण- संक्षेपत्वदिखाना</p>
+<p>.... ११३३</p>
+<p>भूयिष्ठ</p>
+<p>.... 8888 इनगणोंका क्याकरे इस वास्ते कहतेहें ”</p>
+<p>भूआदि गुण भूयिष्ठसे वातादि दोषों- औषध रक्षणकी विधि</p>
+<p>पृष्ठांक</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>कारिणी चिकित्सा हिताहितत्वका खंडन .... ११५८</p>
+<p>देवी मानुषी और राक्षसी चिकित्सा पूर्वोक्त अर्थको स्पष्ट करके दिखाना ११५९ उक्त विधानसे अन्य द्रव्योंमें हिताहितत्व ”</p>
+<p>तथा</p>
+<p>चिकित्सामें कौन २ वस्तु जानना यह अन्य संयोग विरुद्धोंको कथन कर्मविरुद्ध</p>
+<p>2250</p>
+<p>2200</p>
+<p>प्रश्न और इसका प्रत्युतर मानविरुद्ध</p>
+<p>2252</p>
+<p>चिकित्साके अंग .... दोदोरस रसवीर्य और विपाकसे</p>
+<p>चिकित्साके पादचतुष्टय</p>
+<p>विरुद्ध</p>
+<p>2382</p>
+<p>पाठांतर</p>
+<p>8808 अतिस्निग्धादिपदार्थोंका सेवन-</p>
+<p>वैद्यविना पादत्रयको निष्फलत्व</p>
+<p>निषेध</p>
+<p>पादत्रय विनामी वैद्यको मुख्यत्व पूर्वोक्तको स्पष्ट करतेहें</p>
+<p>पादचतुष्टयोंमें वैद्यको प्राधान्यता विरुद्ध पदार्थ भक्षणके अवगुण</p>
+<p>99102</p>
+<p>प्रथम वैद्यके लक्षण.... विकार कर्त्ता पदार्थ</p>
+<p>2288</p>
+<p>वैद्य इाब्दकी व्युत्पत्ति विरुद्ध भोजन जनित रोगोंकी चिकित्सा”</p>
+<p>22193</p>
+<p>वैद्यके नाम विरुद्ध भोजन करनेपरभी किसीको, रोग</p>
+<p>वैद्यके लक्षण ....</p>
+<p>नहींहो यह कहतेहैं</p>
+<p>वैद्यके गुण चतुष्टय.... पूर्वकी पवनके गुण .... ?? ६५</p>
+<p>त्रिविधवैद्य</p>
+<p>8968 दक्षिणकी पचनके गुण</p>
+<p>ठगवैद्यके लक्षण .... पश्चिमकी पवनके गुण</p>
+<p>सिद्धसाधित वैद्यके लक्षण उत्तरकी पवनके गुण</p>
+<p>सद्वेद्यके लक्षण ....</p>
+<p>22194</p>
+<p>* इति हिताहिर्तायाध्याय *</p>
+<p>द्राप्राणायतनीयाध्यायः।</p>
+<p>मिश्रखंडकी समाप्ति।</p>
+<p>प्राणोंके दुझस्थान ....</p>
+<p>द्विविध वैद्यवर्णनम्....</p>
+<p>3018</p>
+<p>विषय.</p>
+<p>विषय</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>वैद्यपूजनीय</p>
+<p>2268 तथा तथा</p>
+<p>आयुर्वेदको धर्मार्थपरता</p>
+<p>8998 प्रसंगवस कलियुगिया वैद्योंका</p>
+<p>वैद्यकोदयावान् होना</p>
+<p>सिद्धांत ....</p>
+<p>.... 2264</p>
+<p>वैद्यको लोभ त्यागकी, आज्ञा बहुश्रुत वैद्यकी प्रज्ञांसा .... ११८७</p>
+<p>वृत्यर्थ चिकित्सा करनेका निदान, औषधी और साध्यासाध्यज्ञाता</p>
+<p>निषेध</p>
+<p>एकभी रोगी अच्छेकरनेका</p>
+<p>वैद्यको कर्मकी सिद्धि शास्त्र और कियाज्ञाता वैद्यकी प्रशंसा "</p>
+<p>2296</p>
+<p>शस्त्रादि विशोधन .... चतुर्विध ज्ञानवान् वैद्यको राजात्व</p>
+<p>शास्त्र और बुद्धिद्वारा चिकित्सा षड्गुणयुक्त वैद्यकी प्रशंसा</p>
+<p>2266</p>
+<p>करनेकी आज्ञा वैद्यशब्दमाप्तीका कारण</p>
+<p>चिकित्सा पादत्रयका अधिपति गुरुमुख पठित वैद्यको वैद्यत्व</p>
+<p>होनेके कारण वैद्यको कुझल हो पूज्यवैद्यकेलक्षण ....</p>
+<p>नेकी आवश्यकता जीवदान श्रेष्ठत्व कथन</p>
+<p>22:69</p>
+<p>वैद्यकी चतुर्विधवृत्ति परोपकारत्व कथन</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>विषय.</p>
+<p>पृष्ठांक. निदान विना जाने चिकित्सा कर</p>
+<p>औषधके चारगुण</p>
+<p>नेमें वैद्यको दंडनीयत्व</p>
+<p>प्रसंगवज्ञ औषधके त्रिविधभेद चरकसे १२०८</p>
+<p>कथन</p>
+<p>2200</p>
+<p>देव व्यपाश्रय केवल जास्वज्ञाता और औषधज्ञान</p>
+<p>यक्ति व्यपाश्रय</p>
+<p>रहित वैद्यकी निंदा ....</p>
+<p>सत्वावजय जास्त्रपठित और किया रहित</p>
+<p>शरीराश्रित त्रिविध औषधी</p>
+<p>वैद्यको भीरुत्व कथन ....</p>
+<p>अंतः परिमार्जन ....</p>
+<p>.... 1205 विनापठित वैद्यको राजासे दंडनी-</p>
+<p>बहिः परिमार्जन</p>
+<p>यत्व कथन ....</p>
+<p>शस्त्र प्रणिधान कर्त्तव्यमें मुर्खवैद्यकी निंदा .... १२०१</p>
+<p>त्रिविध औषधा मूर्ख वैद्यके दोष ....</p>
+<p>जगमादिभेदसे त्रिविध औषध .... १२१० तथा</p>
+<p>जंगमद्रव्य चिकित्सा अन्यथा करनेमें वैद्यको</p>
+<p>भौमद्रव्य अधार्मित्व</p>
+<p>उद्भिज औषध वैद्यको स्वयं तर्ककरनेको आजा</p>
+<p>औदिद गण</p>
+<p>.... १२०२ निषिद्ध वैद्य</p>
+<p>औदिद औषधोंकी गणना .... १२११ वैद्यको पाक कारित्वमें प्रमाण....</p>
+<p>औषध ज्ञानको दुर्ज्ञेयत्व .... अन्य जातिकेकरे पाक भोजनमें प्रायश्वित”</p>
+<p>औषधोंके रूप और योग ज्ञाता वैद्यकी वैद्यशास्त्र और ज्योतिषको प्राधान्यता १२०३</p>
+<p>प्रशंसा</p>
+<p>---- 9292 चोरी कपट और बलपूर्वक विद्या ग्रहणमें</p>
+<p>तथा वैद्यको उत्तमत्व कथन ....</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>.... 22219 द्रव्यम्</p>
+<p>2220</p>
+<p>मत्यक्ष ब्याधेर्ळक्षणं</p>
+<p>कर्णइन्द्री</p>
+<p>नेत्रइन्द्री 🐇 🕗</p>
+<p>व्याधिसमुद्देशीयाध्यायः।</p>
+<p>जिह्वा इन्द्री द्विविध व्याधि</p>
+<p>नासिका इन्द्री</p>
+<p>.... १२२८ त्रिविध व्याधि</p>
+<p>स्पर्शनेदी</p>
+<p>---- 2226 सप्तविधव्याधि</p>
+<p>अनुमान ज्ञान आदिबल प्रवृत्तव्याधि</p>
+<p>रोग ज्ञानानंतर चिकित्सा</p>
+<p>.... 1213</p>
+<p>.... १२२९</p>
+<p>सबरोगोंके नाम न जाननेमें अलज्जत्व १२३० जन्मबल प्रवृत्तव्याधि दोषबल प्रवृत्तव्याधि ....</p>
+<p>अनुक्त दोषोंमें लक्षणद्वरा चिकित्सा</p>
+<p>असाध्यरोगीकी चिकित्सा कर- संघातबल प्रवृत्तव्याधि</p>
+<p>.... 1220 कालबलप्रवृत्तव्याधि</p>
+<p>नेका निषेध दैवबल प्रवृत्तव्याधि</p>
+<p>उत्पन्न होतेही चिकित्सा</p>
+<p>करनेका हेतु स्वभावबल प्रवृत्त ....</p>
+<p>.... 9239 ज्याधियोंमें वातादि दोषोंको मुख्यत्व १२२१</p>
+<p>ओषधकी आवश्यकता .... १२३१</p>
+<p>औषधके फलमें तुच्छता करनेका तीन दोषोंसे व्याधियोंके अनेकविधत्व १२२२</p>
+<p>निषेध ... दोषदूष्य संज्ञालक्षणकरके होती है</p>
+<p>विना औषधीके रोगी रहनेमें दृष्टांत रसजन्य विकार</p>
+<p>.... १२२३</p>
+<p>विना चिकित्साके अकाल मृत्यमें पवन रुधिरजन्य विकार ....</p>
+<p>दीपककादृष्टांत</p>
+<p>--- 2232 मांसजन्य विकार ....</p>
+<p>तथा मेददोषज विकार ....</p>
+<p>.... १२२४</p>
+<p>वैद्यपुरोहितको राजाका रक्षण कर- अस्थिदोषज विकार</p>
+<p>नेकी आज्ञा मज्जादोषज विकार</p>
+<p>रोगज्ञानमें अभ्यासको मुख्यत्व शुक्रजन्य विकार</p>
+<p>दुष्टापचारजादि त्रिविध व्याधि .... मलायतन विकार</p>
+<p>दोषकर्मजादि त्रिविध व्याधि</p>
+<p>१२३३ इन्द्रियायतन दोष</p>
+<p>1224</p>
+<p>दृष्य देशादि निश्चयानंतर चिकित्सा चिकित्सा विधिका उपदेश</p>
+<p>करनेकी आज्ञा वैद्यकाकर्त्तव्य</p>
+<p>अन्यथा दृष्टगत व्याधिमें वैद्यको सावधान रोग और औषधपरीक्षानंतर चिकित्सा</p>
+<p>होनेकी आज्ञा करनेकी आज्ञा</p>
+<p>.... १२२६</p>
+<p>मूढवैद्यको पथ्यमें स्खलन त्रिविधरोग विज्ञानीयाध्यायः।</p>
+<p>गुरुव्याधिमें अल्पगुण और</p>
+<p>अल्प औषधको निष्फलत्व त्रिविध रोग ज्ञानका उपाय</p>
+<p>1238</p>
+<p>अल्परोगमें उत्कट औषध आप्तलक्षण प्रत्यक्षके लक्षण</p>
+<p>देना निषेध .... अनुमान</p>
+<p>यथा योग्य औषधी देनेका</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>रोग संख्याहेमाद्रौ.... उत्तम फल</p>
+<p>रोगनाम</p>
+<p>82.84 त्रिविध परीक्षा</p>
+<p>रोगीके नाम चतुर्विध व्याधि</p>
+<p>रोगीके लक्षण रोगोंके भेद</p>
+<p>1234</p>
+<p>आम व्याधिके लक्षण</p>
+<p>2285 त्रिविध व्याधि ....</p>
+<p>उसका यत्न त्रिविधव्याधीकी चिकित्सा</p>
+<p>दोषत्रयका यत्न .... पुनः त्रिविध व्याधि</p>
+<p>१२३६</p>
+<p>औषधके नाम .... याप्यके लक्षण</p>
+<p>औषधके दो भेद .... याप्यव्याधिको चिरस्थायित्व ....</p>
+<p>अभेषज द्विविध .... साध्यव्याधिकी उपेक्षा</p>
+<p>9280 करनेका फल ....</p>
+<p>अभेषजके लक्षण ....</p>
+<p>ज्वराधिकार प्रथम कहनेमें कारण याप्यत्व</p>
+<p>पूर्वजन्मोपार्जित पाकको व्याधि- साध्य व्याधिके चिकित्सा</p>
+<p>रूपत्ववर्णन.... न करनेमें मृत्यु</p>
+<p>.... 1230</p>
+<p>यहोंके प्रतिकूल होनेमें औषधको सप्तविध व्याधि ....</p>
+<p>निष्फलत्व .... उपद्रवके लक्षण .... अरिष्टके लक्षण ....</p>
+<p>2235<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup></p>
+<p>विषय. विषय.</p>
+<p>पृष्ठांक. पृष्ठांक. कृतिका उसका शमन रोहिणी ज्वरवालेके दैविक उपचार मगर्शीर</p>
+<p>12:52 तथा आर्द्रा गणेश्वरादि देवोंका पूजन पुनर्वसु उष्णज्वरका कर्म विपाक पुष्य १२५६</p>
+<p>और उसकी शांति अश्लेषा सर्वज्वरपर कुंभदान मवा कुंभदानका मंत्र</p>
+<p>१२६३ पूर्वा फाल्गुनी अन्यप्रमाण उत्तरा फाल्गुनी ज्वरोत्पत्ति</p>
+<p>१२६४ हस्त</p>
+<p>2254 तथा चित्रा अनेक प्राणियोंमें ज्वरके स्वाती<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">5</a></sup></p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>प्रष्ठांक.</p>
+<p>स्नेहन और संशोधनअयोग्योंको लंघन की</p>
+<p>2205 .... उपशय प्रदर्शक चक अनुपरायके लक्षण ....</p>
+<p>2058</p>
+<p>आज्ञा .... संप्राप्तिके लक्षण</p>
+<p>ज्वरके पूर्वरूपमें लघनकी आज्ञा.... १२८९</p>
+<p>2209 संप्राप्तिके भेद</p>
+<p>लंघनकी अवधी .... संख्यारूप संप्राप्तिके लक्षण</p>
+<p>वमनकराने योग्य रोगी विकल्परूप संप्राप्तिके लक्षण</p>
+<p>अवस्थाविशेषमें वमन कराना .... प्राधान्यरूपसंप्राप्तिके लक्षण</p>
+<p>उक्त अवस्थाके विनावमन करना निषेध” बलरूप संप्राप्तिके लक्षण</p>
+<p>ज्वरमें प्रथमकर्त्तव्य कर्म</p>
+<p>.... 2290 कालरूप संप्राप्तिक लक्षण</p>
+<p>.... 2260</p>
+<p>चरकका प्रमाण निदान पंचकका उपसंहार</p>
+<p>ज्वरमें पित्त विरुद्धाचरण निषेध.... संनिकृष्ट निदान रोगका रोगनिदानकथन</p>
+<p>.... 1261</p>
+<p>जलके गुण रोगोंको हेत्वर्थ कारीपना राग रोगका हेत्वर्थकारी होना और न</p>
+<p>उष्णजलके गुण</p>
+<p>.... 1291</p>
+<p>ऋतुविशेषमें जलकाथके नियम.... १२९२ होना इस निदानयंथ पढनेकी आज्ञा</p>
+<p>रात्रिमें सेवित उष्ण जलके गुण</p>
+<p>1262</p>
+<p>उष्णोदकका प्रयोग</p>
+<p>ज्वरानिदानम् ।</p>
+<p>उष्ण जल थोडापीना ज्वरकी प्राधान्यतामें चरकका प्रमाण ??</p>
+<p>गृतशीत जलके गुण</p>
+<p>.... १२९३ ज्वरकी उत्पति</p>
+<p>उष्णजलकी विधि .... ज्वरकी संप्राप्ति</p>
+<p>अधिकजलपीनेके दोष</p>
+<p>्रष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>विषय. ज्वरके अष्टमदिन पचनमें हेतु....</p>
+<p>कणादि काढा</p>
+<p>काकोल्यादि काढा .... ज्वरपाककी अवधी</p>
+<p>अमृतादि काढा ....</p>
+<p>2204 तथा</p>
+<p>यंथ्यादि काढा औषध देनेका काल</p>
+<p>शालिपण्यादि काढा.... तथा ओषध देनेका समय</p>
+<p>गुडुच्यादि पाचन .... वृद्ध वाग्भटका प्रमाण</p>
+<p>किरातादि काढा यवागुआदि देनेका समय</p>
+<p>.... 2296</p>
+<p>2305</p>
+<p>पिष्पल्यादि काढा .... ओषध देनेका काल</p>
+<p>उज्ञीरादि काढा काढे देनेका समय</p>
+<p>मरीच्यादि काढा दिनांतमें अल्प और ऌव भोजन</p>
+<p>त्रिफलादि चूर्ण करानेकी आज्ञा</p>
+<p>2209</p>
+<p>पिष्पल्यादि चूर्ण तरुण ज्वरमें रात्रिके भोजनादिका</p>
+<p>द्राक्षादि चूणं</p>
+<p>निषध</p>
+<p>शतावरीस्वरस विदेहका प्रमाण ....</p>
+<p>कल्पतरु रसः</p>
+<p>9958 .... अन्नदेनेका काल ....</p>
+<p>2306</p>
+<p>भैरव रसः औषधादिके अजीर्णमें अन्नके अत्राह्यत्व ”</p>
+<p>शीतभंजीररसः जीर्ण औषधके लक्षण</p>
+<p>मत्लुंगादि गुटिका</p>
+<p>1205</p>
+<p>द्राक्षादि प्रतिसारण.... औषध ग्रहणका मुहूर्त्त औषध यहणमें मंत्र</p>
+<p>.... १३००</p>
+<p>हरीतक्यादि गुटिका</p>
+<p>2220</p>
+<p>स्वेद काढनेमें प्रमाण औषध यहणकी विधि</p>
+<p>खर्परभ्रष्टवालुका स्वेद्योग गंडष वर्जन काथ, कल्क, स्वरस, अंजन, चूर्ण, सुरमा,</p>
+<p>निद्रानाश निदान ....</p>
+<p>2365</p>
+<p>गुड, लेह, घृत, तेलआदि पदार्थोंकी</p>
+<p>विजयचूर्ण योग</p>
+<p>सगुडादि चर्ण ....</p>
+<p>शक्तिवीर्य नष्टकालवर्णन .... १३०१</p>
+<p>निदा लानेकी ओषध वातज्वरके लक्षण वातज्वरपर शुण्खादि पाचन ....</p>
+<p>पित्तज्वर । गुडूच्यादि पाचन .... १३०२</p>
+<p>पित्तज्वरके लक्षण .... ज्ञव्यादि काढा</p>
+<p>छिन्नादि पाचन ....</p>
+<p>2323 श्रीपर्ण्यादि पाचन ....</p>
+<p>दुस्पर्शादि काढा गुडूच्यादि काढा ....</p>
+<p>द्राक्षादि काढा दर्भमूलादि काढा</p>
+<p>2203</p>
+<p>पित्तज्वरके प्रतीकार. त्रिफलादि काढा</p>
+<p>तिकादि काढा</p>
+<p>१३२३ भूनिंबादि काढा</p>
+<p>पर्षटादि काढा दुरालभादि काढा .... शुंठचादि काढा</p>
+<p>द्राक्षादि काढा</p>
+<p>2308 विषय.</p>
+<p>बिषय. प्रषांक.</p>
+<p>पृष्ठांक. अमृतादिहिम गुडूच्यादि काढा 2328 कफज्वरकेलक्षण -हीवेरादि काढा</p>
+<p>१३२३ कलिंगादिचूर्ण भूनिंबादिकाढा कट्फलादि काढा शृंग्यादि अवलेह पंचभद्रादि काढा सिन्धुकवलः</p>
+<p>2328 कलिंगादि काढा 2324 मुद्रयूष त्रिफलादिचर्ण शर्करादि काढा क्षद्रादि काढा अजादि योग लोधादि काढा चन्दनादिकाढा पर्पटादि काहा शतधौत घृत</p>
+<p>१३२५ विश्वादिकाढा 2375 पलाशादि लेप<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">6</a></sup></p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>युष सप्तच्छदादि काढा ....</p>
+<p>पंचकोल आमलक्यादि काढा....</p>
+<p>निंबादि कषाय</p>
+<p>.... 9336 तिक्तादि काढा</p>
+<p>.... १३३१</p>
+<p>किरातादि कषाय .... मुस्तादि काढा</p>
+<p>बहत्पप्पल्यादि काढा चपलादि काढा</p>
+<p>सिंहिकादि कषाय ....</p>
+<p>.... १३३९ पिचमंदादि काढा ....</p>
+<p>कट्फलादि कषाय .... वासादि काढा</p>
+<p>द्रामूली काढा</p>
+<p>---- १३३२ कंटकार्यादि काढा....</p>
+<p>पिष्पल्यादि काढा ....</p>
+<p>.... 2380 कणादि काढा ....</p>
+<p>दार्वादि काढा मुस्तादि काढा ....</p>
+<p>पटोलादि काढा</p>
+<p>वातपित्तज्वर ।</p>
+<p>क्षद्रादि कषाय</p>
+<p>विषय.</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>बालका स्वेद यवादि काढा</p>
+<p>सेंधवादि नस्य त्रायंत्यादि काढा ....</p>
+<p>मातुलुंगादि नस्य .... किरमालादि काढा</p>
+<p>१३४६</p>
+<p>8344 पटोलादि काढा ....</p>
+<p>कल्पतरु नस्य गुडूच्यादि काढा</p>
+<p>द्राक्षादिलेप जिह्वापर</p>
+<p>आईकादिकबलग्रह .... शुंठचादि काढा</p>
+<p>अष्टांगावलेह</p>
+<p>.... १३५६ क्षद्रादि पंचतिक्त काढा</p>
+<p>कट्फलादि अवलेह ....</p>
+<p>१३४७ भारंग्यादि काढा ....</p>
+<p>आईकादि स्वरस .... पटोलादि काढा ....</p>
+<p>मधु निषेध</p>
+<p>2340 त्रिफलादि काढा</p>
+<p>प्रक्रिया बत्सकादि काढा</p>
+<p>दूसरा प्रकार अमृतादि काढा</p>
+<p>2386</p>
+<p>लंघनका असहन बासा स्वरस</p>
+<p>एक कालमें दो प्रकारकी औषध देनेका कटुकी चूर्ण</p>
+<p>निषध.... लाजमंड</p>
+<p>अन्य प्रतीकार</p>
+<p>2346 वाव्यमंड</p>
+<p>कंटकार्यादि पाचन ....</p>
+<p>1389 मुस्तादि निर्यूह ....</p>
+<p>मनःशिलादि अंजन.... निंबादि यूष</p>
+<p>भूनिंबादि मर्दन व उद्धलन चंद्रशेखर रसः</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>हीनपित्त मध्यकफ इलेष्माधिकसंनि०१३६९ वातोल्बण सन्निपातकी चिकित्सा १३६३</p>
+<p>हीनकफ मध्यवात व पित्ताधिक मस्तादि काढा</p>
+<p>संनि ० कटफलादि काढा .....</p>
+<p>हीनकफ मध्यपित्त व वाताधिक</p>
+<p>पित्तोल्बण।</p>
+<p>संनि०</p>
+<p>छहोंकी एक इलोकसे चिकित्सा पितोल्बण सन्निपात निदान .... १३६४</p>
+<p>प्रबलदोषकी शांति होनेसे अन्यहीन पित्तोल्वण सन्निपात चिकित्सा काढा</p>
+<p>दोषोंकी ज्ञांति कथन चंदनादि पानी</p>
+<p>द्वात्रिंशांग काथ मुस्ताद्यष्टाद्र्शांग किरातादि काढा</p>
+<p>अष्टादशांग काढा ....</p>
+<p>2200</p>
+<p>2354 शुख्यादि काढा</p>
+<p>द्वादशांग काढा</p>
+<p>सन्निपातपर रेचन ....</p>
+<p>23.09</p>
+<p>कफोल्बण।</p>
+<p>संज्ञानाज्ञ चिकित्सा कफोल्बण संनिपात निदान ....</p>
+<p>बिल्वादि काढा कफोल्बण चिकित्सा</p>
+<p>१३६६</p>
+<p>शुंखादि काढा कफोल्बणोंपर काथ....</p>
+<p>अर्कादि काढा</p>
+<p>2058</p>
+<p>तिकादि काढा</p>
+<p>त्र्युल्बण ।</p>
+<p>त्रिदोषपर ज्युल्बण संनिपात ....</p>
+<p>दार्व्याद्यांग</p>
+<p>5058 नागरादि काढा<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">7</a></sup></p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>प्रष्ठांक.</p>
+<p>मृतसंजिवनी रसः .... भस्मेश्वरो रसः</p>
+<p>2058</p>
+<p>पथ्यादि काढा</p>
+<p>9359 अमिकुमार रसः</p>
+<p>असाध्यत्व पंचवक्त रसः</p>
+<p>2905</p>
+<p>अंतकमें मुख्य औषध दसरा प्रकार</p>
+<p>रुग्दाह। उन्मत्त रसः</p>
+<p>2350</p>
+<p>रुग्दाह संनिपात निदान कनकसुंदर रसः</p>
+<p>2390</p>
+<p>जलधर काढा तन्द्रा</p>
+<p>93.69</p>
+<p>अभयादि काढा असुरादि अंजन</p>
+<p>बाह्मादि काढा लोहांजन</p>
+<p>8362</p>
+<p>उशीरादिषडंग काढा सैंधवादि अंजन</p>
+<p>2352</p>
+<p>धान्याक काढा ज्योतिष्मतीनस्य ....</p>
+<p>अगुर्वादि धूप जातीपुष्प नस्य</p>
+<p>दध्यादि लेप</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>विषय.</p>
+<p>पृष्ठांक.</p>
+<p>बीजपुरादि लेप</p>
+<p>2804</p>
+<p>तंद्रिक।</p>
+<p>वज्मुष्ट्यादि लेप तंद्रिक संनिपात निदान</p>
+<p>.... 1396</p>
+<p>सिद्धार्थादि लेप तंद्रिक परीक्षा</p>
+<p>रोहीतकादि लेप भारंग्यादि काढा ....</p>
+<p>मरिचादि नस्य</p>
+<p>2808 दसरा प्रकार</p>
+<p>कर्णकपरनस्य अमतादि काढा</p>
+<p>2355</p>
+<p>सामान्य उपचार रास्नाद्यंजन</p>
+<p>कांजिकादिलेप तुरंगलाला अंजन ....</p>
+<p>उपचार कृष्णादि नस्य</p>
+<p>अन्न .... मरिचादि नस्य ....</p>
+<p>88019 क्षद्रादि नस्य</p>
+<p>2200</p>
+<p>भुग्न नेत्र</p>
+<p>भुमनेत्र सन्निपात निदान</p>
+<p>कंठकुब्ज ।</p>
+<p>दार्व्यादि काढा कंठकुब्ज निदान ....</p>
+<p>श्रेष्ठादि काढा जुंग्यादि काढा</p>
+<p>यष्टचादि काढा त्रिकट्वादि कषाय ....</p>
+<p>मरिचादि नस्य</p>
+<p>2806<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">8</a></sup></p>
+<p>3.3.2</p>
+<p>8. 8. 8. 8°</p>
+<p>RAX</p>
+<p>8.8.8</p>
+<p>R. R. R. R. ATTE TANA TANA</p>
+<p>A REAL</p>
+<p>121</p>
+<p>275 algarangera</p>
+<p>A Company s s s s s s</p>
+<p>EMAN</p>
+<p>ATTACKOTATI</p>
+<p>Right STER BY</p>
+<p>मिमि</p>
+<p>- Stall 588.83</p>
+<p>THE<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">9</a></sup> ज्वर १ ला. XXXXXXXXXXXXXXXXXX A READ XXXXXXXXXXXXXX Rom S E o B Ser Ser 12 5. ALL. E CHI હેરી SC &amp; Y</p>
+<p>888383 888 888</p>
+<p>229 mathcal{S} mathbf{kappa} mathbf{x} erran erran erran たんのや うちいろいろ a readed R.R.R.</p>
+<p>R.S. R Miller</p>
+<p>2220 Juli Hit (All a sa sa sa R.S.S.S.</p>
+<p>Rach</p>
+<p>Res THIN I -520 Strate, All I mathcal{O} -hora YYX ANT 0-H 0 6000 キローナ XXXXXXXXX THE REAL III A A A A A 「日本」となるというないので、このであるというので、 「日日日にない、「日日子」にいていたいにしていたからのであるので うていたのとうないのないというないとちろう 「日本となる」とないないで、「日本」にないないで</p>
+<p>Land.</p>
+<p>XXX</p>
+<p>00000</p>
+<p>XXX</p>
+<p>1961</p>
+<p>+100</p>
+<p>XXXXX</p>
+<p>The state</p>
+<p>ALL THE</p>
+<p>ないたいたい</p>
+<p>XXXXXX</p>
+<p>Millel T</p>
+<p>XXX</p>
+<p>With</p>
+<p>1441</p>
+<p>TITLE TXXXXXXXX</p>
+<p>19 B</p>
+<p>SINE<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">10</a></sup> TRATINITION ICHINANY</p>
+<p>11mit</p>
+<p>Gulin Ke o Ree</p>
+<p>10 m</p>
+<p>11 1 0000</p>
+<p>WHITT</p>
+<p>XXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX and and a</p>
+<p>XXXXXXXXXXXXXXXXXXXXXXXXXX hie</p>
+<p>द्वेक्सीमेटर. INNEN</p>
+<p>पट्टी (तरकी.) K K K K K K K युरेनामेटर.</p>
+<p>हेपोडमिक सिंज. स्टेथिसकोप.</p>
+<p>कामन. फ्रेक्सीविले डाइलस्टेथसकोप-</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0037.jpg" alt="Page 37 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 37.</strong> Page 37 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0046.jpg" alt="Page 46 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 46.</strong> Page 46 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1058" height="1693">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 7–48 of the <a href="https://archive.org/details/b30094884_0001">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>मूत्रका वर्ण ....</p>
+<p>तलस्थ द्रव्य ....</p>
+<p>मूत्रका सफेद आदिरंगोंसे ज्ञीत</p>
+<p>मूत्रपरीक्षाकी तरकीव ....</p>
+<p>600</p>
+<p>आदिकोंकाज्ञान</p>
+<p>यूरेनामेटर ( मूत्रमापक यंत्र ) ....</p>
+<p>649</p>
+<p>543</p>
+<p>ख़र्द्वीनयंत्रका वर्णन .... ....</p>
+<p>तथा</p>
+<p>खुर्द्वीनको कार्यमें लानेकी विधि</p>
+<p>503&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>स्वेदादि उपद्रव अरुंधत्यादिकी संज्ञा ....</p>
+<p>मखकी विकृति जलमें सूर्य चंद्रके प्रतिबिंवदर्शनद्वारा रोगी-</p>
+<p>800</p>
+<p>तथा</p>
+<p>के मरणका ज्ञान ....</p>
+<p>192</p>
+<p>देहभारीपना आदि विकृति मरणमें अरिष्टको मुख्यत्व</p>
+<p>गंधद्वारा विकृतिकथन अरिष्टको निश्चय मारकत्व कथन</p>
+<p>यूकादिकी विकृति अरिष्टके जाननेमें मूर्खको दुर्घटत्व</p>
+<p>293</p>
+<p>क्षधाकी विकृति</p>
+<p>पंचेंद्रियार्थविप्रतिगति।</p>
+<p>प्रवाहिकादि उपद्रव</p>
+<p>802</p>
+<p>आरिष्ट होने और उसको मारणमें शरीरकी विप्रतिपत्ति</p>
+<p>कारणत्व कर्णेन्द्रीकी विकृति ....</p>
+<p>मरण समय कियाओंके निष्फलत्व</p>
+<p>त्वचाकी विकृति ....</p>
+<p>198</p>
+<p>होनेमें कारण जिव्हाइन्द्रीकी विक्वति ....</p>
+<p>194 नासिका इन्द्रीकी विकृति</p>
+<p>स्वभावविप्रतिपत्ति। तथा</p>
+<p>देहमें स्वभावसिद्ध पदार्थोंकी विकृति” तथा</p>
+<p>तथा</p>
+<p>तथा</p>
+<p>902</p>
+<p>छायाविप्रतिपत्ति।</p>
+<p>तथा छायाकी विपरीतता कथन ..</p>
+<p>तथा प्रभाकी विपरीतता.</p>
+<p>630</p>
+<p>तथा</p>
+<p>903 ओष्ठोंकी विकृति</p>
+<p>यहोंकी दृष्टी</p>
+<p>508 दांतोकी बिकृति</p>
+<p>चिकित्साके विपरीत होनेका फल जिव्हाकी विकृति</p>
+<p>पुष्पित मनुष्य ....</p>
+<p>304 नासिकाकी विकृति</p>
+<p>रसजन्य विकृति कालपुरुषके कृष्ण वर्ण वीखनेका फल तथा साधारण देशके लक्षण .... 929 पीत नीलादि वर्णका फल अंग हीन कालपुरुषके दीखलेका फल तथा साधारणदेशके भेद वृत्तिभेद (पेसा) .... 899 स्वरूपपरीक्षा .... देशोचित कियामें दुर्देशको जठरस्थ रोगोंकी परीक्षा .... 392 अभयकारित्वकथन .... ९२२ यकृत् आमाशयादिकी विकृति स्वदेशजन्य औषधको मुख्यत्व.... स्वदेशसंचित दोषोंको अन्य देशमें अभिघात द्वारा उदरकी परीक्षा तथा 993 कुपित होनेसे निर्बलत्वकथन.... 328 मानपरिभाषा। यकृत् विद्रधिके लक्षण .... म्रीहा द्वारा परीक्षा ९१५ मानसूत्र गीली औषध महणीय .... ओषधभक्षणमें पांच काल साधारण औषधकी योजना प्रथमकाल छः रसोंके त्रेसठ भेद छः रसका भेद.... प्रत्येक रसका वर्णन भोजनोत्तर बलवान् रसके अनुयायी अन्य मधुरादि रसोंको वातादि दोषनाज्ञकत्व” रसोंको कथन .... 983 रसोंको स्वयोनिवर्द्धनत्व और परयोनि मधरादिकोंके अन्य विशेषगुण तहांमधुर रसकेगुण .... नाशकत्वकथन .... ९५३ रसोंको अत्रिसोमीयत्व .... अम्लरसके विशेषगुण.... रौक्ष गुणसे वायुके कर्म .... लवण रसके विशेष गुण उष्ण गुणसे पित्तके कर्म .... तीक्ष्णरसके गुण ९५४ माधूर्य गुणसे कफके कर्म पीपल आदि तीक्षण द्रव्योंको वृष्यत्व 384 रसोंके लक्षण संयोगीगुण मधुर रसके लक्षण पृथिव्यादि भूतोंके गुण.... 944 अम्लरस लघुगुरु आदि पदार्थोंके गुण .... लवगरस सुश्रुतोक्त विंशति गुणाः .... कटुरस गुरु गुण ९६६ तिक्तरस लघु गुण कषायरस स्निग्धगुण मधुररसके गुणागुण ९५६ रू क्ष गुण अम्लरसके गुणागुण तीक्ष्णगुण लवणरसके गुणागुण 340 इलक्ष्ण गुण कटुक रसके गुणागुण .... स्थिर और सर गुण तिक्तरसेक गुणागुण पिच्छिल गुण .... 366 5.5.0 कषायरसके गुणागुण विशद गुण 900 दूसराप्रकार अनुलोमन औषध संसन औषध .... तीसराप्रकार .... 5:59 स्वरसकी मात्राका प्रमाण भेदन औषध .... कल्काविधि रेचन औषध कल्कमें मधुघृत डालनेका कम 3.05 वमन औषध .... 009 काथमें ( काढे ) की विधि संशोधन औषध छेदन औषध .... काथमें जलका प्रमाण .... लेखन औषथ .... काथकी मात्रा .... याही औषध .... काथमें तोलका परिमाण 9.99 रुतंभन औषधि .... काथमें मिश्री शहदडालनेका प्रमाण 909 रसायन औषधि .... हिमविधि मैथुनज्ञक्ति वर्द्धक औषध धानुवर्द्धक औषधि तंडुलोदक वीर्योत्पादक तथावीर्यप्रवर्तक औषधि फांटविाधि 960 वाजीकरण औषधका निषेध .... ९७२ यवागकी विधि .... सक्ष्म औषध विलेपि लक्षण व्यवायी औषध .... पानादिकल्पना .... बिकाज्ञी औषध .... पानादिमें शहद गुडडालनेकी विधि मद्कारीपदार्थ .... युषकी विधि 903 प्राणहारक द्रव्य.... पेया लक्षण प्रमाथी औषध .... पुटपाककी विधि 962 अभिष्यंदी पदार्थ पुटपाककी कृति विदाही पदार्थ .... पाठांतर.... त्रिविधपाक 990 950 धन्वंतरीकाभाग नस्यादि कर्मोंमें मृदु मध्यओरखरपाककी- रुद्रभाग आज्ञा एक दिनमें स्नेहसाधनका निषेध ” धन्वंतरी और रुद्रभागसे अधिक स्नेह सेवन विधि लेनेमें वैद्यको विश्वासघातकत्व कथन स्नेहपीनेका कम 996 स्नेहपाककी साधारण विधि 969 स्नेहको सात्मीयत्व तिलतैलमुच्र्छा स्नेहपानमें युक्ति मच्छाद्रव्य अविाधि स्नेह सेवनके दोष कटुतैल मूर्च्छा 890 339 स्नेह योग्य मनुष्य .... एरंडतैल मूच्छा स्नेहकिया अयोग्य घृतमच्छां (घृतयोग्य) .... वातहरतैलेंकी विशेषमूच्छांविधि 999 (तैलयोग्य) स्नेहपाकमें कालका नियम चतुर्विधरनेह 992 वसा और मज्जाके अधिकारी .... १००० द्विविधस्नेह वसाका प्रयोग स्नेहके भेद ऋतुपरत्व घृततैलादिसेवन स्नेहपाकविधि शीतकालमें भी तैलका प्रयोग .... कल्कद्वारा साधित घृत तेलकी मात्राका रूनेहपानकी मात्रा .... .... 2008 प्रकारांतर प्रमाण 993 स्नेह साधनमें काथ और जलादिका प्रमाण? अल्पादिक मात्राओं के गुण दोषोंमें अनुपानविशेष अन्यच तुला प्रमाण द्रव्यमें जलका और 2002 घृतयोग्य .... ९९४ तेलयोग्य तुलका प्रमाण अतिवमन होनेके उपद्रव .... भगंदरादि रोगियोंको प्रथम स्वेदनीयत्व” अति वमनका यत्न पश्चात् स्वेदनीय मनुष्य उलटी करते २ जीभ भीतर चलीगई हो स्वेद कर्म योग्य देशकाल .... १००९ उसका यतन .... १०२० पसीने काढनेपर किस मार्ग दोष दूर होतेहें ?? उलटी करते २ जीभ वाहर निकल आई स्वेदनमें विधि हो उसका यत्न हेमंतऋतुमें विरेचन .... ” बतीका सेवन काल .... .... बस्तमिं हीन और अतियात्राका निषेध ” शिशिरऋतु और वसंत ऋतुमें विरेचन ” ग्रीष्म ऋतुमें विरेचन उत्तमादि मात्रा कथन 2039 सुखसे दुस्त होनेके लिये अभयादिमोदक” स्नेहमें सैंधवआदिकी मात्रा .... अनुवासन बस्तीदेनेका समय .... दस्तोंको सहाय करनेवाले पदार्थ, १०३० निरूहबस्ती और स्नेहबस्ती उत्तम अनुवासनबस्ती और निरूहणबस्ती ये कि- देनेका फल .... सको देनी इसका प्रकार निरूहबस्तिदेनेमें समयका प्रमाण १०५३ तत्काल स्नेह बाहर निकले उसका सुकुमारादि मनुष्योंके निरूहबस्तिकी .... 2083 उपाय योजना स्नेहबाहर न निकले उसके उपद्रव आदिमध्य और अंत इनमें बस्तीकी स्नेहवस्ती जिसको उपद्रव करेनहीं योजना उसका विधान .... उत्क्वेशन बस्ती .... 9048 अहोरात्रिमेंभी स्नेह वाहर न आवे तो दोषहरबस्ता .... उसका उपाय .... १०४४ शोधनबस्ती अनुवासन तेल तहांगुडूच्यादि तेल दोषज्ञमनबस्ती .... शठचादितेलम् ···· 2044 लेखनबस्ती 2084 वचादितैलम् बृंहणबस्ती चित्रकादितैलम् पिच्छलबस्ती 3085 भूतिकादितैलम् .... निरूहणमात्राकी विधि .... 20809 जीवन्त्यादितैलम् .... .... 9048 मधुतैलबस्ती .... मधुकादितैलम् दीपनबस्ती मृणालादितैलम् 2085 .... 2049 युक्तरथ बस्ती .... त्रिफलाद्यंतैलम् सिद्धबस्ती .... पाठाद्यं तैलम् .... .... बस्तीमेंसेव्य पदार्थ .... विडंगाद्यं तैलम् .... १०४९ अनुवासनबस्तिमें विपरीत होनेसे उत्तरबस्तीकी विधि। रोग होतेहैं उनको कहतेहैं .... .... १०५० उत्तर बस्तीकी व्युत्पत्ति और उसका प्रमाण” बस्तिकर्भमें पथ्य&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>कवलका प्रकार</p>
+<p>वात तथा पित्ताभिष्यंदका यत्न.... प्रतिसारणका भेद .... ....</p>
+<p>पित्ताभिष्यंदपर दूसरी पिंडी .... प्रतिसारणचूर्ण</p>
+<p>इलेष्माभिष्यंदुपर पिंडी .... गंडूषादिकोंके हीनयोग होनेके लक्षण १०८१</p>
+<p>कफपित्ताभिष्यंदपर पिंडी .... शुद्ध गंडूषके लक्षण ....</p>
+<p>रक्ताभिष्यंदुपर पिंडी</p>
+<p>सूजन खुज़ली आदिपर पिंडी ....</p>
+<p>नेत्ररोगचिकित्साविधिः ।</p>
+<p>2066 नेत्र अच्छेहोनेके टपचार ....</p>
+<p>बिडालकके लक्षण फूला दूर होनेको रसकिया तर्पणकी मर्यादा तर्पण करके तप्तके लक्षण.... १०९२ अतिनिद्रा दूरहोनेको लेखनी रसकिया तन्द्रानाशिनी रसकिया.... तर्पण अत्यंत होनेके लक्षण .... संनिपातमें लेखनी रसकिया .... ११०१ हीनतर्पणके लक्षण .... तर्पणसे हीनाधिक्य स्निग्धका यत्न तिमिरादिरोगोंमें रोपणी रसकिया पुनर्नवाके अनुपान युटपाक। नेत्रसावमें रोपणीरसकिया पुटपाककी विधि .... ११०२ दूसराप्रकार पुटपाक संबंधी रस नेत्रमें डालनेकी नेत्रप्रसादन विधि जिरोत्पातरोगमें अंजन .... 2093 नहनादिभेदसे पुटपाककी योजना अंधापन दूर होनेको रसकिया .... स्नेहपुटपाक अंजन योग लेखन्पुटपाक रतोंधादूरहोनेको लेखन कर्णांजन ११०३ रोपणपुटपाक कंडूकाचादिपर लेखन चूर्णांजन दोष पकहोनेसें अंजनका साधारण सर्व नेत्रके रोगमें अंजन विधान सर्व नेत्ररोगपरसौवीर अंजभ .... ११०४ 3094 अंजनके भेद शीशेकीसलाई बनानेका कम .... अंजनके गुटकादि तीन भेद प्रत्यंजन करनेका विधान अंजनके अयेाग्य .... सदोषनेत्रमें निषेध 2095 .... 9904 अंजनमें बत्तीका प्रमाण प्रत्यंजन चूर्ण .... अंजनमें रसका प्रमाण .... संपविषनाज्ञक अंजन उपकादि गण जलगुण भूयिष्ठ पृथ्वी सारिवादि गण .... 2220 अमिगुण भूषिष्ठ पृथ्वी अंजनादि गण पवन गुणभूयिष्ठ पृथ्वी आकाज्ञगुण भूयिष्ठ पृथ्वी परूषकादि गण प्रियंगु और अंबछादि गण औषध यहणमें मतभेद .... 5558 2926 विरेचनादि द्रव्यकिस पृथ्वीकी लेनी ” न्ययोधादि गण नवीन और प्राचीन औषध गुडूच्यादि गण 2228 लेनेकी आज्ञा उत्पलादि गण .... 3334 ओषध जाननेका उपाय मुस्तादि गण का शमन .... 2984 इस द्रव्य गणकी कैसे योजना करे सो आकाज्ञादि गुण भूयिष्ठसे वातादि कहतेहैं दोषोंकी वृद्धी .... संशोधन संशामननीयाध्यायः। शीतोष्णादि गुणोंको अत्रि संबंधादि वमन द्रव्यगण .... ११३४ ल्घुगुरु विपाकादि .... विरेचन द्रव्य .... ११३५ द्रव्योंके वीस गुण इस प्राणीकी वमन विरेचन कत्ती द्रव्यगण .... देहमें कथन .... ११४६ शिरोबिरेचन .... ११३६ वातसंशमनोवर्गः .... ११३७ हिताहितीयाध्याय और भाषा पित्तसंशमनो वर्ग .... A B B C C C C C C C C C C C &lt;l यज्ञ पुरुषीयाध्यायः । कफसंशमन वर्ग .... ११३८ संशमन और संशोधन द्रव्योंकी मात्रा ” प्रथम औरोंका मत व्याधिमें बलाधिक्य औषधके अवगुण ” अपना मत कथन संजोधनके दोष .... .... 9939 प्रथम एकांत हित .... .... 9985 औषधकी हीनमात्रा देनेमें दोष एकांत अहित .... ···· 2285 सिद्धि हेतु उपाधियोंकोदिखाना एकांत हिताहित .... .... 2240 दुर्बलको तीक्ष्ण वमन विरेचन देना निषेध रक्त शाली आदि धान्यवर्ग 2242 अवस्था विशेष कर्के व्याधि दुर्बलको भी मांसवर्ग फलीके धान्य और ज्ञाकवर्ग मध्यबली तथा मध्य अमिवालेकोकितनी घृतनिमकादि हितकारी मात्रादे यह कहतेहैं .... .... संयोग विरुद्ध ११५६ शोधनको व्याधिनाज्ञकत्व .... ११४० कचिदिरुद्धकाभी प्रयोग दिखातेहें प्राणाभिसर वैद्यके लक्षण चिकित्साखंडप्रारम्भः । लक्षणांतर चिकित्सा विषयमें प्रक्नोत्तर .... ११६७ 2200 तथा चिकित्सा तथा सुश्रतका प्रमाण तथा 2996 ग्रंथान्तरका प्रमाण .... तथा पाणनाज्ञाक बैद्य अर्थात् रोगाभिसर कियाके लक्षण 2986 चिकित्सा और उसका प्रयोजन वैद्यके लक्षण 2260 चिकित्साके नाम .... मर्ख वैद्योंके लक्षण.... 2262 यंथान्तरसे चिकित्साके नाम .... वैद्यके पालनीय नियम 2262 चिकित्साके भेदमें प्रश्तोत्तर .... तथा निदान रोग विपरीत और तदर्थ- तथा देवताओं करके वैद्यपूजनीयत्व वैद्यको दानित्व कथन कथन 2298 तथा चिकित्सा सिद्धी योग्य वैद्य .... चिकित्साकरनेका पुण्य शास्त्र पठित वैद्यको चिकित्साका 2290 तथा अधिकार .... यंथान्तरका प्रमाण अन्न, जल और चिकित्सादानका फल प्रमाणांतर राजाको वैद्यादि चतुष्टयोंका नित्य सर्वत्र वैद्य वृत्तीका कथन 22919 दर्शन 2293 ज्योतीषी वैद्य और ब्राह्मणसे .... रोगके अतमें वैद्यपूजन देष करनेका फल रोगके अंतमें वैद्यपूजनमें न्थन विनाज्ञास्त्र प्रायश्चितादि कथनमें चिकित्साका फल ब्रह्महत्याके पापकी प्राप्ति तथा गुणयुक्त पादचतुष्टयोंकी प्रशंसा 2295 वैद्यको शिक्षा 2292 शास्त्र और बुद्धिद्वारा कर्म करने तथा प्राणीको वैद्यशब्दकी प्राप्ति कीआज्ञा ···· उत्तम बैद्यके लक्षण.... वैद्यमात्रको दिजत्व निदानरहित वैद्यको कर्मकी .... वैद्यकेप्रतिरोगीका वर्त्ताव 8983 1999 प्रसिद्धि कहकरनदेनेंमें अधर्मित्व विनापठित वैद्यकी निंदा वैद्यके धर्म मूर्ख वैद्यका उपहास रोगीकी पुत्रके समान रक्षाकरना वैद्याभिमानी मूर्ख वैद्यकी निंदा रोगीको पिताके समान दोष ज्ञाताज्ञात औषधोंके गुणागुण .... मरणपर्यंत चिकित्सा करनेकी आज्ञा ” अज्ञात और दुष्प्रयोजित औषधकी निंदा” .... 2208 तथा युक्त और अयुक्त औषधके गुणागुण ” रोगीके लक्षण .... युक्तिपूर्वक औषधको मुख्यत्व .... १२१३ चिकित्साके योग्य रोगी मूर्ख वैद्यके हाथकी औषध न लेना अज्ञानी वैद्यसे भाषण करनेमें पाप कथन” तथा तथा शरणागतरोगीसे द्रव्यादि लेनेका निषेध” रोगीके गुणचतुष्टय .... 2204 मूर्ख वैद्यसे यत्न करना निषेध.... १२१४ उत्तम रोगी वैद्यको वैद्यके गुण सीखनेकी आवश्यकता ” मुर्खरोगी उत्तम औषध और वैद्य .... ” रोंगकी उपेक्षा करनेमें आयुकी हानी १२०६ उत्तम प्रयोग और उत्तम वैद्यकी प्रशंसा” विनापीडाके शास्त्र और वैद्यमें अविश्वास” परिचारकके गुण .... 3536 त्याज्यरोग परिचारकके लक्षण.... भेषज्य लक्षण आयुविचार 22019 उत्तम औषध आयुका प्रमाण 12215&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>ज्योतिःशास्त्रका अभिषाय। मत्युको अवार्यत्व</p>
+<p>ज्वर होनेका योग ....</p>
+<p>---- 2286 मृत्यु संज्ञा और कालसंज्ञा ....</p>
+<p>तथा शीतउष्ण कियाद्वारा किया</p>
+<p>ज्योतिष कल्पतरुसे यहोंकी संज्ञा</p>
+<p>कालका पालन</p>
+<p>2235</p>
+<p>2285</p>
+<p>ज्वरदायक योग युक्त कर्मको कोशल्य वर्णन ....</p>
+<p>पैज्ञाचिक ज्वरका योग संकर कियाका निषेध</p>
+<p>खेदज्वरका योग .... अच्छे होनेपरभी पथ्य करनेकी</p>
+<p>ज्वरद्वारा मृत्युका योग</p>
+<p>आजा</p>
+<p>1280</p>
+<p>2240</p>
+<p>औषधजन्यज्वर योग कर्मदोषज और दोषज व्याधि ....</p>
+<p>भीतिज्वरयोग रोगी और रोगकी परीक्षा करनेकाकम ”</p>
+<p>शापज्वर योग रोगपरीक्षा करनेका कम</p>
+<p>यमघंटयोग औषध और मणिमंत्रादिका</p>
+<p>सखयोग आयुष्यवान् परचलते हैं यह कथन १२४१</p>
+<p>224?</p>
+<p>असाध्य नक्षत्र आरोग्य लक्षण</p>
+<p>साध्यनक्षत्र मार्गमें रोगयस्त बाह्मण गौके</p>
+<p>कष्टसाध्य नक्षत्र</p>
+<p>त्यागमें वैद्यको ब्रह्महत्या</p>
+<p>कष्टावली</p>
+<p>का पाप .... १२४२</p>
+<p>प्रत्येक चरणका फल।</p>
+<p>अश्विनी ....</p>
+<p>ज्वरप्रकरणम् ।</p>
+<p>.... 9248 रोग गणनामें प्रश्नोत्तर .... १२४३ भरणी</p>
+<p>.... १२५५ नामभेद 1255 विशाखा ज्वरके आठ भेद 2250 अनुराधा बीभत्सज्वरकास्वरूप ज्येष्ठा 2240 त्रिशिराज्वर .... 2256 कापिलज्बर पूर्वाषाढ भस्मविक्षेपक ज्वरका स्वरूप .... त्रिपदाज्वरका स्वरूप .... १२६९ उत्तराषाढ पिङ्गाख्य ज्वरका स्वरूप श्रवण महोदर ज्वरका स्वरूप धनिष्टा ज्वलद्विग्रहज्वरका स्वरूप शतभिषा 1200 सुश्रुतकाप्रमाण .... पूर्वाभाद्रपद् बाह्मण ज्वरके लक्षण उत्तराभाद्रपद .... क्षत्रीज्वरके लक्षण .... रेवती 85.08 वैश्य ज्वरके लक्षण नक्षत्रहवनकी विधि तहांसमिधा 2246 शूद्रज्वरके लक्षण .... गंध ज्वरके नाम .... फूल निदानपंचकम् । ज्वररोगकाकर्मविपाक। मंगलाचरण 1202 कर्मजब्याधिके लक्षण 1246 यंथकी उत्तमता 2203 जन्मांतरके पापकोव्याधिरू- रोग जाननेके पांच उपाय&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>77 पत्व और उसकी शांतिका यत्न</p>
+<p>निदानके पर्यायवाचक शब्द सर्वज्वरे कर्मविपाक</p>
+<p>1250 शांति .....</p>
+<p>पूर्वरूप</p>
+<p>8508 गार्ग्यका प्रमाण ....</p>
+<p>१२७६</p>
+<p>रूप शीतज्वरका कर्मविपाक</p>
+<p>उपश्चय ज्वरके सक्षण शर्वत ज्वरका पूर्वरूप .... 8298 वर्षा और भूतज्ञीत जलके गुण ज्वरेक विशिष्ट पूर्वरूप दिनमें औटे जलको रात्रिमें और रात्रिमें औट जलको दिनमें पीनानिषध ज्वरचिकित्सा । जलजोधनविधि वैद्यको साधारण कियाकी आज्ञा तरुण ज्वरमें काढा देनानिषेध .... ज्वरकी सामान्यचिकित्सा .... १२८६ इसमें दृष्टांत .... 2294 ज्वरके आदि, मध्य और अंतमें कर्तव्य ” कषायकी संज्ञा लंघन नवीन ज्वरमें काढे देनेके अवगुण लंघनकरानेमें प्रमाण 1250 अजीर्गादिमें औषध पीनेसे आमकी वृद्धि ?? बलनाशक लंघनका निषेध तरुण ज्वरमें परिषेकादिका निषेध लंघनके गुण तरुण ज्वरमें परिषेकादि सेवनसे उत्तम लंघनके लक्षण 2298 उपद्रव अतिलंघनके दोष .... परिषेकादि प्रत्येकके दूषण हारीतसे लंघनके अयोग्य रोगी 2266 ज्वरकी तरुणादि अवस्था .... लंघन सहन करनेमें कारण पटोलादि काढा पंचमूलादि काढा नीरदादि पाचन गडूच्यादि काढा किरातादि काढा पिष्पल्यादि पाचन .... चंदनादि काढा क्षौदादि काढा पर्पटादि काढा पिप्पल्यादि चूर्ण १३२६ उदुम्बरादिहिम 2320 कट्फलादिलेह द्राक्षादि काढा कट्फलादिचूर्ण द्रालभादि काढा निर्गुडचादि काढा .... द्राक्षादि काढा यवान्यादि काढा 2320 2326 छिन्नादि काढा वासादि काढा द्राक्षादि काढा निंबादि काढा ससितादि काढा मरीच्यादि काढा ..... 1325 मुद्रादि काढा -हीबेरादि काढा निद्गिग्धकादि काढा तिकादि काढा भांग्यादि काढा 2325 पथ्यादि काढा मातुलुंगादि काढा ....&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>99</p>
+<p>आम्रादि फाण्ट</p>
+<p>त्रिफलादि काढा</p>
+<p>गुडुच्यादि काढा</p>
+<p>9320</p>
+<p>पिष्पल्यादिगण</p>
+<p>पटोलादि काढा</p>
+<p>पंचकोल</p>
+<p>केसरमातुलिंगादि योग</p>
+<p>पटोलादि काढा</p>
+<p>2329</p>
+<p>दसराप्रकार</p>
+<p>बीजपूरादि काढा ....</p>
+<p>रसपर्पटी..</p>
+<p>1321</p>
+<p>भूनिंबादि काढा ....</p>
+<p>उत्तानसप्तयोग</p>
+<p>ओदुम्बरादि योग</p>
+<p>१३२२ कटुक्यादि काढा ....</p>
+<p>त्रिकंटकादि काढा ....</p>
+<p>वर्म</p>
+<p>2230</p>
+<p>द्राक्षादिकल्क</p>
+<p>कुष्टादि काढा</p>
+<p>मुद्रयुष</p>
+<p>त्रिफलादि काढा .... वात पित्त ज्वरलक्षण आरग्वधादि कषाय .... .... १३४१ नीलोत्पलादि हिम मुस्तादि काढा .... निदिग्धिकादि काढा .... १३३३ भूनिंबादि काढा विश्वादि काढा .... चतुर्भद्रादि काढा .... नीलोत्पलादि काढा स्वेदशोषक चूर्ण आरग्वधादि काढा .... मरिचाद्युद्रलन 2382 .... १३३४ द्राक्षादि काढा .... भूनिंबाद्युद्धलन पंचमलादि काढा .... सूतज्ञेखर रसः मुद्रादि युष कफापत्तज्वर । मुद्रादि योग मधुकादि कषाय .... कफपित्त ज्वरलक्षण पंचभद्र कषाय कफपित्तज्वर प्राक्रिया .... १३४३ दुरालभादि कषाय .... कंटकार्यादि काढा .... भनिंबादि कषाय .... नागरादि काढा त्रिफलादि कषाय .... श्रंगवेरादि काढा मधुकादि फांट .... पटोलादि युष द्राक्षादिकाढा .... १३३६ पटोलादि काढा 1338 व्याघादि काढा तिक्तादि काढा मुस्तादि काढा लोहितचंदनादि काढा बलादि काढा जीरकादि काढा रसायन 8330 यवादि काढा नागरादि काढा वातकफज्बर द्राक्षादि काढा वातकफ ज्वर लक्षण 1384 चिकित्सा पटालादि काढा यवानिकाद्युद्धलन .... 2249 सन्निपात। विषाद्युद्धलन चलकाद्युद्धलन सन्निपातज्वर लक्षण.... चटनी धातुपाक लक्षण .... 2240 लंघनावीधि दोषपाक लक्षण .... .... १३५१ 2350 लंघन संनिपात ज्वरके विशेष लक्षण.... अति लंघनके विचार साध्यासाध्य लक्षण.... लंघितको अन्न संनिपातकी कालमर्यादा पंचमुष्टिक युष दोषजनित कालमर्यादा १३५२ सप्त मुष्टिक यूष .... कट्फलादि पाचनम्.... कंपादिककी चिकित्सा द्रामूलादि मंड अभ्यंजन दुस्पर्शादि सिद्धान्न .... वर्त्तकादि रस १३५३ लाजसक्तुक सन्निपाती मांसनिषेध पित्त ज्ञामन करनेके कारण सवर्णादि लेप १३६२ शतिादक सेचनका निषध चिकित्सा प्रक्रिया .... जिरिषायंजन अन्य सन्निपात कस्तूरिकाद्यंजन 2348 वातोल्बण लंघन वातोल्बण सन्निपात शीतजलपान निषेध.... गुड्च्यादि काढा .... व्योषादि काढा अमुतादि काढा 1.97 वात पित्तोल्बण। विश्वादि काढा त्र्यषणादि काढा 2308 वात पित्तोल्बण संनिपात 93519 दशमूलादि काढा .... वातपित्तोल्बण चिकित्सा आटरूषादि काढा .... वातइलेष्मोल्बण। कट्फलादि काढा .... 23.04 किरातादि काढा .... वातइलेष्मोल्बण .... अष्टादशांग काढा .... पंचतिक्तक काढा .... पित्त कफोल्बण । दार्व्यंबुदादि काढा .... पित्त कफोल्बण 2356 ग्रंथ्यादि काढा 2305 चिकत्सा लशुनादि काढा .... हीनवात मध्यपित्त वर इलेब्मा- दुशमूलादि काढा .... धिकसं० .... पंचमूलादि काढा .... हीनवात मध्यकफ व पित्ताधिक अर्कादि कांढा&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>300</p>
+<p>संनि०</p>
+<p>मृतसंजीवनी वटिका हीनपित्त मध्यकफ व वाताधिकसं०</p>
+<p>त्रिनेत्र रसः द्राक्षाद्यवलेह बदर्यादि लेप सन्निपात प्रकोप कारण 2363 लाजतर्पण सत्रिपातोंके नाम .... स्त्रीका आलिंगन 1397 उनकी मर्यादा पथ्यावलेह साध्यासाध्य 8368 भैरवी गुटी संधिक। चित्तभ्रम चित्तभ्रम संन्निपात .... संधिक सन्निपात .... ? 293 संधिकारी रसः मध्वादि काढा द्राक्षादि काढा सत्रिपातानल रसः .... त्राहयादि काढा निर्गुंडचादि धूप 2324 पथ्यादि काढा दसरीनिगुंडचादि धूप 2398 हरीतक्यादि काढा .... देवदारुकाढा कणाद्यंजन मुस्तादि काढा 2355 कुंभोद्भवनस्य वचादि काढा .... 2394 रास्नादिकाढा संनिपात गजांकुज्ञ .... अमृतादि काढा प्राणेश्वर रस ग्रंथ्यादि काढा 2359 मोरेश्वर रस पंचमूल्यादि काढा .... रास्नादि काढा शीतांग। क्षारादि परिमाण शीतांग संनिपात निदान संधिकपर लंघन शीतांगकी चिकित्सा 1250 अर्कादि काढा अंतक। मातुलुंगादि काढा .... अंतक संनिपात निदान 2366 कर्कोटाद्युद्धर्त्तन अंतके रोटिका बंधनम् श्रीवेष्टादि चूर्ण फलत्रिकादि काढा .... अश्वगंधादि नस्य .... किरातादि काढा .... 2802 भूनिंबादि अवलेह अंजन व कृष्णादि नस्य नस्य सिद्धवरी मार्त्तडभैरवरसः कर्णक । रक्तष्ठीवी। कर्णक संनिपात निदान रक्तष्टीवी संनिपातनिदान 3306 2802 रास्नादि कषाय पर्षटादि काढा .... रास्नादि काढा जलदादि काढा .... मरिचादि काढा रोहिषादि काढा 2820 भारंग्यादि काढा .... पन्नादि काढा द्रज्ञमूलादि काढा ..... मधुकादि काढा इंगुद्यांदि लेप 2803 दूर्वादि नस्य प्रलेप···· 1815 आम्रादि नस्य वण चिकित्सा चिकित्सा कुलित्थादि लेप रक्तष्ठीवि चिकित्सा 3.45 गैरिकादि लेप सोमपाणिरसः प्रियंग्वादि लेप 8.808 प्रलापक। अर्कादि लेप प्रलापक सन्निपात निदान .... 2882 दंत्यादि लेप&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>मुस्तादि काढा … नागरादि लेप</p>
+<p>तगरादि काढा</p>
+<p>27. " निज्ञादि लेप बृहत्रिघण्डुरताकरके तीसरे भागकी अनुक्रमणिका समाप्ता।&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>square [Skt.] State of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the s [Skt.]</p>
+<p>A A A A A A A A A A A A A A A A A A A</p>
+<p>[Skt.] </p>
+<p>liilti [Skt.] </p>
+<p>[Skt.] Witte</p>
+<p>an th&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>[Skt.] </p>
+<p>[Skt.] </p>
+<p>[Skt.] 二十二 Here Here&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: बृहन्निघण्टुरत्नाकरः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+बृहन्निघण्टुरत्नाकरः
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. अथ मूत्रपरीक्षा">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. अथ मूत्रपरीक्षा
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

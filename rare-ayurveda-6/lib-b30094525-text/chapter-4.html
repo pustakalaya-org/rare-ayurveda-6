@@ -1,0 +1,952 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094525-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. सूत्रस्थानम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. सूत्रस्थानम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aṣṭāṅgahr̥dayam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTÂNGAHRIDAYA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुक्रमणिका.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. सूत्रस्थानम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. सूत्रस्थानम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 सूत्रस्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. शारीरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चिकित्सास्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. कल्पस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. उत्तरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अष्टांगहृदये सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टांगहृदये / अ० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अ० २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. तृतीयोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अ० ४ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अ० ५ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अ० ६ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अ० ८ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अ० ९ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अ० १० / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अ० ११ / 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. 23 / अ० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. 208 / अ० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अ० १५ / 208
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="223.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. 223 / अ० १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सप्तदशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="222.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अ० १८ / 222
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="229.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. 229 / अ० १९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. विंशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="238.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. 238 / अ० २१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. अ० २२ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="283.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. 283 / अ० २३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 सूत्रस्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: सूत्रस्थानम्<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 सूत्रस्थानम्<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>पृष्ठं. विषय:</p>
+<p>विषय:</p>
+<p>विषय:</p>
+<p>पष्टं. तकगुणाः</p>
+<p>मांसरसलक्षणम्...</p>
+<p>मध्वासवगुणाः ... मस्तुगुणाः</p>
+<p>शुक्तगुणाः</p>
+<p>मौद्गरसलक्षणम् ... नवनीतगुणाः</p>
+<p>गुडादीनांयथोत्तरंलघुत्वं</p>
+<p>कौलत्थरसलक्षणम् क्षीरोद्भवघतगुणाः</p>
+<p>तिलविकत्यादिगुणाः</p>
+<p>कंदादितदासतगणाः घतगणाः</p>
+<p>रसालायालक्षणम्</p>
+<p>अन्यासुतगुणाः... बहकालस्थितघृतगुणाः...</p>
+<p>पानकलक्षणम्</p>
+<p>धान्याम्लकांजिकगुणाः</p>
+<p>गोऽजादिमूत्रगुणाः किलाटादिगणाः</p>
+<p>लाजालक्षणम् क्षीरघतयोः श्रेष्ठत्वनिंदितत्वे</p>
+<p>द्रवैकदेशोदाहरणम्</p>
+<p>प्रथुकगुणाः इक्षरसगणाः ...</p>
+<p>धानालक्षणम्</p>
+<p>अथान्नस्वरूपविज्ञानीया- यांत्रिकतस्त्वन्यगुणाः</p>
+<p>सक्तलक्षणम्</p>
+<p>ध्यायः षष्ठः ॥ ६ ॥ पौंडकरसस्यश्रेष्ठयम्</p>
+<p>हितकारिधान्यानि</p>
+<p>पिण्याकलक्षणम् शातपर्वकादीनांगुणाः</p>
+<p>रक्तशालिगुणाः ...</p>
+<p>वेसवारलक्षणम् ... फाणितगुणाः ...</p>
+<p>महाशाल्यादीनांश्रेष्ठत्वम्</p>
+<p>मुद्रादिजवेसवारलक्षणम्</p>
+<p>कुकुलादीनांयथोत्तरंलघुत्वम् निर्मलगुडगुणाः...</p>
+<p>यवकादीनांपूर्वस्यपूर्वस्यनिंदितत्वम्<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">1</a></sup></p>
+<p>विषय:</p>
+<p>विषय: विषय:</p>
+<p>प्रष्टं.</p>
+<p>प्रष्टं.</p>
+<p>प्रष्टं. चिलिचीममत्सगुणाः</p>
+<p>सार्षपशाकगुणाः</p>
+<p>सामद्रलक्षणम् ...</p>
+<p>औद्भिदलक्षणम्</p>
+<p>बालमुलकगुणाः लावादयः</p>
+<p>कृष्णलवणलक्षणम् सद्योहतमांसस्यग्रद्धत्वं</p>
+<p>रसाद्यवस्थमृलकगुणाः</p>
+<p>रोमकलवणलक्षणम् मृतमांसादित्यागः</p>
+<p>शुष्कमूलकगुणाः</p>
+<p>लवणप्रयोगेसैंधवप्रयोगः पुंस्त्रियोमीसप्रकारः</p>
+<p>आममूलकगुणाः</p>
+<p>यवक्षारलक्षणम्... शाकवर्गः</p>
+<p>पिंडाऌगुणाः</p>
+<p>सर्जिकाक्षारादिगणाः</p>
+<p>कुठेरादिगुणाः पाठादिजशाकगुणाः</p>
+<p>हिंगुगणा: स्निषण्णगुणाः ...</p>
+<p>सुरसगुणाः</p>
+<p>हरीतकीगुणाः … राजक्षवगुणाः</p>
+<p>सम्खगुणाः</p>
+<p>आद्रिकागुणाः</p>
+<p>आमलकगणाः ... वास्तुकगुणाः</p>
+<p>लशुनगुणाः</p>
+<p>अक्षगुणाः काकमाचीगुणाः</p>
+<p>पलांडुगुणाः</p>
+<p>त्रिफलागुणाः चांगेरीगुणाः</p>
+<p>गृंजनकगुणाः</p>
+<p>त्रिजातकगुणाः… पटोलादीनांगुणाः</p>
+<p>विषय:</p>
+<p>विषय: विषय:</p>
+<p>प्रष्टं.</p>
+<p>प्रष्टं.</p>
+<p>प्रष्टं.</p>
+<p>ऊर्ध्वजत्रगदादौनानुपानम्</p>
+<p>अथमात्राशितीयाध्यायो- पयसाऽम्लद्रव्यविरोधः... पयसा कुलत्थादेविरोधः</p>
+<p>प्रक्तिन्नदेहादीनांपानत्यागः</p>
+<p>ऽएमः ॥ ८ ॥</p>
+<p>पानभोजनोत्तरंपुरुषेणभाष्यादित्यागः हरीतकादिभक्षणे पयस्त्यागः</p>
+<p>परिमितभक्षणम सेधामांसेनवराहादिमांसाऽभक्षणम</p>
+<p>गरूणांलघनांचमात्राकथनम्</p>
+<p>कर्तव्य: पिप्पलीविशेषस्यत्यागः ...</p>
+<p>हीनमात्रभोजननिपेधः ...</p>
+<p>भोजनस्यकालः... शल्योभासोविरुद्धः</p>
+<p>अतिमात्रेदोपप्रकोपः</p>
+<p>अथद्रव्यादिविज्ञानीयाध्या- कंपिछस्तकसाधितोविरुद्धः</p>
+<p>दोपप्रकोपेविपचिकोद्धवः</p>
+<p>योनवमः ॥ ९ ॥</p>
+<p>एतस्यैवविस्तारेणकथनम एकत्रपायसंसराकृ शात्यागः</p>
+<p>रसादीनांद्रव्यमेवश्रेष्ठम् ... तुल्यप्रमाणमध्वादेमिथोविरोधः...</p>
+<p>विषचिकानिर्वचनम्</p>
+<p>द्रव्यादिपंचभुतात्मकम्... भिन्नांशेपिमध्वाज्येऽनुपानेनविरुद्धे</p>
+<p>वाताद्याधिकक्याच्छलाद्यद्भवः...</p>
+<p>पंचमहाभूतैईव्योत्पत्तिप्रकारः तिलकल्कसाधितोपोदकयातीसारः</p>
+<p>कफाधिक्याच्छर्द्याग्रुद्धवः</p>
+<p>द्रव्यमनेकरसम् ... बलाकावारुण्यादिनासहविरुद्धाः</p>
+<p>अलससंज्ञोरोग:</p>
+<p>ज्वरादीनामनेकदोषत्वम तित्तिर्यादयऐरंडामिनासिद्धाजी-</p>
+<p>दंडकालसकलक्षणम्</p>
+<p>द्रव्येगुर्वादयोगुणाः विषय: विषय:</p>
+<p>विषय: प्रष्टं.</p>
+<p>प्रष्ठं.</p>
+<p>प्रष्टं.</p>
+<p>अथदोपभेदीयाध्यायः १२ अथरसमेदीयाध्यायः॥१०॥ त्रद्धरसंस्यापितथा षड्सोद्भवः वृद्धमांसस्यकर्म…</p>
+<p>वातस्यस्थानम् ... मेदस:कर्म रसलक्षणम्</p>
+<p>पित्तस्यस्थानम् ...</p>
+<p>कफस्यस्थानम्... मधुरगुणाः वृद्धास्थ्र:कर्म अम्लगुणाः वृद्धमजाकर्म</p>
+<p>वायोः पंचात्मत्वम वृद्धश्रत्रस्यकर्म ...</p>
+<p>प्राणस्यगत्यादिप्रकारः ... लवणगणाः तिक्तगणाः वृद्धशकृतःकर्म ...</p>
+<p>उदानस्यगत्यादिप्रकारः बुद्धमत्रस्यकर्म … कटगुणाः</p>
+<p>व्यानस्यगत्यादिप्रकारः... वृद्धस्वेदस्यकर्म ...</p>
+<p>समानस्यगत्यादिप्रकारः कषायगुणाः एवंद्षिकादयोमला:</p>
+<p>अपानस्यगत्यादिप्रकारः रसस्यकर्मकथनम क्षीणानिलस्यकर्म</p>
+<p>पित्तभेदाःपंच ... अम्लरसकर्म क्षीणपित्तस्यकर्म</p>
+<p>पित्तस्यरंजकसंज्ञा लवणरसकर्म तिक्तरसकर्म क्षीणकफस्यकर्म</p>
+<p>हृद्रतंपित्तंसाधकमूच्यते</p>
+<p>दष्टिस्थंपित्तमालोचकम क्षीणरसस्यकर्म ... कट्रसकर्म</p>
+<p>विषय:</p>
+<p>विषय:</p>
+<p>प्रष्ठं.</p>
+<p>प्रष्टं. विषय:</p>
+<p>दोषाणांकोष्ठादिसंधिषुगमनप्रकारः</p>
+<p>शोधनविषयनिरूपणम ...</p>
+<p>904 मध्यमरोगमार्गः</p>
+<p>900</p>
+<p>रुंघनीयमेहादीनांबंहणनिषेधः वायोः कर्माणि</p>
+<p>शाखादिभ्योदोषाणांकोष्ठगमनप्र-</p>
+<p>बंहणलंघनयोःसंशयेकर्तव्यता पित्तस्यकर्माणि ...</p>
+<p>कार:</p>
+<p>909</p>
+<p>बंहितस्पलक्षणम् श्वेष्मण:कर्माणि</p>
+<p>तेविलंबेनरोगोत्पादकाः..</p>
+<p>लंघितसलक्षणम् पुनःपुनर्व्याधितदर्शनम्...</p>
+<p>तेषांकालविलंबेनरोगोत्पादकत्वम</p>
+<p>अतिबंहितलंघितयोर्लक्षणम्</p>
+<p>परस्थानगतानांदोषाणांविकल्पेनचि- व्याधित्रिप्रकारकः</p>
+<p>अतिस्थोल्यादिनिर्देशः ...</p>
+<p>कित्सोपदेशः त्रिप्रकारव्याधिलक्षणार्थः</p>
+<p>स्थौल्यादीनामुपक्रमः</p>
+<p>908 त्रिविधव्याधेश्विकित्सा</p>
+<p>अन्याभिभाविषुचिकित्सा</p>
+<p>तेष्वौषधम व्याधीनांद्रैविध्यम</p>
+<p>आगंतदोषशमनम्</p>
+<p>अतिस्थौल्यादिजितांकथनम्</p>
+<p>तिर्यग्गतदोषेषुकर्तव्यता तयोरंत्यस्वलक्षणम्</p>
+<p>अतिलंघनोत्थरोगादिकथनम्</p>
+<p>तेषामुपक्रमःकार्यः स्वतंत्र स्थलक्षणम्</p>
+<p>स्थील्यापेक्षयाकाश्यवरम्</p>
+<p>तेषांवमनविरेचनादिनानिष्कासनम् परतंत्रकथनम ...</p>
+<p>तत्रकारणम</p>
+<p>साममललिंगम् ••• मलानांस्वतंत्रपरतंत्रता<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">2</a></sup></p>
+<p>प्रष्टं.</p>
+<p>विषय:</p>
+<p>प्रष्ठं. विषय:</p>
+<p>अथवमनविरेचनविधिर-</p>
+<p>995</p>
+<p>990</p>
+<p>स्नेहउपयुक्तेविरिक्तवदुपचारः कफादिनाज्ञकानित्रणशोधकानिच</p>
+<p>929</p>
+<p>ध्यायः ॥ १८॥...</p>
+<p>पानेदिनपरिमाणम श्चेष्मादिनाशकोव्रणशोधनश्चसुर-</p>
+<p>सम्यकसिग्धादीनांलक्षणम्</p>
+<p>कफपित्तयोर्वमनविरेचने सादिगणः ...</p>
+<p>अमात्रसपिरादेःशोफादिकरत्वम्</p>
+<p>999</p>
+<p>नवज्वरादीनांवमनम् गुल्मादिनाशकानि</p>
+<p>स्नेहविश्रंशेक्षत्तणानिमहादि</p>
+<p>990</p>
+<p>गभिण्यादीनांवमननिषेधः चलादिनाज्ञकानि</p>
+<p>विरूक्षणस्यसम्यकुकुतातिकृतल-</p>
+<p>विषाद्यभ्यवहारेतवमनम् अतीसारादिनाशनौगणौ</p>
+<p>केचिद्धमांतैःकर्मभिर्वर्ज्याः</p>
+<p>क्षणम पकातीसारादिनाशको ...</p>
+<p>गल्माद्याविरेच्यावम्याश्व</p>
+<p>मांसलस्नेह्यानांरूक्षणम् ... योन्याद्यामयघ्राः</p>
+<p>नवज्वारेणोविरे चननिषेधः मेदःपित्तास्रादिनिबर्हणोन्यस्रोधादि-</p>
+<p>स्नेहेनमलप्रेरणम्</p>
+<p>श्रावणादौस्निग्धस्विन्नसमात्रापानम्</p>
+<p>बालवृद्धादिषसद्यः स्नेहकरणम् गणः</p>
+<p>992</p>
+<p>तेषांकथनम वातादिकंड्रादिनाशकः...</p>
+<p>922</p>
+<p>पीतस्यप्रतीक्षणम्</p>
+<p>सद्य:स्रेहेकारणम् गुल्मादिनाशकः</p>
+<p>ततोवमनम</p>
+<p>कुष्ठादिपुस्नेहार्थंद्रव्यविशेषनिषेधः उक्तवर्गालाभेतत्तुल्ययोजनम्</p>
+<p>वमतःपार्श्वादिधारणम् .. एषांपानादिप्रकारेणरोगनाशकत्वम्</p>
+<p>तेषांस्रेहनप्रकारः</p>
+<p>कफादौतीक्ष्णादिद्रव्यैर्वमनम्</p>
+<p>विषय: विषय:</p>
+<p>विषय:</p>
+<p>प्रष्ठं.</p>
+<p>प्रष्ठं.</p>
+<p>प्रष्ठं. खताल्पपित्त शेष्मादेः पेयानिषेधादि</p>
+<p>अथनस्यविधिरध्यायः॥२०॥ १३४</p>
+<p>निरूहाणांसंयोजनविधिः</p>
+<p>930</p>
+<p>928 वमनस्पपाकप्रतीक्षायांकारणम् ...</p>
+<p>निरूहेरोगिणःस्थितिप्रकारः</p>
+<p>ऊर्ध्वजत्रविकारेषनसम कारणविशेषेणभेदनीयमौज्यैयोजनम् १२५</p>
+<p>तत्रबस्तिपीडनादि</p>
+<p>नस्येकारणम</p>
+<p>सम्यङनिरूढत्वपर्यंतंबस्तिविधानम्</p>
+<p>नस्यस्रेविध्यम दुर्वलसमृदद्रव्यैर्दोषजयः मंदाझ्यादेः शोधनम्</p>
+<p>सम्यङ्निरूढलिंगानि</p>
+<p>विरेचनाख्यस्योपयोगः रूक्षादीनांभेषज्यपरिणामादि</p>
+<p>निरूहस्यसम्यग्योगेभोजनम्</p>
+<p>बंहणस्योपयोगः ... विरेकेणमलनिर्हारः</p>
+<p>शमनस्रोपयोगः...</p>
+<p>कोण्णसलिलेनस्नानम</p>
+<p>939</p>
+<p>विरेचनाख्यस्पोत्पत्तिः विषाद्यातेंषुविरेचनम</p>
+<p>वातादितस्यानुवासनम्</p>
+<p>934 तेषांस्नेहविरेकैः शोधनम्...</p>
+<p>अनुवासनस्यसम्यग्योगादयः</p>
+<p>वंहणशमनयोरुत्पत्तिः वमनादीनांमध्येमध्येस्नेहस्वेदप्रयोगः</p>
+<p>अन्यदनवासनस्यसम्यग्योगलक्ष-</p>
+<p>नस्यविशेषाः</p>
+<p>णम् ... एवंविधानेकारणम</p>
+<p>शिरोविरोचनाख्यंनस्यम</p>
+<p>श्लेष्मविकारेस्नेहबस्तिः स्रेहस्वेदानभ्यासेदोषः</p>
+<p>शमनसंज्ञंविरेचनम्</p>
+<p>श्लेष्मपित्तपवनेषुयुषादिभोजनम्... संशुद्धेःकालः</p>
+<p>तस्यनासायांध्मापनम् धमसत्रैविध्यम् ...</p>
+<p>वातकफादावुणादेस्तस्ययोजना</p>
+<p>अत्युद्रिक्तकफादावंजनप्रयोगेदृष्ट्य-</p>
+<p>930</p>
+<p>989 रक्तपित्तार्त्यादिष्ध्मपाननिषेधः...</p>
+<p>सत्रिप्रमाण:</p>
+<p>पधातः</p>
+<p>984</p>
+<p>उपघातेयक्तिः अतिधमपानंरक्तादिकृत</p>
+<p>मुखालेपस्यस्थित्यादि रक्तपित्तादीशीतोविधिः</p>
+<p>मुखालेपिनोदिवास्वापादिनिषेधः</p>
+<p>रात्रावप्यतिशीतेनेत्रेअंजनवर्जनम त्रयाणांधूमानांप्रथक्कालः</p>
+<p>भीतादीनांनांजनम्</p>
+<p>पीनसादौमुखालेपोन</p>
+<p>तस्याकालपलितादिनाशकत्वम्... नेत्रस्वरूपम</p>
+<p>अतितीक्ष्णायंजनस्यनप्रयोगः</p>
+<p>939 त्रिविधधमनेत्र सदैर्घ्येणप्रमाणम् ...</p>
+<p>नेत्रेजितेंजनसव्यापनादिप्रकारः</p>
+<p>कोलमजादयःषण्मुखालेपाहेमंतादि- धूमपानकर्तुःस्थितिः</p>
+<p>निर्वतेनयनेक्षालनम्</p>
+<p>षुयोज्याः ....</p>
+<p>982 नासादिगतेदोपेपानप्रकार:</p>
+<p>शोधनप्रकारः ...</p>
+<p>मुखालेपप्रयोजनम् धमोत्सर्ग:</p>
+<p>शोधनेकारणम</p>
+<p>शिरसितैलस्यचातुर्विध्यम् आदानविसगैंधमपानम ...</p>
+<p>कंड्रादौतीक्ष्णांजनम्</p>
+<p>तेषृत्तरोत्तरस्यबहुगुणत्वम् स्निग्धादिधमपानम्</p>
+<p>ततःपूर्णमंजनम् •••</p>
+<p>रौक्ष्यादिष्वभ्यंग: मृत्धमविषयेद्रव्याणि</p>
+<p>अथ तर्पणपुटपाकविधिर-</p>
+<p>अरूषिकादिषुपरिषेकः शमनधमेद्रव्याणि</p>
+<p>ध्यायः ॥ २४॥...</p>
+<p>केशशातादिषुपिचुः द्रेतालयंत्रे</p>
+<p>अंतर्मखंनामशस्त्रम्</p>
+<p>986</p>
+<p>942</p>
+<p>पिंडितेरक्तेजलीकसः</p>
+<p>944 नाडीयंत्राणि</p>
+<p>अर्धचंद्राननंशस्त्रम्</p>
+<p>अवगाहेरक्तेजलौकसः नाडीप्रमाणम</p>
+<p>वीहिवक्त्रंशस्त्रम्</p>
+<p>त्वक्स्थेरक्तेऽलाव्वादीनि पंचमखच्छिद्राद्यपयोगः ...</p>
+<p>कठारीशस्त्रम</p>
+<p>सर्वशरीरव्यापकेरक्तेसिरैव शल्यदर्शनार्थमन्यानाडयः</p>
+<p>ताम्रमयीशलाका</p>
+<p>989</p>
+<p>वातादिस्थानस्थितरक्तस्यज्ञंगादि- मर्ध्रपयक्तनाडीप्रमाणादि</p>
+<p>भिर्निर्हार: ....</p>
+<p>बहिशंशस्त्रम अशोंयंत्रानिर्देश:...</p>
+<p>खतरक्तस्यशोफेसपिंषोष्णेनसेचनम्</p>
+<p>करपत्रंशस्त्रम शमीसंजयंत्रम ...</p>
+<p>कर्तरीशस्त्रम्</p>
+<p>अथ सिराव्यधविधिरध्यायः भगंदरयंत्रम</p>
+<p>नखशस्त्रम</p>
+<p>11 29 11 ...</p>
+<p>944 एकछिद्रानाडी ...</p>
+<p>दंतलेखनशस्त्रम् ...</p>
+<p>शुद्धलोहितस्वरूपकथनम् अंगुलित्राणकसंज्ञम</p>
+<p>रक्तदोष:</p>
+<p>सचीशस्त्रम् योनित्रणेक्षणकंयंत्रम्</p>
+<p>कुर्चलक्षणम्</p>
+<p>रक्तदोषेणव्याधयः</p>
+<p>943 द्वेषडंगलेयंत्रे</p>
+<p>रक्तस्रावार्थसिराव्यधः</p>
+<p>खजलक्षणम् उदकोदरेनलिकादि</p>
+<p>यथिकानामशस्त्रम्</p>
+<p>सिराव्यधनिषेधः</p>
+<p>दारुवेण्वादिमयस्यहरणम् हस्तसिराव्यधः ...</p>
+<p>940</p>
+<p>सायगतशल्यस्यलक्षणम्</p>
+<p>989</p>
+<p>958 पार्श्वसिरावेधप्रकार:</p>
+<p>सिराश्रितशल्यसलक्षणम्</p>
+<p>कंठस्रोतस्थितकंटकाक्षेपः स्तब्धमेडसिराव्यधः</p>
+<p>स्रोतोगतशल्यस्यलक्षणम</p>
+<p>प्रमादपीतस्यहरणभ जंघासिराव्यधः ...</p>
+<p>येनकेनचिद्पायेनतस्यकोष्टेनयनम्</p>
+<p>धमनिस्थशल्यस्पलक्षणम् पादसिराव्यधः ...</p>
+<p>म्रासशल्यप्रवेशोपायः</p>
+<p>अस्थिसंधिप्राप्तस्यलक्षणम् अनुक्तेष्वपिकल्पनाप्रकारः</p>
+<p>अक्षित्रणशल्यानांनिर्हरणोपायः</p>
+<p>संधिगतशल्यसलक्षणम्... मांसलेदेहेनीहिमुखशस्त्रनिक्षेपप्रकारः</p>
+<p>नद्यादिपतितप्रविष्टस्प जलस्प निर्हरणम्</p>
+<p>कोष्ठसंश्रितशल्यसलक्षणम् सम्यग्विद्धादौस्रवादि ...</p>
+<p>त्वगादिस्थस्यलक्षणम् ...</p>
+<p>अंबुनापूर्णेकर्णेतैलादिप्रक्षेपः अल्पविद्धायांसिरावहनप्रकार:</p>
+<p>शल्यसरोहादि ...</p>
+<p>कर्णगतेकीटेलवणांबुनाप्रणादि ... भीमूर्छादयोरक्तस्यासवहेतवः</p>
+<p>शल्यसम्योबाधकत्वादि</p>
+<p>जात्तवादिशल्यस्यदेहजोष्मणाप्रा-</p>
+<p>त्वगादिनष्टेशल्येस्थानपरीक्षा असम्यकस्रावेसिरालेपनम्</p>
+<p>योवित्य:</p>
+<p>949 सम्यक्प्रवत्तोरक्तेतैलादिलेपनम ...</p>
+<p>मृद्रेण्वादीनांनविलय:</p>
+<p>मांसप्रनष्टस्पलक्षणम्</p>
+<p>953 दुष्टादुष्टरक्तात्पर्वपीतिकास्नावः</p>
+<p>पेश्यादिषप्रनष्टस्यतद्वदेव</p>
+<p>विषाणादिशल्यस्याविलयाभावादि</p>
+<p>अस्थिषुनष्टसपरीक्षा श्रद्धसनसावः ...</p>
+<p>मांसावगाढशल्यस्यहरणप्रकारः ...</p>
+<p>964 मूर्छायांयंत्रविमोचनादि</p>
+<p>साय्वादिषुनष्टस्यलक्षणम्</p>
+<p>शल्यादीनांज्ञानपूर्वकंनिर्हरणम् ...</p>
+<p><em>Scan pages 43–52 of the <a href="https://archive.org/details/b30094525">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p43-1">
+<p>पराणनवगुडगुणाः षष्टिकस्यश्रेष्ठियम्</p>
+<p>हरिणादयोदशमृगाः मत्संडिकादिगुणाः षष्टिकान्महाबीह्यादयो गुणहीनाः.</p>
+<p>लावादयएकविंशतिर्विष्किराः</p>
+<p>जीवंजीवकादयोदशप्रतुदाः यवासशर्करागुणाः षष्टिकादिभ्योऽन्यत्रीहिस्वरूपम् सर्वशर्करागुणाः ...</p>
+<p>भेकादयश्वत्वारोबिलेज्ञया: कंग्वादितणधान्यानि ... शर्कराफाणितयोर्वरावरत्वम् प्रियंगोर्भप्तसंधानकरत्वम</p>
+<p>गावादयःप्रसहाः मधुगुणाः</p>
+<p>वराहादयोमहाम्रगाः कोरद्षगुणाः उष्णमधुगुणाः ...</p>
+<p>हंसादयोप्चरसंज्ञाः यवगुणाः उष्णमधुनउपयोगः</p>
+<p>रोहितकादयो मत्स्याः अन्ययवस्वरूपम् तैलगुणाः</p>
+<p>इत्यष्टभिर्मासम् ... वंशोद्भवयवस्वरूपम् तैलस्यबुंहणादिकरत्वम् ...</p>
+<p>व्यामिश्रादयः ... गोधमस्वरूपम् ... एरंडतेलगुणाः ...</p>
+<p>जांगलादिशब्दवाच्या: नंदीमुखीपथ्या ... सार्षपतेलगुणाः ...</p>
+<p>जांगलानां लक्षणम शिंबीधान्यानि ... आक्षतैलगुणाः ...</p>
+<p>शशगुणाः मद्रगुणाः निंबोद्धवतैलगणाः</p>
+<p>तित्तिरिगुणाः कुलत्थानां गुणाः उमाक्संभजगुणाः</p>
+<p>शिखिगुणाः निष्पावगणाः वसागुणाः माषगुणाः</p>
+<p>कुकुटगुणाः काकांडोलात्मगुप्ताफलगुणाः मद्यगुणाः</p>
+<p>ग्राम्यकुकुट: नवजीर्णमयगुणाः तिलगुणाः</p>
+<p>क्रकरोपचक्रकाः अतसीगुणाः उष्णोपचारेणमद्यपाननिषेधः</p>
+<p>काणकपोतः कुसुंभबीजगुणाः सुरागुणाः</p>
+<p>चटकाः माषयवकयोर्न्यूनत्वम् वैभीतकीगुणाः ...</p>
+<p>बिलेशयादीनांयथोत्तरमधिकत्वम् नवधान्यगुणाः .. अरिष्टगुणाः</p>
+<p>महामृगगुणाः मंडादीनांयथापर्वलाघवम द्राक्षारसोद्ध वगुणाः</p>
+<p>अजमांसगणाः ... मंडगणा:</p>
+<p>आविकमांसगुणाः खार्जुरमद्यग्णाः पेयागुणाः शाकरमद्यगुणाः</p>
+<p>गोमांसगुणाः विलेप्यागुणाः ...</p>
+<p>महिषगुणाः गुडमद्यगुणाः सीधुगुणाः ओदनलक्षणम् ...</p>
+<p>वराहगणाः एवंसर्वपेयादिकम् पकरसगुणाः</p>
+<p>मत्स्यगुणाः सूरणगुणाः कटुकमरिचगुणाः पटोलविशेषगुणाः भूकंदगणाः पिष्पलीगुणाः वृषगुणाः पत्रादीनांयथोत्तरंगुरुत्वम् नागरगुणाः कारवेछगुणाः शाकेषुजीवंत्यावरत्वम् आईकगुणाः वातीकगुणाः सर्षपाणामवरत्वम् चविकागुणाः करीरगणाः फलवर्गः चित्रकगुणाः कोशातकावलगुजकयोर्गुणाः पंचकोलगुणाः तंडुलीयगुणाः द्राक्षागणाः पंचमूलगुणाः दाडिमगुणाः मुंजातगुणाः ह्रस्वपंचमूलगुणाः मोचादिगुणाः पालक्यागुणाः ... मध्यमपंचमूलगुणाः तालफलादिगुणाः उपोदकागुणाः ... जीवनाख्यपंचमूलगुणाः... पक्तविल्वगुणाः चंचगुणाः तृणसंज्ञकपंचमूलगुणाः ... कपित्थगुणाः विदारीगुणाः संग्रहश्लोकः जांबवगुणाः जीवंतीगुणाः अथान्नरक्षाध्यायःसप्तमः ७ आम्रगुणाः कृष्मांडादिगुणाः राजनिकटेवैद्यस्थितिः वृक्षाम्लगुणाः कृष्मांडविशेषगुणाः वैद्येनराजारक्ष्यः शमीफलगुणाः ... त्रपसगणाः विषदुष्टभक्तलक्षणं मातुलुंगगुणाः तुंवफलगणाः व्यंजनानां परीक्षा भल्लातकमांसादिगुणाः शीर्णवंतगुणाः विषद्षितरसादिवर्णः पालेवतगुणाः मृणालादिगुणाः विषदातुरुक्षणम् पकपालेवतगुणाः कलंवादिगुणाः ... सविपस्यान्नादेःपरीक्षा ... द्राक्षापरूपकादेगुँणाः लघुपत्रागुणाः पक्षिमृगैरपिपरीक्षा कोलादिगुणाः … तर्कार्यादिगुणाः... सविषेऽनेभक्षितेकंड्रादयः अम्लीकाफलादिगुणाः... पुनर्नवादिगुणाः... वक्त्रगेविपेलालाइयः फलानांमध्येलक् चमवरम् चिरिविल्वांकुरगुणाः आमाशयप्राप्तेस्वेदादयः... फलशाकसंपादनप्रकारः शतावयेकुग्गुणाः भुक्तविषसौपधम् लवणलक्षणम् ... वंशकरीरगुणाः ... हेमपानेविषबाधाऽभावः लवणविशेषलक्षणम् पत्तरगुणाः विरुद्धाहारस्यविषगरोपमा सौवर्चललक्षणम् कासमईगुणाः विरुद्धभोजनलक्षणं बिडलक्षणम् कुसुंभशाकगुणाः आमविषनिर्देश: वितहराः ... रसेउपचारतोगुणाः अलसकोपऋमनिर्देशः ... हारीतमांसस्ययोगविशेषेणनाशकत्वं पार्थिवद्रव्यस्यगुर्वादिगुणोत्कटत्वम् विसुच्यांविरिक्तिवद्पचारः तदेवसमाक्षिकंविरुद्धम्... आप्यस्यद्रवादिगुणोल्बणत्वम् अजीणिनोवमनादि विरुद्धसव्यापिलक्षणम... आप्नेयस्यरूक्षादिगुणोल्वणत्वम्... जीर्णेऽज्ञनऔषधयोजनम शरीरस्याभिसंस्कृतिविरुद्धाहारे वायव्यस्यरौक्ष्यादिगुणत्वम् औषधप्रकारः ... प्रज्ञस्ता नाभसस्यसूक्ष्मादिगुणोल्बणत्वम् एतस्पैवविवरणम व्यायामादिकृत्स्नंविरोध्यापिभोजनम् सर्वद्रव्यमौषधम् अन्यव्याधिचिकित्सा अझिपवनोत्कटंद्रव्यमूर्ध्वगं पथ्यापथ्यभोज्यत्यागप्रकारः हेतव्याधिविपर्ययोगेवचिकित्साया- हितनिषेवणम् ... भमितोयगणाधिकमधोगामि मुपयोगः पथ्यगुणानांस्थिरत्वम् ... वीर्यस्यचर्चाप्रस्तावः अजीर्णलक्षणम् 🛺 अपथ्यत्यागपथ्यस्वीकाराभ्यांगुणः सर्वचरकमतेवीर्यवदेव अनिलादजीर्णम्... आहिताहारत्यागः गुर्वादिष्वेवाष्टासुवीर्याख्या पित्तादजीर्णम ... आहारादिभिः शरीरधारणम् अजीर्णेलंघनादि... रसादीनांवीर्यत्वाभावः ... 1919 शयनन्नम्हचर्ययोर्विधिः ... प्रभुताजीर्णाद्विलंबिका ... द्विधैववीर्यप्रकार: 115 दष्टनिद्रानिर्देशः... आहारसाररसाजीर्णलक्षणम् तत्रयुक्तिः जागरणस्यगुणाः सामान्यमजीर्णलक्षणम् ... उण्णंभ्रमादिकर्त्र दिवास्वापस्यगणदोपकरत्वम् अजीर्णस्यान्यकारणानि... शीतमाह्नादनादिकर्त्व पुरुपविशेषस्य श्रीष्मेदिवास्तापनिषेधः अध्यशनलक्षणम् विपाकस्यलक्षणम् इष्टे:सहेष्टभोजनम् अकालशयनान्मोहादयः गुडादीनांमधुरादिरूपेणरसः तृणादिजुष्टभोजनत्यागः ... तत्रचिकित्सा द्रव्यसरसेनविपाकेनवाशुभाशुभक- किलाटादिशीलननिषेधः निद्रानाशजन्यविकासः... त्रिंत्वम 196 शाल्यादिशीलनम् यथाकालंसत्रांनिद्रा रसादीनांकार्यकरणेकारणत्वम् ... रोगोच्छेदकरस्यसेवनम्... मंदनिद्रस्यक्षीरादिसेवनम् विरुद्धगुणसंयोगेभ्यसाल्पजयः भक्षणव्यवस्था ... मेथुनस्यस्वीकारत्यागप्रकारः रसादीनांसाम्येकार्यकारणत्वविचारः भोजनस्यपरिमाणभ ऋतुविशेषेनिधुवननियमः प्रभावस्यकर्मकथनम् यवगोधमादिभक्षणेशीतजलादिपानं अन्यप्रकारेणस्त्रीगमनेभ्रमादयः... एतस्मिन्दर्षातः भक्तवटकादेरूक्षस्निग्धस्यवैपरीत्ये- युक्तनिधुवनरतस्यस्मृत्यादयः नानुपानम् ... द्रव्यभेदेनकर्मणोभेदः राज्ञावैद्योनिकटेस्थाप्यः अनुपानस्यमनःप्रहर्पादिकरत्वम् उदाहरणार्थप्रंथकृद्वचः ... क्षीणमांसस्यकर्म त्वक्स्थंभ्राजकम कषायरसस्यकर्मे श्रेष्मापंचविधः ... क्षीणमेदसःकर्म... मधुरादिस्कंधः ... श्लेष्मणोऽवलंबकत्वम् क्षीणस्यास्थ्र:कर्म अम्लस्कंधः क्षीणमजाया:कर्म सआमाशयेक्रेदकः लवणस्कंध: क्षीणशुक्रस्यकर्म जिह्नास्थोबोधकः तिक्तस्कंधः क्षीणपुरीषस्यकर्म शिरस्थस्तर्पकः ... कट्रस्कंधः क्षीणमूत्रस्यकर्म संधिस्थःश्लेषकः... कषायस्कंधः क्षीणस्वेदस्यकर्म दोषोपसंहरणम् ... मधरगुणाः प्राणादिमलानांक्षयलिंगं चयकोपरूपत्रदिनिदानम् अम्लगुणाः दोषधातमलानांसमासतोव्दद्विक्षयौ पित्तचय: तिक्तगुणाः दोषादीनामाश्रयाश्रयिभावः श्रेष्मचय: कट्गुणाः लंघनबंहणैर्विकारसाधनम् चयादीनांलक्षणानि कट्रम्ललवणानामुत्तरोत्तरंवीर्योष्णता कोपस्यलिंगम ... विकारसाधनप्रकार: तिक्तादीनामूत्तरोत्तरंरुक्षतादि वातादेश्वयप्रकोपशमाः रक्तवृद्धगृत्थादीनांरक्तस्रतिविरेचना- पटादीनांस्निग्धता दिभिरुपक्रमः अस्मिन्पर्यनुयोगः पटादीनामृत्तरोत्तरंगुरुत्वम् धातोईद्विक्षयकरणप्रकारः वातादेःकोपाभावः अम्लादीनामृत्तरोत्तरंलघूत्वम् ... प्रकृपितदुष्टदोषाणांधातुदोषकर- कालादाहारादीनांप्राधान्यम् रसानांसंयोगकल्पनाविभागः दोपाणांव्याप्तिनिद्रत्तिवैचि∍्यंकोपजं त्वादि ग्ससंयोगानांच्याख्यानम् विकारस्यहेत्वादिकंसामान्येन ओजसोनिरूपणम रसभेदानांसंक्षेपेणकथनम् अत्रैवहेत्वंतरम् ... ओजसःक्षयादि... रसादीनामपयोगः तेषांकोपेइंद्रियाणांशब्दादिसंयोगा- तत्रभेषजम अथदोपादिविज्ञानीयाध्या- ओजोविवृद्धौदेहस्यतृष्ट्यादिः दिकारणम ... यः॥११॥ हीनमिथ्यातियोगनिर्देश: संक्षेपेणवृद्धिक्षयभेषजकथनम् देहस्यम्लंदोपादयः इष्टमक्षणेदोपाणांत्रद्धिक्षयजयः कालस्यत्रैविध्यम् रसादीनां कमेणश्रेष्ठकर्माणि कर्मणोपित्रैविध्यम् वातादीनांविपरीतसमानयोरुचिक- मलानांकमाणि .. दोषाणांनिदानम् ब्रुद्ववायोःकर्म ... रत्वम् दोषवृद्धादावन्योपिलक्षणप्रकारः बाह्यरोगाणांरक्तादीनिस्थानानि पित्तस्यकर्म क्षीणाअपिनोपेक्ष्याः बुद्ध श्रेष्मण:कर्म कोष्ठकथनम् द्वितीयंकारणम ... रोगसंभव: 902 भिषजातेलक्ष्याः कृशेभेषजम अन्यमतेआमसंभवः 019 परतंत्राणांप्रशमोपायः मांसभक्षणेनस्थौल्यम् सामारोगाउच्यंते प्रकोपेपरतंत्रस्यादौचिकित्सा स्थलकृशयोः समासेनोपक्रमः केषांचित्सामानामनिर्हरणम् अशेषरोगाणांनामतोस्थितिर्न स्थूलक शयोर्यवगोध मंहितम् ईदृशेदोषेकर्तव्यता तत्रकारणम उपकमातिरेकोपिद्वित्वानतिक्रमः तस्यमार्गः वैद्येनोपादानादिज्ञानोतरंचिकित्स्य: अथशोधनादिगणसंग्रहाध्या- आमानांस्तंभनैर्धारणंनकार्यम् विचारेकृतेवैद्यस्यस्खलनंन यः॥ १५॥ 900 तेषकर्तव्यप्रकार: अवहितस्ययथार्थज्ञानम् वमनकराणि तेषांशोधनकालः अल्पज्ञभिषङनिंदा विरेचनकराणि ... मीष्मादौशोधनाभावकारणम् 903 अल्पज्ञवैद्यस्यायथार्थभेषजम् निरूहणसाधनानि अधिकेव्याधौतदनुसारेणशोधन- चिकित्साविपर्ययेदेहनाशः उत्तमांगशोधकानि कालः अतआलोचनपूर्वकंभेषज्यम् वायुनाशकानि ... औषधकालनिर्देशः रोषवातादिकथनम् पित्तनाशकानि ... कफोद्रेकेनिरनमौषधम ... तेषांभेदाः श्वेष्मनाशकानि ... कंपादिषुसामुद्रंप्रशस्तम् ... सन्निपातस्थदोषतारतम्येनभेदाः जीवनीयाख्योगणः अर्ध्वजत्र्विकारेस्वप्रकालेऔषधम् पूर्वप्रकारेणपंचविंशतिभेदाः विदार्यादिगणः ... अथद्विविधोपक्रमणीयाध्या- द्विषष्टिनिर्दिष्टाः ... दाहादिनाशकानि यः ॥ १४ ॥ त्रिषष्ट:स्वास्थ्यकारणम ... स्तन्यहेतवोवातादिनाशकाश्व उपऋमस्यद्वैविध्यम् 908 दोषभेदानांरसादिभेदादानंत्यम ... तडामयादिनाशकानि द्वैविध्यनिरूपणम् अथदोषोपक्रमणीयाध्यायः विषादिनाशकानि चतुर्णांद्वयोरेवांतर्भावकथनम्&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>83 11 ...</p>
+<p>कफादिनाशकानि</p>
+<p>प्रत्येकंतयोर्भेदाः</p>
+<p>पित्तादिनाशकानि पूर्ववातस्योपऋमः</p>
+<p>शोधनस्पलक्षणंप्रभेदश्व ...</p>
+<p>छर्दादिनाशकानि</p>
+<p>तस्यपंचविधत्वम् पित्तस्योपक्रमः ...</p>
+<p>श्वित्रादिनाशकानि</p>
+<p>शमनाख्यसलक्षणंप्रभेदश्व श्वेष्मणउपक्रमः ...</p>
+<p>900</p>
+<p>कफादिनाशकानि</p>
+<p>990</p>
+<p>वातेवातपित्तेचबंहणंशमनमेव संसर्गोपकमः</p>
+<p>मूत्रकुच्छ्रादिनाशकानि संसर्गेभूयोप्युपकमः</p>
+<p>वंद्यकथनम्</p>
+<p>वातजरोगनाशकानि</p>
+<p>बंहणोपायाः</p>
+<p>904 उपक्रमस्यकालः</p>
+<p>कफयोनिदोपादिनाशकानि</p>
+<p>मेहादीनांलंघनम् तत्रकारणम आमयक्षीणानांस्रेहनप्रकारः 996 अथस्तेहाध्यायः ॥ १६ ॥ हीनवेगस्यपूनः पूनर्वमनम् पनःपनःस्रेहेफलम् स्नेहनविरूक्षयोः स्वरूपम् अयोगेननिष्ठीवनादयः ... स्नेहेषसपिंरादीनामुत्तमत्वम् 993 सम्यग्योगेकफादीनांप्रवृत्तिः अथस्वेद विध्यध्यायः॥१७॥ सपिंरादीनिपित्तघ्नानि ... अतियोगेफेनादिवद्वमनम् स्वेदस्यचात्रविध्यम् घतापेक्षयातैलादीनामुत्तरोत्तरंगुरु- सम्यग्योगेनवमितेसिग्धादिपानम् 923 तापादीनांलक्षणम् तदूर्ध्वसायमादौभुंजानसपेयादिकमः त्वम उपनाहस्वेदः ... यमकस्नेहादीनांनिरूपणम् पेयादिक्रमरूपम् स्नेहोपायभताः पट्टादंयः स्नेह्यनिरूपणम् ... पेयादिकमस्यफलम् ऊष्माख्यःस्वेदः... स्नेहनायोग्याः ... वमनेवेगानांसंख्या द्रवस्वेदः 998 स्नेहानांहितकारित्वम् ... पित्ताद्यंतंवमनादि अवगाहस्वेदः मंथ्यादिरोगेषुतैलंहितम् वेगापनयनादि ... स्वेदेदेश: वातादिप्वसामजानौशस्पेते 998 वामितस्यपुनविरेचनम् ... व्याध्याद्यपेक्षयास्वेदप्रकारः वसायाविशेषांतरम् बहुपित्तकोष्ठसक्षीरेणापिविरेकः कफग्रस्तस्यस्वेदाचरणम् कालविशेषेस्नेहविशेषोपयोगः 223 प्रभुतमारुतकोष्ठसविरेकः आमाशयगतेवातेस्वेदः ... घर्मेपिचनिशिघतोपयोगः पित्तादौकषायादिभिविरेचनम् ... वंक्षणादावल्पस्नेहादियोजना 920 अन्यथाविपर्ययः विरेकाप्रवृत्तावुष्णांवुपानम् शीतशूलक्षयादौस्वित्रेनभाव्यम्... स्नेहोपयोगप्रकारः उत्थानेपनविरेचनादि अतियोगलक्षणम् 994 स्नेहस्यचतुः षष्टिर्विचारणाः अहटस्नेहकोष्ठसदशाहाद्ध्वंविरे- ग्र्वादिद्रव्येणस्वेदसंभवः अच्छपेयःस्नेहःकेवलः कादि द्रवादिगुणयुक्तंद्रव्यंस्वेदनादिभवति तस्यश्रेष्ठचम ... अयोगलक्षणम् ... रसतःस्तंभननिर्देशः स्नेहस्यत्रिविधमात्रालक्षणम् तद्वेपरीत्येयोगलक्षणम् ... स्तंभितस्पलक्षणम् तस्यकालमात्रालक्षणम्... अतिविरिक्तसजलसावः अतिस्तंभितलक्षणम् जातवभूक्षस्यस्रेहोपयोगः सम्यग्विरिक्तस्यध्मेनोपपादनम् ... अतिस्थलादीनांस्वेदनिपेधः रसादिसहभावेनस्नेहोपयोगः ततोरक्तशाल्यादिभोजनादि श्वासादिमत्सुस्वेदः तस्यहितकारित्वम् पीतभेषजस्पलंघनम् स्थलविशेषेअनामेयः स्वेदः 998 उपयुक्तस्यफलम् लंघितसगुणाः ... अनाम्नेयस्वेदलक्षणम् उपयुक्तस्नेहोत्तरमुणवारिपानम्... अम्निमांद्यात्पेयादि र्श्वाद्रभिदोंपनिर्हरणम् 929 तद्त्तरंभोजयितव्यस्यानप्रकारः अनिलेबस्तिप्रकारः अथवस्तिविधिरध्यायः॥१९॥ मर्शस्रेहस्पपरिमाणादि पित्तेबस्तिः वातोल्बणेषुबस्तिः नस्येऽयोग्याः कफाविषयेबस्तिप्रकारः तसत्रैविध्यम् ... नस्येकालदोषौ ... 935 संनिपातेबस्तित्रयम् निरूहेणगुल्मादीनांसाधनम् नस्येकालनियमः बस्तिनियमं: निरूहायोग्यकथनम् यस्यदेयंतस्यप्रकारः अन्यमतम नस्पेदत्तेपादादीनांमर्दनम् आस्थाप्याएवान्वास्याअनास्था- तत्रकर्तव्यम् मर्दनानंतरंपार्श्वयोांनिष्ठीवनम् प्यानानुवास्याः दोषादिसाम्यात्सर्वस्पप्रामाण्यम् ... निरूहान्वासनयोर्यत्रसलक्षणम् आभेषजक्षयाद्दिस्त्रिर्वानस्यम् पूर्वमतानुप्राहिस्वमतम् ... नसेसंजातमूर्छीयांप्रतीकारः यंत्रस्यप्रमाणम् ... 920 कर्मकालयोगाख्यबस्तिविशेषाः ... नस्यावसानेस्थितिप्रकारः नेत्रप्रमाणाभिवृद्धिः 930 बस्तिकर्मत्रिदोषजित विंदुद्वारेणनेत्रस्थोल्यप्रमाणमधिकं 932 ततईषदुष्णकवलधारणम् सम्यक्सिग्धेशिरसिसुखोच्छ्वासादयः मात्राबस्तिलक्षणम् बस्तिपुटयोजनार्थंकाणिकाकरणम् मात्राबस्तिर्बालादीनांहितः रूक्षेऽक्षिस्तब्धतादयः ... कर्णिकाद्वयेऽजादीनांबस्तियोजना उत्तरबस्तिः बस्तेरभावेछागाद्यवयवादिविन्यासः अतिसिग्धेकंड्रादयः नेत्रस्पपरिमाणम अनुवासनेमात्रा ... सम्यग्विरिक्तेऽक्षिलघुतादयः 933 920 नेत्रस्यबस्तिर्मद्वादिः दुर्विरिक्तादौगदोद्रेकादयः निरूहातपूर्वमनुवासनंतस्यकालश्च अस्परोगिणः स्नेहप्रणयनादि आत्रस्यनेत्रप्रपीडनप्रकारः प्रतिमर्शस्यविषय: त्रिचत्वारोवाबस्तयः तस्पस्फिजोईननम दुष्टपीनसादौप्रतिमर्शनिषेधः स्रीणामुत्तरबस्तिविधानम् तस्रांगस्रहननादि तस्ययोजननिषेधप्रकारः... प्रतिमर्शस्यप्रयोगेकालः ... नेत्रस्यप्रमाणम् ... लघुमात्रयाभोजनम् 925 स्रीबालानांबस्तौविशेषः... पुरुषविशेषेंऽजनादीनांनियमः ततः परमहोरात्रमुपेक्षा स्तियाउत्तरबस्ताववस्थानम् प्रतिमर्शोहितकरः ततः शुंठीधान्यांवुपानम् ... त्रिदिनपर्यंतंविलंब्यपुनर्विधानम् नसार्थेतैलंशस्तम् त्तीयादौदिने Sन्वासनम मर्शप्रतिमर्शभेदादि श्रद्वेवमितेविरेकादि ततोनिरूहशोधनप्रयोगः ततोवस्तिप्रकल्पना वस्तेर्दोपस्यैवनिर्हरणेदृष्टांतः अणुतैलनिर्देश: ... 130 निरूहकल्पनाप्रकारः रोगाणामृत्पत्तीवायुईतुः... नस्पशीलिनःफलम ततोवातादौस्नेहप्रकल्पनादि वायोःकारणत्वेकारणम् ... अथधूमपानविधिरध्या- 938 औषधसगुदेप्रणयनम् तस्यशमायवस्तिरेवभेषजम यः ॥ २१ ॥ 930 अत्रान्यमतम् तस्माद्धस्तिचिकित्सा रोगानुत्पत्तिनाशनार्थधूमपानम् तीक्ष्णधमे द्रव्याणि तर्पणयोजनम् ... 980 प्रसप्त्यादौबस्ति: धुमवर्तिविधानम् नेत्रेपकघुतनिक्षेपप्रकारः शिरोबस्तेर्विधानम् 985 अपरोधमप्रकारः रात्र्यंधादिषुवसावापादि... ततःकोणस्नेहेनसेचनम्... धूमपेकासादीनामनुत्पत्तिः अनंतरंमात्राविगणनादि ... स्नेहधारणकालपरिमाणम अथगंइपादिविधिरध्या अनंतरमपांगदेशेद्वारकरणादि संख्यापरिमाणम यः॥ २२ ॥ इत्थंपवनादौप्रत्यहंतर्पणम् अपनीतशिरोबस्तेःस्कंधादिमर्दनम् गंड्षश्चतुर्विधः ... तृप्तस्यलक्षणम् ... कर्णपूरणधारणादि 983 तेषांयोजना तर्पणानंतरंपुटपाकप्रयोगः मात्राप्रमाणम् ... तेषांलक्षणम् वातादौस्नेहनादिहिंतः ... मूर्धतैलफलम् … स्नेहनपुटपाकानांकल्पना सिग्धगंड्षोत्पत्तिः अथाश्चोतनांजनविधिर- शमनगंडुष: लेखनपुटपाककल्पना ... 980 ध्यायः ॥ २३॥... प्रसादनपुटपाककल्पना ... शोधनगंड्यः नयनामयानांपरिषेकोहितः रोपणगंडूष: पुटपाककरणप्रकारः मरुदादावाश्वोतनमुष्णादि गंडूषेषुस्नेहादिकःप्रयोगः... लेखनादिषुशतमात्रादिधारणम् आश्वोतनस्वविधिः दंतहर्षादौतिलकल्कोदकंहितम्... स्नेहनादौकोणादित्वम् ... अत्यूणाश्चोतनाद्रोगादि गंड्षधारणेतैलादिहितम् आद्यगोरंतेधूमपानम् 989 नेत्रौषधप्रयोगेयक्तिः उषादाहान्वितपाकादौगंड्षेसपि- तत्रत्प्तिवद्योगाः अंजनप्रयोगः मीक्षिकगंडूषधारणगुणाः नस्यानहेंतर्पणादिनिषेधः... अंजनस्पत्रैविध्यम् 988 तर्पणादिपर्यंतंहितसेवित्वम् धान्याम्लगंडूषधारणगुणाः लेखनांजनस्य शुक्रामीदिषप्रयोग: अलवणसतसगंडूषगुणाः कृततर्पणादेःस्थितिप्रकारः तिक्तकद्रव्येरोपणांजनम् नेत्रबलायनस्पादिभिर्यतनः क्षारांबुगंडूषस्यगुणाः स्वादुशीतद्रव्यै:प्रसादनम् कोण्णपानीयगंड्षगुणाः ... अथ यंत्रविधिरध्यायः॥२५॥ गंडूषधारणप्रकारः अंजनेशलाकाप्रकार: यंत्रप्रकारः अंजनकल्पनात्रैविध्यादि गंड्पधारणकालः यंत्राणांरूपादि ... तीक्ष्णचूर्णादौशलाकाद्वेगुण्यादि ... मन्यारोगादीनांचिकित्सा कंकादीनांमुखेस्तुल्यानियंत्राणांमु- निर्यादावंजननिषेधविधिप्रकार: प्रतिसारणस्यत्रैविध्यम् ... खानि 980 तस्यकफरोगेषुयोजना ... अन्याचार्यमतम संदंशीषोडशांगुली 984 मखलेपस्यत्रैविध्यम् मुचंडीसंज्ञस्रोपयोगादि ... एतन्मतस्यदपणम् रोगविशेषेषसिराविशेषव्यधः धमादियंत्राणि ... अर्धागुलवृत्तासा कर्णरोगेषुकर्णजायाव्यधः अलाबस्तंबप्रमाणादि सची ... नासारोगेषुनासाम्रास्थितायाः जलौकःप्रभृतीन्यनुशस्त्राणि तद्वत्वघरी 940 पीनसेनासाललाटयोः स्थितायाः षड्रिंशतिशस्त्राणांकर्माणि शलाकाख्यानियंत्राणि मुखरोगेषुजिव्हादिगानाम् गंड्पदमुखेद्वे शस्त्रदोषाः उन्मादेउरआदिस्थानाम् मसूरदलवकेद्वे ... शस्त्रग्रहणविधिः... अपस्मारेहनसंधिस्थायाः शंकवःषट शस्त्रकोशस्याख्यानम् 940 948 तेषामुभयोःपरिमाणादि ... विद्रध्यादौपार्श्वादिस्थायाः जलौकसांयोजनम ततीयकेज्वरेअंसमध्यस्थायाः शरपुंखास्पौद्दौ ... सविषजलौकसांलक्षणम्... बडिशाकृतीद्वौ ... चतर्थकेज्वरेस्कंधसाधोगतायाः ताभिःकंड्रादयः ... प्रवाहिकायांसिराविशेषव्यधः गर्भशंकः शद्धाजलोद्धवानिर्विषाः तासामपिरक्तमत्तानांत्यागः सर्पफणाख्यंयंत्रम शुक्रमेटामयेसिराव्यधः ... गलगंडयोरूरुगायाव्यधः शरपंखमुखाख्यम् परीक्षातइतरासांलागनम् यूध्रसांजानुसमीपस्थितायाः तासांदुष्टरक्तस्यैवग्रहणेदष्टांतः षट्शलाकाः कर्णशोधनाख्यंयंत्रम् अपचीरोगेसिराव्यधः दंशस्यमोक्षणम् ... शलाकादीनामूपयोगः वमनविधानम् ... सक्थ्यतौंसिराव्यध: मेट्रादिपुक्तानियंत्राणि ... ऊर्ध्वगवातरोगेसिराव्यधः पुनः सप्ताहंतासांयोजनाभावः 944 949 अन्यंत्रणान्येकोनविंशातिः सम्यग्वांतेतासांपट्तादि... पाददाहादिषुसिराव्यधः यंत्राणांकर्माणि ... द्वांतेस्तब्धतादयः विश्वाच्यांसिराव्यधः ... अथ शस्त्रविधिरध्यायः॥२६॥ दंशास्रावादि यथोक्तसिराऽदर्शनेव्यधप्रकारः शस्त्राणिषडंगुलानिबाहुल्येन अनंतरांपिच्वादीनांयोजनम् सिराव्यधोत्तरंकर्तव्यानि मंडलाग्रंनामशस्त्रम् दृष्टरक्तापगमाद्रोगादिशमः सिरायंत्रणम वृद्धिपत्रनामकंशस्त्रम् अशुद्धरक्तस्यपुनःसावः ... ततस्ताडनम् उत्पलाध्यर्धधाराख्येद्वे ... रक्तेद्धिते ऽलाब्घटिका ऽयोजनम् सिरामोक्षणम् ... सर्पवक्त्रनामकम् कफादिनादुष्टेयोजनम् ... वीहिमुखेनपुनर्व्धः एपिणीशस्त्रम कफदुष्टरक्तस्यशुंगेर्नाकर्पणम् उपनासिकास्थाव्यधः 940 वातपित्तदुष्टस्यशृंगेणनिर्हारः शगर्यास्यंशस्त्रम जिव्हाधस्थसिराव्यधः ... 942 कुशाटाशस्त्रम् ... प्रच्छानप्रकार: ... प्रीवाश्रितसिराव्यधेवाससावेष्टनम् वातच्छ्यावादिलक्षणंरक्तम अथ शस्त्रकर्मविधिरध्यायः॥२९॥ नष्टशल्यस्यसामान्यंलक्षणम् पित्तात्पीतादिलक्षणमसम् एषामाकर्षणोपायः श्वयथूपक्रमादि ... कफात्मिग्धादिलक्षणम् शोफस्यतिस्रोवस्थाः शल्यविशेषसाहरणनिषेधः संसर्गात्संस्रष्टलक्षणम् पच्यमानशोफादेविवर्णत्वादि करप्राप्यसकरेणाहरणम अशुद्धासस्यसावपरिमाणम् पकेल्पवेगतादि: इतरस्ययंत्रैराहरणम रक्तातिखतावभ्यंगादीनिभेषजम् संदंशाभ्यांत्वगादिस्थसहरणम् ... अनिलादिकंविनाग्रलायसंभवः ... 988 रक्तेस्रतेबंधनादि शोफस्यातिवृत्तेपाकेसपिरत्वादि त्वगादिस्थस्यतालाभ्यांहरणम् अशुद्धेरक्तेपुनःस्रावः संविरस्थस्यनाहीयंत्रै: रक्तपाकस्यलक्षणम 983 स्रहोपकृतदेहस्यपुनःस्रावादि ३वयथौदारणादि शेषयंत्रै:शेषस्य ... किंचिद्रष्टरक्तरोषेनस्रुतिः... शस्त्रेणवाविशसनादि शोफस्यछेदेसिरादिव्यापदादि शंगादिभिःशेषसरहरणम्... सिरादिस्थसचालनेननिईरणम् अंतःस्थितपृयस्यसिरादिदाहक- शीतोपचारादिनावातस्पप्रसादनम् हृदयस्थस्यनिर्हरणोपायः... त्वम स्तंभनीकियाचरणम 980 दुराकर्षस्यापिहरणम् आमच्छेदकादेनिंदा स्तंभनविशेषः शस्त्रकर्मणःप्रागातुरस्येष्टानंदेयम् अस्थिदष्टस्पहरणम् पनस्तस्याएवसिरायाव्यधः ऋष्टमशक्यस्यकर्षणप्रकारः अन्नसंयोगान्मत्तस्यशस्त्राबोधः ततोप्यशक्यस्यकर्षणप्रकारः अथवासिरामुखस्यदाहः... मटगर्भादिरोगंविनेष्टभोजनमद्यपा- स्वास्थ्यपर्यंतंहिताहारविहारौ नादि एवंवृक्षशाखायांवाकल्पनम् रक्तेस्रावितेऽत्यूष्णाहारादिवर्ज्यम् शस्त्रनिक्षेपप्रकारादि दुर्बलस्यहरणप्रकारः रोगाणांस्वस्थानप्रतिपत्तौलक्षणादि शोफमृत्पीड्यहरणादि पाकेपाटनादि 950 नाड्यानिर्घात्याहरणम् व्रणस्यप्रदेशः अथ शल्याहरणविधिरध्या- वैद्यस्यशस्त्रकर्मणिशौर्यादिशस्तम् यः॥ २८॥ अमार्गोत्तंडितशल्याहरणम् शल्यानांपंचधागतिः भल्लादिनाशल्यनिर्हरणम् ललाटादिदेशेषुछेद: शल्यस्यवेदनप्रकारः अयस्कांतेनशल्यनिर्हरणम् अन्यत्रछेदेव्यापत्तिः विरेकेणनिर्हरणम् शस्त्रेन्यस्तआश्वासनादि ... त्वगादिगतशल्यस्यलक्षणम् 959 त्वग्गते शल्ये शोफ स्यविवर्णत्वम चपणेर्निहेरणम् ... वणांतरेवर्तिकाप्रवेश: 839 मांसगतेचोपादि कंठगतेशल्येकंठेसत्रप्रवेशादि धताक्तसक्तभिराच्छादनम् पेशीमध्यगतस्पलक्षणम् ••• कंठस्रोतः प्रविष्टसहरणम् व्रणस्यबंधनादि •••&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: विषयानुक्रमणिका.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+विषयानुक्रमणिका.
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. शारीरस्थानम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. शारीरस्थानम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

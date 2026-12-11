@@ -1,0 +1,1115 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-6/rare-ayurveda-6/lib-b30094525-text/chapter.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e81464f053"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>उपोद्धात. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aṣṭāṅgahr̥dayam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTÂNGAHRIDAYA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुक्रमणिका.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. शारीरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चिकित्सास्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. कल्पस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. उत्तरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अष्टांगहृदये सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टांगहृदये / अ० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अ० २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. तृतीयोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अ० ४ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अ० ५ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अ० ६ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अ० ८ / सत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अ० ९ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अ० १० / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अ० ११ / 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. 23 / अ० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. 208 / अ० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="208-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अ० १५ / 208
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="223.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. 223 / अ० १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सप्तदशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="222.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अ० १८ / 222
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="229.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. 229 / अ० १९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. विंशोऽध्यायः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="238.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. 238 / अ० २१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. अ० २२ / सूत्रस्थानम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="283.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. 283 / अ० २३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">उपोद्धात.<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">उपोद्धात.<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>उपोद्धात.</p>
+<p>कोणीकडे पाहिजे तिकडे तुट्न पडत. त्यांच्या सपाट्यांत जें प्राचीन आर्य-ज्यांना लटाई नको व ज्यांना शेतकीच</p>
+<p>सांपडेल तें अगदीं तुडवून टाकीत, असे यांच्या अंगीं गूण होते. किंवा दुसरे तसेच घर न सोडतां करायाचे धंदे आवडत, ज्यां-</p>
+<p>ह्मणून जिकडे जिकडे ते गेले तिकडे तिकडे त्यांनीं अनार्य ना साहस करून स्वाऱ्या करण्याचा कंटाळा असे, असे जे माजदायरन्य किंवा पारशांचे पूर्वज त्यांच्याशीं आर्याचा तंटा</p>
+<p>लोकांस वठणीस आणलें. असें होतां होतां आर्यलोकांचीं लहान</p>
+<p>लहान राज्यें उत्पन्न झालीं. आणि त्यांच्या समोंवतीं अनार्य- झाला. आणि नवे नवे प्रदेश हुडकून काट्न स्वदेशाचा त्याग</p>
+<p>लोकांच्या वसाहती तशाच्यातशाच राहिल्या. आर्यानी किहे† करावा लागला." असे हे आर्य सहज हिंदुस्थानाकडे वळले.</p>
+<p>बांधिले आणि त्यांमध्यें त्यांनी आपलीं कुटुंबें ठेविलीं; कारण हिंदुस्थानांत येण्याकारेतां प्रवास करतांना त्यांनीं आपलीं कु- टुंबें बरोबर घेतलीं होतीं, गुरेंटोरें आणि चाकरमाणसेंही त्यां-</p>
+<p>अनार्य लोक हल माजवून त्यांना उपद्रव देत. क्षत्रिय लोक</p>
+<p>शिकारीस जात, वैश्य आपले उदीम चालवीत, आणि शदा- बरोबर होतीं.† जितकी मालमत्ता त्यांच्यानें बरोबर धेववेल तितकी मालमत्ताही त्यांनीं आपल्याबरोबर घेतली. या प्रवासा-</p>
+<p>दिक लोक निमटपणें आर्याची सेवा करून आणि त्यांचा संतो-</p>
+<p>ष करून निर्वाह करीत. होतां होतां आर्याच्या वसाहती फैला- मध्यें आर्यावर कोणकोणते प्रसंग गुदरले होते त्यांचें ह्या संक्षिप्त निबंधामध्यें वर्णन करतां येत नाहीं. रानटी लोकांनीं त्यांना</p>
+<p>वल्या, आणि जरी त्यांना अनार्य लोक पुष्कळ उपदव देत नानाप्रकारचे त्रास दिले, मार्गात त्यांच्या आड आले, आणि</p>
+<p>असत, तरी त्यांनीं बराच देश हाताखालीं घालून घेतला, शेत- ज्या मार्गानें ते हिंदुस्थानांत उतरले, त्या मार्गातील डोंग-</p>
+<p>की सुरू केली, आणि एक जातीचें कारस्थान‡ चालवं लागले. रकठाडींमध्यें दडून राहणारीं जीं जनावरें त्यांच्यापासूनही</p>
+<p>अशा प्रसंगाच्या संबंधानें विचार असा करायाचा आहे कीं त्यांस उपद्रव फार झाला-गोडें पाणी मिळं नये, हवें</p>
+<p>आर्य लोकांमध्यें वैद्य होते कीं नाहीं. त्यांना शस्त्रविद्येची माहि- तसें खायास मिळं नये. असे त्यांचे हाल झाले. सरते-</p>
+<p>ती होती कीं नाहीं. लहाया होऊन जखमा लागत असत. शेवटीं ते कसे तरी येऊन पंजाबास पोहोंचले. त्या ठिकाणीं</p>
+<p>साहस करतां करतां कड्यावरून कांहीं आर्य खालीं पडत धनधान्याची समृद्धि आणि पाण्याची विपुलता; तेथील सिं-</p>
+<p>असत, जंगलामधून जात असतां जनावरांपासून उपद्रव होऊन धुनदीच्या तीरीं आर्याच्या टोळ्यांच्याटोळ्या वसाहत करूं ला-</p>
+<p>त्यांना अपाय होत असत. केव्हां केव्हां पाणी लागून त्यांची गल्या, आणि जितकी संधी सांपडेल तितक्या लवकर बियाज</p>
+<p>प्रकृति बिघडत असे: बाळंतीण होत असतांना केव्हां केव्हां नदीचा कांठ त्यांनीं धरला. त्यांच्यामध्यें शीघ्रकवि असत, त्यां-</p>
+<p>मुलें आड येत असत, आणि स्नियांची सुटका करावी लागत नाही लढाईचा छंद असे; ते हे आयोंचे पुढारी. आणखी आ-</p>
+<p>असे; अशा प्रसंगीं वैद्य पाहिजेतच पाहिजेत. शस्त्रविद्या जाणणारे र्याच्या मागून कांहीं टोळ्या आल्या, त्यांतील कांहीं सिंधामध्यें</p>
+<p>धन्वंतरि पाहिजेतच पाहिजेत आणि अशाई वैद्यांचें आणि धन्वं- गेले, कांहीं हिमालय पर्वताच्या पायथ्याकडे गेले, आणि कांहीं</p>
+<p>तरींचें ऋकुसंहितेमध्यें वर्णन आलें आहे. केव्हां केव्हां एखाद्या रजपुतस्थानांत शिरले. ह्या आर्याना होस ९ फार असे. यांची</p>
+<p>श्रीमंत आर्याच्या पररीं किंवा राजाच्या पररीं हे वैद्य आणि धांव सर्व गोष्टींमध्यें पुटें पुटें असे. लढाईची यांना गोडी असून</p>
+<p>धन्वंतरि असत. मोठ्या प्रतिष्ठित विप्राची प्रकृति बिघडली संसाराच्या रंगामध्यें हे आसक्त असत. स्वाऱ्या करतांना हे</p>
+<p>* लहान लहान राज्यें-आर्थलोकांनीं ज्या हिंदुस्थानच्या प्रदेशांत</p>
+<p>वसाहत केली सा ठिकाणीं लहान लहान राज्यें उत्पन्न झालीं, जसें * स्वदेशाखाग करावा लागला, ही गोष्ट झंदावेस्ताचा कोणताही</p>
+<p>भाव्य राजा सिंधप्रदेशांत राज्य करीत असे. ऋग्वेद (१-१२६-१) भाग वाचला असतां स्पष्ट दिसून येते. पारशी लोक म्हणजे माजदा-</p>
+<p>अमंदान स्तोमानू प्रभरे मनीपा सिंधावधि क्षियतो भाव्यस्य । यो मे यरन्य हे हिंदु आर्यास देव अर्थवा साहसी असे म्हणत व हिंदु आर्य</p>
+<p>सहस्रममिमीत सर्वान् तूचों राजा स्रव इच्छमानः । व राजा चित्र लांना असुर अथवा स्वगृहास सोडून न जाणारे असें म्हणत.</p>
+<p>आणखी कांहीं दुसरे राजे हे सरस्वती नदीच्या तीरीं राज्य करोत के ऋक्संहितेंत ( ३.३३) पहा व ज्या सर्व सूक्तांमधन कण्व व</p>
+<p>असत. ( ऋग्वेद ८-२१-११) चित्र इद्राजा राजका इदन्यके यके गौतम यांच्या टोळ्यांचें वर्णन केलेलें आहे तीं पहा.</p>
+<p>सरस्वतीमन् । ‡ रानटी लोक यांना ऋग्वेदांत ऑनद्र (१-३३-१) दस्युः</p>
+<p>† किल्ले वांधळे-अइमन्मगी पुरी, आयसी पुरी, अशीं नांवें कोटें ( ६-१४-३) अकर्माः, अज्ञा प्रकारचीं कांहीं नांवें सांपडतात.</p>
+<p>कोठें ऋग्वेदांत आढळतात. ( ऋग्वेद ४-३०-२०) ( १०-१०१-८) 🛛 जनावरें-क्रोप्ट, लोपास, वृक, सिंह, वराह व आणखी दुसऱ्या</p>
+<p>ज्ञतमइमन्मयीनां पुरमिंद्रो व्यास्यत् । दिवोदासाय दाशुपे । पुरः कुणु- रानटी जनावरांचीं नांवें ऋग्वेदांत येतात (१०-२८-४) (१-११६-</p>
+<p>ध्वमायसीः । 2年)(20-26-8)(6-44-20)。</p>
+<p>कारस्थान-समम ऋक्संहितेंत या गोएीचें अनेक ठिकाणी विवे- § हौस-ऋग्वेद ( १-७९ ) जीमूतस्येव भवति प्रतीकं यद्धर्मी याति</p>
+<p>चन सांपडेल उदाहरणार्थ ( २-३३ ) ( १-९०-१ ) ( ९-९३-९ ) समुदामुपस्थे। आनाविजया तन्वा जये त्वं संखावर्मणो महिमा पिपर्त्त।</p>
+<p>हीं पहा- या ऋचेमध्यें धनुष्यवाण, अंगावरचें चिरुखत, युद्धरथ, हुपार सा-</p>
+<p>§ अज्ञा वैद्यांचें-भिषक् हा आपल्या रोग्याच्या व्यवस्थेंत आहे</p>
+<p>( ९-११२ ) या ठिकाणी, रतं भिषक्, असें यतें. रथि, उत्तम घोडे, यांचें वर्णन झालें आहे; यावरून विजयी होगाऱ्या आयोची हौस सहज मनांत येईछ.</p>
+<p>¶ प्रतिष्ठित विष्र-चवान ऋषि अति वृद्ध होऊन सवोनीं साचा</p>
+<p>कोणाला म्हणावा ह्याचें वर्णन असें केलें आहे की ज्या ठिकाणीं असतां ते औषध देऊन नीट करीत. किंवा एखादा राजा स्वारी</p>
+<p>औषधी पष्कळ आहेत, त्या ठिकाणीं त्याचा वास आणि ज्ञान- करण्यास निघाला म्हणजे त्याजबरोबर ते जात.</p>
+<p>अशा वैद्याची</p>
+<p>संपादनाविषयीं ज्याचा मोठा निदिध्यास.* जसें जसें वैद्यकसं- योग्यताही फार मोठी होती. संवत्सर बदलून वर्षप्रतिपदा जेव्हां येई, त्या वेळेस जिकडे तिकडे उत्साह, जिकडे तिकडे उल्लास</p>
+<p>बंधी ज्ञान अधिक होत गेलें तसें तसें निरनिराळे प्रकारचे वैद्य आणि सर्व गोधींची विपुलता. मग असा हा कालच आरोग्य</p>
+<p>आहेत अशी लोकांत प्रसिद्धि होऊं लागली. अश्विनीकमारांस देणारी आणि रोगापासन सटका करणारी कोणी देवता आहे</p>
+<p>अनुसरणारी एक मंडळी होती: ते औषधउपाय करण्यापेक्षां असें ते समजत. ही एक गोष्ट. देवावरून वैद्यासारख्यांचीं नांवें</p>
+<p>यंत्रशास्त्राचा उपयोग करीत. मिसर देशीं नील† नदीच्या तीरीं पडत. जें जें कांहीं घडे तें तें देवांनीं आमच्याकारेतां केलें</p>
+<p>किंवा ग्रीस देशीं समुद्राच्या कांठीं जसजसे आर्यलोकांनीं आप- असें ते समजत. युद्धामध्यें जय मिळाला की आमच्या इंद्रदे-</p>
+<p>ले उद्योग चालविले तसतसे ते अश्विनीकुमारांच्या गोष्टी सांगत. वाचें शौर्य मोठें, आमच्या इंद्रदेवाचा पराक्रम मोठा असें ते</p>
+<p>कारण, वैद्याच्या औषधाच्या योगानें किंवा यंत्रक्तस्रांच्या म्हणत. रोगापासून आपली सुटका झाली कीं अश्विनीदेवांनीं</p>
+<p>योगानें गण पडला, म्हणजे अश्विनीकुमारांनीं आम्हांस सहाय आपणास सहाय केलें असें ते समजत. याप्रमाणें निरनिराळ्या</p>
+<p>केलें, असें ह्मणण्याचा प्राचीन आर्याचा संप्रदाय होता. देवता निरनिराळ्या कर्माच्या आणि निरनिराळ्या धंद्यांच्या अ-</p>
+<p>इतकेंच काय, परंतु वैद्यशास्त्र प्रगल्भदशेस येण्यास जी जी सा- धिकारी झाल्या. पण निदानीं ह्या सर्वाची गांठ यज्ञप्रसंगीं पडा-</p>
+<p>मयी पाहिजे होती ती ती सामयी विपुल होती. पंजाब देशीं याचीच. आणि अश्विनीदेवतेस कांहीं वेळ यज्ञभाग* नव्हता ही</p>
+<p>हव्या तेवह्या औषधी वनस्पति आहेत. त्या देशाजवळ मोठमोठे गोष्ट लक्षांत ठेवण्यासारखी आहे. धार्मिक आणि सामाजिक</p>
+<p>उंच पर्वत आहेत, त्या पर्वतांपासून सारख्या नद्या वाहत येत व्यवस्थेमध्यें वैद्याचा धंदा इतका कमी. असें लोक समजत.</p>
+<p>आहेत, नानातऱ्हेची हवा; नेहमीं आज ही लढाई झाली, उद्यां परंतु सगळें ब्रह्म इंद जरी या धंद्याच्या विरुद्ध असलें तथापि तें</p>
+<p>ती लढाई होणार असा लोकांचा व्यवसाय. मोठमोठ्या स्वा- कमी योग्यतेचें असें मानतां येणार नाहीं. कारण वैद्यक अति</p>
+<p>ऱ्यांची तयारी करून त्यांची सामग्री करावी लागत असे. संसा- उपयोगी असून शास्त्राचें घर आहे. म्हणून अश्विनीदेवांना सरते-</p>
+<p>रसुखाचीं साधनें हवीं तितकीं. अन्नाची समृद्धि, आणि प्रपंचा- शेवटीं यज्ञभाग† द्यावा लागला. या गोष्टीवरून असें निश्चित</p>
+<p>मध्यें यज्ञाची योग्यता मोठी. यज्ञाकरितां व्रतस्थ राहावें लागत सिद्ध होतें की प्राचीन काळीं वैद्य लोकांची योग्यता हळू हळू</p>
+<p>असे. या सर्व गोष्टींमुळें वैद्यशास्त्र वृद्धिंगत झालें. त्या वेळेच्या वाहत गेली. लोकांमध्यें हळू हळू त्यांची योग्यता वाहत गेली.</p>
+<p>आर्य लोकांनीं निरनिराळ्या विषयांमध्यें किती किती ज्ञान यावरून वैद्य लोकांचा पगडा लोकांवर किती बसला हेंही</p>
+<p>संपादन केलें होतें, औषधोपाय कोणकोणते करीत असत. दिसतें. ज्ञान, प्रामाणिकपणा, आणि कार्यकारित्व हे गुण जर</p>
+<p>यांत्रिक उपाय कोणकोणते करीत असत, ह्या विषयांचा वैद्यांमध्यें नसते तर धर्मप्रवर्तक त्यांच्या आड येत असतांहि</p>
+<p>विस्तार मोठा असून फार बिकट आहे. याचें वर्णन आम्हीं लोकांवर त्यांचा पगडा कसा बसला असता? त्या वेळचे वैद्य-</p>
+<p>वाचकांपढें मांडतों.</p>
+<p>अन्नापासून, पाण्यापासून, आणि वाय- लोक सहज प्रख्यातीस आले. दिवोदासासारखे राजे, आणि</p>
+<p>पासून मनुष्याच्या शरीराचा कसा सूक्ष्म रीतीनें उपयोग घ- आंगिरसाच्या गोत्रांतील प्रमुख हे औषध देऊं लागले. आणि</p>
+<p>डतो, हें त्या प्राचीनकाळच्या शोधक वैद्यांस चांगलें ठाऊक आह्यीं रोग बरे करतों असें म्हणूं लागले. चतुर वैद्य म्हणजे</p>
+<p>असे. आणि नानाप्रकारच्या औषधींची योजना करून, ते</p>
+<p>कांहीं उपाय सिद्ध करीत; आणि त्या उपायांवरून असें सिद्ध साग केला असतां अश्विनीकुमारांनीं साला सहढ केलें ही गोए अनेक</p>
+<p>होतें कीं, ब्रह्मांडाची जी खुबी, आणि जें सूक्ष्मरूप आणि वि- ठिकाणीं ऋग्वेदांत सांगितली आहे (१-११७-१३) ( ५-७४-५ ) युवं च्यवानमश्विना जरंतं पुनर्युवानं चक्रथु: राचीभि:।</p>
+<p>शाळरूप अशा बारीक विषयांमध्यें त्यांची नजर पोहोंचली होती. * यज्ञभाग नव्हता-या वेळच्या लोकांची धर्मसंवंधी व सामाजिक</p>
+<p>आणि मनुष्याची वृत्ति चंचल आणि स्वभाव नानाप्रकारचा स्थिति आणि चिकित्सा व शस्त्रवैद्यक यांच्यामध्यें विरोध होता किंव</p>
+<p>हेंही त्यांना ठाऊक होतें. प्राचीनकाळचे भिषक् आंगिरस आणि नाहीं हें अश्विनींच्या कथाभागावरून सहज उक्षांत येईठ.</p>
+<p>अश्विनीकुमारांचे अनुयायी यांनीं वैद्यशास्त्रांत मोठमोठे शोध † यज्ञभाग द्यावा लागला-अश्विनीकुमारांनी यज्ञाचे छिन्नशिर वरें</p>
+<p>आरंभिले, ते सिद्धांस नेले. आणि त्यापासून मोठे उपयोग सा- केलें. धन्वंतरि हे सुश्रतादिक ऋषींस आरंभींचेंच व्याख्यान देतेवेळे-</p>
+<p>धन घेतले. सही अश्विनीकुमारांची गोप्ट शिष्यांस मोठे ठांसून सांगते झाले.</p>
+<p>* निदिध्यास-ऋग्वेद् ( १०-९७-६ ) यत्रीपधिः समागमद् राजान: श्रयतेहि यथा रुद्रेण यज्ञस्य शिरहिछन्नमिति । ततो देवा अश्विना-</p>
+<p>समिताविव । विष्रः स उच्यते भिषग् रक्षोहामीवचातनः । वभिगम्य ऊचुः । भवंतौ नः श्रेष्टतमौ युवां भविष्यथः । भवद्रज्ञां यज्ञस्य</p>
+<p>या सर्व मंत्रांत औषधिस्तुति आहे व आर्य लोकांचें तत्संवंधां ज्ञान शिरः संधातन्यं । तावूचतुः । एवमस्तित । अथ तयोरर्थे देवा इंद्रं</p>
+<p>दृष्टीस पडतें. यज्ञभागेन प्रासादयन्।</p>
+<p>† नैलनदीच्या-आर्य लोकांचे अश्विनीक्रमार, यवनांचे एस्किलि- ते झणाले की शस्त्रक्रिया ही सर्वीत श्रेष्ठ आहे. कां तर इच्या योगें-</p>
+<p>पियास व मिसरलोकांचे डयास्कारिडाय यांच्यामध्यें सर्वेरीसा साम्य करन अनेक गोएं। ज्या हितावह आहेत सा घट्टन आल्या आहेत व</p>
+<p>आहे. येणेंकरून वैद्यशास्त्रास शाथती आली आहे. ही गोष्ट शतपथवाद्वाण,</p>
+<p>‡ औषधींची योजना-भिषगाधर्वण: औषधीस्तुतिरनुष्ट्रच् या औष- तैचिरीयसंहिता, व एतरेय ब्राह्मण यांत सांगितली आहे.</p>
+<p>धीति ।</p>
+<p>मच्या फरसतीप्रमाणें आणि ऐपतीप्रमाणें या वनस्पतींचा* शोध अतिशय प्राचीनकाळीं चिकित्सा द्यणजे काय याचा शोध</p>
+<p>आम्ही करूं, आणि ज्याच्या प्रारब्धीं या हिंदुस्थानांतच वास होऊं लागला. मनुष्याच्या खाण्यामध्यें निरनिराळ्या वनस्पति*</p>
+<p>करायाचें आलें आहे. निदान अशा लोकांना तरी या शोधाची येतात. त्यांचे विशेष गुण सहजच लक्षांत आले आणि ध्यानांत</p>
+<p>योग्यता मोठी असें निदान वाटावें. बऱ्याच लोकांना जें वाक्य राहुं लागले. आरोग्य असावें आणि शरीरसंपत्ति असावी ह्मणुन</p>
+<p>मनोरंजक वाटेल, असें ऋग्वेदांतील वाक्य आम्ही वाचकांपुटें जें ज्ञान अवश्य आहे, तें स्वभावतः मनुष्य संपादन करून घेतों.</p>
+<p>ठेवतों. म्हणजे आमच्या म्हणण्याची सहज फोड होईल. “ही मग तो कितीही रानटी स्थितींत असेना आणि श्वापदें मारून</p>
+<p>वनस्पति †मी खणतों. ही अति तेजस्वी औषधी, या औषधीच्या रानांत निर्वाह करून राहीना. जनावरांना देखील स्वभावत:</p>
+<p>योगानें ती आपल्या सवतीवर वरचट करीत असे. आणि या ठाऊक असतें कीं अमुक पदार्थ खायाचा आहे, आणि अमुक</p>
+<p>औषधीच्या योगानें ती आपला नवरा हातांत आणते. अगे, पदार्थ विषारी असल्यामुळें टाकायाचा आहे. पोट दुखुं लागलें</p>
+<p>तुझीं पानें वरतीं उलटीं झालीं आहेत, ( आणि त्यास ऊन ला- ह्मणजे अमुक पदार्थ खाळवापासून उपयोग घडतो असें त्यांना</p>
+<p>गत आहे, हे वनस्पती, ") प्राचीनकाळीं आर्यामध्यें दोन तीन ठाऊक असतें. ह्मणून कितीही थोडा कां होईना, खाण्यापिण्याच्या</p>
+<p>बायका करण्याचा संप्रदाय असे. श्रीमंत जे क्षत्रिय, ज्यांचे पदार्थाचा मनुष्यास विचार ह्मणून केलाच पाहिजे. असा विचार</p>
+<p>स्वतांचे किहे असत, आणि ज्यांचें लहानसें राज्य असे, ते दे- अतिप्राचीनकाळीं शास्त्रादिकांचा फार प्रसार नव्हता, तेव्हां</p>
+<p>खील निदान दोन तीन बायका करीतच. ख्यालीखुशालीचीं होऊं लागला होता. पण ऋग्वेदसंहितेच्या वेळीं आर्याची कशी स्थिति होती हें आम्ही निरूपण करीत आहों. त्या वेळेस</p>
+<p>साधनें हवीं तेवहीं आणि एकमेकांचा एकमेकांना हेवा म्हणन</p>
+<p>त्या बायका एकमेकांत भांडत आणि एक म्हणे नवरा माझ्या तर आर्याना पदार्थाच्या गुणदोषांविषयीं पुष्कळच माहिती</p>
+<p>हातांत असावा आणि दुसरी म्हणे नवरा माझ्या हातांत अ- झाली होती. पाण्याचे गुण काय आहेत हें त्यांना चांगलें मा-</p>
+<p>सावा. अशा प्रसंगीं त्या वैद्याकडे जात. तो एक अमुक प्रका- हित होतें. सोम ‡म्हणजे औषधींचा राजा, देवादिकांचें पान,</p>
+<p>रच्या वनस्पतीचें औषध तयार करा ह्मणुन सांगे. काय या ह्या सोमाचा रस पिण्याची चटक सवींस लागली होती. तो रस</p>
+<p>औषधानें त्यांच्या गालांवर टवटवी उठे. शरीरास सुख होऊन खटपट करून काढावा लागत असे: आणि त्याकरितां विशेष</p>
+<p>जरा अंग सुटून त्यांच्या गालीं खळ्या पडूं लागत. आणि त्वचा यांत्रिक योजना करावी लागत असे. सोमवल्ली पिळन रस का-</p>
+<p>सुंदर होई. आणि तेणेंकरून चित्तवेधक आणि मारक अशी त्या हायाचा, तो पाणी घाळून वाहवायाचा, मग तो पुनः पुनः गा-</p>
+<p>बायकोच्या अंगीं शोभा चटे. असा ह्या औषधीचा पराक्रम. ळायाचा. अमुकच तऱ्हेनें तो पिळून काटला आणि अमुकच त-</p>
+<p>ही औषधी अमकी हें ऋग्वेदांत वर्णन केलें आहे. हिचीं पानें -हेनें तो पाणी घालून वाढविला, ह्यणजे त्याचें तेज वाढत असे. त्यामध्यें एक प्रकारची रुचि उत्पन्न होत असे. आणि त्याच्या अंगीं</p>
+<p>वरतीं उलटीं गेलीं असत. हिच्या अंगीं गोडी असे. आणि ही चकाकी येई. असा सोमरस दृष्टीस पडला ह्मणजे प्राचीन आ-</p>
+<p>जमिनींतून खणून काढावी लागत असे. आतां विचार कर- र्यलोक आनंदाश्च गाळीत. नानाप्रकारच्या वनस्पति §आणि त्यांपा-</p>
+<p>ण्याची गोष्ट ही आहे कीं, शेतकीचा उदीम पुष्कळ पसरला सून तयार केलेल्या ओषधी यांचें ऋषिजनांनीं वर्णन केलें आहे.आ-</p>
+<p>होता, खाण्यापिण्याचे पदार्थ उत्तम त्यांना करतां येत असत.</p>
+<p>पकानांच्या भटटया चांगल्या साधत असत. इतकेंच काय, पण * निरनिराळ्या वनस्पति-गोभिर्यवं न चकृपत् (१-२३-१९) दा-</p>
+<p>बायका अशी खटपट करीत कीं, औषधउपायाच्या योगानें धार क्षेममोको नरण्वो यवो न पक्तो जेता जनानां (१-६६-२) वक्षं</p>
+<p>आपलें सौंदर्य वाढावें, आणि आपल्या नवऱ्यास मोहनी घालतां पकं फलमंकीवधुनुहींद्र संपारणं वसु । रांन ओपधीर्वनिनो भवंतु ।</p>
+<p>यावी. या सर्व गोष्टींचा विचार केला म्हणजे सहज अनुमान (१-४९-४) ओपेधीः प्रति मोदध्वं पुष्पवतीः प्रसूवरीः (१०-९१-३) याः फलिनीयां अफला अपुष्पा याश्व पुष्पिणीः ।</p>
+<p>असें निघतें कीं, चिकित्साशास्त्राची निदान खिस्ती शकाच्या</p>
+<p>पवीं चार हजार वर्षे लोकांस चांगली माहिती होती. अशा तन्हेचे अनेक टेख काटून दाखवितां येतीय. अपूष्पाः आणि पुष्पिणीः हे तर औद्धिदवर्गांचे मोठे मार्मिक विभाग आहेत. एतदे-</p>
+<p>ज्ञस्रोपाय करणारे वैद्य, अश्विनीकुमार देव यांची शाक्त श्चीय डाक्टर लोकांस प्यानिरोगमस आणि क्रिक्टोगेमस या वर्गीकर-</p>
+<p>मोठी असें म्हणणारे, अशा वैद्यांची योग्यता मोठी होती. म्ह- णांची खास आठवण झाल्याखेरीज रहाणार नाहीं.</p>
+<p>णून रास्रोपाय होत होते, असें ह्मणण्यास चिंता नाहीं. लढायां- † पाण्याचे गुण-ऋक् संहिता (१-२३-१९) येथें औषधींची योनि आप हैं स्पष्ट निरूपण केलें आहे</p>
+<p>आप्स्वंतरमृतमप्सु भेपज-</p>
+<p>* या वनस्पतीचा अथो-हारिद्रवेषु में हरिमाणं निद्धमसि (१- मपामत प्रशस्तये। देवा भवत वाजिनः ।</p>
+<p>५०-१२) इमां खनाम्यौपधीं वीरुधां वलवत्तमां । याप्रमाणें अनेक ‡ सोम-सर्व नववें मंडळभर सोमस्तुति, तो कसा तयार करावा,</p>
+<p>ठिकाणीं औपधींचीं नांवें येतात, सांच्या रत्तवीर्यविपाकप्रभावादिकांचें त्याचें उल्लख, लाचों पात्रें, यांच्या वर्णनानें भरहेलें आहे. या संवं-</p>
+<p>विवेचन करणें हें आह्यांस उचित आहे. धानें सामवेद ( २-१-३) पहा.</p>
+<p>† इमां खनाम्योपधीं वीरुधां वलवत्तमां । यया सपत्रीं वाधते यया ई नानाप्रकारच्या वनस्पति-ऋकसंहिता (१-२४-९) यामध्यें</p>
+<p>संबिंदते पति । उत्तानपर्णे सुभगे देवजूते सरस्वति । सपत्तीं मे परा. शतसहस्र औषधी सांगितल्या आहेत-शतं ते राजन भिषजः सहस्र-</p>
+<p>धम पति मे केवलं कुरु । उत्तराहमुत्तर उत्तरेदुत्तराभ्य: । अथासप पर्वं गमीरा सुमतिष्टे अस्तु । वाधस्व दूरे निर्ऋतिं पराचैः कृतं चिदे-</p>
+<p>नीयामममाधरासाधराग्यः। नः अमुमुग्ध्यस्मत्-</p>
+<p>योगानें शरीरामध्यें आनंद आणि उत्सव उत्पन्न होतो. अशी मध्यें केव्हां तंगड्या* मोडत असत, काणि लोखंडासारख्या तंगड्या वैद्यलोक केव्हां केव्हां करून देत. लटाइमध्यें डोळे</p>
+<p>जी सूर्यदेवता तिचें पित्तावर आधिपत्य. हें पित्त अधिक झालें दुखावले जात किंवा नासून जात, आणि शस्त्रवैद्य कृत्रिम†</p>
+<p>ह्मणजे ग्लानि आणि रोग उत्पन्न होतो.</p>
+<p>ज्या ज्या पढार्थाचा डोळे करून क्षत्रिय लोकांस देत. शरीरास बाण लागून त्यांमध्यें</p>
+<p>स्वभाव कफ उत्पन्न करण्याचा त्या त्या साऱ्या रसात्मक पदा- जें शल्य राहून जात असे, तें हे वैद्यलोक काहीत. आणि आ-</p>
+<p>र्थावर आधिपत्य करणारी देवता पाणी:* तसाच शरीरामध्यें र्यलोकांस युद्धप्रसंगीं ज्या जखमा पडत त्या जखमांस औषध-</p>
+<p>जो जो वायु आहे त्यावरती आधिपत्य करणारी देवता वायु.† उपाय करीत. प्राचीन आयांस युद्धप्रसंगीं जखमा लागतील</p>
+<p>ऋग्वेदामध्यें राजयक्ष्मा‡ किंवा क्षय याचें वर्णन केलें आहे. प्र- अशी भीति वाटत असे: ह्मणून ते लटाईस जाण्यापूर्वी अंगावर</p>
+<p>सूतकाळच्या वेदना, ई वार बाहेर पडणें आणि सामान्य शक्ति- चिलखत घालीत, हातांत दस्तन घालीत, आणि डोक्यास ज्ञि-</p>
+<p>पात¶ यांचें वर्णन केलें आहे. यावरून रोगाच्या संबंधानें शरी- रस्राण घालीत. पदार्थाचे गुणदोष, अन्नपाण्याविषयों नियम,</p>
+<p>राची स्थिति काय होती, हें प्राचीन आर्यास ठाऊक होतें. आणि स्वच्छता यांविषयीं सामान्य सिद्धांत प्राचीनआर्यांस</p>
+<p>प्राचीन आर्यास शारीरकाचें कांहीं ज्ञान होतें. आणि श- ठाऊक होते. भोजनादिकांच्या नियमाकडे ते लक्ष देत. आणि</p>
+<p>रीरामध्यें जे व्यापार चालतात तेही त्यांना ठाऊक होते. नित्य पाण्याच्या योगेंकरून हवा! स्वच्छ होते असें ते समजत. ज्या</p>
+<p>खाण्याकरितां प्राचीन आर्य पशु मारीत; आणि तेणेंकरून पु- घरांत ते रहात असत त्या घराच्या भोंवतीं ते बाग करीत,</p>
+<p>प्फुस,** काळीज, उदर, आंतडीं, मूत्रमार्ग, कोश, आणि अशा आणि त्या बागेमध्यें चमत्कारिक फुलझाडें लावून त्यांमध्यें सुंदर</p>
+<p>प्रकारच्या विषयांची त्यांना माहिती असे. अशा विषयांची त्यांस पायवाटाई करीत. घराची रक्षक जी विशेष देवता तिच्या</p>
+<p>अवश्य माहिती असणें हें एक भूषण आहे असें त्यांस वाटे. स्तुतिपर एक सुक्त आहे त्यावरून आतांच्या घरांच्या खच्छते-</p>
+<p>चांगली†† हवा लागून शरीरावर आणि काळजावर कसकसे कडे जितकें लोक लक्ष देतात, तितकेंच ते देत होते. पौष्टिक अन आणि सुखकर वाऱ्याच्या झुळकी, ज्यांचें वारंवार ऋकू-</p>
+<p>* पाणी-आप व वरुण देवता यांविपयीं ऋग्वेदांत अनेक ठिकाणीं संहितेंत वर्णन केलें आहे. दूध, दहीं, लोणी, तूप, यांचे गुणदोष</p>
+<p>वर्णन आलें आहे.</p>
+<p>† वाय-वाह्वटळें वादळें इसादि ही हवेची विपरीत स्थिति, झंझा- प्राचीन आर्यांस ठाऊक असत; आणि दुध आणि सोमरस मि-</p>
+<p>वातादिही साची प्रकृतस्थिति यांचें अनुमान रुक्षांत येईरु व विकृता ळून कांहीं ते पकानें करीत.</p>
+<p>विकृता देहं झंति ते वर्धयंति च याचें स्पष्टीकरण होईल. त्रिदोषाविषयीं जि व्यवस्था त्यापासूनच सारे रोग उत्पन्न</p>
+<p>वादळामध्यें झाडांचींझाडें समूळ उपट्टन जातात, ग्या मेघगर्जनेचा होतात असें ते समजत. आणि तीन दोषांचें आधिपत्य तीन</p>
+<p>प्रचंड आवाज व तें हवेचें विकाळ स्वरूप पाहन ब्रह्मांड हालतें कीं देवतांकडे आहे असें मानीत.</p>
+<p>भरतखंडीं सूर्यप्रकाश तीक्ष्ण</p>
+<p>काय असे बाटतें. हें ऋषीच्या दृष्टीस येतांच असे उद्गार निघाले असतो, तेणेंकरून कांहीं रस शरीरांत उत्पन्न होतात.</p>
+<p>त्याच्या</p>
+<p>(2-9-8)(2-88-9)(2-88-6)(2-88-6)(2-68-6)(2-9-8)</p>
+<p>वपंति मरुतो मिहं प्रवेपयंति पर्वतान् । यद्यामं यांति वायभिः । * * तंगड्या मोडत असत (१-११६-१९) कक्षिवान देर्घतमस</p>
+<p>विचिन्वंति वनस्पतीन् । * सिंहा इव नानदति । * भयंते विश्वाभवना औशिजः अश्विनौ त्रिष्ट्रप् या मंत्रांत आयसीं जंघां असें सांगितलें आहे.</p>
+<p>मरुद्भ्य: । तोच झंझावात वाहुं लागल। झणजे पाऊस पट्टं लागतो व</p>
+<p>पृथ्वींतील उष्मा नाहींसा होतो ( ९-९९-९ ) उदीरयथ मरुत: समु- † कुत्रिम डोळे-वर सांगितलेला मंत्र । तस्मादक्षी नासला विचक्ष</p>
+<p>द्रते। यूयं वृष्टिं वर्षयथ । आधत्तं दस्ता भिषजावनर्वन् ।</p>
+<p>‡ राजयक्षमा-(१०-१६३) ‡ हवा स्वच्छ-ऋग्वेद (१०-९-१) आपोहिष्टा मयोभुवस्तान</p>
+<p>§ प्रसूतकाळच्या वेदना-( १०-१६२ ) उर्जे दधातन । महे रणाय चक्षसे। यो वः जिवतमो रसः। तस्य भाजयते</p>
+<p>¶ सामान्य शक्तिपात अमीवः। हनः । उज्ञतीरिव मातरः ।</p>
+<p>|| शारीरकाचें-कोणी दाणेल कीं जें कांहीं यर्किचित इकडे ति- § पायवाटा-वास्तोष्पतिमंत्र पहा.</p>
+<p>कडे ऋग्वेदांत सांपडतें यावरून आपण शारीरकाची प्रशंसा करतां ¶ त्रिदेषांविषयीं-या त्रिदोषांविषयीं (१-३४-६) यामध्यें याप्रमाणें</p>
+<p>काय १ परंतु विचार केला असतां सहज ध्यानांत येईल कीं ऋग्वेदसं- आहे, त्रिनों अश्विना दिव्यानि भेषजा त्रि: पार्थिवानि त्रिरदत्तमद्रग्र:।</p>
+<p>हिता हैं शारीराचें पुस्तक नब्हे व शारीरसंवंधीं जीं सर्व इंद्रियांचीं ओमानं ज्ञंयोर्भमकायसूनवे त्रिधातू ज्ञर्भ वहतं ज़ुभस्पती। यामध्यें</p>
+<p>नांवें अथवा व्यांचे व्यापारांच्या अनुरोधानें जें वर्णन येतें तें केवळ व्या त्रिधातु वातपित्तइलेष्मधातुत्रयज्ञमनविषयं सुखं वहतं असें सायनाचें</p>
+<p>वेळीं साधारण जी वैद्यकांत माहिती होती तिला अनुरुक्षन येतें. भाष्य आहे.</p>
+<p>** पुष्फुस-ऋग्वेद (१०-१६३) छुत्रुक, मस्तिष्क, । कीकसा, ॥ सूर्यप्रकाशः- सूर्यप्रकाशाचे योगानें तमाचा नाश होतों व स-</p>
+<p>आंत्र, गुंद आणि यकृत् हे या मंत्रांत येतात व या संबंधानें जें वि- हस्रकरानें भगवान् सूर्य प्राणिमात्रास सजीव करतो ही गोए विदित</p>
+<p>वरण आहे तें वर लिहिलेल्यास टढ करितेंग (१-९३-८) येथें हु- आहेच ऋग्वेद (१-१८-१) विथस्य हि श्रुष्टये देव ऊर्ध्व: प्रवाहवा</p>
+<p>दय हा ज्ञब्द येतो. जठर उदर कुक्षि हे ( ३-३६-८ ) ( ८-१-२३) पृथुपाणिः सिसतिं । द्विपाद व चतुष्पाद जनावरांस तो स्वकार्यास</p>
+<p>( ३-३९-९ ) यांत मिळतात. विष्णुयोंनिं कल्पयतु खष्टा रूपाणि पिं- रावतोः जो सर्व ओजाचा आधार पूपन् (४०९३-३) आपा रजाांसी</p>
+<p>शतु (१०-१८४) हे व या तन्हेचे अनेक लेख ऋग्वेदांत सांपडतात. दिच्यानि पार्थिवा श्रीकं देव: कुणुते स्वाय धर्मणे । स नो देव: सविता</p>
+<p>† मंगली हवा-( १०-१८६ ) वात आवातु भेषजं शंभु मयोभुनो दार्म यच्छत्।</p>
+<p>हदे । हे वाता भेपजरूपी व हदयास आल्हाद देणारा असा तूं वाहा- परिणाम होतात, याचें वर्णन प्राचीन आर्य करतात. अन्नाच्या</p>
+<p>म्हणजे ह्या देवांस तृप्त करून घेण्याचे आणि वश करून घे- योगंकरून शरीराला काय उपयोग होतो, जठराप्तीच्या योगानें</p>
+<p>ण्याचे उपाय. या ऋषिजनांच्या अंगीं भक्ति आणि श्रद्धा फार अन पचन होतें असें ते समजत, आणि त्यांस केव्हां केव्हां</p>
+<p>असे. ते आपले यज्ञ आपणच करीत. कारण ते कवि असत असे वाटे कीं नाडी आणि जीव यांच्यामध्यें विशेष संबंध आहे.</p>
+<p>आणि त्यांनी हिंदुस्थानावर स्वारी केली म्हणून त्यांची मनें</p>
+<p>खवळलीं असत आणि त्यांच्या अंगीं जो काय पराक्रम असे तो अशा प्रकारें प्राचीन काळच्या वैद्यांस अन्नपाचन, शरीरा-</p>
+<p>सारा बाहेर पडला असे. हिंदुस्थानावर स्वारी करून जें काय मध्यें जे वायु उत्पन्न होतात त्या वायूंचें प्रसरण, मांस, मेद,</p>
+<p>प्राप्त करून ध्यायाचें होतें तें त्यांनीं करून घेतलें होतें. कर्तव्य सायु, बंध, रज्जु इत्यादिकांचे गुण आणि किया ह्या त्यांस ठा-</p>
+<p>म्हणन कांहीं राहिलें नव्हतें. मग आर्याच्या सर्व शक्ति हिल्या उक होत्या. इतकें जर मान्य केलें नाहीं तर ज्या सूक्तामध्यें</p>
+<p>पडल्या. त्यांची हालचाल बंद पडली. पूर्वी त्यांच्या अंगी शौर्य- राजयक्ष्म्यावर उपचार कसा करावा हें वर्णिलें आहे, त्या सू-</p>
+<p>उत्साह असे. आतां ते ख्यालीखुशालीमध्यें निमम झाले. प्वौं क्ताचा यथायोग्य अर्थ करतां येणार नाहीं. द्यावाप्रथ्वी ह्मणजे</p>
+<p>त्यांच्या अंगीं चळवळ असे. आतां ते सुस्त झाले. खेळावें आणि काय आणि त्यांच्या योगानें शरीरावर काय काय संस्कार</p>
+<p>शिकार करावी यावांचन दुसरें कांहीं योद्धे लोकांस सुचेना. घडतात, शरीर म्हणजे काय आणि वनस्पतीचा उपयोग</p>
+<p>अशा प्रसंगीं पांडित्य करणारे जे लोक त्यांना संधि चांगली कसा करायाचा अशा प्रकारचें ज्ञान संपादन करून त्याची यो-</p>
+<p>सांपडली. जे विद्वान ते बाह्यण झाले. ब्राह्मण निराळे आणि जना करण्याविषयीं वैद्य झटत. इकडे दुसरे वैद्य रास्त्राची यो-</p>
+<p>क्षत्रिय निराळे इतकें प्राचीन काळीं यांमध्यें वैमनस्य उत्पन्न जना करून मनुष्यास सहाय करीत; असें असतांही प्रसंग प-</p>
+<p>झालें. वैश्य म्हणजे बाजाखुणुंग लोकच असें एक प्रकारें सम- डला असतां मंत्राची योजना आर्य करीत. देवयजनभूमीव-</p>
+<p>जण्यास चिंता नाहीं. ब्राह्मण, क्षत्रिय आणि वैश्य या आर्य- रील स्थंडिलांमध्यें नेहमीं वास करणारे जे देव त्यांचें आवाहन</p>
+<p>समाजामध्यें शुद्राची गणना होत नसे. शुद्र म्हणजे, केवळ दास. करून मंत्र म्हणत. त्या मंत्राच्या योगेंकरून प्राचीन आर्याच्या</p>
+<p>अशा प्रकारच्या सामाजिक व्यवस्थेचें ऐतरेय ब्राह्मणामध्यें चित्तवृत्तीस खस्थता होई. त्यांची भीति उडून जाई. पिशाचाचें</p>
+<p>निरूपण केलें आहे. कांहीं आर्यांस अजून साहस करणें आवडे निवारण होई. आणि आयांची मनःशांति होई.</p>
+<p>आणि कांहीं कृषिकर्म कहं लागले. परंतु ऐषआरामाची साधन ब्रह्मवादी लोक ज्या वेळेस झाले त्या वेळीं आर्यांचा उत्कर्ष</p>
+<p>जी संपत्ति आणि सर्व लोकांचा उत्कर्ष येणेंकरून आर्यांस निर- होता, आणि ऋषिजनांनी हिंदुस्थानांतील लोकांवर पूर्वी जय</p>
+<p>निराळे विषय पाहन निरनिराळ्या पदार्थांचें अवलोकन करून मिळविला होता. त्यामुळें त्यांच्या मनामध्यें जयानंदाची जी</p>
+<p>विद्या वाढविण्याची चांगली संधि सांपडली. अशा प्रकारचा लहर उठली होती तेणेंकरून या उत्कर्षामध्यें नवाच एक रंग</p>
+<p>जो त्यांचा उद्योग तो मोठा योग्य व लक्ष देण्याजोगा आहे. उत्पन झाला असे. जिकडे तिकडे लहान लहान राज्यें स्थापिलीं</p>
+<p>पंजाब देशांतील नद्यांच्या तीरीं त्यांनीं वसाहती केल्या. सिंध- गेलीं. योद्धे लोकांच्या मोठ्या खाऱ्या निघूं लागल्या आणि ते</p>
+<p>देशांतील सिंधुनदाच्या तीरीं ते राहूं लागले आणि पेशावर आपली प्रतिष्ठा मिरवूं लागले. आर्याचा पगडा बसून गेला</p>
+<p>आणि जलंधर यांच्या मधील हिमालय पर्वताच्या तळीं बाजू- आणि इतकी संपत्ति त्यांच्या हस्तगत झाली कीं त्यांचे डोळ्यां-</p>
+<p>वर त्यांनीं घरें बांधिलीं. रजपूतस्थानांतील जें वाळवंट त्यां- वर धुंदी आली, यशानें मदांध झाले आणि एतदेशीय लोकां-</p>
+<p>तील सुपीक प्रदेशामध्यें त्यांनीं प्रवेश केला. या कारणामुळें ब- पेक्षां त्यांच्या अंगीं तपोवल, बुद्धिवल आणि द्रव्यवल फार</p>
+<p>ह्मवाद्यांच्या हातीं पुष्कळच देश आला होता म्हणून हवा म्ह- होतें म्हणून वर्चस्वाच्या अभिमानानें ते वागूं लागले. ते यज्ञ</p>
+<p>णजे काय, तिचे फेरफार कसे होतात, प्रतिदिनीं तिचे रंग करूं लागले आणि ऋषिजनांचे जे जे धर्मसंबंधी विचार होते</p>
+<p>कसे पालटतात, डोंगरामध्यें आणि मैदानांत कोणकोणते पशु त्यांचें धोरण त्यांनीं सोडलें नाहीं, हे ऋषिजनांचे विचार ते को-</p>
+<p>आणि कोणकोणत्या वनस्पति* आढळतात, शरीरसंपत्तीचा णते. आपणास जो जो जय मिळाला, जें जें सुख प्राप्त झालें,</p>
+<p>आणि पाण्याचा संबंध काय आणि कोणकोणत्या धातु आणि जी जी संपत्ति मिळाली ती ती देवांनीं आपणास मिळवन दिली आणि हें सर्व आपणास यज्ञाच्या योगानें मिळालें. यज्ञ</p>
+<p>कोणकोणते† खनिज पदार्थ संसारामध्यें उपयोगीं पडतात. या # मंत्राची-(१०-८७) रक्षोहा (१०-११८) रक्षोहा (१०-</p>
+<p>च जयते य एवं वेद । प्राणान् यजमाने दधाति । मजां च वाचं च</p>
+<p>यजमाने दर्धाति । पशुन्यजमाने दर्धाति । वृष्टिमन्नाग्रं यजमाने द- १४९) सपत्निवाधनं (१०-१६१) राजयक्ष्मन्नं (१०-१६२) गर्भसं- स्रावे (१०-१६३) यक्ष्मग्नं (१०-१६४) दुःखन्नं (१०-१६५)</p>
+<p>धाति । ऐ॰ वा॰ । स्वस्सैवं होतोन्मुच्यते सर्वायुः सर्वायुत्वाय । अञ्चा</p>
+<p>तन्हेच्या अनेक लेखांवरून यज्ञाच्या योगानें आपले सर्व धर्मार्थकाम कपोतोपहतौ प्रायधित्तं (१०-१६६) सपतन्नं अज्ञा मंत्रांवरून वर</p>
+<p>पर्ण होतात असा आर्य लोकांचा दृढ भरंवसा होता. लिहिलेल्याचें अनुमान सहज होईल. † यज्ञाच्या योगानं-सर्वमायुरेति य एवं विद्वानुष्णिही कुरुते । ऐ॰</p>
+<p>* वनस्पति-गुग्गुल, खदिर, पलाज्ञ, हरिद्रा, करवीर, अज्ञा त-</p>
+<p>·हेच्या वनस्पति ऐतरेय ब्राह्मणांत वर्णन केल्या आहेत. जा॰ (१-९) त्रिष्टुमौ भवतः सेंद्रियत्वाय । ऐ॰ त्रा॰ (१-२२) आगं रेव इसन्वाहा गतो हिर्ताहमवस्तुभिर्वर्धतु । ऐ॰ ब्रा॰ (२-२२)</p>
+<p>† धात आणि खनिज पदार्थ-सर्व अधर्ववेद धात व खनिज पदा- विश्वरूपं अवरंध आत्मने च यजमानाय च। ए॰ बा॰ सपना विजितिं</p>
+<p>र्थाच्या अनेक नांबांनी भरलेला आहे. या संवंधनि अधर्ववेदाचे अध्य- सर्व गोपींचा जोध करूं लागले. जी संपत्ति आपणास प्राप्त झाली</p>
+<p>आंगांतून काहावीं लागत नव्हतीं हें खरें तथापि जनानखा- आहे ती सारी आपली संपत्ति कदाचित्र जाईल असें त्यांस भय</p>
+<p>न्यामध्यें ख्यालीखुशाली भोगणाऱ्या स्नियांकडे जाऊन त्यांना</p>
+<p>औषधउपाय करावे लागत, आणि सुईणपणा करावा लागे. वाटं लागलें. आपलीं सुपीक शेतें नष्ट होतील, आपल्या वसा- हती मोडन जातील आणि आपली शरीरप्रकृति विघडेल.</p>
+<p>जलोदर किंवा विष्चिका झाली ह्यणजे वैद्यलोकांवांचन चालत शरीरप्रकृतीविषयीं इतकी काळजी असते तेथें वैद्यलोकांचा</p>
+<p>नसे. आणि ज्या ठिकाणीं सखसंपत्ति आणि ऐपआराम फार धंदा चालतो. यज्ञाच्या योगानें आपणास द्रव्य आणि शरीरसंपत्ति</p>
+<p>आहे त्या ठिकाणीं असे रोग होणारच. स्वच्छ हवेमध्यें फिरा- मिळती असें जरी ब्रह्मवादीलोक मानीत तथापि व्यावहारिक</p>
+<p>वयाचें नाहीं. आळशीपणामध्यें उगीच लोळत रहायाचें म्हणन साधनाकडे ते अलक्ष करीत नसत. ऐतरेय, तैत्तिरीय, शतपथ,</p>
+<p>आळसाच्या आणि ख्यालीखशालीच्या योगानें जे परिणाम हो- गोपथ, आणि तांड्य ह्या ब्राह्मणप्रथांचें अवलोकन केलें म्हणजे</p>
+<p>तात ह्या सर्व गोधोविषयीं नारदानें* मोठ्या कळकळीनें सर्व</p>
+<p>लोकांस उपदेश केला. या सर्व गोष्टींवरून काय अनुमान निध- असें लक्षांत येतें कीं व्यावहारिक साधनांचा ते उपयोग करीत आणि हीं साधनें योग्य असें ठरविण्याकारेतां आणि त्यांची उ-</p>
+<p>तें ? कीं वैद्यक आणि शस्त्रविद्या यांकडे लोकांचें लक्ष होतेंच</p>
+<p>होतें. यासंबंधी वैद्यकशास्त्रामध्यें ब्रह्मवाद्याची गति किती होती पपत्ति करण्याकरितां यज्ञसंबंधीं काहण्या सांगत. लोकांची जी समजूत असते त्या समजुतीस अनुसरून कोणी उपपत्ति केली</p>
+<p>हें आतां आम्ही वाचकांपुटें मांडतों. म्हणजे ती उपपत्ति योग्य असें लोकांस वाटूं लागतें. आणि</p>
+<p>द्रव्यगुण-ऋषिजनांच्या वेळीं औषधि आणि शस्त्रविद्या मग ती उपपत्ति खरी असे। किंवा खोटी असो लोक कांहींच</p>
+<p>यांचीं मुख्य मुख्य तत्वें आर्यांस कळलीं होतीं. आणि ऋषींवर काळजी करीत नाहींत. रोमन लोकांनीं आपले प्रचार एका</p>
+<p>जे जे प्रसंग आले त्या त्या प्रसंगांमुळें वनस्पतीपासून किंवा बाजला ठेविले आणि आपली सारी राज्यपरंपरा बदलन टा-</p>
+<p>धातूंपासून त्यांनीं औषधें काहिलीं: किंवा शस्त्रप्रयोग केला: किली. कारण लोकांवर राज्य करण्याचा त्यांच्या मनाचा कल</p>
+<p>आणि प्रसंग काटून घेतला. आतां आर्याचा उत्कर्ष असल्या- सिद्धीस गेला. या वेळच्या आर्यलोकांची जी समजूत होती</p>
+<p>मुळें त्यांना हवी तितकी फुरसत सांपडली आणि साधनेंही तिजमध्यें निरनिराळे प्रकार नव्हते. ते कोणीकडून ऐहिक</p>
+<p>मिळालीं. तेणेंकरून ते सष्टपदार्थांचा शोध अधिक करूं ला- सुख भोगीत आणि या ऐहिक सुखाचा आणि यज्ञाचा कसा</p>
+<p>गले आणि रसायनाचा व रास्त्रविद्येचा उपयोगही अधिक तरी संबंध लावन त्याची उपपत्ति करीत आणि तोच धर्म आहे</p>
+<p>होऊं लागला. सुंदर गाडींतून बसून जात आहेत. तेव्हां सह- असें ठरवीत; म्हणून यज्ञ करणें हाच काय तो पुरुषार्थ असें ते</p>
+<p>जच गाडी उलटली किंवा कांहीं अपघात झाला. मग शस्त्रवे- समजत. जेवदा आर्याचा संसार तेवदा त्यांचा यज्ञप्रपंच; हे</p>
+<p>द्याची गरज पडलीच पडली. शस्त्रविद्येचे दोन भाग केले होते. आर्य तरी कसे, यांच्या पूर्वजांनीं पराक्रम करून जें यश मिळ-</p>
+<p>अश्विनीदेवतेचे जे अनुयायी ते केव्हां केव्हां मनष्यांस नीट विलें, तें यश ते अज़न स्मरत, आणि तसेंच आपलें यश का-</p>
+<p>करीत. केव्हां केव्हां जनावरांची चिकित्सा करीत. याप्रमाणें यम रहावें म्हणून उत्कंठित असत. देवयजनभूमीच्याठायीं आर्य-</p>
+<p>राख राखवैद्य आणि शालिहोत्री असे दोन प्रकारचे शखप्रयोग लोक एकत्र जमून आपल्या मनाच्या वृत्ति व आपली पुढें गति</p>
+<p>करणारे वैद्य आढळतात. आणि निरनिराळ्या शस्त्रांचीही त्यांना काय यांचा उद्गार करीत आणि जे जे शोध त्यांनी केले अंसत</p>
+<p>माहिती असे. कर्वताचाही उपयोग करीत. शलाकेचा उपयोग त्यांची विल्हेवारी विभाग जरी केले नव्हते आणि जरी त्या</p>
+<p>करीत. आणि जखमेवर पट्टी देतांना मधाचाही उपयोग करीत. शोधांवरून अनुगम बांधले नव्हते तथापि ते शोध सर्व आर्य</p>
+<p>मादक आसव आणि औषधी आसवें यांमध्यें ते भेद करीत. सो- आपल्या पंडितांपुटें आणि योद्धे जनांच्या पुटें मांडीत. ते कसे?</p>
+<p>मरसासारखीं मादक आसवें पिण्याचा तर आर्यलोकांमध्यें प्रचार यज्ञसंबंधी नियम करीत; कहाण्या सांगत; आणि उपपत्ति क-</p>
+<p>होता. परंतु वैद्यलोक औषध म्हणून हीं आसवें देत. सोमरसा- रीत, तेणेंकरून कोणकोणते रोग त्यांनीं बरे केले हें स्पष्ट कळे.</p>
+<p>मध्यें कांहीं विकार न होतां तो तयार व्हावा अशी त्यांना सोम- भारद्वाज, बुलिल, शापर्ण, असे लोक खटपट करून मनुष्यांचा</p>
+<p>रस† करण्याची रीति ठाऊक होती. आणि ह्या रीतीची ऐतरेय- किंवा स्ष्टीचा शोध करण्यामध्यें आणि तत्संबंधी विषयांचें आ-</p>
+<p>बाह्यणामध्यें स्तुति केली आहे. ही गोष्ट इतिहासदृष्ट्या मोठ्या कलन करण्यामध्यें निदान एक जन्म तरी घालवीत. अश्विनी</p>
+<p>योग्यतेची आहे. आसवविकृति कशी उत्पन्न होते आणि ती न किंवा त्यांचे अनुयायी यांना आतां बाणांचीं शल्यें योद्धयांच्या</p>
+<p>व्हावी ह्मणून काय काय केलें पाहिजे आणि आसवें व पेयें यांपासून</p>
+<p>काय काय परिणाम होतात हें ठाऊक असणें आणि ज्यांमध्यें यन आर्यचिकित्सकांस अतिज्ञय अवज्य आहे. या वेदामधील धातु व</p>
+<p>आसवविकृति नाहीं तीं पेयें चांगलीं अशीं मानणें या सर्व गो- खनिज पदार्थांपैकीं कांहींचीं नांवें सांगतों.</p>
+<p>* ए॰ ग्रा॰ ( ७-११) यामध्यें नारदाचा उपदेश पहा. शीसं, अथर्ववेद (१-१६) मणि: (१-२९) सुवर्ण (१-५९) जं- गिडः ( २-२) विषं ( ४-६) इांखः ( ४-१०) पार्थिवानि रजांसि</p>
+<p>† ऐ॰ ज़ा॰( ७-१७) अथ हैनं शुनः शेपोजः सबं ददर्श। तं (-६-२६) प्रतीसारी मणि: (८-९) लात्त्यो मणि: (८-९) वरणो</p>
+<p>एताभिक्षतसुभिः सुपाव यच्चिद्धि त्वं गृहे गृह इति । तमेवमेतं भक्षं प्रो- मणि: ( १०-३ ) मणिराग: ( १०-६ ) मणिं क्षत्रस्य वर्धनं (१९-२८)</p>
+<p>वाच रामो मार्गवेयो विश्वंतराय सौपद्मनाय तस्मिन्होवाच प्रोक्तसह- ओदुंवरो मणि: (१९-३१) सैंधवं (१९-३८) दुर्णाम: मणि: (१९-३६)</p>
+<p>समुह ब्राह्मण तुभ्यं दझः । ऐ॰ ब्रा॰ (७-३४) हीं आसवें उद्देवर, अस्मिन्मणावेकश्चतं वीर्याणि सहस्तं प्राणाः (१९-४९)॥</p>
+<p>अश्वत्थ आणि प्रक्ष या झाडांपासून ते काढीत असत.</p>
+<p>स्वप्नें पडणें किंवा भलत्याच तब्हेनें मेह उत्पन्न होणें, आणि त्या- ष्टींवरून असें अनुमान काटतां येतें कीं, एकंदर शास्त्रामध्यें</p>
+<p>पासून शक्तिपात आणि क्षय, अशा प्रकारच्या साधारण रो- बराच आयांचा प्रवेश झाला होता. सोमरस नसला तर दुसऱ्या</p>
+<p>गांची लोकांस पीडा असल्यामुळें सहजच वैद्यकाची प्रवृत्ति कोणत्या रसानें आपला निर्वाह करावा हेंही त्यांना कळलें होतें;</p>
+<p>झाली, शास्त्रीय वैद्य आणि शारीरक जाणणारे हे विशेष गो- म्हणजे विशेष वनस्पतीच्या गणदोषांना शोध लाविला होता.</p>
+<p>ष्टींचा शोध करूं लागले. आरोग्य कशानें होतें, निरनिराळ्या जारीरक*विद्येमधील जोध करण्याची पदाति बदलली</p>
+<p>औषध देण्याच्या पद्धति, स्वच्छता* या विषयांकडे लक्ष पो- असें वाटतें. तुलना काण्याकरितां जी सामग्री पाहिजे होती</p>
+<p>होंचून हे विषय हळू हळू संप्राहक होत गेले. वनस्पतिशास्त्राचाही ती त्यांना मिळं लागली. मनुष्यांच्या शरीराचे मुख्य मुख्य भाग</p>
+<p>विशेष अभ्यास होऊं लांगला. हिमालय पर्वताच्या बाजुवर उत्तर आणि जनावरांच्या शरीराचे मुख्य मुख्य भाग यांचें वर्णन</p>
+<p>मद्र, आणि दक्षिण कुरु या देशीं ज्या वनस्पति † होत होत्या त्या त्यांच्या ग्रंथांत आढळतें. म्हणन भेदाभेद करणारें शारीरक-</p>
+<p>विपुल आणि निरनिराळ्या तऱ्हेच्या असत. म्हणून वनस्पतीच्या. शास्त्र निदान उत्पन्न तरी होऊं लागलें होतें. आर्याना शारीरक-</p>
+<p>गुणदोषांचा विचार होऊं लागला. आणि त्यांचें विशेष अव- शास्त्राचें थोडेंसें ज्ञान होतें नव्हतें ही काय मोठी गोष्ट आहे</p>
+<p>लोकन झाल्यामुळें वैद्यांचा मोठा उपयोग होऊं लागला. बीज असें वाचकांस वाटेल. परंतु मनुष्यानें अवलोकन कसें केलें,</p>
+<p>त्या बीजाचा अंकुर होणे आणि त्या अंकुराचे एक अंग खालीं त्याच्या जें जें दृष्टीस पडलें तें तें त्यानें लक्षांत कसें ठेविलें.</p>
+<p>जाणें आणि एक अंग वरतीं येणें, किंवा बक्षांचें अधोवर्धन आणि सष्टपदार्थाविषयीं अनुगम कसे केले ह्या सर्व गोष्टींचें</p>
+<p>किंवा ऊर्ध्ववर्धन या विषयांचें वर्णन केलें आहे; आणि ज्या वर्णन करतांना आनंद वाटतोच वाटतो. ज्या आर्यानें यज्ञपत्रचा</p>
+<p>झाडांपासून आरोग्य साधतें त्या झाडांस ते पवित्र मानीत. विभाग बरोबर करावा म्हणून शोध काढला त्याची ऐतरेयब्रा-</p>
+<p>“ वायु औषधी लहर§ सोड, सर्व औषधी तूंच आहेस ” अशा ह्मणामध्यें स्तुति केली आहे. शारीरकविद्येमध्यें आर्याची गति</p>
+<p>प्रकारचे उद्गार ज्याला आतांशा खच्छता म्हणतात त्याचें त- झाल्यामुळें इंद्रियविज्ञानशास्त्रावर† श्रम होऊं लागले. जठरा-</p>
+<p>त्त्वच परंतु खच्छतेकडे लक्ष असतांही खाणें पिणें आणि पथ्य मचिं वर्णन वैद्यशास्त्राच्या संबंधानें होऊं लागलें. विद्यूछताई</p>
+<p>करणें यांकडेही त्यांचें लक्ष असे. विशेष अवस्थेमध्यें मेंट्याचें काय काय कार्यें करिते याचा शोध झाला. आणि गर्भकोशा-</p>
+<p>मांस तयार करणें, दुधाचीं नानाप्रकारचीं पकान्नें बनविणें, ये- मध्यें मूल हळू हळू कसें वाहतें याचेंही अवलोकन झाल्या-</p>
+<p>णेंकरून पदार्थांचे अंगीं पौष्टिक धर्म कसे कसे असतात याकडे मुळें गर्भशास्त्राची प्रवृत्ति होऊं लागली. असें ठाऊक झालें कीं</p>
+<p>ते लक्ष देत; परंतु “ हे जलहो, ¶ तुमच्यापासून जाम्हांस औ- गर्भामध्यें प्रथम डोळा उत्पन्न होतो, आणि बाकीचे जे प्रकार</p>
+<p>षधी मिळुंचा " अशी जी ते प्रार्थना करीत त्यामध्यें कांहीं वि- त्या सर्वाचें सहज वर्णन झालें आहे. या सर्व कारणांमुळें प्राचीन</p>
+<p>शेष अर्थ आहे. शस्त्रवैद्य ठिकाणोठिकाणीं फिरत, जखमा बां- आर्य लोकांची शास्त्रीयदृष्टि आणि नजर यांची स्तुति केल्या-</p>
+<p>धीत, व रोगाची यथायोग्य परीक्षा करून औषध देत. या वांचन आमच्यानें राहवत नाहीं. पर्वत कसे उत्पन्न झाले</p>
+<p>एका गोष्टीवरून असें सिद्ध होतें कीं वैद्यकी प्रगल्भदरोस पा- यांचें केव्हां केव्हां ब्राह्मणादि ग्रंथांमध्यें वर्णन आढळतें. आणि</p>
+<p>वली होती आणि लोकांमध्यें तिची प्रतिष्ठाही होती. मनाच्या पृथ्वी कोठें उंच कां आणि कोठें सखल कां याचें हुबेहूब शा-</p>
+<p>स्थितीवरून शरीरप्रकृतीची स्थिति बदलते किंवा प्रकृतीस ह- स्रदृष्ट्या निरूपण झालें आहे. या शास्त्रांमध्यें आर्याची जी गति, तेणेंकरून शास्त्रीयइतिहासकर्त्यास आश्चर्य वाटत नाहीं.</p>
+<p>संहिता ( २-३-९-२ ) तै॰ व्रा॰ ( १-९ ) तांड्य व्राह्म॰ ( ९-१॰ ) कारण त्यांचे सामाजिक स्थितीमुळें त्यांना अधिक शोध कर-</p>
+<p>अथर्ववेद (१-२३) (१-२४) (१-१४) जेथें किलास व पलित</p>
+<p>यांचीं औषधें सांगितलीं आहेत. ण्याचें आवश्यक पडलें. साधारण रोगांची जी याद त्यांच्या ग्रं-</p>
+<p>* तैत्तिरीय ब्राह्मण ( २-५ ) ( १-८ ) ( २-४ ) जेथें वात आवातु थांत आहळते ती मोठी आहे. आणि ते सारे रोग अन्नाच्या</p>
+<p>भेषजं। असा प्रारंभ होतो. विपुलतेमुळें किंवा आळसामुळें किंवा स्नियांवर लंपटपणामुळें</p>
+<p>† या वनस्पतीच्या संवंधानें जसा धातु व खनिज यांविषयीं अधर्वण उत्पन्न आणि वृद्धिंगत होतात. उदर, ईराजयक्ष्मा, शरीराची</p>
+<p>वेद उपयोगी आहे तसाच या संत्रंधानें आहे. याकरितां कांहीं वनस्प- अस्वस्थता, झीहाचे रोग, केशाचे रोग, निरनिराळ्या प्रकारच्या</p>
+<p>तींचा उक्लेख करितों (१-२) शर: (२-४) शण: अघद्विष्टा देव- बरुजा, पांहरें कुछ, अकालीं केश पिकणें, भलतीं भलतीं</p>
+<p>जाता वीरुच्छपथयोपनी । अधर्ववेद (२-७) वभ्त्रीरर्जुनकांडस्य य-<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">2</a></sup> शारी येते. या गोधींवरून अध्यात्म* वैद्यकी कळं लागली होती</p>
+<p>टिबंध ज्यामध्यें आहे आणि ज्यामध्यें सामर्थ्य आहे. अज्ञा रा- असें दिसतें. मंत्र घालीत, आणि ताईतही† बांधीत. ठार मा-</p>
+<p>जकारस्थानाचेंही चिन्ह आहे. आर्यलोकांची राजसत्ता रामानें</p>
+<p>स्वारी करून इकडे वाढविली, तों इकडे आर्यावर्तातील रसज्ञ,* रण्याकरतां विष देत म्हणून विषतंत्रवैद्यक उत्पन्न व्हावेंच व्हावें. या सर्व गोष्टींवरून असें सिद्ध होतें कीं निरनिराळ्या वि-</p>
+<p>तत्त्वज्ञ, आणि शास्त्रज्ञ आर्यही उगीच वसले नव्हते.</p>
+<p>रामायण येसंबंधी माहिती बरीच गोळा झाली होती व तत्संबंधी केलेले</p>
+<p>आणि महाभारत यांमध्यें या वेळाचें ऐतिहासिक वर्णन पष्कळ शोध खरे असून, सर्व आर्य शास्त्रीय शोधाकडे लक्ष पोहों-</p>
+<p>आहे. आणि तेणेंकरून त्या वेळचे आर्य धर्मसंबंधी, शास्त्रसंबंधी</p>
+<p>आणि तत्त्वज्ञानसंबंधी काय काय खटपट करीत होते हें समज़न चवीत आणि उत्तेजन देत. या सर्व विषयांचा परिणाम आचा-</p>
+<p>येतें. गृह्यसत्रामध्येंही यासंबंधी वर्णन आहे. आर्याच्या मोठ- र्याच्या वेळीं नीट दिसन आला.</p>
+<p>मोठ्या† शाळा असत आणि कुटुंबी स्थिति किंवा सरदारी स्थिति आर्यलोक पूर्वींच हिंदुस्थानावर स्वारी करून चुकले होते.</p>
+<p>ही सटन आम्ही सारे आर्य म्हणजे एक मंडळी असें त्यांस वाट़ं त्यामध्यें त्यांनीं वसाहती केल्या होत्या. आणि सतत कांहींएक</p>
+<p>लागलें होतें. चरण आणि परिषद् या सार्वजनिक सभांमध्यें ते प्रतिबंधावांचन त्यांचा उत्कर्ष झाला: तेणेंकरून त्यांच्यामध्यें या</p>
+<p>विचार करीत. पुष्कळ आचार्य शास्त्रसंबंधीं विचार करून, उत्कर्षामुळें आवश्यक अशी जी सुधारणा ती उत्पन्न झाली.</p>
+<p>विल्हेवारीनिशीं अनुगम बांधीत. पूर्वी ब्रह्मवाद्यांनीं जे जे शोध ऋषोंनीं हिंदुस्थान जिंकलें, ब्रह्मवाद्यांनीं नाना ख्यालीखुशालीचे</p>
+<p>केले होते ते ते त्यांनीं लिंहून काढले. ज्या ज्या आचार्याचीं प्रकार सुरू केले. त्यांच्या मागन आचार्य निरनिराळे उद्योग</p>
+<p>नांवें वैद्यकशास्त्रसंबंधानें येतात तीं तीं नांवें पाणिनि, कात्या- करूं लागले. प्राचीन इतिहासांतील हा आर्याचा वेळ उत्तम.</p>
+<p>यन यांच्या ग्रंथांत आढळतात. आणि तेणेंकरून आमच्या म्ह- आयोंनीं पूर्वीच धेर्य दाखविलें होतें आणि मोठी खटपट केली</p>
+<p>णण्यास पोषक प्रमाण मिळतें. हीं नांवें कोणतीं ? भरद्वाज, होती. वालुकामय रानांचा आणि पर्वताच्या दऱ्याखोऱ्यांचा</p>
+<p>अंगिरस, जमदमि, आत्रेय, गौतम, अगस्य, वामदेव, कपिष्ठल, त्यांनीं शोध लावला होता. आणि नद्यांचीं पात्रें फिरविलीं</p>
+<p>आइमरथ्य, भार्गव, कुझिक, काप्य, कश्यप, शर्कराक्ष, मैमता- होती. या आर्याची पुढें निरनिराळी राज्यें उत्पन्न‡ झालीं. नि- षादादि पूर्ण अनार्य लोक, कांहीं ब्रह्मण्य अनार्यलोक, आणि</p>
+<p>यनि, अमिवेश, सुश्रुत, आणि चरक. त्या वेळच्या काव्यांमध्यें</p>
+<p>आणि उपनिषदांमध्येंहि नारद, पुलस्त्य, असित, च्यवन, पैंगी कांहीं उपकुष्टादि आर्य आणि अनार्य यांच्या पोटचे लोक</p>
+<p>आणि धौम्य हीं नांवें आलीं आहेत. शास्त्रीय शोध करण्याची यांनीं निरनिराळ्या रीतीनें शुद्ध आर्याचा विरोध§ केला. म्ह-</p>
+<p>पद्धति त्यांना ठाऊक होती. आणि जपून अवलोकन‡ करणे, णून आर्योसही उद्योग करावा लागला. अनार्य, उपकुष्ट आणि</p>
+<p>छळन छळन परीक्षा करणें, आणि मोठमोठे अनुगम बांधणें व्रह्मण्य आर्य यांची एक मंडळी बनली होती आणि तिच्या</p>
+<p>यांवर त्यांचा कटाक्ष असे. शास्त्रीय शोधाची हींच मुख्य अंगे. स्वाधीन राजकीय सत्ता बरीच होती. हे लोक स्वतंत्रपणानेंच</p>
+<p>ह्या आचार्यांचे पराकाष्ठेचे परिश्रम. यांनीं वैद्यशास्त्रसंबंधीं पु- विचार करीत. आणि आर्यांच्या जाचणीमूळें घरेंदारें सोडुन</p>
+<p>अमिवेश</p>
+<p>आणि</p>
+<p>ग्रंथ रचले. त्यांमध्यें आत्रेय.</p>
+<p>ष्कळ यांना जंगलांत जावें लागत असे. या मंडळीमध्यें आणि आ-</p>
+<p>घेण्याजोगीं आहेत.</p>
+<p>चरक हीं नांवें चिकित्सासंबंधानें यीमध्यें केंव्हां केव्हां तंटा उत्पन्न होई आणि तेणेंकरून आर्य-</p>
+<p>शस्त्रप्रयोगाच्या संबंधानें धन्वंतरि आणि सुश्रुत</p>
+<p>आणि परंपरेस धका बसण्याचा प्रसंग येई. शुद्ध आर्यलोक साऱ्या आ-</p>
+<p>हीं नांवें घेण्याजोगीं आहेत. यांनीं वैद्यकाच्या संबंधानें द्रव्य- र्यावर्तभर पसरले होते. आर्यावर्त म्हणजे उत्तरेस हिमालय प-</p>
+<p>गुणाचा शोध केला, आणि त्यास लागु असणारे जे दूसरे विषय र्वत, दक्षिणेस विंध्याचल, पश्चिमेस आदर्शावली पर्वत, आणि</p>
+<p>तेंही कांहीं वगळले नाहींत. या वेळचे व्याकरणसंबंधीं जे प्रंथ पूर्वेस राजमहाल प्रांतांतील टेंकड्या.]| अशा प्रसंगीं आर्यलेकिही</p>
+<p>आहेत त्यांची इतिहासदृष्ट्या योग्यता मोठी आहे. या संबंधानें खटपट करूं लागले. त्यांनीं दक्षिण है हिंदुस्थानांतही खाऱ्या</p>
+<p>या आचार्याच्या वेळाचे तीन भाग पडतात. पाणिनीनें शोध केल्या. मदुराशहरीं वसाहत केली; आणि लंकेपर्यंत जाऊन</p>
+<p>करून अनुगम बांधिले. कात्यायनानें त्यांवर टीका केली पोहोंचले. येणेंकरून त्यांची नजर वाटली. मोठे बेत करणें आणि</p>
+<p>आणि नानात-हेचे तर्क चालविले. अंतीं पतंजलीनें या ग्रं- ते अमलांत आणणें हें वुद्धिविकासाचें चिन्ह आहे. आणि क-</p>
+<p>थाचा अर्थ करून मीमांसा केली. या वेळच्या वैद्यक प्रंथ लि-</p>
+<p>हिणारांचेही असे तीन भाग करतां येतात. जशीं पाणिनीचीं * गोपथ बा॰ (१-३०) पहा. † तैत्तिरी॰ संहिता (४-२-६-२) पहा-</p>
+<p>सत्रें तशीच आत्रेयांची संहिता. अप्तिवेशानें या संहितेचा वि-</p>
+<p>चार करून तीवर टीका केली. आणि चरकांनी त्याविषयीं फा- ा अष्टाध्यायी ( ४-१-१७४) ते तद्राजाः ।</p>
+<p>रच मीमांसा केली. असा हा या वेळच्या वैद्यकाचा इतिहास हं कासायन श्रीत्रसृत्रामध्यें व पूर्वमीमांसेच्या सहाव्या अध्यायांत आर्य, निपाद, उपकुष्ट यांचा वादविवाद पहा-</p>
+<p>आहे. वैद्यक आणि शस्त्रविद्या यांमध्यें भेद आहे. वैद्यांनीं ना-</p>
+<p>नाप्रकारच्या पदार्थाच्या गुणांचें विवेचन केलें; आणि जसा ¶ पराविद्या आणि अपराविद्या यांविपयीं जो उपनिषदांमध्यें भेद सांगितला आहे तो पहा-<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">4</a></sup></p>
+<p>सिराव्यधो धमनीनां गर्भिण्या व्याकृतिस्तथा ॥ ऋग्वेदसंबंधानें यास्काच्या निरुक्तामध्यें निधंटु आहे, तसाच</p>
+<p>निर्दिष्टानि दशैतानि शारीराणि महर्षिणा । वैद्यकाच्या संबंधानें धन्वंतरीचा निघंटु आहे. सुश्रुताच्या प्रंथा- मध्यें कांहीं पद्यें आहेत आणि कांहीं गद्यें आहेत. पद्यांमध्यें</p>
+<p>विज्ञानार्थं शरीरस्य भिषजां योगिनामपि ॥ ३ ॥ मळशोध आहेत आणि गयांमध्यें त्यांची मीमांसा केली आहे.</p>
+<p>दिवर्णीयो वरणः सद्यो भमानां वातरोगिकम् । भाषेच्या संबंधानें ज्या ज्या आचार्यानीं विचार केला, आणि</p>
+<p>महावातिकमर्शांसि सारमरिश्व भगन्दरः ॥ वैद्यकाच्या संबंधानें ज्या ज्या आर्यानीं विचार केला, या दोहों-</p>
+<p>कुष्ठानां महतां चापि मैहिकं पौडिकं तथा । मध्यें साम्य आहे. कारण दोहोंचीही विचार करण्याची पद्धति</p>
+<p>मधुमेहचिकित्सा च विद्रधीनां विसर्पिणाम् ॥ एकच आहे. आणि केव्हां केव्हां एकच आचार्य, वैद्यकाक-</p>
+<p>प्रन्थिवृद्धपदंशानां तथा च क्षुद्ररोगिकम् । डेही लक्ष देत आणि व्याकरणाकडेही लक्ष देत. त्यांच्या ग्रं-</p>
+<p>शुकदोषचिकित्सा च तथा च मुखरोगिणाम् ॥ थांवरून वैद्यक आणि त्याची प्रवृत्ति यासंबंधीं जे जे विषय.</p>
+<p>शोफश्वानागतानां च निपेधो मिश्रकं तथा । त्यांमध्यें आर्याची नजर किती पोहोंचली होती आणि गति</p>
+<p>वाजीकरं च यत्क्षीणे सर्वबाधशमोऽपि च ॥ किती होती हें कळतें. द्रव्यगुण, कायाचिकित्सा, उद्भिदशास्त्र,</p>
+<p>मेधायष्करणं चापि स्वभावव्याधिवारणम् । शारीरक, इंद्रियविज्ञान, रसायनशास्त्र, निदान, शल्य, व शाला-</p>
+<p>निवृत्तसंतापकरणं कीर्तितं च रसायनम् ॥ क्य, व रुग्विनिश्चय, सुश्रुताच्या प्रंथांतून आम्ही कांहीं वेंचे</p>
+<p>स्नेहोपयोगिकः स्वेदो वमने सविरेचने । देतों त्यावरून आमचें म्हणणें किती सप्रमाण आहे हें वाचकांस</p>
+<p>तयोर्व्यापचिकित्सा च नेत्रबस्तिविभागिक: ।। समजेल.</p>
+<p>नेत्रवस्तिविपत्सिद्धिस्तथा चोत्तरबस्तिकः ! प्रागभिहितं सविंशमध्यायशतं पंचसु स्थानेषु । तत्र सूत्र-</p>
+<p>निरूहः ऋमसंज्ञश्च तथैवातुरसंज्ञकः ॥</p>
+<p>धमनस्यविधिश्वाग्र्यश्वत्वारिंशदिति स्मृताः ।</p>
+<p>स्थानमध्यायाः षट्चत्वारिंशत् । षोडश निदाना-</p>
+<p>प्रायश्चित्तं प्रशमनं चिकित्सा शान्तिकर्म च ॥</p>
+<p>नि । दश शारीराणि । चत्वारिंशचिकि-</p>
+<p>पर्यायास्तस्य निर्दिष्टाश्चिकित्सास्थानमुच्यते ॥ ४ ॥</p>
+<p>त्सितानि । अष्टे कल्पाः । तदु-</p>
+<p>अन्नस्य रक्षा विज्ञानं स्थावरस्येतरस्य च ॥</p>
+<p>त्तरं षट्षष्टिः ॥</p>
+<p>सर्पदष्टविषज्ञानं तस्यैव च चिकित्सितम् ।</p>
+<p>वेदोत्पत्तिः शिष्यनयस्तथाध्ययनदानिकः ।</p>
+<p>दुण्ड्भेर्मुषिकानां च कीटानां कल्प एव च ॥</p>
+<p>प्रभाषणाग्रहरणावृतुचर्याथ यान्त्रिकः ॥</p>
+<p>अष्टौ कल्पाः समाख्याता विषभेषजकल्पनात् ॥ ५ ॥</p>
+<p>शास्त्रावचारणं योग्या विशिखाक्षारकल्पनम् ।</p>
+<p>अध्यायानां शतं विंशमेवमेतदुदीरितम् ॥</p>
+<p>अमिकर्मजलौकाख्यावध्यायौ रक्तवर्णनम् ॥</p>
+<p>अतः परं खनाम्नैव तन्त्रमुत्तरमुच्यते ।</p>
+<p>दोषधातमलाद्यानां विज्ञानाध्याय एव च।</p>
+<p>अधिकृत्य कृतं यस्मात् तन्त्रमेतदुपद्रवान् ॥</p>
+<p>कर्णव्यधामपकैंषा चालेपो त्रण्युपासनम् ॥</p>
+<p>औषद्रविक इत्येष तस्याम्रत्वानिरुच्यते ।</p>
+<p>हिताहितो व्रणप्रश्नो व्रणासावश्च यः प्रथक् ॥</p>
+<p>सन्धो वर्त्मनि शुक्ठे च कृष्णे सर्वत्र दृष्टिषु ॥</p>
+<p>कृत्याकृत्यविधिव्योधिसमुद्देशीय एव च ॥</p>
+<p>संविज्ञानार्थमध्याया गदानां तु प्रतिप्रति ।</p>
+<p>विनिश्चयः शस्त्रविधौ प्रनष्टज्ञानिकस्तथा ।</p>
+<p>चिकित्साप्रविभागीयो वाताभिष्यन्दवारणः ॥</p>
+<p>शल्योद्धतिर्त्रणज्ञानं दूतस्वप्रनिदर्शनम् ॥</p>
+<p>पैत्तस्य श्लेष्मिकस्यापि रौधिरस्य तथैव च ।</p>
+<p>पंचेंद्रियं तथा छाया स्वभावाद्वेकृतं तथा ।</p>
+<p>लेख्यभेद्यनिषेधौ च छेद्यानां वर्त्मदृष्टिषु ॥</p>
+<p>वारणो युक्तसेनीय आतुरक्रममिश्रको ॥</p>
+<p>भूमिभागो द्रव्यगणः संशुद्धौ शमने च यः ॥</p>
+<p>क्रियाकल्पोऽभिघातश्च कर्णोत्थस्तचिकित्सितम् ।</p>
+<p>द्रव्यादीनां च विज्ञानं विशेषो द्रव्यगोऽपर: ।</p>
+<p>घाणोत्थानां च विज्ञानं तद्वदप्रतिषेधनम् ॥</p>
+<p>रसज्ञानं वमनार्थमध्यायो रेचनाय च ।</p>
+<p>प्रतिश्यायनिषेधश्व शिरोगदविवेचनम् ।</p>
+<p>द्रवद्रव्यविधिस्तद्वदन्नपानविधिस्तथा ॥</p>
+<p>चिकित्सा तद्गदानां च शालाक्यं तन्त्रमुच्यते ।।</p>
+<p>सूचनात्सूत्रणाचैव संधानाचार्थसंततेः ।</p>
+<p>नवग्रहाकृतिज्ञानं स्कन्दस्य च निषेधनम् ।</p>
+<p>पट्चत्वारिंशदध्यायं सूत्रस्थानं प्रचक्षते ॥ १ ॥</p>
+<p>अपस्मारशकुन्योश्च रेवत्याश्च पुनः पृथक् ॥</p>
+<p>वातव्याधिकमर्शांसि सारमरिश्व भगंदरः ।</p>
+<p>पतनायास्तथान्धाया मण्डिका शीतपुतना ।</p>
+<p>कुष्टमेहोदरा मृटविद्रध्यः परिसर्पणम् ॥</p>
+<p>नेगमेषचिकित्सा च प्रहोत्पत्तिः सयोनिजा ।।</p>
+<p>प्रन्थिवद्भिभन्नश्चकधुदाश्व मुखरोगिकम् ।</p>
+<p>कौमारतन्त्रमित्येतत् शारीरेषु च कीर्तितम् ।</p>
+<p>हेतुलक्षणनिर्देशानिदानानीति पोडश ॥ २ ॥</p>
+<p>ज्वरातिसारशोधाणां गुल्महृद्रोगिणामपि ।।</p>
+<p>भूतचिन्ता रजःशुद्धिर्गर्भावकान्तिरेव च ।</p>
+<p>पाण्डनां रक्तपित्तस मुइर्छायाः पानजाश्च ये ।</p>
+<p>व्याकरणं च गर्भस्य शरीरस्य च यत्स्मृतम् ॥</p>
+<p>तृण्णायाच्छर्दिहिकानां निषेधः श्वासकासयोः ॥</p>
+<p>प्रत्येकं मर्मनिर्देशः सिरावर्णनमेव च ।</p>
+<p>स्वरभेदचिकित्सा च कुम्युदावर्तिनोः पृथकु ।</p>
+<p>विसचिकारोचकयोर्भत्राघातविकृच्छयोः ॥</p>
+<p>४, उपनिषदांमध्यें जसें साहा रसांचें वर्णन केलें आहे तसेंच</p>
+<p>वाग्भटानें आपल्या प्रंथांत निरूपण केलें आहे.</p>
+<p>इति कायचिकित्सायाः शेषमत्र प्रकीर्तितम् ।</p>
+<p>अमानुपनिषेधश्च तथापस्मारिकोऽपरः ॥</p>
+<p>५. सर्व दुःख सर्व दुःखमय असें प्रथम जें बौद्धाचार्य म्हणं</p>
+<p>उन्मादप्रतिषेधश्व भूतविद्या निरुच्यते ।</p>
+<p>लागले त्या गोष्टीस अनुलक्षन मानसिक व्यथेस वाग्भटानें</p>
+<p>रसभेदाः स्वस्थवृत्तिः युक्तयस्तान्त्रिकाश्च याः ॥</p>
+<p>महत्त्व दिलें आहे.</p>
+<p>दोषभेदा इति ज्ञेया अध्यायास्तन्त्रभूषणाः ।</p>
+<p>६. सौवीरासारख्या देशांचीं प्राचीन नांवें आणि वर्णनें</p>
+<p>श्रेष्ठत्वादुत्तरं ह्येतत् तन्त्रमाहुर्महर्षयः ॥ ६ ॥</p>
+<p>आहळतात.</p>
+<p>बह्वर्थसंग्रहात् श्रेष्ठमृत्तरं चापि पश्चिमम् ।</p>
+<p>७. कात्यायन जो वार्तिककार त्यानें हिंसाशब्दाचा जसा</p>
+<p>शालाक्यतन्त्रं कौमारं चिकित्सा कायिकी च या ॥</p>
+<p>अर्थ केला आहे तसाच अर्थ वाग्भटाच्या प्रंथांत अढळतो.</p>
+<p>भूतविद्येति चत्वारि तन्त्रे तूत्तरसंज्ञिते ।</p>
+<p>८. बौद्धलोकांनीं सार्वत्रिक प्रीतिच करावी असा जो सि-</p>
+<p>वाजीकरं चिकित्सासु रसायनविधिस्तथा ॥</p>
+<p>द्वांत केला होता तो वाग्भटास मान्य असें दिसतें.</p>
+<p>विषतन्त्रं पुनः कल्पाः शल्यज्ञानं समंततः ।</p>
+<p>९. बौद्धलोकांच्या चैत्यादिक संप्रदायाचा वाग्भट अनवाद</p>
+<p>इत्यष्टांगमिदं तन्त्रमादिदेवप्रकाशितम् ।।</p>
+<p>विधिनाधीत्य युज्जाना भवन्ति प्राणदा भुवि ।</p>
+<p>करतो. वैद्यशास्त्राचा इतिहास ह्या प्रस्तावनेमध्यें वाचकांपुढें ठेवला</p>
+<p>१०. सुश्रुताचें नांव कात्यायनानें घेतलें आहे आणि सुश्र-</p>
+<p>तानंतर वाग्भट झाला. आहे. तो समाप्त करण्यापूर्वी वाग्भट कधीं झाला, या प्रश्ना- च्या उत्तराचें निदानदिग्दर्शन तरी करणें या स्थळीं योग्य</p>
+<p>११. अनार्याची सेवा करूं नये असें वाग्भट ह्मणतो. आणि आहे. वाग्भटाच्या प्रंथामध्यें वैद्यशास्त्राचें सविस्तर निरूपण</p>
+<p>गप्त वंशांतील मौर राजे हे अनार्यांचे अभिमानी होते. ही गोष्ट आहे. वैद्यकविद्या आणि रास्त्रविद्या यांविषयीं पंडितांनीं मोठे</p>
+<p>बौद्धधर्म प्रबळ होण्याच्या पूर्वींची आहे. नुकताच बौद्धधर्म सुरू श्रम घेऊन जे जे सिद्धांत केले, तें तें तत्त्वविवेचन केलें, आणि</p>
+<p>झाला होता तेव्हां ही विशेष अटळण्यांत येते. यांचा जो जो अनुभव पाहिला ह्या सर्व गोष्टींचें विवेचन वा-</p>
+<p>१२. दक्षिणापथामध्यें श्टंगवेर म्हणून नगर आहे त्याचें नांव ग्भटाच्या प्रंथामध्यें अढळतें. हे सारे शोध बौद्धाचार्य, वैदिका-</p>
+<p>वाग्भटानें घेतलें आहे. आणि दक्षिणेकडून जो वायु येतो तो चार्य, ब्रह्मवादी आणि ऋषि यांनीं आरंभिले होते. मानसिक</p>
+<p>चांगला असें वर्णन केलें आहे. पतंजलीच्या वेळीं दक्षिणापथ शारीरिक व्यथा म्हणजे आधि आणि व्याधि यांमधील भेदाचा</p>
+<p>आर्यलोकांस नुकताच माहीत झाला होता. विचार केला होता. मोठी तत्त्वज्ञता आणि शास्त्रीयदृष्टि हीं</p>
+<p>१३. सुरापान औषधाकरितां करावें असें वाग्भट सांगतो. त्यांमध्यें पूर्ण रीतीनें वसत होतीं. तेणेंकरून त्यांची योग्यता</p>
+<p>१४. असें असतांही इंद्रियदमनाची विशेष योग्यता वाणिली किती मोठी असें आह्यांस वाटल्यावांचून राहत नाहीं. बौद्धध-</p>
+<p>आहे. म्हणून वाग्भटाच्या वेळीं बौद्ध आणि वैदिकपरंपरा यांच्या- मीचा जो प्रथम उद्भव त्याच्या अंगीं विशेष महत्त्व येतें, कारण</p>
+<p>मधील भेद स्पष्ट स्थापित झाला नव्हता. बहुधा वाग्भट बौद्ध होता असें ह्मणावें लागतें. आणि खिस्ती शकाच्या पूर्वी २०० वेषे वाग्भटाचा प्रंथ तयार झाला असेल</p>
+<p>१५. नुकताच बौद्धधर्म उत्पन्न झाला होता त्या वेळेस जि- असें अनुमान करतां येतें. या कालक्रमाविपयीं हवें तितकें</p>
+<p>तकी भूगोलाची माहिती होती तितकीच वाग्भटामध्यें आहे. अंतरंग प्रमाण वाचकांपुटें मांडतां येईल. तथापि विनयपूर्वक</p>
+<p>१६. गायीचें मांस दावें असें वाग्भट म्हणतात. ही गोष्ट आम्ही पुढील गोष्टींचे विवेचन करतों.</p>
+<p>बाह्मणधर्मास कधींही मान्य नाहीं. आणि अशा प्रकारचा वि- १. वाग्भटाच्या पूर्वींच पुष्कळ वैद्यक प्रंथ होऊन गेले</p>
+<p>चार पांचव्या साहव्या शतकांत फार प्रबळ झाला. नुकताच होते. त्या ग्रंथांचीं नांवें वाग्भट आपल्या ग्रंथांत घेतो.</p>
+<p>बौद्धधर्म जेव्हां उत्पन्न झाला तेव्हां गोमांस खाण्याचा प्रचार २. पित्त, वात, कफ यांविषयीं वाग्भटाचे सिद्धांत स्पष्ट</p>
+<p>होता. आणि सुलभ असल्यामुळें खिस्ती शकानंतर पांचव्या किंवा</p>
+<p>१७. राजवैद्याचें नांव वाग्भटांत आलें आहे. म्हणून राजा साहाव्या शतकामध्यें वाग्भट झाला नव्हता असें अनुमान</p>
+<p>आर्य होता आणि शूद्र नव्हता, श्रमणा किंवा गोसावीण वाग्भ- काटतां येतें. कारण त्या वेळचे पित्त, वात, कफ यांविषयीं</p>
+<p>टांत आली आहे. आणि बौद्धधर्म नुकताच प्रचारांत आला जे सिद्धांत ते हेंगडमताचे आणि अस्ताव्यस्त आहेत. होआथी-</p>
+<p>होता तेव्हां गोसाविणी प्रसिद्धीस आल्या. सांग म्हणून जो चिनई बौद्ध त्यानें या वेळी हिंदुस्थानांत प्रवास</p>
+<p>१८. चरकाचें नांव घेतले आहे म्हणून वाग्भट पतंजली- केला. त्याचा वैद्यकसंबंधीं लेख आहे.</p>
+<p>नंतर झाला. ३. मांस हें पथ्य आहे असें वाग्भट स्पष्ट वर्णन करतो. यावरून वैदिकपरंपरा अज़न नष्ट झाली नव्हती आणि अहिंसा</p>
+<p>१९. नुकताच बौद्धधर्म जेव्हां प्रचारांत आला होता तेव्हां परमो धर्मः हा बौद्ध लोकांचा सिद्धांत निदान पंडितांनीं तरी</p>
+<p>शास्त्रीय विभाग करण्याची जी पद्धति होती तशी पद्धति वा- अंगीकारला नव्हता.</p>
+<p>ग्भटाच्या ग्रंथांत अहळते.</p>
+<p>योगानें जी आह्मांस माहिती मिळाली ती आह्मी पूर्वींच वा- २०. आमच्याजवळ सर्वांगसुंदरा टीकेसहित वाग्भटाच्या प्रंथाची जी प्रत आहे ती ४१० वर्षोची जुनी आहे.</p>
+<p>चकांपुढें मांडली आहे. २१. वाग्भटामध्यें जी वनस्पतिविद्या आहे ती वैदिक किंवा</p>
+<p>भरतखंडांतील वैद्यकाचा शास्त्रीय इतिहास अशा प्रस्ताव-</p>
+<p>नेंत देतां येत नाहीं. कारण वैद्यक, रास्त्रविद्या आणि त्यांची प्रथम बौद्धाचार्याच्या प्रंथापेक्षां अधिक आहे.</p>
+<p>प्रवृत्ति यांच्याशीं संबंध असणारे जे अनेक विषय आणि त्या २२. हेमाद्रीनें सूत्रस्थान आणि कल्पस्थान यांवर भाष्य केलें</p>
+<p>विषयांच्या शाखा यांची परीक्षा या विषयाच्या संबंधानें क- आहे. ह्मणून वाग्भटाचा काल प्राचीन असावा असें निष्पन्न होतें.</p>
+<p>रावी लागते. वाग्भट कोण हें वाचकांस सांगायाचें आहे. अशा प्रकारचीं प्रमाणें बरीच जमवितां येतील, तेणेंकरून</p>
+<p>त्याची योग्यता काय हें वांचकांस कळवायाचें आहे. आणि वाग्भट खिस्ती शकाच्या पूर्वी २०० वर्षे झाला असावा असें</p>
+<p>युरोपी लोकांमध्यें शास्त्रज्ञान आणि उन्नति विशेष झाल्यामुळें अनुमान काढावेंसें आम्हांस वाटतें. कारण त्या वेळीं बौद्धरा-</p>
+<p>त्यांच्याशीं वाग्भटास टकर मारायाची आहे. म्हणून या एको- जांनीं जे जे हुकूम केले तेणेंकरून बौद्धपरंपरेस बळकटी आली</p>
+<p>णिसाव्या शतकांत त्याचे योग्य गुण लोकांस समजावे आणि होती. आणि बौद्धपरंपरेप्रमाणें अहिंसा मुख्य धर्म, आणि या</p>
+<p>वैद्यलोकांमध्यें योग्य स्थान वाग्भटास मिळावें म्हणून हें संक्षिप्त अहिंसेकडे लोकांचें मनही वळलें होतें. बहिरंग प्रमाणाच्या</p>
+<p>विवेचन वाचकांस सादर केलें आहे. माहे आषाढ, )राके १८०२. )</p>
+<p><em>Scan pages 27–37 of the <a href="https://archive.org/details/b30094525">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>वस्य ते पलाल्या तिरूस्य तिरूपिंड्या । अधर्ववेद ( २-८ ) दद्मावृक्ष&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>ऐ० ब्रा० (७-१) यामध्यें यज्ञपश्चचें कसें विदारण करावें हैं</p>
+<p>मुंचेमं रक्षसो ग्राह्या। अथर्ववेद (२-९) इां नो देवी पृक्षिप- वर्णिटें आहे. या विदारणाचे नियम होते व ते नेहमीं गुप्त ठेवीत. वपा,</p>
+<p>र्ण्यंशं * * । अधर्ववेद ( २-२९ ) पाठामिंद्रो जठाप भेषज । सेवनी, जरायु, टल्व, वैकर्त, क्रोम या संवंधानें ऐतरेयब्राह्मण पहावा.</p>
+<p>अथर्ववेद॰ ( २-२७ ) इदं हिरण्यं गुग्गुलु: । अथर्व॰ ( २-३६ ) † या संयंधानें ए० व्रा० (२-२२) (२-४) (१-२) (२-२३)</p>
+<p>अशा प्रकारें शें दोनशें वनस्पतींचीं नावें निघतील. (२-१४) पहा.</p>
+<p>‡ ए॰ जा॰ (७-३१) पहा. ‡ तैत्तिरीय ब्रा० (३-९-१७) पहा.</p>
+<p>[Skt.] तैचिरीय ब्रा॰ (२-४-१) अवात वाहि भेषजं त्वं हि विश्वभेषजः । [Skt.] ए० बा० (८-२८) पहा. [Skt.] एँ० न्ना० (२-३२) (३-२) (३-२) (३-२) (१-६) पहा.</p>
+<p>[Skt.] या संबंधानें तैत्तिरीय ग्रा॰ ( २-९-८-९ ) तेथें असें लिहिलें</p>
+<p>आहे। अपो याचामि भेपजं। ∥ ए॰ जा॰ (६-३९) पहा.</p>
+<p>[Skt.] श्रातपथ बा॰ (४-१-१-८) अश्विनौ ह वा इदं भिपड्यं तौ ें या संबंधानें हरिश्वंद्राची गोष्ट ऐतरेय ब्राह्मणांत सांगितली आहे तो पहा व जे अनेक रोग वर सांगितले खासंबंधानें तैत्तिरीय ! चरतः !&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>यासंबंधीं पतंजलीचें महाभाष्य पहा. [Skt.] महाभाष्यामध्यें पतंजलीनें आर्यावर्ताच्या सीमा वर्णन केल्या&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>भोष्मपर्ध पहाः आहेत खा पहा-</p>
+<p>में प्रोफेसर कुंटे यांचा तर्कशास्त्रावरचा निवंध पहा. है महाभाष्यांत पतंजरुगिं दक्षिणापधाचें वर्णन केलें आहे तें पहा-&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION.
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: द्वितीयावृत्तिप्रस्तावना.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
